@@ -1,0 +1,1061 @@
+1
+00:00:00,400 --> 00:00:06,480
+Chào mừng bạn đến với bài giảng đầy đủ số 27 trong lộ trình UA Insider:
+Bách Khoa Toàn Thư Monetization.
+
+2
+00:00:06,700 --> 00:00:19,500
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:20,640 --> 00:00:24,720
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:24,940 --> 00:00:37,500
+Bài này giải thích cách ứng dụng kiếm tiền thực tế qua quảng cáo (IAA),
+mua hàng/đăng ký (IAP) và mô hình lai (Hybrid) — tương tự kênh YouTube
+kiếm tiền từ AdSense (RPM), hội viên kênh (Memberships) và gói tài trợ.
+
+5
+00:00:37,720 --> 00:00:49,560
+Với UA Marketer, hiểu sâu Monetization, Mediation và Paywall giúp bạn phối
+hợp chặt với team Monetization, tính đúng trần giá thầu (CAC) và tối ưu
+chiến dịch tROAS/VBO sinh lời.
+
+6
+00:00:50,500 --> 00:01:11,010
+Thuật ngữ số 1: Monetization. Bộ phận hoặc hoạt động kiếm tiền từ người
+dùng đã tải app (gắn các mạng quảng cáo AdMob/Meta/AppLovin, sắp xếp vị
+trí quảng cáo, tối ưu Paywall/IAP). Đồng đội sát sườn nhất của UA
+Marketer! UA kéo người vào, Monet biến người đó thành tiền. Monet kiếm
+càng tốt (eCPM cao) thì UA càng có trần bid cao để scale.
+
+7
+00:01:11,230 --> 00:01:31,360
+Thuật ngữ số 2: IAA (In-App Ads) & IAP (In-App Purchases). Mô hình kiếm
+tiền bằng cách hiển thị quảng cáo bên trong app/game (banner,
+interstitial, rewarded video) cho người dùng miễn phí. Với sản phẩm IAA,
+bạn cần chọn chiến dịch tối ưu số lượng user chịu xem quảng cáo (Ad
+Revenue / tROAS) thay vì chỉ chạy mỗi lượt cài giá rẻ.
+
+8
+00:01:31,580 --> 00:01:52,190
+Thuật ngữ số 3: eCPM. Doanh thu quảng cáo thực tế mà nhà phát hành app thu
+được trên mỗi 1.000 lượt hiển thị quảng cáo trong app (quy đổi mọi mô hình
+tính tiền về cùng 1 thước đo). Nắm chắc eCPM theo từng quốc gia giúp bạn
+phân bổ ngân sách đúng thị trường có giá trị cao (Tier 1) và báo động sớm
+cho team Monetization nếu app bị Ad Limit/tụt eCPM.
+
+9
+00:01:53,130 --> 00:02:14,440
+Thuật ngữ số 4: Fill Rate / Match Rate. Phần trăm số lần app gửi yêu cầu
+xin quảng cáo (ad request) và được mạng quảng cáo trả về một quảng cáo có
+thể hiển thị. Công thức: (Matched Requests ÷ Total Requests) × 100%. Nếu
+Match rate tụt (ví dụ khi Waterfall hạ nhiệt vào Chủ Nhật), doanh thu eCPM
+sẽ sụt theo — UA Marketer phải phát hiện kịp để giảm budget, tránh lỗ.
+
+10
+00:02:14,660 --> 00:02:32,610
+Thuật ngữ số 5: ARPDAU. Doanh thu trung bình mà mỗi người dùng hoạt động
+hằng ngày (DAU) mang lại trong 1 ngày. Công thức: Doanh thu trong ngày ÷
+Số DAU. Tương tự RPM mỗi ngày của kênh YouTube. Khi team Monetization tối
+ưu tăng ARPDAU, trần bid của UA Marketer lập tức được nâng lên để mua thêm
+user.
+
+11
+00:02:32,830 --> 00:02:53,500
+Thuật ngữ số 6: In-App Bidding / Mediation. Hệ thống tự động tổ chức 'đấu
+giá' giữa nhiều mạng quảng cáo (AdMob, AppLovin, Unity Ads...) để chọn
+quảng cáo trả giá cao nhất (eCPM cao nhất) hiển thị trong app. Hiểu cơ chế
+Mediation giúp UA Marketer giao tiếp ăn ý với team Monetization khi cần
+đối chiếu doanh thu quảng cáo và tối ưu ROAS.
+
+12
+00:02:53,720 --> 00:03:09,930
+Thuật ngữ số 7: Paywall & Decoy Pricing. Màn hình bên trong app giới thiệu
+các gói giá (tháng/năm/trial) yêu cầu người dùng trả tiền để tiếp tục dùng
+tính năng nâng cao. Nếu chiến dịch kéo nhiều user mà doanh thu thấp, hãy
+kiểm tra tỷ lệ xem Paywall và chuyển đổi Trial Start trước khi đổ lỗi cho
+quảng cáo.
+
+13
+00:03:10,150 --> 00:03:28,490
+Thuật ngữ số 8: Hybrid Monetization & Predictive LTV. Tổng số tiền trung
+bình một người dùng mang lại cho app trong suốt khoảng thời gian họ còn sử
+dụng app (tính từ lúc cài đến khi bỏ app). Trần chi tiêu của bạn! Biết LTV
+giúp UA Marketer xác định được mình được phép trả CPI tối đa bao nhiêu để
+vẫn có lãi khi scale ngân sách.
+
+14
+00:03:29,430 --> 00:03:35,910
+Trong những bài viết trước, chúng ta đã đi qua một hành trình dài để thấu
+hiểu cách đưa người dùng từ bên ngoài thị trường vào bên trong ứng dụng.
+
+15
+00:03:36,130 --> 00:03:42,050
+Bạn đã biết cách thiết lập chiến dịch, tối ưu hóa giá thầu, chống gian lận
+và leo top tìm kiếm trên cửa hàng ứng dụng.
+
+16
+00:03:42,940 --> 00:03:50,380
+Giả sử hôm nay, chiến lược của bạn thành công rực rỡ. Bạn có trong tay
+100.000 người dùng hoạt động hàng ngày. Báo cáo phủ một màu xanh của sự
+tăng trưởng.
+
+17
+00:03:50,600 --> 00:03:57,400
+Nhưng đến cuối tháng, khi nhìn vào tài khoản ngân hàng của dự án, bạn phát
+hiện ra công ty đang lỗ. Tiền thu về không đủ để trả chi phí.
+
+18
+00:03:57,620 --> 00:04:06,500
+Lý do vô cùng đơn giản: Bạn giỏi việc mua người dùng (User Acquisition),
+nhưng ứng dụng của bạn lại quá tệ trong việc vắt kiệt giá trị từ họ
+(Monetization).
+
+19
+00:04:07,390 --> 00:04:16,590
+Việc chọn mô hình kiếm tiền ngay từ đầu giống như đi câu cá. Bạn cần biết
+mình đang câu ở đâu, muốn câu loại cá nào. Cá bé cắn mồi nhanh hay cá to ở
+tầng đáy cần thời gian chờ đợi.
+
+20
+00:04:16,810 --> 00:04:25,930
+Bài viết này sẽ giải phẫu hai mô hình kiếm tiền cốt lõi nhất của ngành
+Mobile App, cách chúng vận hành dưới góc độ dữ liệu và cách một nhà quản
+lý tăng trưởng dùng chúng để điều khiển thuật toán.
+
+21
+00:04:26,820 --> 00:04:31,380
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+22
+00:04:32,270 --> 00:04:34,830
+Phần tiếp theo: 1. Bản chất của cột sống doanh thu.
+
+23
+00:04:35,050 --> 00:04:39,130
+Trước khi đi sâu vào kỹ thuật, chúng ta cần thống nhất một hệ quy chiếu về
+tư duy.
+
+24
+00:04:39,350 --> 00:04:45,110
+Trong ngành ứng dụng di động, có một định luật bất biến: Trải nghiệm người
+dùng và Doanh thu luôn là hai kẻ thù tự nhiên của nhau.
+
+25
+00:04:46,000 --> 00:04:54,320
+Nếu bạn muốn trải nghiệm người dùng hoàn hảo 100%, bạn không được hiển thị
+bất kỳ quảng cáo nào và mở khóa toàn bộ tính năng miễn phí. Kết quả là bạn
+phá sản.
+
+26
+00:04:54,540 --> 00:05:02,140
+Ngược lại, nếu bạn muốn tối đa hóa doanh thu ngay ngày đầu tiên, bạn nhồi
+nhét quảng cáo ở mọi cú chạm màn hình và khóa mọi tính năng bắt ép người
+dùng trả tiền.
+
+27
+00:05:02,360 --> 00:05:08,120
+Kết quả là tỷ lệ giữ chân người dùng rớt xuống bằng không ngay lập tức, và
+ứng dụng của bạn bị đánh giá 1 sao hàng loạt.
+
+28
+00:05:09,010 --> 00:05:13,730
+Nghệ thuật của Monetization chính là việc đi tìm điểm cân bằng động giữa
+hai thái cực này.
+
+29
+00:05:13,950 --> 00:05:24,910
+Hiện tại, thị trường tồn tại hai phương thức kiếm tiền chính: Doanh thu từ
+Quảng cáo trong ứng dụng (In-App Ads - IAA) và Doanh thu từ Mua hàng trong
+ứng dụng (In-App Purchases - IAP / Subscriptions).
+
+30
+00:05:25,130 --> 00:05:28,490
+Và xu hướng chính là sự lai tạo (Hybrid) hoàn hảo giữa cả hai.
+
+31
+00:05:29,380 --> 00:05:33,620
+Phần tiếp theo: 2. Phân tích doanh thu quảng cáo (IAA In-App Ads).
+
+32
+00:05:33,840 --> 00:05:40,720
+Đối với các ứng dụng tiện ích (Utility Apps) hoặc game Hyper-casual, người
+dùng hiếm khi có ý định rút thẻ tín dụng ra thanh toán.
+
+33
+00:05:40,940 --> 00:05:47,340
+Thay vào đó, bạn bán thời gian và sự chú ý của họ cho các nhà mạng quảng
+cáo khác. Mô hình này được gọi là IAA.
+
+34
+00:05:48,230 --> 00:05:51,830
+Phần tiếp theo: 2.1 Các chỉ số sinh tử của mô hình IAA.
+
+35
+00:05:52,050 --> 00:05:59,090
+Để làm việc được với bộ phận kiếm tiền, một chuyên gia UA không thể chỉ
+nhìn vào giá CPI. Bạn phải nằm lòng các chỉ số đầu ra sau đây:
+
+36
+00:05:59,310 --> 00:06:03,550
+• Lượt hiển thị (Impressions): Số lần một quảng cáo thực sự được hiển thị
+trên màn hình của người dùng.
+
+37
+00:06:03,770 --> 00:06:11,930
+• eCPM (Effective Cost Per Mille): Đây là thước đo doanh thu quan trọng
+nhất. Nó cho biết bạn kiếm được bao nhiêu tiền cho mỗi 1.000 lượt hiển thị
+quảng cáo.
+
+38
+00:06:12,150 --> 00:06:18,310
+Nếu eCPM của bạn ở Mỹ là 20$, nghĩa là cứ 1.000 lần người dùng Mỹ xem
+quảng cáo, bạn bỏ túi 20$.
+
+39
+00:06:19,200 --> 00:06:28,320
+• Tỷ lệ lấp đầy (Fill Rate/Match Rate): Tỷ lệ phần trăm giữa số lần ứng
+dụng của bạn yêu cầu mạng quảng cáo trả về một video và số lần mạng quảng
+cáo thực sự có video để trả về.
+
+40
+00:06:28,540 --> 00:06:37,980
+Nếu bạn gọi 100 lần mà hệ thống chỉ trả về 80 video, Fill Rate của bạn là
+80%. Tỷ lệ lấp đầy thấp nghĩa là bạn đang lãng phí cơ hội hiển thị và mất
+tiền.
+
+41
+00:06:38,870 --> 00:06:45,510
+• ARPDAU (Average Revenue Per Daily Active User): Doanh thu trung bình
+kiếm được từ một người dùng hoạt động trong một ngày.
+
+42
+00:06:45,730 --> 00:06:51,410
+Chỉ số này cho phép bạn đánh giá sức khỏe tổng thể của phễu kiếm tiền bất
+chấp sự biến động của lưu lượng truy cập.
+
+43
+00:06:52,300 --> 00:06:57,180
+Góc nhìn UA Marketer số 1: eCPM giống chỉ số RPM trên kênh YouTube của
+bạn.
+
+44
+00:06:57,400 --> 00:07:09,480
+Với app kiếm tiền bằng quảng cáo (IAA), ứng dụng "bán thời gian xem" cho
+nhà quảng cáo khác hệt như kênh YouTube bật AdSense. eCPM chính là RPM
+phiên bản mobile app — số tiền thu về trên mỗi 1.000 lượt hiện quảng cáo.
+
+45
+00:07:09,700 --> 00:07:19,620
+Là UA Marketer, bạn phải nắm rõ eCPM chênh lệch lớn giữa các quốc gia (ví
+dụ Tier 1 Mỹ cao vượt trội Tier 3) để phân bổ ngân sách và đặt giá thầu
+sát với doanh thu thực tế.
+
+46
+00:07:20,510 --> 00:07:25,550
+Công thức trọng tâm: eCPM = (Tổng doanh thu quảng cáo / Tổng lượt hiển
+thị) × 1.000.
+
+47
+00:07:25,770 --> 00:07:30,170
+Giải nghĩa: Số tiền ứng dụng kiếm được trên mỗi 1.000 lượt quảng cáo thực
+sự hiển thị (Impressions).
+
+48
+00:07:30,390 --> 00:07:38,150
+Ví dụ tính nhanh: App có 50.000 lượt hiển thị và thu về 1.000$ → eCPM =
+(1.000 / 50.000) × 1.000 = 20$.
+
+49
+00:07:38,370 --> 00:07:47,570
+Ý nghĩa cao thấp: eCPM càng cao càng tốt (thường Tier 1 như Mỹ cao vượt
+trội Tier 3), nhưng cũng phụ thuộc định dạng quảng cáo và Fill Rate (tỷ lệ
+có quảng cáo trả về khi gọi).
+
+50
+00:07:48,560 --> 00:07:52,480
+Phần tiếp theo: 2.2 Nghệ thuật sắp xếp định dạng quảng cáo (Ad
+Placements).
+
+51
+00:07:52,700 --> 00:07:59,580
+Không phải định dạng quảng cáo nào cũng mang lại tiền như nhau. Việc đặt
+quảng cáo sai chỗ sẽ giết chết ứng dụng của bạn trước khi nó kịp sinh lời.
+
+52
+00:07:59,800 --> 00:08:04,200
+Quảng cáo Biểu ngữ (Banner Ads) Đây là dải quảng cáo nhỏ nằm ở đáy hoặc
+đỉnh màn hình.
+
+53
+00:08:04,420 --> 00:08:09,700
+• Bản chất: Trải nghiệm người dùng ít bị ảnh hưởng nhất, nhưng giá trị
+eCPM mang lại cũng thấp nhất thị trường.
+
+54
+00:08:10,590 --> 00:08:14,110
+• Chiến thuật: Chỉ dùng để lấp đầy những khoảng trống giao diện không quan
+trọng.
+
+55
+00:08:14,330 --> 00:08:23,770
+Tuyệt đối không để Banner đè lên các nút thao tác chính, vì việc người
+dùng bấm nhầm quá nhiều sẽ khiến các mạng quảng cáo đánh giá chất lượng vị
+trí của bạn là rác và tiến hành hạ giá eCPM.
+
+56
+00:08:23,990 --> 00:08:33,110
+Quảng cáo Toàn màn hình (Interstitial Ads) Đây là loại quảng cáo bất ngờ
+nhảy ra chiếm trọn màn hình, buộc người dùng phải xem từ 3 đến 5 giây
+trước khi hiện nút bỏ qua (Skip/Close).
+
+57
+00:08:34,000 --> 00:08:43,520
+• Bản chất: Mang lại eCPM cao hơn rất nhiều so với Banner, là nguồn thu
+chủ lực của nhiều ứng dụng. Nhưng đây cũng là định dạng gây ức chế nhất,
+là nguyên nhân số một khiến người dùng xóa ứng dụng.
+
+58
+00:08:44,410 --> 00:08:50,890
+• Chiến thuật: Phải áp dụng quy tắc Điểm dừng logic tự nhiên. Chỉ hiển thị
+quảng cáo toàn màn hình khi người dùng vừa hoàn thành một luồng hành động.
+
+59
+00:08:51,110 --> 00:08:58,310
+Ví dụ: Chơi xong một ván game, hoặc vừa lưu xong một tệp PDF. Tuyệt đối
+không bắn quảng cáo chen ngang khi người dùng đang thao tác giữa chừng.
+
+60
+00:08:58,530 --> 00:09:04,210
+Đồng thời, phải thiết lập tần suất giới hạn – không cho phép hiển thị quá
+3 quảng cáo loại này trong vòng 10 phút.
+
+61
+00:09:05,100 --> 00:09:12,540
+Quảng cáo Tặng thưởng (Rewarded Video Ads) Đây là phát minh vĩ đại nhất
+của ngành ứng dụng di động, tạo ra sự thỏa hiệp hoàn hảo giữa nhà phát
+triển và người dùng.
+
+62
+00:09:12,760 --> 00:09:24,760
+• Bản chất: Người dùng chủ động tự nguyện bấm vào xem một đoạn video quảng
+cáo dài 30 giây không thể bỏ qua, đổi lại họ nhận được một vật phẩm trong
+game, tiền ảo, hoặc được mở khóa một tính năng cao cấp (Premium) dùng thử
+trong một ngày.
+
+63
+00:09:25,650 --> 00:09:31,250
+• Chiến thuật: Đây là định dạng có eCPM cao nhất và mang lại tỷ lệ chuyển
+đổi cho nhà mạng quảng cáo tốt nhất.
+
+64
+00:09:31,470 --> 00:09:36,590
+Bạn phải thiết kế giao diện sao cho nút Xem video nhận thưởng xuất hiện
+đúng lúc người dùng khát khao nhất.
+
+65
+00:09:36,810 --> 00:09:43,930
+Ví dụ: Khi họ vừa thua game và cần một mạng hồi sinh, hoặc khi họ muốn
+xuất một bức ảnh chất lượng cao 4K thay vì chất lượng HD thông thường.
+
+66
+00:09:44,820 --> 00:09:51,860
+Góc nhìn UA Marketer số 2: Hiểu 3 định dạng IAA & Mediation để phối hợp
+team Monetization.
+
+67
+00:09:52,080 --> 00:10:07,600
+Trong ứng dụng có 3 chỗ đặt quảng cáo chính được đấu giá tự động qua
+Mediation / In-App Bidding: Banner (nhỏ, ít phiền nhưng eCPM thấp),
+Interstitial (chắn toàn màn hình 3–5 giây) và Rewarded Video (user tự
+nguyện xem hết 30 giây để nhận thưởng, eCPM cao nhất).
+
+68
+00:10:07,820 --> 00:10:23,340
+Khi phối hợp cùng team Monetization, UA Marketer cần biết định dạng nào
+gánh doanh thu chính; đồng thời khi mua user ở các Ad Network có
+Interstitial/Rewarded, hãy brief nhịp creative khớp hành vi người xem (3
+giây đầu cực gắt cho Interstitial, trình diễn trọn vẹn giá trị cho
+Rewarded).
+
+69
+00:10:24,230 --> 00:10:27,670
+Phần tiếp theo: 2.3 Cuộc chiến tối ưu hóa doanh thu quảng cáo.
+
+70
+00:10:27,890 --> 00:10:34,610
+Nếu bạn chỉ gắn một mạng quảng cáo duy nhất (ví dụ chỉ dùng Google AdMob)
+vào ứng dụng, bạn đang để lại rất nhiều tiền trên bàn.
+
+71
+00:10:34,830 --> 00:10:42,750
+Các hệ thống hiện đại phải sử dụng công nghệ Đấu thầu trong ứng dụng
+(In-App Bidding) thông qua các nền tảng trung gian như AppLovin MAX hay
+IronSource.
+
+72
+00:10:43,640 --> 00:10:49,880
+Khi một vị trí quảng cáo xuất hiện trên điện thoại của người dùng, hệ
+thống Mediation sẽ mở một cuộc đấu giá chớp nhoáng trong phần nghìn giây.
+
+73
+00:10:50,100 --> 00:11:03,460
+Nó gọi tất cả các mạng quảng cáo (Meta Audience Network, Mintegral, Unity
+Ads, AdMob) vào và hỏi: Ai trả giá cao nhất cho lượt hiển thị này? Mạng
+nào trả giá eCPM cao nhất sẽ được phép hiển thị quảng cáo.
+
+74
+00:11:03,680 --> 00:11:08,720
+Cơ chế này đảm bảo nhà phát triển ứng dụng luôn tối đa hóa được lợi nhuận
+trên từng luồng hiển thị đơn lẻ.
+
+75
+00:11:09,610 --> 00:11:14,010
+Phần tiếp theo: 3. Phân tích doanh thu mua hàng và đăng ký
+(IAP/Subscriptions).
+
+76
+00:11:14,230 --> 00:11:24,790
+Nếu IAA là mô hình nhặt tiền lẻ số lượng lớn, thì IAP là cuộc đi săn Cá
+Voi. Chỉ khoảng 2% đến 5% số người dùng ứng dụng của bạn sẵn sàng rút thẻ
+tín dụng để thanh toán.
+
+77
+00:11:25,010 --> 00:11:29,410
+Nhưng nhóm thiểu số này lại gánh vác tới 80% tổng doanh thu của toàn dự
+án.
+
+78
+00:11:29,630 --> 00:11:35,630
+Việc thiết lập phễu IAP tinh vi và phức tạp hơn rất nhiều, đòi hỏi sự can
+thiệp mạnh mẽ vào tâm lý học hành vi.
+
+79
+00:11:36,520 --> 00:11:39,640
+Phần tiếp theo: 3.1 Thiết kế Paywall - Cửa ải sinh tử.
+
+80
+00:11:39,860 --> 00:11:45,780
+Paywall là màn hình hiển thị các gói giá và lợi ích bắt buộc người dùng
+phải đối mặt khi họ muốn sử dụng các tính năng nâng cao.
+
+81
+00:11:46,000 --> 00:11:50,400
+Nếu màn hình này thiết kế sai, mọi công sức chạy quảng cáo mang người dùng
+về đều đổ sông đổ biển.
+
+82
+00:11:50,620 --> 00:11:53,820
+Một paywall có khả năng chuyển đổi cao luôn tuân thủ các quy tắc sau:
+
+83
+00:11:54,040 --> 00:11:59,320
+• Lợi ích thay vì Tính năng: Không liệt kê các thông số kỹ thuật khô khan.
+Hãy nhấn mạnh vào giá trị cuối cùng.
+
+84
+00:11:59,540 --> 00:12:05,220
+Thay vì viết cung cấp bộ lọc chỉnh màu 16-bit, hãy viết trở thành nhiếp
+ảnh gia chuyên nghiệp chỉ với một chạm.
+
+85
+00:12:06,110 --> 00:12:18,910
+• Hiệu ứng chim mồi (Decoy Pricing): Đây là thủ thuật định giá kinh điển.
+Bạn cung cấp 3 gói: Gói 1 tuần giá 5$. Gói 1 tháng giá 15$. Và Gói 1 năm
+giá 30$ (được làm nổi bật với dòng chữ Tiết kiệm 80%).
+
+86
+00:12:19,130 --> 00:12:29,370
+Gói 1 tháng ở đây thực chất đóng vai trò làm chim mồi, khiến gói 1 năm
+trông có vẻ như một món hời không thể bỏ lỡ. Đại đa số người dùng sẽ chọn
+gói 1 năm, giúp bạn thu hồi vốn chạy quảng cáo ngay lập tức.
+
+87
+00:12:30,260 --> 00:12:37,620
+• Dùng thử miễn phí (Free Trial): Tỷ lệ chuyển đổi sẽ tăng vọt nếu bạn
+cung cấp gói Dùng thử 3 ngày miễn phí đi kèm với gói Đăng ký 1 năm.
+
+88
+00:12:37,840 --> 00:12:46,160
+Người dùng dễ dàng chấp nhận việc quét dấu vân tay hoặc khuôn mặt vì họ
+nghĩ mình chưa mất tiền ngay. Nhưng sau 3 ngày, họ đã quen với ứng dụng và
+hình thành thói quen.
+
+89
+00:12:46,380 --> 00:12:53,740
+Nỗi sợ phải quay lại phiên bản miễn phí đầy quảng cáo sẽ khiến họ từ bỏ ý
+định hủy đăng ký, và hệ thống sẽ tự động trừ tiền chu kỳ đầu tiên.
+
+90
+00:12:54,630 --> 00:12:59,590
+Góc nhìn UA Marketer số 3: Paywall & hiệu ứng chim mồi quyết định chất
+lượng phễu IAP.
+
+91
+00:12:59,810 --> 00:13:07,890
+Giống một kênh YouTube có 2–5% khán giả mua Membership/khóa học nhưng gánh
+tới 80% doanh thu, app IAP cũng sống nhờ nhóm "cá voi".
+
+92
+00:13:08,110 --> 00:13:12,590
+Do đó màn hình Paywall luôn bán lợi ích cuối cùng kết hợp gói chim mồi và
+Free Trial 3 ngày.
+
+93
+00:13:12,810 --> 00:13:24,170
+Là UA Marketer, hãy soi sát phễu Paywall cùng team Monetization: nếu quảng
+cáo kéo đông người xem Paywall nhưng ít ai bấm Trial_Start, có thể chiến
+dịch đang hút sai tệp hoặc creative hứa hẹn lệch kỳ vọng.
+
+94
+00:13:25,060 --> 00:13:33,060
+Công thức trọng tâm: Trial Conversion = (Số user chuyển sang trả phí
+[Trial_Converted] / Số user bắt đầu dùng thử [Trial_Start]) × 100%.
+
+95
+00:13:33,280 --> 00:13:38,800
+Giải nghĩa: Đo lường tỷ lệ người dùng bấm dùng thử miễn phí thực sự ở lại
+và thanh toán khi hết hạn thử.
+
+96
+00:13:39,020 --> 00:13:49,420
+Ví dụ tính nhanh: 10.000 người xem Paywall (Paywall_View), 500 người bấm
+Trial_Start (5%), sau 3 ngày 150 người trả tiền → Trial Conversion = 30%.
+
+97
+00:13:49,640 --> 00:14:04,440
+Ý nghĩa cao thấp: Nếu Paywall_View cao nhưng Trial_Start quá thấp (như ví
+dụ 50/10.000 trong bài = 0,5%), cần phối hợp team Monetization A/B test
+lại giá/Paywall — đồng thời kiểm tra xem quảng cáo UA có hứa hẹn sai lệch
+kỳ vọng không.
+
+98
+00:14:05,430 --> 00:14:09,350
+Phần tiếp theo: 3.2 Lập bản đồ sự kiện thanh toán (Event Mapping).
+
+99
+00:14:09,570 --> 00:14:18,770
+Không giống như mô hình IAA mà bạn chỉ cần biết số lượt hiển thị, đối với
+mô hình IAP, đội ngũ UA bắt buộc phải theo dõi từng bước chân của người
+dùng trong luồng thanh toán.
+
+100
+00:14:18,990 --> 00:14:30,590
+Bạn phải làm việc với đội ngũ lập trình để gắn mã theo dõi (SDK) của
+Firebase, Google Analytics hoặc các nền tảng chuyên biệt như Qonversion
+vào từng nút bấm. Hành trình tiêu chuẩn cần được đo lường bao gồm:
+
+101
+00:14:30,810 --> 00:14:33,610
+1. Paywall_View: Người dùng mở màn hình paywall.
+
+102
+00:14:34,500 --> 00:14:37,780
+2. Trial_Start: Người dùng bấm xác nhận dùng thử 3 ngày.
+
+103
+00:14:38,000 --> 00:14:43,360
+3. Trial_Converted: Sau 3 ngày, hệ thống trừ tiền thành công và ghi nhận
+doanh thu thực tế.
+
+104
+00:14:43,580 --> 00:14:47,740
+4. Trial_Canceled: Người dùng chủ động hủy gói dùng thử trước khi bị trừ
+tiền.
+
+105
+00:14:48,630 --> 00:14:58,710
+Nếu dữ liệu trả về cho thấy có 10.000 người dùng lọt vào bước
+Paywall_View, nhưng chỉ có 50 người bấm Trial_Start, điều đó chứng tỏ mức
+giá của bạn quá đắt hoặc thiết kế màn hình giá quá kém thuyết phục.
+
+106
+00:14:58,930 --> 00:15:03,970
+Đội ngũ sản phẩm phải lập tức thực hiện thử nghiệm A/B Testing để thay đổi
+thiết kế paywall.
+
+107
+00:15:04,860 --> 00:15:08,780
+Phần tiếp theo: 4. Hybrid Monetization - Mô hình tối thượng.
+
+108
+00:15:09,000 --> 00:15:20,040
+Chi phí CPI tại các thị trường Tier 1 như Mỹ hay Châu Âu ngày càng đắt đỏ.
+Bạn không thể dựa hoàn toàn vào việc người dùng mua gói đăng ký (IAP) để
+sinh lời, vì 95% người dùng sẽ không bao giờ trả tiền.
+
+109
+00:15:20,260 --> 00:15:27,140
+Ngược lại, nếu chỉ dựa vào quảng cáo (IAA), bạn không bao giờ có đủ dòng
+tiền lớn để cạnh tranh giá thầu với các đối thủ mạnh.
+
+110
+00:15:27,360 --> 00:15:31,120
+Giải pháp sống còn hiện tại là Mô hình Hybrid Monetization.
+
+111
+00:15:32,010 --> 00:15:35,050
+Phần tiếp theo: 4.1 Phân khúc người dùng dựa trên hành vi.
+
+112
+00:15:35,270 --> 00:15:42,630
+Bản chất của Hybrid là việc bạn không đối xử với tất cả người dùng giống
+nhau. Hệ thống phải liên tục chấm điểm và phân loại người dùng theo thời
+gian thực.
+
+113
+00:15:43,520 --> 00:15:50,000
+Góc nhìn UA Marketer số 4: Hybrid & ARPDAU: Ngôn ngữ chung của UA và
+Monetization.
+
+114
+00:15:50,220 --> 00:16:04,640
+Hybrid Monetization giống kênh YouTube kết hợp cả AdSense lẫn Membership
+thông minh: khách VIP (Whales) được ẩn quảng cáo ngày đầu để trải nghiệm
+mượt rồi mời mua gói Premium; khách chỉ dùng miễn phí (Minnows) sau 3 ngày
+sẽ được bật dần Banner/Interstitial.
+
+115
+00:16:04,860 --> 00:16:15,900
+Chỉ số ARPDAU gom cả doanh thu IAA + IAP chia cho DAU — đây là thước đo
+chung để UA Marketer và team Monetization trao đổi chính xác sức khỏe kiếm
+tiền của từng cohort user.
+
+116
+00:16:16,790 --> 00:16:23,830
+Công thức trọng tâm: ARPDAU = Tổng doanh thu trong ngày (IAA + IAP) / Tổng
+người dùng hoạt động trong ngày (DAU).
+
+117
+00:16:24,050 --> 00:16:27,410
+Giải nghĩa: Doanh thu trung bình kiếm được từ mỗi người dùng hoạt động
+hằng ngày.
+
+118
+00:16:27,630 --> 00:16:39,230
+Ví dụ tính nhanh: Hôm nay có 100.000 DAU, thu 15.000$ từ IAA và 35.000$ từ
+IAP → ARPDAU = 50.000 / 100.000 = 0,50$/user/ngày.
+
+119
+00:16:39,450 --> 00:16:46,730
+Ý nghĩa cao thấp: ARPDAU càng cao chứng tỏ phễu kiếm tiền càng khỏe, cho
+phép UA tự tin nâng giá thầu mua user chất lượng hơn.
+
+120
+00:16:47,720 --> 00:16:58,520
+• Nhóm tiềm năng chi trả cao (Whales): Nếu hệ thống nhận diện một người
+dùng vừa tải ứng dụng có lịch sử thường xuyên mua sắm (thông qua dữ liệu
+phân bổ), ứng dụng sẽ giấu toàn bộ quảng cáo đi trong 24 giờ đầu tiên.
+
+121
+00:16:58,740 --> 00:17:06,820
+Mục đích là để họ có trải nghiệm hoàn hảo nhất, cảm nhận sự mượt mà tuyệt
+đối. Sau đó, ứng dụng sẽ đưa ra một lời chào mời mua gói Premium cực kỳ
+hấp dẫn.
+
+122
+00:17:07,710 --> 00:17:17,230
+• Nhóm không bao giờ trả tiền (Minnows): Nếu qua 3 ngày, một người dùng
+liên tục bấm tắt màn hình tường phí và không có ý định dùng thử, thuật
+toán của ứng dụng sẽ lập tức hạ cấp người dùng này.
+
+123
+00:17:17,450 --> 00:17:24,730
+Hệ thống sẽ bắt đầu kích hoạt luồng kiếm tiền bằng quảng cáo. Họ sẽ phải
+xem quảng cáo Banner, quảng cáo toàn màn hình sau mỗi lần sử dụng tính
+năng.
+
+124
+00:17:24,950 --> 00:17:30,390
+Bạn bắt buộc phải vắt kiệt giá trị của họ thông qua lượt hiển thị để bù
+đắp lại chi phí đã bỏ ra mua họ về.
+
+125
+00:17:31,280 --> 00:17:36,080
+Phần tiếp theo: 4.2 Dự đoán LTV Hybrid (Predictive Hybrid LTV).
+
+126
+00:17:36,300 --> 00:17:45,340
+Bài toán khó nhất của Hybrid là làm sao để tính toán giá trị vòng đời
+(LTV) tổng hợp của một người dùng khi họ vừa xem quảng cáo, lại vừa có khả
+năng nạp tiền sau 7 ngày.
+
+127
+00:17:45,560 --> 00:17:56,840
+Trong bối cảnh hệ điều hành iOS bị giới hạn theo dõi bởi rào cản
+SKAdNetwork (SKAN) như đã phân tích ở Bài 24, bạn không thể đợi 30 ngày để
+xem một người dùng có mang lại lợi nhuận hay không.
+
+128
+00:17:57,060 --> 00:18:03,540
+Các nền tảng đo lường tiên tiến như Tenjin buộc phải sử dụng công nghệ Dự
+phóng LTV (Predictive LTV - pLTV).
+
+129
+00:18:04,430 --> 00:18:18,360
+Dựa trên hành vi trong 24 giờ đầu tiên của người dùng (ví dụ: họ đã xem 5
+quảng cáo Rewarded và có 2 lần ở lại màn hình Paywall trên 10 giây), hệ
+thống Trí tuệ nhân tạo sẽ dự đoán rằng người dùng này có 60% xác suất sẽ
+mua gói đăng ký 10 đô la trong tương lai.
+
+130
+00:18:18,580 --> 00:18:25,460
+Con số LTV dự đoán này sẽ lập tức được dùng để làm căn cứ ra quyết định
+cho việc tăng hay giảm ngân sách chiến dịch quảng cáo.
+
+131
+00:18:26,350 --> 00:18:29,470
+Phần tiếp theo: 5. Vòng lặp cộng sinh giữa MO và UA.
+
+132
+00:18:29,690 --> 00:18:37,450
+Bây giờ, chúng ta sẽ kết nối tất cả lại với nhau. Tại sao một người làm
+tiếp thị tăng trưởng (UA) phải học sâu về kỹ thuật kiếm tiền của sản phẩm?
+
+133
+00:18:37,670 --> 00:18:41,350
+Vì Monetization chính là trần nhà giới hạn năng lực chạy quảng cáo của
+bạn.
+
+134
+00:18:42,240 --> 00:18:47,120
+Phần tiếp theo: 5.1 Doanh thu định đoạt giá thầu (LTV dictates CAC).
+
+135
+00:18:47,340 --> 00:18:52,700
+Hãy nhớ kỹ quy tắc sinh tử này: Bạn chỉ có thể mua người dùng với mức giá
+rẻ hơn số tiền bạn kiếm được từ họ.
+
+136
+00:18:52,920 --> 00:19:01,480
+Nếu ARPDAU của ứng dụng chỉ đạt 0.5$, bạn không thể thiết lập giá thầu mục
+tiêu CPA là 1$ trên Google Ads. Bạn sẽ lỗ ngay lập tức.
+
+137
+00:19:01,700 --> 00:19:13,380
+Nhưng nếu đội ngũ kiếm tiền làm việc xuất sắc, tối ưu hóa tường phí và
+nâng ARPDAU lên 2$, luồng sinh khí mới sẽ được bơm vào chiến dịch quảng
+cáo. Lúc này, người làm UA có thể tự tin đẩy mức giá thầu lên 1.5$.
+
+138
+00:19:13,600 --> 00:19:21,680
+Việc tăng giá thầu giúp chiến dịch quảng cáo của bạn đè bẹp đối thủ trong
+các phiên đấu giá trên Facebook và Google, giành lấy những người dùng chất
+lượng cao nhất thị trường.
+
+139
+00:19:21,900 --> 00:19:25,260
+Sản phẩm kiếm tiền càng giỏi, đội ngũ UA càng có nhiều đạn để bắn.
+
+140
+00:19:26,150 --> 00:19:31,350
+Góc nhìn UA Marketer số 5: LTV đặt trần giá thầu, Creative giữ đà cho
+ROAS.
+
+141
+00:19:31,570 --> 00:19:40,850
+Monetization chính là trần nhà cho UA: kiếm được càng nhiều trên mỗi user
+(ARPDAU/LTV cao), bạn càng có nhiều "đạn" để thắng đấu giá trên
+Meta/Google.
+
+142
+00:19:41,070 --> 00:19:56,040
+Đặc biệt, bài viết nhấn mạnh khi UA Marketer vận hành các chiến dịch tối
+ưu giá trị (tROAS, VBO), khả năng giữ lợi nhuận lâu dài không bị giới hạn
+bởi ngân sách mà bị giới hạn bởi độ mới của creative — vì vậy bạn cần lập
+lịch đặt hàng và làm mới concept đều đặn.
+
+143
+00:19:56,930 --> 00:20:02,130
+Công thức trọng tâm: ROAS = (Doanh thu thu về / Chi phí quảng cáo) × 100%.
+
+144
+00:20:02,350 --> 00:20:10,510
+Giải nghĩa: Tỷ suất hoàn vốn quảng cáo; cho biết cứ bỏ 1$ chạy quảng cáo
+thì thu lại bao nhiêu tiền (và thường so sánh LTV > CAC để có lãi).
+
+145
+00:20:10,730 --> 00:20:20,010
+Ví dụ tính nhanh: Chi 1.000$ chạy quảng cáo, thu về 1.500$ từ IAA + IAP →
+ROAS = 150% (mức Target ROAS trong bài).
+
+146
+00:20:20,230 --> 00:20:34,790
+Ý nghĩa cao thấp: ROAS > 100% là vượt điểm hòa vốn (chưa tính chi phí vận
+hành khác). Ví dụ nếu ARPDAU chỉ 0,5$ thì không thể đặt giá thầu CPA 1$;
+nâng ARPDAU lên 2$ mới đủ sức thầu 1,5$.
+
+147
+00:20:35,780 --> 00:20:39,060
+Phần tiếp theo: 5.2 Đẩy tín hiệu doanh thu vào hệ thống máy học.
+
+148
+00:20:39,280 --> 00:20:46,960
+Đây là kỹ thuật vận hành cấp độ cao nhất. Thuật toán của Meta, Google và
+Tiktok không tự nhiên biết ai là người mang lại nhiều tiền. Bạn phải dạy
+cho chúng.
+
+149
+00:20:47,180 --> 00:21:02,620
+Sau khi luồng kiếm tiền tạo ra doanh thu thực tế (dù là từ lượt xem quảng
+cáo eCPM cao hay từ việc mua hàng IAP), hệ thống đo lường MMP (như
+Adjust/AppsFlyer) sẽ đóng gói dữ liệu doanh thu này và bắn tín hiệu ngược
+lại (Postback) cho Google và Facebook.
+
+150
+00:21:02,840 --> 00:21:07,080
+Dựa trên tín hiệu này, người làm UA sẽ thiết lập các chiến dịch tối ưu hóa
+giá trị:
+
+151
+00:21:07,970 --> 00:21:19,170
+• Trên Google Ads: Bạn thiết lập chiến lược giá thầu Target ROAS (tROAS).
+Bạn nói với Google: “Tôi muốn lợi nhuận là 150%. Hãy tìm những người có
+khả năng sinh ra doanh thu cao để bù đắp chi phí”.
+
+152
+00:21:19,390 --> 00:21:24,910
+• Trên Meta và TikTok: Bạn chạy định dạng Smart+ IAA VBO (Value-Based
+Optimization).
+
+153
+00:21:25,130 --> 00:21:34,330
+Hệ thống sẽ tự động phân tích hồ sơ của những người dùng đã tạo ra doanh
+thu quảng cáo cao nhất trong ứng dụng của bạn, sau đó phân bổ ngân sách
+hiển thị đến những nhóm đối tượng có hành vi tương tự.
+
+154
+00:21:35,220 --> 00:21:45,860
+Theo dữ liệu thực chiến từ các quý vận hành quy mô lớn, các chiến dịch đấu
+thầu theo giá trị cao nhất (Highest Value) này có khả năng tiêu hao ngân
+sách cực lớn, hỗ trợ việc mở rộng quy mô vô cùng hiệu quả.
+
+155
+00:21:46,080 --> 00:21:53,600
+Tại các thị trường phát triển như US và EU, chiến dịch có thể đạt được KPI
+hòa vốn ngay trong ngày đầu tiên (ROAS D0).
+
+156
+00:21:54,490 --> 00:22:04,970
+Tuy nhiên, có một lưu ý quan trọng: Khả năng duy trì mức lợi nhuận ROAS ổn
+định lâu dài trên các hệ thống đấu thầu này lại bị giới hạn bởi độ mới của
+nội dung sáng tạo, chứ không phải do bạn bơm bao nhiêu tiền.
+
+157
+00:22:05,190 --> 00:22:10,630
+Nếu hình ảnh và video của bạn cũ đi, thuật toán sẽ cạn kiệt tệp người dùng
+và chi phí sẽ bắt đầu đắt lên.
+
+158
+00:22:11,520 --> 00:22:12,640
+Phần tiếp theo: Kết luận.
+
+159
+00:22:12,860 --> 00:22:29,580
+Tối ưu hóa phễu doanh thu Monetization là mảnh ghép cuối cùng để hoàn
+thiện vòng lặp tăng trưởng cốt lõi của một ứng dụng di động: Creative thu
+hút người dùng -> Tối ưu ASO để giảm chi phí -> Phễu sản phẩm giữ chân họ
+-> Monetization vắt kiệt giá trị -> Doanh thu quay vòng trở lại làm ngân
+sách cho UA.
+
+160
+00:22:30,470 --> 00:22:33,670
+Làm User Acquisition không bao giờ là một cuộc chơi độc lập.
+
+161
+00:22:33,890 --> 00:22:42,930
+Đó là sự giao thoa liên tục giữa nghệ thuật đọc hiểu số liệu, sự nhạy bén
+về tâm lý học nội dung và sự phối hợp tàn khốc với các bộ phận thiết kế,
+sản phẩm và phát triển kinh doanh.
+
+162
+00:22:43,150 --> 00:22:51,070
+Nhưng cuộc chiến của chúng ta vẫn chưa dừng lại ở đây. Có một thuật ngữ,
+một bóng ma luôn ám ảnh mọi nhà phát triển khi họ quyết định dồn toàn lực
+mở rộng quy mô.
+
+163
+00:22:51,290 --> 00:22:55,690
+Một hiện tượng có thể bóp nghẹt mọi nỗ lực tăng trưởng kể cả khi bạn có
+ngân sách vô hạn.
+
+164
+00:22:56,580 --> 00:23:11,140
+Trong bài viết tiếp theo, chúng ta sẽ đối mặt với vấn đề nan giải nhất của
+khoa học dữ liệu trong tiếp thị di động: [UA Insider #29] Incrementality
+Testing (Đo lường tính gia tăng): Khi bạn chi hàng triệu đô la chỉ để cướp
+lại lượng người dùng tự nhiên của chính mình.
+
+165
+00:23:11,360 --> 00:23:18,480
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+166
+00:23:19,370 --> 00:23:23,130
+Chúng ta chốt lại bài số 27 với Tóm tắt 3 ý cốt lõi.
+
+167
+00:23:23,350 --> 00:23:45,190
+Ý thứ 1: Monetization là nghệ thuật cân bằng động giữa trải nghiệm người
+dùng và doanh thu qua 3 mô hình: IAA (kiếm tiền từ lượt hiển thị Banner,
+Interstitial, Rewarded thông qua In-App Bidding), IAP/Subscriptions (săn
+2–5% "cá voi" gánh 80% doanh thu qua Paywall & Free Trial) và Hybrid (phân
+loại Whales/Minnows kết hợp Predictive LTV).
+
+168
+00:23:45,410 --> 00:23:59,330
+Ý thứ 2: Các chỉ số cốt lõi bắt buộc nắm gồm Impressions, eCPM, Fill Rate,
+ARPDAU (cho IAA) và phễu sự kiện Paywall_View → Trial_Start →
+Trial_Converted/Canceled (cho IAP) để chẩn đoán điểm rơi doanh thu.
+
+169
+00:23:59,550 --> 00:24:17,150
+Ý thứ 3: Monetization tạo ra vòng lặp cộng sinh với UA theo luật 'LTV
+dictates CAC': sản phẩm kiếm tiền giỏi nâng trần giá thầu và bắn tín hiệu
+doanh thu (Postback) cho Google tROAS / Meta & TikTok VBO — nhưng duy trì
+ROAS ổn định lâu dài lại phụ thuộc vào độ mới của creative.
+
+170
+00:24:18,090 --> 00:24:22,090
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+171
+00:24:22,310 --> 00:24:38,230
+Việc 1: Họp đối chiếu thường xuyên với team Monetization về mô hình kiếm
+tiền (IAA, IAP hay Hybrid), eCPM theo từng quốc gia và ARPDAU trước khi
+thiết lập ngân sách hoặc đặt giá thầu CPI/CPA/tROAS.
+
+172
+00:24:38,450 --> 00:24:52,370
+Việc 2: Theo dõi sát phễu Paywall_View → Trial_Start →
+Trial_Converted/Canceled sau khi lên chiến dịch mới; nếu tỷ lệ rơi bất
+thường, rà soát lại tệp targeting và loại bỏ các quảng cáo kiểu "miễn phí
+100%" gây lệch kỳ vọng.
+
+173
+00:24:52,590 --> 00:25:05,630
+Việc 3: Đảm bảo tín hiệu doanh thu Postback (từ Mediation / In-App Bidding
+và giao dịch IAP) được gửi chuẩn xác về Google/Meta/TikTok để thuật toán
+tối ưu giá trị (tROAS, VBO) học đúng chân dung "cá voi".
+
+174
+00:25:05,850 --> 00:25:19,050
+Việc 4: Lập lịch làm mới concept và order biến thể creative định kỳ cho
+các chiến dịch đấu thầu giá trị cao (khớp vị trí Interstitial 3s đầu gắt
+hay Rewarded Video 15–30s) để giữ vững ROAS khi mở rộng ngân sách.
+
+175
+00:25:20,040 --> 00:25:42,100
+Câu hỏi tự kiểm tra số 1: Trong mô hình quảng cáo trong ứng dụng (IAA),
+định dạng nào thường có eCPM cao nhất vì người dùng chủ động tự nguyện
+xem? Đáp án A: Banner Ads ở đáy màn hình. Đáp án B: Interstitial Ads nhảy
+bất ngờ giữa lúc thao tác. Đáp án C: Logo mở ứng dụng (Splash Screen). Đáp
+án D: Rewarded Video Ads (xem video nhận thưởng/mở khóa tính năng).
+
+176
+00:25:42,320 --> 00:25:43,840
+Bạn có 5 giây suy nghĩ.
+
+177
+00:25:49,060 --> 00:26:01,940
+Đáp án đúng là D: Rewarded Video Ads (xem video nhận thưởng/mở khóa tính
+năng). Giải thích: Người dùng tự nguyện xem hết video 30 giây để nhận
+thưởng/tính năng Premium nên Rewarded Video mang lại eCPM và tỷ lệ chuyển
+đổi cao nhất.
+
+178
+00:26:03,030 --> 00:26:18,530
+Câu hỏi tự kiểm tra số 2: Nếu ứng dụng gọi mạng quảng cáo 100 lần nhưng
+chỉ có 80 lần trả về video, chỉ số nào đang ở mức 80%? Đáp án A: eCPM. Đáp
+án B: Fill Rate / Match Rate. Đáp án C: ARPDAU. Đáp án D: Trial
+Conversion.
+
+179
+00:26:18,750 --> 00:26:20,270
+Bạn có 5 giây suy nghĩ.
+
+180
+00:26:25,490 --> 00:26:33,810
+Đáp án đúng là B: Fill Rate / Match Rate. Giải thích: Fill Rate (tỷ lệ lấp
+đầy) đo phần trăm số yêu cầu quảng cáo thực sự nhận được quảng cáo để hiển
+thị.
+
+181
+00:26:34,900 --> 00:27:00,260
+Câu hỏi tự kiểm tra số 3: Trong mô hình Hybrid Monetization, nhóm người
+dùng 'Whales' (tiềm năng chi trả cao) thường được xử lý thế nào trong 24
+giờ đầu? Đáp án A: Hiện liên tục 3 Interstitial mỗi 5 phút để thu hồi vốn
+ngay.. Đáp án B: Khóa toàn bộ ứng dụng và không cho mở bất kỳ màn hình
+nào.. Đáp án C: Chuyển hướng người dùng sang trang web của đối thủ.. Đáp
+án D: Giấu toàn bộ quảng cáo để tạo trải nghiệm mượt mà, sau đó đưa lời
+mời mua gói Premium hấp dẫn..
+
+182
+00:27:00,480 --> 00:27:01,920
+Bạn có 5 giây suy nghĩ.
+
+183
+00:27:07,140 --> 00:27:20,340
+Đáp án đúng là D: Giấu toàn bộ quảng cáo để tạo trải nghiệm mượt mà, sau
+đó đưa lời mời mua gói Premium hấp dẫn.. Giải thích: Với người dùng tiềm
+năng chi trả cao, trải nghiệm mượt không bị làm phiền giúp tăng khả năng
+họ mua gói Premium/IAP.
+
+184
+00:27:21,430 --> 00:27:49,820
+Câu hỏi tự kiểm tra số 4: Quy tắc sinh tử 'LTV dictates CAC' có nghĩa là
+gì đối với đội ngũ UA? Đáp án A: Bạn càng chạy nhiều video dài thì giá CPI
+càng tự động bằng 0.. Đáp án B: Chỉ cần tăng ngân sách là ROAS luôn tự
+động tăng theo.. Đáp án C: Bạn chỉ có thể mua người dùng với chi phí rẻ
+hơn số tiền bạn kiếm được từ họ (ví dụ ARPDAU 0,5$ không thể thầu CPA
+1$).. Đáp án D: Doanh thu quảng cáo không liên quan gì đến việc đặt giá
+thầu trên Google Ads..
+
+185
+00:27:50,040 --> 00:27:51,560
+Bạn có 5 giây suy nghĩ.
+
+186
+00:27:56,780 --> 00:28:15,570
+Đáp án đúng là C: Bạn chỉ có thể mua người dùng với chi phí rẻ hơn số tiền
+bạn kiếm được từ họ (ví dụ ARPDAU 0,5$ không thể thầu CPA 1$).. Giải
+thích: Mức kiếm tiền trên mỗi user (LTV/ARPDAU) quyết định trần chi phí
+tối đa mà UA có thể trả để giành chiến thắng đấu giá mà vẫn có lãi.
+
+187
+00:28:16,660 --> 00:28:39,230
+Câu hỏi tự kiểm tra số 5: Theo dữ liệu thực chiến được nhắc ở cuối bài,
+yếu tố nào giới hạn khả năng duy trì ROAS ổn định lâu dài trong các chiến
+dịch đấu thầu giá trị cao (Highest Value / VBO)? Đáp án A: Độ mới của nội
+dung sáng tạo (Creative). Đáp án B: Tên thương hiệu trên hóa đơn thanh
+toán. Đáp án C: Màu sắc biểu tượng cài đặt của Google Ads. Đáp án D: Số
+lượng máy tính trong văn phòng UA.
+
+188
+00:28:39,450 --> 00:28:41,050
+Bạn có 5 giây suy nghĩ.
+
+189
+00:28:46,270 --> 00:28:56,830
+Đáp án đúng là A: Độ mới của nội dung sáng tạo (Creative). Giải thích: Khi
+video/hình ảnh cũ đi, thuật toán cạn tệp người dùng tiềm năng và chi phí
+tăng lên, làm suy giảm lợi nhuận ROAS.
+
+190
+00:28:57,920 --> 00:29:04,400
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+27: Bách Khoa Toàn Thư Monetization.
+
+191
+00:29:04,620 --> 00:29:10,060
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

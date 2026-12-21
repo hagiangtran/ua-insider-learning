@@ -1,0 +1,558 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:08.880
+Chào mừng bạn đến với bài giảng đầy đủ số 22 trong lộ trình UA Insider: Sự
+thật về ngành UA: Người kiếm hàng triệu đô, người đốt tiền không ra số.
+
+2
+00:00:09.100 --> 00:00:21.900
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:23.040 --> 00:00:27.440
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:27.660 --> 00:00:31.020
+Làm UA không phải "sáng bơm tiền, tối thu lãi" kiểu đánh quả lẻ.
+
+5
+00:00:31.240 --> 00:00:40.280
+Giống xây kênh YouTube phải đầu tư công sức trước khi doanh thu AdSense
+tích lũy dần qua nhiều tháng, UA là bài toán mua tài sản sinh lời chậm
+(LTV vs CAC).
+
+6
+00:00:40.500 --> 00:00:47.220
+Bài này giúp bạn tư duy như UA Marketer quản trị cả vòng đời app qua 4
+giai đoạn và bảo vệ Store khỏi rủi ro clickbait.
+
+7
+00:00:48.160 --> 00:01:11.420
+Thuật ngữ số 1: CAC (Chi phí sở hữu khách hàng). Tổng chi phí bỏ ra để có
+được một khách hàng/người dùng thực sự (bao gồm tiền quảng cáo và các chi
+phí thu hút liên quan). Điều kiện sống sót: LTV > CAC. Dùng để báo cáo
+hiệu quả kinh doanh với Lead/Founder. Nếu LTV thấp hơn CAC, bạn phải tối
+ưu lại creative, kênh hoặc phối hợp team Product/Monetization trước khi
+scale.
+
+8
+00:01:11.640 --> 00:01:28.450
+Thuật ngữ số 2: LTV (Giá trị vòng đời). Tổng số tiền trung bình một người
+dùng mang lại cho app trong suốt khoảng thời gian họ còn sử dụng app (tính
+từ lúc cài đến khi bỏ app). Trần chi tiêu của bạn! Biết LTV giúp UA
+Marketer xác định được mình được phép trả CPI tối đa bao nhiêu để vẫn có
+lãi khi scale ngân sách.
+
+9
+00:01:28.670 --> 00:01:38.270
+Thuật ngữ số 3: Payback / Điểm hòa vốn. Thuật ngữ cốt lõi xuất hiện trực
+tiếp trong bài học: Payback / Điểm hòa vốn. Theo dõi kỹ phần giải thích và
+ví dụ thực tế ngay bên trong bài giảng.
+
+10
+00:01:39.210 --> 00:01:50.330
+Thuật ngữ số 4: Tier 3 (Ấn Độ, Brazil, Mexico...). Thuật ngữ cốt lõi xuất
+hiện trực tiếp trong bài học: Tier 3 (Ấn Độ, Brazil, Mexico...). Theo dõi
+kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+11
+00:01:50.550 --> 00:02:02.550
+Thuật ngữ số 5: Soft launch / Đánh giá sẵn sàng sản phẩm. Thuật ngữ cốt
+lõi xuất hiện trực tiếp trong bài học: Soft launch / Đánh giá sẵn sàng sản
+phẩm. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài
+giảng.
+
+12
+00:02:02.770 --> 00:02:24.040
+Thuật ngữ số 6: Bão hòa thị trường (Saturation). Hiện tượng một video
+quảng cáo từng chạy rất hiệu quả nhưng sau một thời gian bị giảm CTR, tăng
+CPI/CPA do người dùng đã xem quá nhiều lần. UA Marketer theo dõi
+Frequency, CPM và CTR mỗi ngày để phát hiện sớm dấu hiệu bão hòa và chủ
+động đặt hàng concept/biến thể mới TRƯỚC khi hiệu quả tụt dốc.
+
+13
+00:02:24.260 --> 00:02:35.620
+Thuật ngữ số 7: Clickbait (Nội dung phóng đại/lừa dối). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Clickbait (Nội dung phóng đại/lừa dối).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+14
+00:02:36.560 --> 00:02:43.760
+Nhiều người bước vào mảng ứng dụng di động với một tư duy mang đậm chất
+chợ búa ngắn hạn: Bơm ngân sách vào buổi sáng và kỳ vọng thu lãi ngay vào
+buổi tối.
+
+15
+00:02:43.980 --> 00:02:51.100
+Họ nghĩ rằng chỉ cần tìm ra một nội dung quảng cáo rẻ, đẩy mạnh ngân sách
+thật nhanh, thu tiền về rồi bỏ mặc sản phẩm để chuyển sang làm ứng dụng
+khác.
+
+16
+00:02:51.990 --> 00:02:56.070
+Trong quá khứ, cách làm chộp giật này có thể giúp một vài đội ngũ kiếm
+được tiền.
+
+17
+00:02:56.290 --> 00:03:06.930
+Nhưng ở thời điểm hiện tại, với sự thắt chặt chính sách của các cửa hàng
+ứng dụng và chi phí quảng cáo ngày càng đắt đỏ, tư duy đánh quả lẻ chính
+là con đường ngắn nhất dẫn đến việc đốt sạch vốn và bị khóa tài khoản.
+
+18
+00:03:07.150 --> 00:03:14.430
+Bài viết này sẽ định nghĩa lại bản chất của nghề User Acquisition. Làm UA
+không phải là chi tiêu chi phí, mà là một khoản đầu tư vòng đời.
+
+19
+00:03:15.320 --> 00:03:20.040
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+20
+00:03:20.930 --> 00:03:24.850
+Phần tiếp theo: 1. Bản chất của sự đầu tư - CAC và LTV.
+
+21
+00:03:25.070 --> 00:03:33.710
+Để hiểu tại sao UA là cuộc chơi dài hạn, bạn phải nắm vững hai khái niệm
+tài chính cốt lõi: Chi phí sở hữu khách hàng (CAC) và Giá trị vòng đời
+(LTV).
+
+22
+00:03:33.930 --> 00:03:41.770
+Chi phí sở hữu khách hàng (CAC) là toàn bộ số tiền bạn phải trả cho các
+nền tảng quảng cáo để mang về một người dùng có khả năng tạo ra doanh thu.
+
+23
+00:03:41.990 --> 00:03:44.870
+Khi bạn chạy chiến dịch, bạn phải trả khoản tiền này ngay lập tức.
+
+24
+00:03:45.760 --> 00:03:49.840
+Tuy nhiên, người dùng hiếm khi mang lại toàn bộ giá trị cho bạn trong ngày
+đầu tiên tải ứng dụng.
+
+25
+00:03:50.060 --> 00:03:59.580
+Một người dùng cài đặt ứng dụng có thể bấm xem quảng cáo mỗi ngày một
+chút, hoặc quyết định mua gói đăng ký sau 3 ngày dùng thử. Giá trị vòng
+đời (LTV) của họ được tích lũy dần theo thời gian.
+
+26
+00:04:00.470 --> 00:04:04.470
+Vì vậy, bản chất của nghề UA là bạn đang mua một tài sản sinh lời chậm.
+
+27
+00:04:04.690 --> 00:04:17.340
+Bạn có thể chấp nhận mức chỉ số lợi nhuận (ROAS) ngày đầu tiên chỉ đạt
+80%, nhưng dựa trên dữ liệu lịch sử, bạn biết chắc chắn đến ngày thứ 14
+hoặc ngày thứ 30, người dùng đó sẽ mang lại mức lợi nhuận 150%.
+
+28
+00:04:17.560 --> 00:04:22.680
+Sự kiên nhẫn chờ đợi điểm hòa vốn chính là ranh giới phân định giữa một
+nhà đầu tư và một kẻ đánh bạc.
+
+29
+00:04:23.570 --> 00:04:29.890
+Góc nhìn UA Marketer số 1: Tư duy nhà đầu tư: CAC trả trước, LTV thu dần
+như kênh YouTube.
+
+30
+00:04:30.110 --> 00:04:35.630
+Trên YouTube, bạn đầu tư sản xuất hôm nay nhưng doanh thu tích lũy đều đặn
+trong 14–30 ngày tiếp theo.
+
+31
+00:04:35.850 --> 00:04:44.650
+Trong UA cũng vậy: bạn trả trước chi phí CAC ngay khi chạy quảng cáo, còn
+user cần thời gian xem ads hoặc hết dùng thử mới trả tiền (LTV tăng dần).
+
+32
+00:04:44.870 --> 00:04:54.470
+Một UA Marketer bản lĩnh sẵn sàng chấp nhận ROAS D1 tạm ở mức 80% nếu dữ
+liệu Cohort chứng minh ngày 14 hoặc 30 sẽ vượt điểm hòa vốn lên 150%.
+
+33
+00:04:55.360 --> 00:05:01.760
+Công thức trọng tâm: Lợi nhuận ròng trên 1 user = LTV - CAC (hoặc tỷ lệ
+LTV / CAC).
+
+34
+00:05:01.980 --> 00:05:08.700
+Giải nghĩa: CAC là tổng tiền bỏ ra để mua 1 người dùng; LTV là tổng doanh
+thu người dùng đó tạo ra suốt vòng đời sử dụng app.
+
+35
+00:05:08.920 --> 00:05:25.150
+Ví dụ tính nhanh: Bỏ ra CAC = 2$ mua 1 user. Ngày 1 user mới trả 1.6$
+(ROAS D1 = 80%, tạm lỗ 0.4$). Đến ngày 30 tổng LTV = 3$ (ROAS D30 = 150%)
+→ Lãi ròng 1$/user.
+
+36
+00:05:25.370 --> 00:05:35.450
+Ý nghĩa cao thấp: LTV > CAC (tỷ lệ > 1, ROAS > 100%) là mô hình sinh lời
+bền vững; LTV < CAC kéo dài là đang đốt vốn.
+
+37
+00:05:36.440 --> 00:05:40.040
+Phần tiếp theo: 2. Lộ trình 4 giai đoạn phát triển sản phẩm bền vững.
+
+38
+00:05:40.260 --> 00:05:47.940
+Một chiến dịch quảng cáo không thể tách rời khỏi vòng đời của sản phẩm.
+Bạn không thể mang một ứng dụng vừa mới lập trình xong ra chạy ngân sách
+khổng lồ trên toàn cầu.
+
+39
+00:05:48.160 --> 00:05:52.720
+Một đội ngũ phát triển ứng dụng chuyên nghiệp sẽ luôn tuân thủ 4 giai đoạn
+kiểm thử vô cùng nghiêm ngặt:
+
+40
+00:05:53.610 --> 00:05:58.410
+Giai đoạn 1: Đánh giá mức độ sẵn sàng của sản phẩm: Lúc này, mục tiêu
+không phải là lợi nhuận.
+
+41
+00:05:58.630 --> 00:06:05.990
+Người làm UA sẽ thiết lập ngân sách nhỏ, bơm khoảng 1000 người dùng mỗi
+ngày từ các thị trường giá rẻ (Tier 3 như Ấn Độ, Brazil, Mexico).
+
+42
+00:06:06.210 --> 00:06:19.660
+Dữ liệu từ tập người dùng này được dùng để đội ngũ sản phẩm kiểm tra xem
+các vị trí hiển thị quảng cáo trong ứng dụng đã hoạt động trơn tru chưa,
+tỷ lệ giữ chân người dùng (Retention) có đạt tiêu chuẩn không, và ứng dụng
+có bị lỗi kỹ thuật văng ứng dụng hay không.
+
+43
+00:06:20.550 --> 00:06:25.270
+Góc nhìn UA Marketer số 2: Lập kế hoạch UA theo 4 giai đoạn vòng đời sản
+phẩm.
+
+44
+00:06:25.490 --> 00:06:28.690
+Không UA Marketer nào dồn triệu đô cho một app chưa kiểm chứng:
+
+45
+00:06:28.910 --> 00:06:39.070
+1. Đánh giá sẵn sàng (Soft launch): Bơm ~1.000 user/ngày ở Tier 3 giống
+đăng thử video cho nhóm khán giả nhỏ để bắt lỗi văng app, kiểm tra ads
+placement và Retention.
+
+46
+00:06:39.290 --> 00:06:43.930
+2. Tối ưu kênh UA: Test đa kênh và nhiều format creative để tìm thị trường
+có lãi.
+
+47
+00:06:44.150 --> 00:06:48.310
+3. Tăng trưởng quy mô (Scale): Đẩy mạnh ngân sách khi đã có công thức
+thắng.
+
+48
+00:06:48.530 --> 00:06:53.730
+4. Nuôi dưỡng dài hạn: Khi thị trường bão hòa, chuyển trọng tâm sang giữ
+và tối đa giá trị tệp user cũ.
+
+49
+00:06:54.620 --> 00:07:04.300
+Giai đoạn 2: Tối ưu hóa kênh UA: Khi sản phẩm đã chứng minh được khả năng
+giữ chân người dùng, đội ngũ UA bắt đầu mở rộng ngân sách lên mức cao hơn
+và tiến hành thử nghiệm đa kênh.
+
+50
+00:07:04.520 --> 00:07:11.400
+Đây là lúc bạn tung ra hàng loạt các định dạng nội dung sáng tạo khác nhau
+để tìm ra những thị trường tiềm năng có khả năng mang lại lợi nhuận thực
+tế.
+
+51
+00:07:11.620 --> 00:07:16.740
+Đội ngũ sản phẩm song song tối ưu hóa các mạng quảng cáo nội bộ để gia
+tăng doanh thu trên mỗi lượt hiển thị.
+
+52
+00:07:17.630 --> 00:07:27.150
+Giai đoạn 3: Tăng trưởng quy mô tối đa: Đây là thời điểm cỗ máy in tiền
+hoạt động. Khi đã nắm trong tay nội dung tốt và thị trường mục tiêu rõ
+ràng, bạn sẽ đẩy ngân sách lên mức tối đa có thể.
+
+53
+00:07:27.370 --> 00:07:33.610
+Mục tiêu trọng tâm của giai đoạn này là duy trì tỷ lệ lợi nhuận ROAS tốt
+nhất trong khi cố gắng hạ nhiệt giá CPI.
+
+54
+00:07:34.500 --> 00:07:39.620
+Góc nhìn UA Marketer số 3: Giai đoạn Scale: Chống creative fatigue để giữ
+biên lợi nhuận.
+
+55
+00:07:39.840 --> 00:07:49.840
+Giống một format video YouTube lặp lại quá nhiều sẽ tụt CTR vì khán giả
+nhàm chán, ở Giai đoạn 3 (Scale) chi tiêu lớn làm creative mệt rất nhanh,
+kéo CPI tăng và bào mòn ROAS.
+
+56
+00:07:50.060 --> 00:07:59.420
+Vai trò của UA Marketer là dự báo sớm hiện tượng fatigue để bơm liên tục
+các vòng biến thể (hook, góc quay, CTA, endcard) giữ nhiệt CPI trong khi
+mở rộng ngân sách.
+
+57
+00:08:00.310 --> 00:08:06.470
+Giai đoạn 4: Cập nhật và nuôi dưỡng dài hạn: Sẽ đến lúc thị trường bão hòa
+và việc mua người dùng mới trở nên quá đắt đỏ.
+
+58
+00:08:06.690 --> 00:08:12.050
+Lúc này, lợi nhuận không đến từ việc tìm kiếm người mới, mà đến từ việc
+vắt kiệt giá trị của tệp người dùng cũ.
+
+59
+00:08:12.270 --> 00:08:19.790
+Bạn phải làm việc chặt chẽ với đội ngũ phát triển để cập nhật thêm các
+tính năng mới, tối ưu hóa thời gian sử dụng ứng dụng và thúc đẩy chỉ số
+kiếm tiền dài hạn.
+
+60
+00:08:20.680 --> 00:08:23.160
+Phần tiếp theo: 3. Từ bỏ tư duy ăn xổi.
+
+61
+00:08:23.380 --> 00:08:28.180
+Rất nhiều người mới chuyển từ mảng chạy quảng cáo hàng vật lý sang làm ứng
+dụng thường mắc sai lầm ở Giai đoạn 1.
+
+62
+00:08:28.400 --> 00:08:34.640
+Họ tung ra những đoạn video mang tính chất lừa dối (Clickbait) hoặc phóng
+đại quá mức để có được mức giá CPI rẻ nhất.
+
+63
+00:08:35.530 --> 00:08:39.850
+Góc nhìn UA Marketer số 4: Clickbait ăn xổi có thể đánh sập cả tài khoản
+Store.
+
+64
+00:08:40.070 --> 00:08:47.110
+Treo đầu dê bán thịt chó giống đặt thumbnail hứa hẹn một đằng làm video
+một nẻo — view đầu có thể cao nhưng kênh mất sạch uy tín và đề xuất.
+
+65
+00:08:47.330 --> 00:08:55.170
+Với app còn nghiêm trọng hơn: user mở app ra xóa ngay làm sụp phễu doanh
+thu, đồng thời khiến Google Play/App Store hạ xếp hạng hoặc khóa tài khoản
+vĩnh viễn.
+
+66
+00:08:55.390 --> 00:09:00.990
+UA Marketer phải là người gác cổng nói "không" với creative sai sự thật dù
+bị áp lực CPI ngắn hạn.
+
+67
+00:09:01.880 --> 00:09:10.440
+Kết quả bề mặt rất đẹp: lượt nhấp chuột cao, giá tải cực rẻ. Nhưng khi
+người dùng mở ứng dụng ra và thấy tính năng không giống quảng cáo, họ lập
+tức xóa ứng dụng.
+
+68
+00:09:10.660 --> 00:09:22.340
+Hành vi này không chỉ làm sụp đổ toàn bộ phễu doanh thu mà còn khiến hệ
+thống của Google Play và App Store đánh giá ứng dụng của bạn là rác, dẫn
+đến việc bị hạ xếp hạng hiển thị hoặc tệ hơn là khóa tài khoản vĩnh viễn.
+
+69
+00:09:23.230 --> 00:09:32.510
+Xây dựng ứng dụng là xây dựng một doanh nghiệp. Bạn phải mang lại giá trị
+thực sự giải quyết được nhu cầu của người dùng, thì người dùng mới sẵn
+sàng trả tiền hoặc dành thời gian xem quảng cáo cho bạn.
+
+70
+00:09:33.400 --> 00:09:34.680
+Phần tiếp theo: Kết luận.
+
+71
+00:09:34.900 --> 00:09:45.220
+Làm User Acquisition không phải là những cú nhấp chuột tăng giảm ngân sách
+vô tri. Đó là quá trình đồng hành cùng sản phẩm từ lúc thai nghén, thử
+nghiệm thị trường, mở rộng quy mô cho đến khi đạt điểm bão hòa.
+
+72
+00:09:45.440 --> 00:09:50.720
+Bạn phải học cách tính toán điểm hòa vốn, thấu hiểu vòng đời khách hàng và
+kiên nhẫn theo dõi các chỉ số dài hạn.
+
+73
+00:09:50.940 --> 00:09:56.300
+Đó là con đường duy nhất để xây dựng một hệ thống tăng trưởng mang lại
+dòng tiền thụ động ổn định trong nhiều năm.
+
+74
+00:09:57.190 --> 00:10:04.950
+Khi bạn đã hiểu rõ LTV và vòng đời của người dùng, bạn sẽ nhận ra một sự
+thật thú vị khác: Trong một ứng dụng, không phải người dùng nào cũng bình
+đẳng.
+
+75
+00:10:05.170 --> 00:10:09.890
+Sẽ có những người chỉ xem vài quảng cáo lẻ tẻ, nhưng lại có những người
+sẵn sàng chi hàng trăm đô la.
+
+76
+00:10:10.110 --> 00:10:21.310
+Trong bài viết tiếp theo, chúng ta sẽ học cách điều hướng thuật toán để
+săn lùng tệp khách hàng cao cấp này: [UA Insider #23] Cuộc săn Cá Voi: Khi
+2% User gánh 98% doanh thu dự án.
+
+77
+00:10:22.200 --> 00:10:25.960
+Chúng ta chốt lại bài số 22 với Tóm tắt 3 ý cốt lõi.
+
+78
+00:10:26.180 --> 00:10:41.100
+Ý thứ 1: Bản chất UA là đầu tư tài sản sinh lời chậm dựa trên cân đối LTV
+và CAC: chấp nhận điểm âm tạm thời ở D1 (VD: ROAS 80%) khi mô hình payback
+chứng minh vượt hòa vốn ở D14/D30 (VD: 150%).
+
+79
+00:10:41.320 --> 00:10:54.520
+Ý thứ 2: UA Marketer phải điều phối chiến lược khớp 4 giai đoạn app: (1)
+Soft launch Tier 3 test ổn định sản phẩm, (2) Tối ưu đa kênh & creative,
+(3) Scale ngân sách chống fatigue, và (4) Khai thác tệp user cũ khi bão
+hòa.
+
+80
+00:10:54.740 --> 00:11:05.780
+Ý thứ 3: Tuyệt đối nói không với clickbait phóng đại ở mọi giai đoạn vì nó
+kéo sập Retention/LTV và có thể khiến Google Play/App Store hạ hạng hoặc
+khóa tài khoản vĩnh viễn.
+
+81
+00:11:06.720 --> 00:11:10.560
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+82
+00:11:10.780 --> 00:11:23.100
+Việc 1: Xác định rõ mục tiêu điểm hòa vốn (Payback Period D1/D14/D30) theo
+từng mô hình app để phân bổ vốn bình tĩnh, không cắt non campaign đang tạm
+âm D1 nhưng có đường cong LTV/CAC tăng khỏe.
+
+83
+00:11:23.320 --> 00:11:38.980
+Việc 2: Thiết kế kế hoạch UA khớp giai đoạn sản phẩm: Stage 1 chạy Tier 3
+(~1.000 user/ngày) test bug/ads/Retention; Stage 2 test đa kênh & format
+tìm winner; Stage 3 dồn ngân sách scale; Stage 4 chuyển sang giữ chân &
+cập nhật tính năng khai thác user cũ.
+
+84
+00:11:39.200 --> 00:11:49.600
+Việc 3: Ở Giai đoạn 3 (Scale), thiết lập lịch đặt brief và làm mới biến
+thể creative (hook, góc tiếp cận, nhạc, endcard) định kỳ trước khi bài
+thắng bị fatigue làm đội CPI và tụt ROAS.
+
+85
+00:11:49.820 --> 00:12:00.780
+Việc 4: Đặt chốt kiểm duyệt tính trung thực cho 100% creative brief và
+thành phẩm trước khi launch, loại bỏ yếu tố clickbait sai tính năng để bảo
+vệ uy tín và tài khoản Google Play/App Store.
+
+86
+00:12:01.770 --> 00:12:28.230
+Câu hỏi tự kiểm tra số 1: Điều gì phân định rõ nhất giữa một nhà đầu tư UA
+dài hạn và một kẻ "đánh quả lẻ"? Đáp án A: Ai chi nhiều tiền quảng cáo hơn
+trong 1 buổi sáng. Đáp án B: Ai biết dùng nhiều tài khoản quảng cáo nhất.
+Đáp án C: Ai bỏ qua việc theo dõi trên Google Play và App Store. Đáp án D:
+Sự kiên nhẫn theo dõi điểm hòa vốn dựa trên CAC và LTV (VD: chấp nhận D1
+đạt 80% để chờ D14–D30 đạt 150%).
+
+87
+00:12:28.450 --> 00:12:29.810
+Bạn có 5 giây suy nghĩ.
+
+88
+00:12:35.030 --> 00:12:53.460
+Đáp án đúng là D: Sự kiên nhẫn theo dõi điểm hòa vốn dựa trên CAC và LTV
+(VD: chấp nhận D1 đạt 80% để chờ D14–D30 đạt 150%). Giải thích: Người dùng
+tích lũy giá trị (LTV) dần theo thời gian, nên nhà đầu tư UA nhìn điểm hòa
+vốn dài hạn thay vì đòi lãi ngay buổi tối.
+
+89
+00:12:54.550 --> 00:13:18.190
+Câu hỏi tự kiểm tra số 2: Ở Giai đoạn 1 (Đánh giá mức độ sẵn sàng của sản
+phẩm), mục tiêu chính của việc bơm khoảng 1.000 user/ngày từ thị trường
+Tier 3 là gì? Đáp án A: Thu hồi toàn bộ vốn đầu tư ngay trong ngày đầu
+tiên. Đáp án B: Kiểm tra lỗi kỹ thuật (văng app), vị trí hiển thị quảng
+cáo và tỷ lệ giữ chân (Retention). Đáp án C: Cạnh tranh trực tiếp giá thầu
+với các app lớn tại Mỹ. Đáp án D: Đẩy ngân sách lên mức tối đa có thể.
+
+90
+00:13:18.410 --> 00:13:19.850
+Bạn có 5 giây suy nghĩ.
+
+91
+00:13:25.070 --> 00:13:39.950
+Đáp án đúng là B: Kiểm tra lỗi kỹ thuật (văng app), vị trí hiển thị quảng
+cáo và tỷ lệ giữ chân (Retention). Giải thích: Giai đoạn 1 dùng chi phí rẻ
+ở Tier 3 để test độ ổn định của sản phẩm, ads placement và Retention trước
+khi tính đến lợi nhuận.
+
+92
+00:13:41.040 --> 00:14:04.230
+Câu hỏi tự kiểm tra số 3: Khi thị trường bão hòa và việc mua người dùng
+mới trở nên quá đắt đỏ (Giai đoạn 4), lợi nhuận chủ yếu đến từ đâu? Đáp án
+A: Chuyển sang chạy quảng cáo clickbait để kéo CPI thật rẻ. Đáp án B: Đóng
+cửa ứng dụng ngay lập tức. Đáp án C: Cập nhật tính năng mới, tối ưu thời
+gian sử dụng để khai thác giá trị tệp người dùng cũ. Đáp án D: Bỏ qua việc
+giữ chân người dùng và chỉ mua thêm traffic ở Tier 3.
+
+93
+00:14:04.450 --> 00:14:05.970
+Bạn có 5 giây suy nghĩ.
+
+94
+00:14:11.190 --> 00:14:23.830
+Đáp án đúng là C: Cập nhật tính năng mới, tối ưu thời gian sử dụng để khai
+thác giá trị tệp người dùng cũ. Giải thích: Ở giai đoạn bão hòa, trọng tâm
+chuyển sang cập nhật sản phẩm và nuôi dưỡng tệp user hiện có để tối đa hóa
+giá trị dài hạn.
+
+95
+00:14:24.920 --> 00:14:49.150
+Câu hỏi tự kiểm tra số 4: Rủi ro nghiêm trọng nhất của việc chạy video
+clickbait phóng đại ở Giai đoạn 1 là gì? Đáp án A: Người dùng xóa app
+ngay, doanh thu sập và có thể bị Google Play/App Store hạ xếp hạng hoặc
+khóa tài khoản vĩnh viễn. Đáp án B: Tỷ lệ nhấp chuột (CTR) bị giảm về 0
+ngay lập tức. Đáp án C: Không thể chạy quảng cáo trên thiết bị Android
+mới. Đáp án D: Không ai bấm tải ứng dụng nên mất trắng tiền hiển thị.
+
+96
+00:14:49.370 --> 00:14:50.730
+Bạn có 5 giây suy nghĩ.
+
+97
+00:14:55.950 --> 00:15:12.620
+Đáp án đúng là A: Người dùng xóa app ngay, doanh thu sập và có thể bị
+Google Play/App Store hạ xếp hạng hoặc khóa tài khoản vĩnh viễn. Giải
+thích: Clickbait có thể tạo CTR cao và CPI rẻ ảo, nhưng tỷ lệ xóa app cao
+khiến cả phễu doanh thu sụp đổ và bị Store đánh giá rác/khóa tài khoản.
+
+98
+00:15:13.710 --> 00:15:22.030
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+22: Sự thật về ngành UA: Người kiếm hàng triệu đô, người đốt tiền không ra
+số.
+
+99
+00:15:22.250 --> 00:15:27.610
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

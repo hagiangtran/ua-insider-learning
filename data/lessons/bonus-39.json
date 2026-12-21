@@ -1,0 +1,502 @@
+{
+  "id": 39,
+  "code": "BS6",
+  "is_bonus": true,
+  "module_id": 8,
+  "title": "[Bổ sung #06] Fresher Monetization: Mobile Ads, Mediation, eCPM & Vòng UA–MO",
+  "slug": "bo-sung-fresher-monetization-mobile-ads-ecpm-ua-mo",
+  "url": "https://drive.google.com/file/d/1mVoXI4WqezaCH5CeWFG5sBdKhb_P6RgR/view",
+  "date": "2026-12-21",
+  "subtitle": "Cẩm nang nền tảng 25 slide (6 phần) về Monetization Mobile Ads: IAA/IAP/Hybrid, Mediation (AdMob/MAX/LevelPlay), các format quảng cáo, hệ chỉ số eCPM/ARPU/ARPV/Show rate, cơ chế Bidding × Waterfall và vòng lặp UA – MO kèm checklist 9 mục.",
+  "author": "Tài liệu bổ sung · Fresher Monetization",
+  "status": "Bổ sung",
+  "wordcount_substack": 0,
+  "wordcount_extracted": 2228,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/bonus-06-slide-01.png",
+      "downloaded": true,
+      "caption": "Slide 01: Monetization Mobile Ads"
+    },
+    {
+      "index": 2,
+      "local_path": "assets/images/bonus-06-slide-02.png",
+      "downloaded": true,
+      "caption": "Slide 02: Phần 1 · Monetization là gì?"
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/bonus-06-slide-03.png",
+      "downloaded": true,
+      "caption": "Slide 03: Phần 1 · 4 cách monetize chính"
+    },
+    {
+      "index": 4,
+      "local_path": "assets/images/bonus-06-slide-04.png",
+      "downloaded": true,
+      "caption": "Slide 04: Phần 1 · In-app Ads: kiếm tiền từ người không trả tiền"
+    },
+    {
+      "index": 5,
+      "local_path": "assets/images/bonus-06-slide-05.png",
+      "downloaded": true,
+      "caption": "Slide 05: Phần 2 · Mediation là gì?"
+    },
+    {
+      "index": 6,
+      "local_path": "assets/images/bonus-06-slide-06.png",
+      "downloaded": true,
+      "caption": "Slide 06: Phần 2 · Các mediation phổ biến"
+    },
+    {
+      "index": 7,
+      "local_path": "assets/images/bonus-06-slide-07.png",
+      "downloaded": true,
+      "caption": "Slide 07: Phần 2 · Cấu trúc mediation trên AdMob"
+    },
+    {
+      "index": 8,
+      "local_path": "assets/images/bonus-06-slide-08.png",
+      "downloaded": true,
+      "caption": "Slide 08: Phần 3 · Họ Banner: luôn nằm trên màn hình"
+    },
+    {
+      "index": 9,
+      "local_path": "assets/images/bonus-06-slide-09.png",
+      "downloaded": true,
+      "caption": "Slide 09: Phần 3 · Họ Native: hoà vào giao diện app"
+    },
+    {
+      "index": 10,
+      "local_path": "assets/images/bonus-06-slide-10.png",
+      "downloaded": true,
+      "caption": "Slide 10: Phần 3 · Toàn màn hình và Rewarded: eCPM cao nhất"
+    },
+    {
+      "index": 11,
+      "local_path": "assets/images/bonus-06-slide-11.png",
+      "downloaded": true,
+      "caption": "Slide 11: Phần 3 · So sánh nhanh các format"
+    },
+    {
+      "index": 12,
+      "local_path": "assets/images/bonus-06-slide-12.png",
+      "downloaded": true,
+      "caption": "Slide 12: Phần 4 · Dòng tiền trong hệ sinh thái mobile app"
+    },
+    {
+      "index": 13,
+      "local_path": "assets/images/bonus-06-slide-13.png",
+      "downloaded": true,
+      "caption": "Slide 13: Phần 4 · Một quảng cáo đi từ request đến doanh thu"
+    },
+    {
+      "index": 14,
+      "local_path": "assets/images/bonus-06-slide-14.png",
+      "downloaded": true,
+      "caption": "Slide 14: Phần 4 · Request, Matched request, Match rate"
+    },
+    {
+      "index": 15,
+      "local_path": "assets/images/bonus-06-slide-15.png",
+      "downloaded": true,
+      "caption": "Slide 15: Phần 4 · Show rate, Impression, Click, CTR"
+    },
+    {
+      "index": 16,
+      "local_path": "assets/images/bonus-06-slide-16.png",
+      "downloaded": true,
+      "caption": "Slide 16: Phần 4 · Chỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV"
+    },
+    {
+      "index": 17,
+      "local_path": "assets/images/bonus-06-slide-17.png",
+      "downloaded": true,
+      "caption": "Slide 17: Phần 4 · eCPM và các tác nhân ảnh hưởng"
+    },
+    {
+      "index": 18,
+      "local_path": "assets/images/bonus-06-slide-18.png",
+      "downloaded": true,
+      "caption": "Slide 18: Phần 4 · Ví dụ tính tay: một ngày của app"
+    },
+    {
+      "index": 19,
+      "local_path": "assets/images/bonus-06-slide-19.png",
+      "downloaded": true,
+      "caption": "Slide 19: Phần 5 · In-app bidding: Meta cạnh tranh với AdMob"
+    },
+    {
+      "index": 20,
+      "local_path": "assets/images/bonus-06-slide-20.png",
+      "downloaded": true,
+      "caption": "Slide 20: Phần 5 · Waterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp"
+    },
+    {
+      "index": 21,
+      "local_path": "assets/images/bonus-06-slide-21.png",
+      "downloaded": true,
+      "caption": "Slide 21: Phần 5 · Waterfall và bidding chạy chung thế nào?"
+    },
+    {
+      "index": 22,
+      "local_path": "assets/images/bonus-06-slide-22.png",
+      "downloaded": true,
+      "caption": "Slide 22: Phần 6 · Vòng UA – MO: LTV phải lớn hơn CPI"
+    },
+    {
+      "index": 23,
+      "local_path": "assets/images/bonus-06-slide-23.png",
+      "downloaded": true,
+      "caption": "Slide 23: Phần 6 · MO cung cấp gì cho UA?"
+    },
+    {
+      "index": 24,
+      "local_path": "assets/images/bonus-06-slide-24.png",
+      "downloaded": true,
+      "caption": "Slide 24: Phần 6 · UA cần làm gì với chỉ số MO? (1/2)"
+    },
+    {
+      "index": 25,
+      "local_path": "assets/images/bonus-06-slide-25.png",
+      "downloaded": true,
+      "caption": "Slide 25: Phần 6 · UA cần làm gì với chỉ số MO? (2/2)"
+    }
+  ],
+  "body_html": "<h3>Tổng quan: Fresher Monetization — Mobile Ads (25 slide gốc)</h3>\n<p><em>Nguồn: <a href=\"https://drive.google.com/file/d/1mVoXI4WqezaCH5CeWFG5sBdKhb_P6RgR/view\" target=\"_blank\" rel=\"noopener\">Fresher Monetization.pdf</a> (bảo toàn 100% nội dung text, công thức, bảng số liệu và ảnh slide 1600×900 đầy đủ 25 trang).</em></p>\n\n<h3>Phần 1 · Khái niệm &amp; 4 cách kiếm tiền</h3>\n<p><strong>Slide 01 — Monetization Mobile Ads</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-01.png\" alt=\"Slide 01: Monetization Mobile Ads\" loading=\"lazy\"><figcaption>Slide 01 — Monetization Mobile Ads</figcaption></figure>\n<blockquote>Monetization<br>\nMobile Ads</blockquote>\n<p><strong>Slide 02 — Phần 1 · Monetization là gì?</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-02.png\" alt=\"Slide 02: Phần 1 · Monetization là gì?\" loading=\"lazy\"><figcaption>Slide 02 — Phần 1 · Monetization là gì?</figcaption></figure>\n<blockquote>Phần 1 · Khái niệm<br>\nMonetization là gì?<br>\nMonetization (MO) là cách biến người dùng của app thành doanh thu: từ quảng cáo, mua hàng<br>\ntrong app hoặc thu phí định kỳ.<br>\nMục tiêu<br>\nTối đa giá trị mỗi user<br>\nĐo bằng LTV, tổng tiền một user<br>\nmang lại trong vòng đời, không phải<br>\ndoanh thu một ngày.<br>\nNguyên tắc<br>\nCân bằng trải nghiệm<br>\nThêm quảng cáo tăng tiền hôm<br>\nnay nhưng có thể làm user bỏ app<br>\nngày mai.<br>\nCông thức gốc<br>\nDoanh thu ads<br>\n= Số user × Imps/User × eCPM<br>\n÷ 1.000</blockquote>\n<p><strong>Slide 03 — Phần 1 · 4 cách monetize chính</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-03.png\" alt=\"Slide 03: Phần 1 · 4 cách monetize chính\" loading=\"lazy\"><figcaption>Slide 03 — Phần 1 · 4 cách monetize chính</figcaption></figure>\n<blockquote>Phần 1 · Cách kiếm tiền<br>\n4 cách monetize chính<br>\nQuảng cáo trong app<br>\nIn-app Ads (IAA)<br>\nHiển thị quảng cáo,<br>\nadvertiser trả tiền. User<br>\nkhông phải trả.<br>\nMua trong app<br>\nIAP<br>\nBán vật phẩm, gói,<br>\ntính năng.<br>\nThu phí định kỳ<br>\nSubscription<br>\nTuần, tháng, năm.<br>\nIAA + IAP<br>\nHybrid<br>\nKết hợp cả hai. Mô<br>\nhình của đa số game<br>\nhiện nay.<br>\nChỉ 2–5% user chịu trả tiền. 95% còn lại chỉ kiếm tiền được qua quảng cáo, vì vậy gần như app nào cũng<br>\ncần IAA.</blockquote>\n<p><strong>Slide 04 — Phần 1 · In-app Ads: kiếm tiền từ người không trả tiền</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-04.png\" alt=\"Slide 04: Phần 1 · In-app Ads: kiếm tiền từ người không trả tiền\" loading=\"lazy\"><figcaption>Slide 04 — Phần 1 · In-app Ads: kiếm tiền từ người không trả tiền</figcaption></figure>\n<blockquote>Phần 1 · Cách kiếm tiền<br>\nIn-app Ads: kiếm tiền từ người không trả tiền<br>\nĐặc điểm<br>\nKhông cần user trả tiền, app nào<br>\ncũng dùng được<br>\nDoanh thu tăng theo số user và<br>\nsố lượt hiển thị<br>\nTiền về nhanh: phần lớn doanh<br>\nthu ads của một user có ngay<br>\ntrong tuần đầu<br>\nPhù hợp<br>\nGame hyper-casual,<br>\ncasual, puzzle<br>\nApp tiện ích: QR, PDF, ngôn<br>\nngữ, VPN<br>\nNhóm user không trả tiền trong<br>\ngame Hybrid<br>\nRủi ro<br>\nQuảng cáo quá dày làm user<br>\nbỏ app<br>\nPhụ thuộc fill, show rate và eCPM<br>\ncủa network<br>\nVi phạm policy có thể bị giới hạn<br>\nquảng cáo<br>\nMuốn giảm phụ thuộc vào một network, ta dùng mediation.</blockquote>\n\n<h3>Phần 2 · Mediation &amp; Cấu trúc trên AdMob</h3>\n<p><strong>Slide 05 — Phần 2 · Mediation là gì?</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-05.png\" alt=\"Slide 05: Phần 2 · Mediation là gì?\" loading=\"lazy\"><figcaption>Slide 05 — Phần 2 · Mediation là gì?</figcaption></figure>\n<blockquote>Phần 2 · Mediation<br>\nMediation là gì?<br>\nMột nền tảng gom nhiều network quảng cáo<br>\nvào app qua một SDK chính, để chúng cạnh<br>\ntranh cho từng lượt hiển thị.<br>\nTăng fill: nhiều nguồn, ít khi thiếu quảng cáo<br>\nTăng eCPM: network cạnh tranh, giá cao<br>\nnhất thắng<br>\nMỗi network nối vào qua một adapter</blockquote>\n<p><strong>Slide 06 — Phần 2 · Các mediation phổ biến</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-06.png\" alt=\"Slide 06: Phần 2 · Các mediation phổ biến\" loading=\"lazy\"><figcaption>Slide 06 — Phần 2 · Các mediation phổ biến</figcaption></figure>\n<blockquote>Phần 2 · Mediation<br>\nCác mediation phổ biến<br>\nNền tảng<br>\nĐiểm mạnh<br>\nThường dùng cho<br>\nGoogle<br>\nAdMob<br>\nDễ tích hợp, nhu cầu quảng cáo Google lớn, có đủ format mới, bidding<br>\nvà waterfall trong cùng một mediation group<br>\nApp tiện ích, studio vừa và nhỏ, rất<br>\nphổ biến ở Việt Nam<br>\nAppLovin<br>\nMAX<br>\nBidding mạnh, A/B test tích hợp sẵn, báo cáo chi tiết<br>\nGame có ngân sách UA lớn<br>\nUnity<br>\nLevelPlay<br>\nTích hợp sâu với Unity, kế thừa ironSource<br>\nGame làm bằng Unity</blockquote>\n<p><strong>Slide 07 — Phần 2 · Cấu trúc mediation trên AdMob</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-07.png\" alt=\"Slide 07: Phần 2 · Cấu trúc mediation trên AdMob\" loading=\"lazy\"><figcaption>Slide 07 — Phần 2 · Cấu trúc mediation trên AdMob</figcaption></figure>\n<blockquote>Phần 2 · Mediation<br>\nCấu trúc mediation trên AdMob<br>\nApp<br>\nĐăng ký app trên AdMob,<br>\nnhận App ID<br>\n→<br>\nAd unit<br>\nMỗi vị trí một ad unit, có<br>\ngiá sàn riêng<br>\n→<br>\nMediation group<br>\nGom ad unit theo format,<br>\nnền tảng, quốc gia<br>\n→<br>\nAd sources<br>\nCác network được gọi cho<br>\nnhóm đó<br>\nAd source dạng 1<br>\nBidding<br>\nNetwork trả giá thật cho từng lượt,<br>\ncùng lúc. Ví dụ: AdMob Network,<br>\nMeta Audience Network.<br>\nAd source dạng 2<br>\nWaterfall<br>\nNetwork được xếp theo eCPM bạn<br>\nnhập hoặc AdMob tự tối ưu, gọi<br>\nlần lượt.<br>\nMỗi request<br>\nAi thắng?<br>\nGiá thắng của bidding được so với<br>\ncác dòng waterfall. Bên trả cao<br>\nnhất được hiển thị.</blockquote>\n\n<h3>Phần 3 · Các Format quảng cáo trong app</h3>\n<p><strong>Slide 08 — Phần 3 · Họ Banner: luôn nằm trên màn hình</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-08.png\" alt=\"Slide 08: Phần 3 · Họ Banner: luôn nằm trên màn hình\" loading=\"lazy\"><figcaption>Slide 08 — Phần 3 · Họ Banner: luôn nằm trên màn hình</figcaption></figure>\n<blockquote>Phần 3 · Format quảng cáo<br>\nHọ Banner: luôn nằm trên màn hình<br>\nBanner / Adaptive<br>\nDải neo trên hoặc dưới. Adaptive tự tính<br>\nchiều cao theo màn hình.<br>\nCollapsible Banner<br>\nMở lớn lúc đầu, user thu nhỏ về banner. Chỉ<br>\nGoogle demand.<br>\nMREC<br>\nKhối lớn trong nội dung: màn pause, màn<br>\nkết quả.</blockquote>\n<p><strong>Slide 09 — Phần 3 · Họ Native: hoà vào giao diện app</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-09.png\" alt=\"Slide 09: Phần 3 · Họ Native: hoà vào giao diện app\" loading=\"lazy\"><figcaption>Slide 09 — Phần 3 · Họ Native: hoà vào giao diện app</figcaption></figure>\n<blockquote>Phần 3 · Format quảng cáo<br>\nHọ Native: hoà vào giao diện app<br>\nNative Banner<br>\nIcon + tiêu đề + nút, thay cho banner<br>\ntrong list.<br>\nNative (Medium)<br>\nCó ảnh hoặc video, đặt trong feed, thay<br>\ncho MREC.<br>\nNative Full Screen<br>\nToàn màn hình kiểu stories, gần<br>\nvới interstitial.</blockquote>\n<p><strong>Slide 10 — Phần 3 · Toàn màn hình và Rewarded: eCPM cao nhất</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-10.png\" alt=\"Slide 10: Phần 3 · Toàn màn hình và Rewarded: eCPM cao nhất\" loading=\"lazy\"><figcaption>Slide 10 — Phần 3 · Toàn màn hình và Rewarded: eCPM cao nhất</figcaption></figure>\n<blockquote>Phần 3 · Format quảng cáo<br>\nToàn màn hình và Rewarded: eCPM cao nhất<br>\nInterstitial<br>\nHiện khi chuyển màn, ở điểm<br>\ndừng tự nhiên.<br>\nApp Open<br>\nHiện khi mở hoặc quay lại app.<br>\nRewarded<br>\nUser tự chọn xem, xem hết thì<br>\nnhận thưởng.<br>\nRewarded Interstitial<br>\nTự hiện ở điểm chuyển, có màn<br>\nhình cho phép từ chối.</blockquote>\n<p><strong>Slide 11 — Phần 3 · So sánh nhanh các format</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-11.png\" alt=\"Slide 11: Phần 3 · So sánh nhanh các format\" loading=\"lazy\"><figcaption>Slide 11 — Phần 3 · So sánh nhanh các format</figcaption></figure>\n<blockquote>Phần 3 · Format quảng cáo<br>\nSo sánh nhanh các format<br>\nFormat<br>\neCPM<br>\nMức làm phiền<br>\nDùng khi nào<br>\nBanner, Adaptive<br>\nThấp nhất<br>\nThấp<br>\nMàn hình user ở lâu: menu, công cụ<br>\nCollapsible Banner<br>\nCao hơn banner<br>\nVừa<br>\nLần đầu vào màn hình tĩnh<br>\nMREC, Native Banner, Native Medium<br>\nTrung bình<br>\nThấp<br>\nList, feed, màn pause, màn kết quả<br>\nNative Full Screen<br>\nCao<br>\nCao<br>\nFeed dạng stories, màn chuyển tiếp<br>\nInterstitial, App Open<br>\nCao<br>\nCao nhất<br>\nHết màn, game over, khi mở app<br>\nRewarded, Rewarded Interstitial<br>\nCao nhất<br>\nThấp<br>\nHồi sinh, x2 thưởng, mở khoá tạm<br>\nQuy luật: chiếm càng nhiều màn hình, eCPM càng cao. Rewarded là ngoại lệ vì user tự chọn xem.</blockquote>\n\n<h3>Phần 4 · Dòng tiền, Quy trình Request &amp; Chỉ số MO</h3>\n<p><strong>Slide 12 — Phần 4 · Dòng tiền trong hệ sinh thái mobile app</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-12.png\" alt=\"Slide 12: Phần 4 · Dòng tiền trong hệ sinh thái mobile app\" loading=\"lazy\"><figcaption>Slide 12 — Phần 4 · Dòng tiền trong hệ sinh thái mobile app</figcaption></figure>\n<blockquote>Phần 4 · Dòng tiền<br>\nDòng tiền trong hệ sinh thái mobile app</blockquote>\n<p><strong>Slide 13 — Phần 4 · Một quảng cáo đi từ request đến doanh thu</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-13.png\" alt=\"Slide 13: Phần 4 · Một quảng cáo đi từ request đến doanh thu\" loading=\"lazy\"><figcaption>Slide 13 — Phần 4 · Một quảng cáo đi từ request đến doanh thu</figcaption></figure>\n<blockquote>Phần 4 · Quy trình request<br>\nMột quảng cáo đi từ request đến doanh thu<br>\nRequest<br>\nApp gọi load<br>\nquảng cáo<br>\n→<br>\nĐấu giá<br>\nMediation hỏi<br>\ncác network<br>\n→<br>\nMatched<br>\nCó ad trả về,<br>\nchờ hiển thị<br>\n→<br>\nImpression<br>\nApp gọi show,<br>\nad hiện lên<br>\n→<br>\nClick<br>\nUser bấm<br>\nvào ad<br>\n→<br>\nRevenue<br>\nTiền về<br>\nRequest → Matched<br>\nDo network quyết định<br>\nLượng quảng cáo của network, thị<br>\ntrường của user, giá sàn bạn đặt.<br>\nMatched → Impression<br>\nDo app quyết định<br>\nPreload đúng lúc, vị trí hợp lý, gọi<br>\nshow đúng thời điểm.<br>\nImpression → Revenue<br>\nDo user và thị trường<br>\nUser có bấm không, advertiser trả<br>\nbao nhiêu cho user đó.</blockquote>\n<p><strong>Slide 14 — Phần 4 · Request, Matched request, Match rate</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-14.png\" alt=\"Slide 14: Phần 4 · Request, Matched request, Match rate\" loading=\"lazy\"><figcaption>Slide 14 — Phần 4 · Request, Matched request, Match rate</figcaption></figure>\n<blockquote>Phần 4 · Chỉ số<br>\nRequest, Matched request, Match rate<br>\nChỉ số<br>\nCông thức · Ý nghĩa<br>\nTác nhân ảnh hưởng<br>\nRequest<br>\nSố lần app xin quảng cáo. Với<br>\nAdMob, mỗi lần gọi load là 1 request<br>\nLogic load của app: load quá dày, retry liên tục làm request<br>\ntăng ảo<br>\nMatched request<br>\nSố request được trả về quảng cáo<br>\nLượng quảng cáo network có cho user đó, giá sàn<br>\nMatch rate<br>\nMatched ÷ Request<br>\nNetwork có đủ quảng cáo không<br>\nThị trường (Tier 1 thường cao hơn), format, số network trong<br>\nmediation, giá sàn cao làm match rate giảm<br>\nMỗi network đếm request khác nhau, nên đừng so match rate giữa các network một cách máy móc.</blockquote>\n<p><strong>Slide 15 — Phần 4 · Show rate, Impression, Click, CTR</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-15.png\" alt=\"Slide 15: Phần 4 · Show rate, Impression, Click, CTR\" loading=\"lazy\"><figcaption>Slide 15 — Phần 4 · Show rate, Impression, Click, CTR</figcaption></figure>\n<blockquote>Phần 4 · Chỉ số<br>\nShow rate, Impression, Click, CTR<br>\nChỉ số<br>\nCông thức · Ý nghĩa<br>\nTác nhân ảnh hưởng<br>\nShow rate<br>\nImpression ÷ Matched<br>\nApp dùng hết quảng cáo đã load<br>\nchưa<br>\nPreload, thời điểm gọi show, quảng cáo hết hạn, nút rewarded<br>\nkhó thấy<br>\nImpression<br>\nSố lượt quảng cáo thật sự hiện lên<br>\nSố user, số vị trí đặt quảng cáo, tần suất, show rate<br>\nClick<br>\nSố lượt user bấm vào quảng cáo<br>\nFormat, vị trí, độ hấp dẫn của quảng cáo<br>\nCTR<br>\nClick ÷ Impression<br>\nUser có quan tâm quảng cáo không<br>\nFormat, vị trí, tần suất. CTR cao bất thường: nghi click nhầm</blockquote>\n<p><strong>Slide 16 — Phần 4 · Chỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-16.png\" alt=\"Slide 16: Phần 4 · Chỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV\" loading=\"lazy\"><figcaption>Slide 16 — Phần 4 · Chỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV</figcaption></figure>\n<blockquote>Phần 4 · Chỉ số<br>\nChỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV<br>\nChỉ số<br>\nCông thức<br>\nÝ nghĩa<br>\nARPU<br>\nDoanh thu ads ÷ Active users (AU)<br>\nMỗi user mang lại bao nhiêu. Tính theo ngày gọi là ARPDAU<br>\nIMPS/AU<br>\nImpression ÷ Active users<br>\nMật độ quảng cáo trên mỗi user<br>\nARPV<br>\nDoanh thu ads ÷ Ad viewers (AV)<br>\nMỗi người thật sự xem quảng cáo mang lại bao nhiêu<br>\nIMPS/AV<br>\nImpression ÷ Ad viewers<br>\nNgười xem quảng cáo xem trung bình bao nhiêu lượt<br>\nARPU = IMPS/AU × eCPM ÷ 1.000<br>\nARPV = IMPS/AV × eCPM ÷ 1.000</blockquote>\n<p><strong>Slide 17 — Phần 4 · eCPM và các tác nhân ảnh hưởng</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-17.png\" alt=\"Slide 17: Phần 4 · eCPM và các tác nhân ảnh hưởng\" loading=\"lazy\"><figcaption>Slide 17 — Phần 4 · eCPM và các tác nhân ảnh hưởng</figcaption></figure>\n<blockquote>Phần 4 · Chỉ số<br>\neCPM và các tác nhân ảnh hưởng<br>\n① eCPM = Doanh thu ÷ Impression × 1.000<br>\n② Doanh thu = Click × CPC, mà Click = Impression × CTR → Doanh thu = Impression × CTR × CPC<br>\n③ Thay vào ①: eCPM = (Impression × CTR × CPC) ÷ Impression × 1.000 = CTR × CPC × 1.000<br>\nAdvertiser trả bao nhiêu<br>\nGiá trị user<br>\nTier 1 (Mỹ, Anh…) cao hơn Tier 3<br>\n(Việt Nam, Ấn Độ…)<br>\niOS thường cao hơn Android<br>\nQ4 cao nhất, đầu tháng 1<br>\ngiảm mạnh<br>\nUser có xem, có bấm không<br>\nTương tác<br>\nRewarded &gt; Interstitial &gt; Native<br>\n&gt; Banner<br>\nVị trí, thời điểm, tần suất hiển thị<br>\nHiện quá dày thì CTR và eCPM<br>\ncùng giảm<br>\nBao nhiêu bên cùng trả giá<br>\nCạnh tranh<br>\nSố network, có bidding<br>\nhay không<br>\nGiá sàn cao quá thì mất fill<br>\nVi phạm policy thì eCPM gần<br>\nbằng 0</blockquote>\n<p><strong>Slide 18 — Phần 4 · Ví dụ tính tay: một ngày của app</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-18.png\" alt=\"Slide 18: Phần 4 · Ví dụ tính tay: một ngày của app\" loading=\"lazy\"><figcaption>Slide 18 — Phần 4 · Ví dụ tính tay: một ngày của app</figcaption></figure>\n<blockquote>Phần 4 · Chỉ số<br>\nVí dụ tính tay: một ngày của app<br>\nSố liệu đầu vào<br>\nAU: 10.000<br>\nAd viewers: 8.000<br>\nRequest: 60.000<br>\nMatched: 54.000<br>\nImpression: 40.000<br>\nClick: 600<br>\nDoanh thu: $320<br>\n90%<br>\nMatch rate<br>\n74%<br>\nShow rate<br>\n1,5%<br>\nCTR<br>\n$8<br>\neCPM<br>\n$0,032<br>\nARPU<br>\n4<br>\nIMPS/AU<br>\n$0,04<br>\nARPV<br>\n5<br>\nIMPS/AV</blockquote>\n\n<h3>Phần 5 · Set up Mediation: Bidding &amp; Waterfall</h3>\n<p><strong>Slide 19 — Phần 5 · In-app bidding: Meta cạnh tranh với AdMob</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-19.png\" alt=\"Slide 19: Phần 5 · In-app bidding: Meta cạnh tranh với AdMob\" loading=\"lazy\"><figcaption>Slide 19 — Phần 5 · In-app bidding: Meta cạnh tranh với AdMob</figcaption></figure>\n<blockquote>Phần 5 · Set up mediation<br>\nIn-app bidding: Meta cạnh tranh với AdMob</blockquote>\n<p><strong>Slide 20 — Phần 5 · Waterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-20.png\" alt=\"Slide 20: Phần 5 · Waterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp\" loading=\"lazy\"><figcaption>Slide 20 — Phần 5 · Waterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp</figcaption></figure>\n<blockquote>Phần 5 · Set up mediation<br>\nWaterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp<br>\n① Network A · $12<br>\nKhông có quảng cáo, hỏi tiếp<br>\n② Network B · $8<br>\nKhông có quảng cáo, hỏi tiếp<br>\n③ Network C · $5<br>\nCó quảng cáo: hiển thị và dừng<br>\n④ Network D · $2<br>\nKhông được gọi<br>\nHoạt động thế nào?<br>\nBạn xếp các network thành một danh sách, mỗi dòng có một<br>\nmức eCPM<br>\nRequest đi từ trên xuống, dừng ở network đầu tiên trả về quảng cáo<br>\nHạn chế<br>\neCPM là số trung bình quá khứ, không phải giá thật của lượt này<br>\nHỏi lần lượt nên chậm, phải chỉnh tay theo quốc gia</blockquote>\n<p><strong>Slide 21 — Phần 5 · Waterfall và bidding chạy chung thế nào?</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-21.png\" alt=\"Slide 21: Phần 5 · Waterfall và bidding chạy chung thế nào?\" loading=\"lazy\"><figcaption>Slide 21 — Phần 5 · Waterfall và bidding chạy chung thế nào?</figcaption></figure>\n<blockquote>Phần 5 · Set up mediation<br>\nWaterfall và bidding chạy chung thế nào?<br>\nBước 1 · đấu giá cùng lúc<br>\nBidding chạy trước<br>\nAdMob Network trả $7<br>\nMeta Audience Network<br>\ntrả $9<br>\nGiá thắng: $9 (Meta)<br>\n→<br>\nBước 2 · chèn giá thắng vào waterfall theo eCPM<br>\nNetwork X · $12<br>\nCao hơn $9 nên được gọi trước · không có ad<br>\nNetwork Y · $10<br>\nCao hơn $9 nên được gọi trước · không có ad<br>\nMeta (bidding) · $9<br>\nĐến lượt giá thắng: hiển thị quảng cáo của Meta<br>\nNetwork Z · $5<br>\nThấp hơn $9, không được gọi<br>\nQuy tắc: nguồn waterfall có eCPM cao hơn giá thắng bidding sẽ được gọi trước. Nếu X trả về ad ở $12,<br>\nX thắng.</blockquote>\n\n<h3>Phần 6 · Vòng UA – MO &amp; Checklist kiểm tra cho UA</h3>\n<p><strong>Slide 22 — Phần 6 · Vòng UA – MO: LTV phải lớn hơn CPI</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-22.png\" alt=\"Slide 22: Phần 6 · Vòng UA – MO: LTV phải lớn hơn CPI\" loading=\"lazy\"><figcaption>Slide 22 — Phần 6 · Vòng UA – MO: LTV phải lớn hơn CPI</figcaption></figure>\n<blockquote>Phần 6 · UA – MO<br>\nVòng UA – MO: LTV phải lớn hơn CPI<br>\nUA mang user về. MO biến user<br>\nthành tiền. Tiền quay lại để UA mua<br>\nthêm user.<br>\nVí dụ<br>\nARPU $0,078/ngày × 6 ngày active = LTV<br>\nD30 ≈ $0,47. CPI $0,40 thì ROAS ≈ 117%:<br>\ncó lãi. CPI $0,60 thì ROAS ≈ 78%: lỗ.</blockquote>\n<p><strong>Slide 23 — Phần 6 · MO cung cấp gì cho UA?</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-23.png\" alt=\"Slide 23: Phần 6 · MO cung cấp gì cho UA?\" loading=\"lazy\"><figcaption>Slide 23 — Phần 6 · MO cung cấp gì cho UA?</figcaption></figure>\n<blockquote>Phần 6 · UA – MO<br>\nMO cung cấp gì cho UA?<br>\nDữ liệu<br>\nDoanh thu từng lượt hiển thị<br>\nMediation gửi doanh thu ads của từng user về MMP,<br>\nFirebase. Nhờ đó UA đo được ROAS theo từng nguồn.<br>\nTín hiệu sớm<br>\neCPM, ARPU, IMPS/AU từ ngày đầu<br>\nCó ngay D0, trong khi LTV cần 30–60 ngày mới ổn định.<br>\nChia theo nguồn, quốc gia, nền tảng.<br>\nNgưỡng giá<br>\nLTV theo cohort<br>\nLTV D7 = doanh thu 7 ngày đầu của nhóm user cài cùng<br>\nngày ÷ số install. Đây là mức UA trả tối đa cho mỗi lượt<br>\ncài. Xem ở MMP (AppsFlyer, Adjust) hoặc Firebase.<br>\nCảnh báo<br>\nBiến động và thay đổi<br>\neCPM sụt ở thị trường nào, vi phạm policy, thay đổi tần<br>\nsuất quảng cáo ảnh hưởng LTV.</blockquote>\n<p><strong>Slide 24 — Phần 6 · UA cần làm gì với chỉ số MO? (1/2)</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-24.png\" alt=\"Slide 24: Phần 6 · UA cần làm gì với chỉ số MO? (1/2)\" loading=\"lazy\"><figcaption>Slide 24 — Phần 6 · UA cần làm gì với chỉ số MO? (1/2)</figcaption></figure>\n<blockquote>Phần 6 · UA – MO<br>\nUA cần làm gì với chỉ số MO? (1/2)<br>\nKiểm tra<br>\nCần chú ý<br>\n1 · Đủ ad unit<br>\nMỗi vị trí có ad unit riêng, đúng format và đều có request. Ad unit không có request hay impression là<br>\ndấu hiệu lỗi tích hợp<br>\n2 · eCPM theo ad unit và quốc<br>\ngia<br>\nSo với tuần trước và giữa các ad unit cùng format. Quốc gia sụt mạnh thì giảm bid ở đó<br>\n3 · Ad source (gồm Meta<br>\nbidding)<br>\nNguồn nào đang mang doanh thu, tỷ trọng mỗi nguồn, nguồn nào không có impression. Với Meta<br>\nbidding: xem match rate, bid requests, bids in auction, tỷ lệ thắng. Meta không trả giá thì kiểm tra<br>\nPlacement ID, adapter, app-ads.txt<br>\n4 · Show rate<br>\nImpression ÷ Matched theo từng ad unit. Thấp thì kiểm tra preload và thời điểm gọi show</blockquote>\n<p><strong>Slide 25 — Phần 6 · UA cần làm gì với chỉ số MO? (2/2)</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-06-slide-25.png\" alt=\"Slide 25: Phần 6 · UA cần làm gì với chỉ số MO? (2/2)\" loading=\"lazy\"><figcaption>Slide 25 — Phần 6 · UA cần làm gì với chỉ số MO? (2/2)</figcaption></figure>\n<blockquote>Phần 6 · UA – MO<br>\nUA cần làm gì với chỉ số MO? (2/2)<br>\nKiểm tra<br>\nCần chú ý<br>\n5 · CTR<br>\nChỉ xem CTR của AdMob Network, vì báo cáo AdMob không lấy được CTR của Meta. Thấp bất thường:<br>\nxem lại vị trí. Cao bất thường: nghi click nhầm<br>\n6 · ARPV<br>\nMỗi người xem quảng cáo mang lại bao nhiêu. So giữa các quốc gia, nguồn user<br>\n7 · IMPS/AV<br>\nNgười xem quảng cáo xem bao nhiêu lượt. Tăng quá cao thì đối chiếu với retention<br>\n8 · So sánh version<br>\nSo eCPM, show rate, ARPV, IMPS/AV giữa bản cũ và bản mới trước khi roll out rộng<br>\n9 · Đề xuất fix lỗi<br>\nGhi lại lỗi tìm thấy (thiếu ad unit, show rate thấp, Meta không bid…), gửi đề xuất cho dev, theo dõi lại<br>\nsau khi sửa</blockquote>",
+  "plain_text": "Fresher Monetization — Mobile Ads (25 slides, 6 phần). Phần 1: Monetization (MO) tối đa giá trị mỗi user đo bằng LTV, cân bằng trải nghiệm. Công thức gốc: Doanh thu ads = Số user × Imps/User × eCPM ÷ 1.000. 4 cách monetize: IAA, IAP, Subscription, Hybrid; chỉ 2–5% user trả tiền, 95% còn lại kiếm qua quảng cáo. Phần 2: Mediation gom nhiều network qua 1 SDK chính (AdMob, AppLovin MAX, Unity LevelPlay), tăng fill và eCPM; cấu trúc AdMob gồm App → Ad unit → Mediation group → Ad sources (Bidding và Waterfall). Phần 3: Các format gồm họ Banner (Banner/Adaptive, Collapsible Banner, MREC), họ Native (Native Banner, Native Medium, Native Full Screen), Toàn màn hình & Rewarded (Interstitial, App Open, Rewarded, Rewarded Interstitial). Phần 4: Quy trình request → Đấu giá → Matched → Impression → Click → Revenue. Chỉ số: Match rate = Matched ÷ Request, Show rate = Impression ÷ Matched, CTR = Click ÷ Impression, ARPU = Doanh thu ads ÷ AU = IMPS/AU × eCPM ÷ 1.000, ARPV = Doanh thu ads ÷ AV = IMPS/AV × eCPM ÷ 1.000, eCPM = Doanh thu ÷ Impression × 1.000 = CTR × CPC × 1.000. Ví dụ ngày của app: AU 10.000, AV 8.000, Request 60.000, Matched 54.000, Impression 40.000, Click 600, Doanh thu $320 → Match rate 90%, Show rate 74%, CTR 1,5%, eCPM $8, ARPU $0,032, IMPS/AU 4, ARPV $0,04, IMPS/AV 5. Phần 5: Waterfall hỏi lần lượt từ cao xuống thấp; khi chạy chung với Bidding, giá thắng của bidding (vd Meta $9) được chèn vào Waterfall và các nguồn cao hơn vẫn được gọi trước. Phần 6: Vòng UA – MO: LTV phải lớn hơn CPI (vd ARPU $0,078/ngày × 6 ngày active = LTV D30 ≈ $0,47; CPI $0,40 thì ROAS ≈ 117% có lãi, CPI $0,60 thì ROAS ≈ 78% lỗ). MO gửi dữ liệu ad-level revenue về MMP/Firebase, cung cấp tín hiệu sớm D0, ngưỡng LTV D7 và cảnh báo. 9 hạng mục UA cần kiểm tra: đủ ad unit, eCPM theo ad unit/quốc gia, ad source (gồm Meta bidding), show rate, CTR (chỉ xem AdMob Network), ARPV, IMPS/AV, so sánh version và đề xuất fix lỗi.",
+  "slides": [
+    {
+      "num": 1,
+      "title": "Monetization Mobile Ads",
+      "text": "Monetization \nMobile Ads",
+      "img": "assets/images/bonus-06-slide-01.png",
+      "note": "Trang bìa tài liệu Fresher Monetization: nắm cách app kiếm tiền từ quảng cáo là nửa còn lại của bài toán tăng trưởng bên cạnh UA."
+    },
+    {
+      "num": 2,
+      "title": "Phần 1 · Monetization là gì?",
+      "text": "Phần 1 · Khái niệm\nMonetization là gì?\nMonetization (MO) là cách biến người dùng của app thành doanh thu: từ quảng cáo, mua hàng \ntrong app hoặc thu phí định kỳ.\nMục tiêu\nTối đa giá trị mỗi user\nĐo bằng LTV, tổng tiền một user \nmang lại trong vòng đời, không phải \ndoanh thu một ngày.\nNguyên tắc\nCân bằng trải nghiệm\nThêm quảng cáo tăng tiền hôm \nnay nhưng có thể làm user bỏ app \nngày mai.\nCông thức gốc\nDoanh thu ads\n= Số user × Imps/User × eCPM \n÷ 1.000",
+      "img": "assets/images/bonus-06-slide-02.png",
+      "note": "Góc nhìn UA & Video Editor: đừng chỉ nhìn CPI rẻ. Một video kéo user rẻ nhưng user bỏ app sau 1 ngày sẽ làm LTV thấp hơn CPI; hiểu công thức gốc giúp bạn biết video cần thu hút nhóm user giữ chân lâu và xem quảng cáo đều."
+    },
+    {
+      "num": 3,
+      "title": "Phần 1 · 4 cách monetize chính",
+      "text": "Phần 1 · Cách kiếm tiền\n4 cách monetize chính\nQuảng cáo trong app\nIn-app Ads (IAA)\nHiển thị quảng cáo, \nadvertiser trả tiền. User \nkhông phải trả.\nMua trong app\nIAP\nBán vật phẩm, gói, \ntính năng. \nThu phí định kỳ\nSubscription\nTuần, tháng, năm. \nIAA + IAP\nHybrid\nKết hợp cả hai. Mô \nhình của đa số game \nhiện nay.\nChỉ 2–5% user chịu trả tiền. 95% còn lại chỉ kiếm tiền được qua quảng cáo, vì vậy gần như app nào cũng \ncần IAA.",
+      "img": "assets/images/bonus-06-slide-03.png",
+      "note": "Vì chỉ 2–5% user chịu trả tiền và 95% còn lại chỉ kiếm tiền qua quảng cáo, gần như mọi dự án game/app bạn làm creative đều liên quan đến IAA hoặc Hybrid."
+    },
+    {
+      "num": 4,
+      "title": "Phần 1 · In-app Ads: kiếm tiền từ người không trả tiền",
+      "text": "Phần 1 · Cách kiếm tiền\nIn-app Ads: kiếm tiền từ người không trả tiền\nĐặc điểm\nKhông cần user trả tiền, app nào \ncũng dùng được\nDoanh thu tăng theo số user và \nsố lượt hiển thị\nTiền về nhanh: phần lớn doanh \nthu ads của một user có ngay \ntrong tuần đầu\nPhù hợp\nGame hyper-casual, \ncasual, puzzle\nApp tiện ích: QR, PDF, ngôn \nngữ, VPN\nNhóm user không trả tiền trong \ngame Hybrid\nRủi ro\nQuảng cáo quá dày làm user \nbỏ app\nPhụ thuộc fill, show rate và eCPM \ncủa network\nVi phạm policy có thể bị giới hạn \nquảng cáo\nMuốn giảm phụ thuộc vào một network, ta dùng mediation.",
+      "img": "assets/images/bonus-06-slide-04.png",
+      "note": "Tiền từ quảng cáo về nhanh ngay tuần đầu (đặc biệt với game hyper-casual, casual, puzzle và app tiện ích), giúp team UA xoay vòng ngân sách nhanh hơn nhưng phải cẩn thận không nhồi quảng cáo quá dày làm rớt retention."
+    },
+    {
+      "num": 5,
+      "title": "Phần 2 · Mediation là gì?",
+      "text": "Phần 2 · Mediation\nMediation là gì?\nMột nền tảng gom nhiều network quảng cáo \nvào app qua một SDK chính, để chúng cạnh \ntranh cho từng lượt hiển thị.\nTăng fill: nhiều nguồn, ít khi thiếu quảng cáo\nTăng eCPM: network cạnh tranh, giá cao \nnhất thắng\nMỗi network nối vào qua một adapter",
+      "img": "assets/images/bonus-06-slide-05.png",
+      "note": "Hiểu nôm na mediation như 'sàn đấu giá tự động' ngay trong app: thay vì phụ thuộc 1 nguồn quảng cáo duy nhất, nhiều network cạnh tranh nhau để đẩy cả Fill/Match rate lẫn eCPM lên cao."
+    },
+    {
+      "num": 6,
+      "title": "Phần 2 · Các mediation phổ biến",
+      "text": "Phần 2 · Mediation\nCác mediation phổ biến\nNền tảng\nĐiểm mạnh\nThường dùng cho\nGoogle \nAdMob\nDễ tích hợp, nhu cầu quảng cáo Google lớn, có đủ format mới, bidding \nvà waterfall trong cùng một mediation group\nApp tiện ích, studio vừa và nhỏ, rất \nphổ biến ở Việt Nam\nAppLovin \nMAX\nBidding mạnh, A/B test tích hợp sẵn, báo cáo chi tiết\nGame có ngân sách UA lớn\nUnity \nLevelPlay\nTích hợp sâu với Unity, kế thừa ironSource\nGame làm bằng Unity",
+      "img": "assets/images/bonus-06-slide-06.png",
+      "note": "Ở Việt Nam, app tiện ích và studio vừa–nhỏ dùng Google AdMob rất nhiều; game có ngân sách UA lớn thường dùng AppLovin MAX; game làm bằng Unity hay dùng Unity LevelPlay (kế thừa ironSource)."
+    },
+    {
+      "num": 7,
+      "title": "Phần 2 · Cấu trúc mediation trên AdMob",
+      "text": "Phần 2 · Mediation\nCấu trúc mediation trên AdMob\nApp\nĐăng ký app trên AdMob, \nnhận App ID\n→\nAd unit\nMỗi vị trí một ad unit, có \ngiá sàn riêng\n→\nMediation group\nGom ad unit theo format, \nnền tảng, quốc gia\n→\nAd sources\nCác network được gọi cho \nnhóm đó\nAd source dạng 1\nBidding\nNetwork trả giá thật cho từng lượt, \ncùng lúc. Ví dụ: AdMob Network, \nMeta Audience Network.\nAd source dạng 2\nWaterfall\nNetwork được xếp theo eCPM bạn \nnhập hoặc AdMob tự tối ưu, gọi \nlần lượt.\nMỗi request\nAi thắng?\nGiá thắng của bidding được so với \ncác dòng waterfall. Bên trả cao \nnhất được hiển thị.",
+      "img": "assets/images/bonus-06-slide-07.png",
+      "note": "Nắm đúng 4 tầng App → Ad unit → Mediation group → Ad sources giúp UA Marketer đọc báo cáo và báo lỗi tích hợp đúng chỗ khi một vị trí quảng cáo bị tụt eCPM hoặc mất impression."
+    },
+    {
+      "num": 8,
+      "title": "Phần 3 · Họ Banner: luôn nằm trên màn hình",
+      "text": "Phần 3 · Format quảng cáo\nHọ Banner: luôn nằm trên màn hình\nBanner / Adaptive\nDải neo trên hoặc dưới. Adaptive tự tính \nchiều cao theo màn hình.\nCollapsible Banner\nMở lớn lúc đầu, user thu nhỏ về banner. Chỉ \nGoogle demand.\nMREC\nKhối lớn trong nội dung: màn pause, màn \nkết quả.",
+      "img": "assets/images/bonus-06-slide-08.png",
+      "note": "Banner, Adaptive Banner, Collapsible Banner và MREC có mức làm phiền thấp. Khi cắt video gameplay hoặc showcase app, tránh để khung UI demo che mất vùng banner nếu sếp cần giữ tính thực tế."
+    },
+    {
+      "num": 9,
+      "title": "Phần 3 · Họ Native: hoà vào giao diện app",
+      "text": "Phần 3 · Format quảng cáo\nHọ Native: hoà vào giao diện app\nNative Banner\nIcon + tiêu đề + nút, thay cho banner \ntrong list.\nNative (Medium)\nCó ảnh hoặc video, đặt trong feed, thay \ncho MREC.\nNative Full Screen\nToàn màn hình kiểu stories, gần \nvới interstitial.",
+      "img": "assets/images/bonus-06-slide-09.png",
+      "note": "Native Banner, Native (Medium) và Native Full Screen hòa vào thiết kế app (list, feed, stories). Từ góc độ Editor, đây là định dạng mà creative đẹp, đúng phong cách feed sẽ cho CTR tự nhiên cao."
+    },
+    {
+      "num": 10,
+      "title": "Phần 3 · Toàn màn hình và Rewarded: eCPM cao nhất",
+      "text": "Phần 3 · Format quảng cáo\nToàn màn hình và Rewarded: eCPM cao nhất\nInterstitial\nHiện khi chuyển màn, ở điểm \ndừng tự nhiên.\nApp Open\nHiện khi mở hoặc quay lại app.\nRewarded\nUser tự chọn xem, xem hết thì \nnhận thưởng.\nRewarded Interstitial\nTự hiện ở điểm chuyển, có màn \nhình cho phép từ chối.",
+      "img": "assets/images/bonus-06-slide-10.png",
+      "note": "Interstitial, App Open, Rewarded và Rewarded Interstitial là nhóm mang lại phần lớn doanh thu IAA. Đặc biệt Rewarded cho user tự chọn xem nên eCPM cao nhất mà ít gây khó chịu nhất."
+    },
+    {
+      "num": 11,
+      "title": "Phần 3 · So sánh nhanh các format",
+      "text": "Phần 3 · Format quảng cáo\nSo sánh nhanh các format\nFormat\neCPM\nMức làm phiền\nDùng khi nào\nBanner, Adaptive\nThấp nhất\nThấp\nMàn hình user ở lâu: menu, công cụ\nCollapsible Banner\nCao hơn banner\nVừa\nLần đầu vào màn hình tĩnh\nMREC, Native Banner, Native Medium\nTrung bình\nThấp\nList, feed, màn pause, màn kết quả\nNative Full Screen\nCao\nCao\nFeed dạng stories, màn chuyển tiếp\nInterstitial, App Open\nCao\nCao nhất\nHết màn, game over, khi mở app\nRewarded, Rewarded Interstitial\nCao nhất\nThấp\nHồi sinh, x2 thưởng, mở khoá tạm\nQuy luật: chiếm càng nhiều màn hình, eCPM càng cao. Rewarded là ngoại lệ vì user tự chọn xem.",
+      "img": "assets/images/bonus-06-slide-11.png",
+      "note": "Quy luật vàng để nhớ: chiếm càng nhiều màn hình thì eCPM càng cao, riêng Rewarded là ngoại lệ vì user tự nguyện xem để nhận thưởng (hồi sinh, x2 thưởng, mở khóa tạm)."
+    },
+    {
+      "num": 12,
+      "title": "Phần 4 · Dòng tiền trong hệ sinh thái mobile app",
+      "text": "Phần 4 · Dòng tiền\nDòng tiền trong hệ sinh thái mobile app",
+      "img": "assets/images/bonus-06-slide-12.png",
+      "note": "Slide sơ đồ minh họa luồng tiền chạy từ advertiser qua các nền tảng quảng cáo/mediation về publisher (bấm phóng to ảnh gốc để xem chi tiết từng nút trong sơ đồ)."
+    },
+    {
+      "num": 13,
+      "title": "Phần 4 · Một quảng cáo đi từ request đến doanh thu",
+      "text": "Phần 4 · Quy trình request\nMột quảng cáo đi từ request đến doanh thu\nRequest\nApp gọi load \nquảng cáo\n→\nĐấu giá\nMediation hỏi \ncác network\n→\nMatched\nCó ad trả về, \nchờ hiển thị\n→\nImpression\nApp gọi show, \nad hiện lên\n→\nClick\nUser bấm \nvào ad\n→\nRevenue\nTiền về\nRequest → Matched\nDo network quyết định\nLượng quảng cáo của network, thị \ntrường của user, giá sàn bạn đặt.\nMatched → Impression\nDo app quyết định\nPreload đúng lúc, vị trí hợp lý, gọi \nshow đúng thời điểm.\nImpression → Revenue\nDo user và thị trường\nUser có bấm không, advertiser trả \nbao nhiêu cho user đó.",
+      "img": "assets/images/bonus-06-slide-13.png",
+      "note": "Khi doanh thu tụt, hãy chẩn đoán theo đúng 3 khúc: Request → Matched (do network), Matched → Impression (do app), Impression → Revenue (do user & thị trường)."
+    },
+    {
+      "num": 14,
+      "title": "Phần 4 · Request, Matched request, Match rate",
+      "text": "Phần 4 · Chỉ số\nRequest, Matched request, Match rate\nChỉ số\nCông thức · Ý nghĩa\nTác nhân ảnh hưởng\nRequest\nSố lần app xin quảng cáo. Với \nAdMob, mỗi lần gọi load là 1 request\nLogic load của app: load quá dày, retry liên tục làm request \ntăng ảo\nMatched request\nSố request được trả về quảng cáo\nLượng quảng cáo network có cho user đó, giá sàn\nMatch rate\nMatched ÷ Request \nNetwork có đủ quảng cáo không\nThị trường (Tier 1 thường cao hơn), format, số network trong \nmediation, giá sàn cao làm match rate giảm\nMỗi network đếm request khác nhau, nên đừng so match rate giữa các network một cách máy móc.",
+      "img": "assets/images/bonus-06-slide-14.png",
+      "note": "Lưu ý quan trọng khi đọc báo cáo: mỗi network đếm request theo cách khác nhau nên đừng so Match rate giữa các network một cách máy móc."
+    },
+    {
+      "num": 15,
+      "title": "Phần 4 · Show rate, Impression, Click, CTR",
+      "text": "Phần 4 · Chỉ số\nShow rate, Impression, Click, CTR\nChỉ số\nCông thức · Ý nghĩa\nTác nhân ảnh hưởng\nShow rate\nImpression ÷ Matched \nApp dùng hết quảng cáo đã load \nchưa\nPreload, thời điểm gọi show, quảng cáo hết hạn, nút rewarded \nkhó thấy\nImpression\nSố lượt quảng cáo thật sự hiện lên\nSố user, số vị trí đặt quảng cáo, tần suất, show rate\nClick\nSố lượt user bấm vào quảng cáo\nFormat, vị trí, độ hấp dẫn của quảng cáo\nCTR\nClick ÷ Impression \nUser có quan tâm quảng cáo không\nFormat, vị trí, tần suất. CTR cao bất thường: nghi click nhầm",
+      "img": "assets/images/bonus-06-slide-15.png",
+      "note": "Mẹo bắt bệnh nhanh: Show rate thấp thường do preload/thời điểm gọi show hoặc quảng cáo hết hạn; còn CTR cao bất thường phải nghi ngay click nhầm (dễ dính rủi ro policy)."
+    },
+    {
+      "num": 16,
+      "title": "Phần 4 · Chỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV",
+      "text": "Phần 4 · Chỉ số\nChỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV\nChỉ số\nCông thức\nÝ nghĩa\nARPU\nDoanh thu ads ÷ Active users (AU)\nMỗi user mang lại bao nhiêu. Tính theo ngày gọi là ARPDAU\nIMPS/AU\nImpression ÷ Active users\nMật độ quảng cáo trên mỗi user\nARPV\nDoanh thu ads ÷ Ad viewers (AV)\nMỗi người thật sự xem quảng cáo mang lại bao nhiêu\nIMPS/AV\nImpression ÷ Ad viewers\nNgười xem quảng cáo xem trung bình bao nhiêu lượt\nARPU = IMPS/AU × eCPM ÷ 1.000\nARPV = IMPS/AV × eCPM ÷ 1.000",
+      "img": "assets/images/bonus-06-slide-16.png",
+      "note": "UA Marketer phải phân biệt rõ AU (tất cả người dùng active) và AV (người thật sự xem quảng cáo). ARPU/ARPDAU là cầu nối trực tiếp để tính LTV và so sánh với CPI."
+    },
+    {
+      "num": 17,
+      "title": "Phần 4 · eCPM và các tác nhân ảnh hưởng",
+      "text": "Phần 4 · Chỉ số\neCPM và các tác nhân ảnh hưởng\n① eCPM = Doanh thu ÷ Impression × 1.000\n② Doanh thu = Click × CPC, mà Click = Impression × CTR → Doanh thu = Impression × CTR × CPC\n③ Thay vào ①: eCPM = (Impression × CTR × CPC) ÷ Impression × 1.000 = CTR × CPC × 1.000\nAdvertiser trả bao nhiêu\nGiá trị user\nTier 1 (Mỹ, Anh…) cao hơn Tier 3 \n(Việt Nam, Ấn Độ…)\niOS thường cao hơn Android\nQ4 cao nhất, đầu tháng 1 \ngiảm mạnh\nUser có xem, có bấm không\nTương tác\nRewarded > Interstitial > Native \n> Banner\nVị trí, thời điểm, tần suất hiển thị\nHiện quá dày thì CTR và eCPM \ncùng giảm\nBao nhiêu bên cùng trả giá\nCạnh tranh\nSố network, có bidding \nhay không\nGiá sàn cao quá thì mất fill\nVi phạm policy thì eCPM gần \nbằng 0",
+      "img": "assets/images/bonus-06-slide-17.png",
+      "note": "Vì eCPM = CTR × CPC × 1.000 nên giá trị user (Tier 1 vs Tier 3, iOS vs Android, mùa Q4 vs đầu tháng 1), tương tác/tần suất và độ cạnh tranh mediation đều kéo eCPM lên hoặc xuống mạnh."
+    },
+    {
+      "num": 18,
+      "title": "Phần 4 · Ví dụ tính tay: một ngày của app",
+      "text": "Phần 4 · Chỉ số\nVí dụ tính tay: một ngày của app\nSố liệu đầu vào\nAU: 10.000\nAd viewers: 8.000\nRequest: 60.000\nMatched: 54.000\nImpression: 40.000\nClick: 600\nDoanh thu: $320\n90%\nMatch rate\n74%\nShow rate\n1,5%\nCTR\n$8\neCPM\n$0,032\nARPU\n4\nIMPS/AU\n$0,04\nARPV\n5\nIMPS/AV",
+      "img": "assets/images/bonus-06-slide-18.png",
+      "note": "Hãy tự bấm lại toàn bộ 8 con số từ đầu vào (AU 10.000, AV 8.000, Request 60.000, Matched 54.000, Impression 40.000, Click 600, Doanh thu $320) để quen tay đọc dashboard AdMob/MMP."
+    },
+    {
+      "num": 19,
+      "title": "Phần 5 · In-app bidding: Meta cạnh tranh với AdMob",
+      "text": "Phần 5 · Set up mediation\nIn-app bidding: Meta cạnh tranh với AdMob",
+      "img": "assets/images/bonus-06-slide-19.png",
+      "note": "Slide minh họa trực quan cơ chế in-app bidding giữa Meta Audience Network và AdMob (bấm phóng to ảnh gốc để theo dõi từng bước trả giá)."
+    },
+    {
+      "num": 20,
+      "title": "Phần 5 · Waterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp",
+      "text": "Phần 5 · Set up mediation\nWaterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp\n① Network A · $12\nKhông có quảng cáo, hỏi tiếp\n② Network B · $8\nKhông có quảng cáo, hỏi tiếp\n③ Network C · $5\nCó quảng cáo: hiển thị và dừng\n④ Network D · $2\nKhông được gọi\nHoạt động thế nào?\nBạn xếp các network thành một danh sách, mỗi dòng có một \nmức eCPM\nRequest đi từ trên xuống, dừng ở network đầu tiên trả về quảng cáo\nHạn chế\neCPM là số trung bình quá khứ, không phải giá thật của lượt này\nHỏi lần lượt nên chậm, phải chỉnh tay theo quốc gia",
+      "img": "assets/images/bonus-06-slide-20.png",
+      "note": "Waterfall dễ hiểu nhưng chậm và dựa vào eCPM trung bình quá khứ thay vì giá thật của lượt hiện tại, nên dễ bỏ lỡ giá cao hơn nếu xếp thứ tự chưa chuẩn."
+    },
+    {
+      "num": 21,
+      "title": "Phần 5 · Waterfall và bidding chạy chung thế nào?",
+      "text": "Phần 5 · Set up mediation\nWaterfall và bidding chạy chung thế nào?\nBước 1 · đấu giá cùng lúc\nBidding chạy trước\nAdMob Network trả $7\nMeta Audience Network \ntrả $9\nGiá thắng: $9 (Meta)\n→\nBước 2 · chèn giá thắng vào waterfall theo eCPM\nNetwork X · $12\nCao hơn $9 nên được gọi trước · không có ad\nNetwork Y · $10\nCao hơn $9 nên được gọi trước · không có ad\nMeta (bidding) · $9\nĐến lượt giá thắng: hiển thị quảng cáo của Meta\nNetwork Z · $5\nThấp hơn $9, không được gọi\nQuy tắc: nguồn waterfall có eCPM cao hơn giá thắng bidding sẽ được gọi trước. Nếu X trả về ad ở $12, \nX thắng.",
+      "img": "assets/images/bonus-06-slide-21.png",
+      "note": "Ghi nhớ quy tắc lai (hybrid): Bidding đấu giá trước để tìm giá thắng (ví dụ Meta $9), sau đó chèn mức $9 đó vào Waterfall — mọi nguồn Waterfall cao hơn $9 (như $12, $10) vẫn được gọi trước."
+    },
+    {
+      "num": 22,
+      "title": "Phần 6 · Vòng UA – MO: LTV phải lớn hơn CPI",
+      "text": "Phần 6 · UA – MO\nVòng UA – MO: LTV phải lớn hơn CPI\nUA mang user về. MO biến user \nthành tiền. Tiền quay lại để UA mua \nthêm user.\nVí dụ\nARPU $0,078/ngày × 6 ngày active = LTV \nD30 ≈ $0,47. CPI $0,40 thì ROAS ≈ 117%: \ncó lãi. CPI $0,60 thì ROAS ≈ 78%: lỗ.",
+      "img": "assets/images/bonus-06-slide-22.png",
+      "note": "Đây là phương trình sống còn của toàn bộ nghề UA: LTV D30 ≈ $0,47 thì mua CPI $0,40 mới lãi (ROAS ≈ 117%), còn mua CPI $0,60 là lỗ (ROAS ≈ 78%)."
+    },
+    {
+      "num": 23,
+      "title": "Phần 6 · MO cung cấp gì cho UA?",
+      "text": "Phần 6 · UA – MO\nMO cung cấp gì cho UA?\nDữ liệu\nDoanh thu từng lượt hiển thị\nMediation gửi doanh thu ads của từng user về MMP, \nFirebase. Nhờ đó UA đo được ROAS theo từng nguồn.\nTín hiệu sớm\neCPM, ARPU, IMPS/AU từ ngày đầu\nCó ngay D0, trong khi LTV cần 30–60 ngày mới ổn định. \nChia theo nguồn, quốc gia, nền tảng.\nNgưỡng giá\nLTV theo cohort\nLTV D7 = doanh thu 7 ngày đầu của nhóm user cài cùng \nngày ÷ số install. Đây là mức UA trả tối đa cho mỗi lượt \ncài. Xem ở MMP (AppsFlyer, Adjust) hoặc Firebase.\nCảnh báo\nBiến động và thay đổi\neCPM sụt ở thị trường nào, vi phạm policy, thay đổi tần \nsuất quảng cáo ảnh hưởng LTV.",
+      "img": "assets/images/bonus-06-slide-23.png",
+      "note": "Team MO cung cấp 4 vũ khí cho UA: dữ liệu ad-level revenue về MMP/Firebase, tín hiệu sớm ngay D0 (eCPM, ARPU, IMPS/AU), ngưỡng giá trần LTV theo cohort (D7), và cảnh báo biến động/policy."
+    },
+    {
+      "num": 24,
+      "title": "Phần 6 · UA cần làm gì với chỉ số MO? (1/2)",
+      "text": "Phần 6 · UA – MO\nUA cần làm gì với chỉ số MO? (1/2)\nKiểm tra\nCần chú ý\n1 · Đủ ad unit\nMỗi vị trí có ad unit riêng, đúng format và đều có request. Ad unit không có request hay impression là \ndấu hiệu lỗi tích hợp\n2 · eCPM theo ad unit và quốc \ngia\nSo với tuần trước và giữa các ad unit cùng format. Quốc gia sụt mạnh thì giảm bid ở đó\n3 · Ad source (gồm Meta \nbidding)\nNguồn nào đang mang doanh thu, tỷ trọng mỗi nguồn, nguồn nào không có impression. Với Meta \nbidding: xem match rate, bid requests, bids in auction, tỷ lệ thắng. Meta không trả giá thì kiểm tra \nPlacement ID, adapter, app-ads.txt\n4 · Show rate\nImpression ÷ Matched theo từng ad unit. Thấp thì kiểm tra preload và thời điểm gọi show",
+      "img": "assets/images/bonus-06-slide-24.png",
+      "note": "4 hạng mục kiểm tra đầu tiên khi nhận app hoặc tối ưu tuần: đủ ad unit, eCPM theo ad unit & quốc gia, hiệu suất ad source (kèm Meta bidding), và Show rate từng ad unit."
+    },
+    {
+      "num": 25,
+      "title": "Phần 6 · UA cần làm gì với chỉ số MO? (2/2)",
+      "text": "Phần 6 · UA – MO\nUA cần làm gì với chỉ số MO? (2/2)\nKiểm tra\nCần chú ý\n5 · CTR\nChỉ xem CTR của AdMob Network, vì báo cáo AdMob không lấy được CTR của Meta. Thấp bất thường: \nxem lại vị trí. Cao bất thường: nghi click nhầm\n6 · ARPV\nMỗi người xem quảng cáo mang lại bao nhiêu. So giữa các quốc gia, nguồn user\n7 · IMPS/AV\nNgười xem quảng cáo xem bao nhiêu lượt. Tăng quá cao thì đối chiếu với retention\n8 · So sánh version\nSo eCPM, show rate, ARPV, IMPS/AV giữa bản cũ và bản mới trước khi roll out rộng\n9 · Đề xuất fix lỗi\nGhi lại lỗi tìm thấy (thiếu ad unit, show rate thấp, Meta không bid…), gửi đề xuất cho dev, theo dõi lại \nsau khi sửa",
+      "img": "assets/images/bonus-06-slide-25.png",
+      "note": "5 hạng mục kiểm tra tiếp theo: CTR (chỉ xem AdMob Network), ARPV, IMPS/AV (đối chiếu retention khi tăng cao), so sánh version trước khi roll out rộng, và ghi đề xuất fix lỗi gửi dev."
+    }
+  ],
+  "guide": {
+    "id": 39,
+    "module_id": 8,
+    "difficulty": "Cơ bản – Trung bình",
+    "read_minutes": 12,
+    "before_reading": {
+      "overview": "Tài liệu nền tảng 25 slide giúp người mới bước vào Mobile App Marketing hiểu trọn vẹn nửa còn lại của bài toán tăng trưởng: Monetization (MO). Đi từ khái niệm gốc IAA/IAP/Hybrid, cách hoạt động của Mediation (AdMob, MAX, LevelPlay), phân biệt các format quảng cáo, thuộc lòng hệ chỉ số (Match rate, Show rate, CTR, eCPM, ARPU, ARPV, IMPS/AU, IMPS/AV), cơ chế đấu giá Bidding × Waterfall, cho đến vòng lặp sống còn UA – MO và checklist 9 mục UA cần rà soát hàng tuần.",
+      "key_terms": [
+        "Monetization",
+        "LTV",
+        "IAA",
+        "Mediation",
+        "Bidding",
+        "Waterfall",
+        "eCPM",
+        "Match rate",
+        "Show rate",
+        "ARPU",
+        "ARPV",
+        "IMPS/AV"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "Doanh thu ads\n= Số user × Imps/User × eCPM \n÷ 1.000",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Công thức gốc biến người dùng thành doanh thu quảng cáo",
+        "body": "Toàn bộ mảng Monetization xoay quanh 3 đòn bẩy: kéo thêm user (vai trò chính của UA), tăng số lượt hiển thị hợp lý trên mỗi user (Imps/User), và tối ưu giá trên mỗi 1.000 lượt hiển thị (eCPM). Nhớ nguyên tắc cân bằng: nhồi quảng cáo quá dày có thể tăng tiền hôm nay nhưng làm user bỏ app ngày mai khiến LTV tụt mạnh.",
+        "formula": {
+          "expression": "Doanh thu ads = Số user × Imps/User × eCPM ÷ 1.000",
+          "meaning": "Tổng tiền quảng cáo tạo ra phụ thuộc vào quy mô người dùng, mật độ hiển thị trên mỗi người và giá trung bình cho 1.000 lượt hiển thị (eCPM).",
+          "example": "App có 10.000 Active Users, trung bình mỗi user xem 4 lượt (IMPS/AU = 4), eCPM là $8 → Doanh thu = 10.000 × 4 × 8 ÷ 1.000 = $320/ngày.",
+          "benchmark": "eCPM & Imps/User không được đẩy mù quáng: nếu Imps/User tăng quá cao làm retention rơi, tổng LTV cả vòng đời vẫn giảm."
+        }
+      },
+      {
+        "anchor_text": "chỉ 2–5% user chịu trả tiền",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Vì sao app nào cũng phải hiểu IAA dù có làm IAP?",
+        "body": "Vì 95% người dùng không nạp tiền, quảng cáo trong app (IAA) giúp thu hồi vốn nhanh ngay trong tuần đầu. Điều này giải thích tại sao các studio hyper-casual, casual, puzzle và app tiện ích (QR, PDF, ngôn ngữ, VPN) sống hoàn toàn dựa vào tốc độ quay vòng giữa CPI và doanh thu ads.",
+        "formula": null
+      },
+      {
+        "anchor_text": "Đấu giá",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Đọc đúng phễu Request → Matched → Impression → Click → Revenue",
+        "body": "Khi doanh thu sụt đột ngột, đừng đoán mò — hãy tách đúng 3 đoạn lỗi như bác sĩ khám bệnh: Request → Matched thấp là lỗi phía network hoặc giá sàn cao; Matched → Impression (Show rate) thấp là lỗi phía app (preload, gọi show sai lúc, ad hết hạn); Impression → Revenue thấp liên quan trực tiếp đến chất lượng user, thị trường và tương tác.",
+        "formula": {
+          "expression": "Match rate = Matched ÷ Request  |  Show rate = Impression ÷ Matched  |  CTR = Click ÷ Impression",
+          "meaning": "Ba tỷ lệ chuyển đổi cốt lõi đo nguồn cung quảng cáo (Match rate), hiệu quả dùng lại quảng cáo đã load (Show rate) và mức độ quan tâm của user (CTR).",
+          "example": "Slide 18 (1 ngày của app): Request 60.000, Matched 54.000, Impression 40.000, Click 600 → Match rate = 90%, Show rate = 74%, CTR = 1,5%.",
+          "benchmark": "Match rate không nên so máy móc giữa các network vì cách đếm khác nhau. Show rate thấp: kiểm tra preload. CTR cao bất thường: nghi click nhầm & rủi ro policy."
+        }
+      },
+      {
+        "anchor_text": "ARPU = IMPS/AU × eCPM ÷ 1.000",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Tách bạch AU (người dùng) và AV (người xem quảng cáo)",
+        "body": "ARPU (tính theo ngày gọi là ARPDAU) chia doanh thu cho toàn bộ Active Users để UA so sánh trực tiếp với CPI/LTV. Trong khi đó ARPV và IMPS/AV chỉ tính trên nhóm Ad viewers — những người thật sự xem quảng cáo — giúp team MO và UA soi chính xác mật độ quảng cáo và chất lượng thị trường mà không bị pha loãng bởi user không xem ad.",
+        "formula": {
+          "expression": "ARPU = IMPS/AU × eCPM ÷ 1.000  |  ARPV = IMPS/AV × eCPM ÷ 1.000",
+          "meaning": "ARPU đo doanh thu ads trên mỗi Active User (AU); ARPV đo doanh thu ads trên mỗi người thật sự xem quảng cáo (AV).",
+          "example": "Slide 18: Doanh thu $320, AU 10.000, AV 8.000, Impression 40.000, eCPM $8 → IMPS/AU = 4, ARPU = $0,032; IMPS/AV = 5, ARPV = $0,04.",
+          "benchmark": "ARPV luôn ≥ ARPU khi AV ≤ AU. Nếu IMPS/AV tăng quá cao sau bản update mới, bắt buộc đối chiếu ngay với retention."
+        }
+      },
+      {
+        "anchor_text": "eCPM = CTR × CPC × 1.000",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Bóc tách eCPM để biết vì sao Mỹ trả cao hơn Việt Nam",
+        "body": "Từ hai phương trình cơ bản, ta rút ra eCPM = CTR × CPC × 1.000. Điều này lý giải mọi biến động giá: Tier 1 (Mỹ, Anh…) có CPC cao hơn Tier 3 (Việt Nam, Ấn Độ…); iOS thường cao hơn Android; mùa Q4 đỉnh điểm và đầu tháng 1 tụt mạnh; còn hiện quảng cáo quá dày sẽ làm cả CTR lẫn eCPM cùng giảm.",
+        "formula": {
+          "expression": "eCPM = Doanh thu ÷ Impression × 1.000 = CTR × CPC × 1.000",
+          "meaning": "Số tiền publisher kiếm được trên mỗi 1.000 lượt hiển thị quảng cáo, phản ánh đồng thời độ tương tác (CTR) và giá mỗi lượt click (CPC).",
+          "example": "Slide 18: Doanh thu $320 ÷ 40.000 Impression × 1.000 = $8. Cùng kết quả đó nếu CTR = 1,5% (0,015) và CPC ≈ $0,533.",
+          "benchmark": "Thứ tự eCPM phổ biến theo format: Rewarded > Interstitial > Native > Banner. Vi phạm policy có thể đẩy eCPM tụt về gần 0."
+        }
+      },
+      {
+        "anchor_text": "giá thắng: $9 (Meta)",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Quy tắc lai Bidding × Waterfall mà UA cần thuộc lòng",
+        "body": "Trong cấu trúc hybrid mediation của AdMob, Bidding chạy cùng lúc trước để chọn ra người trả giá thật cao nhất (ví dụ Meta $9 thắng AdMob $7). Sau đó mức $9 này được chèn đúng vị trí vào Waterfall — bất kỳ dòng Waterfall nào đặt cao hơn $9 (như $12, $10) vẫn được gọi trước, và nếu có quảng cáo thì bên đó thắng.",
+        "formula": null
+      },
+      {
+        "anchor_text": "LTV phải lớn hơn CPI",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Vòng lặp UA – MO: phương trình sống còn của studio",
+        "body": "UA mang user về, MO biến user thành tiền, tiền quay lại để UA mua thêm user. Nhờ mediation gửi ad-level revenue về MMP/Firebase, UA đọc được ngay tín hiệu sớm từ D0 (eCPM, ARPU, IMPS/AU) thay vì chờ 30–60 ngày LTV ổn định.",
+        "formula": {
+          "expression": "ROAS ≈ (LTV ÷ CPI) × 100%  |  LTV D30 ≈ ARPU/ngày × Số ngày active",
+          "meaning": "So sánh tổng giá trị doanh thu một user mang lại (LTV) với chi phí bỏ ra để mua 1 lượt cài (CPI). Lớn hơn 100% là có lãi.",
+          "example": "Slide 22: ARPU $0,078/ngày × 6 ngày active = LTV D30 ≈ $0,47. Nếu CPI = $0,40 → ROAS ≈ 117% (có lãi). Nếu CPI = $0,60 → ROAS ≈ 78% (lỗ).",
+          "benchmark": "LTV D7 trên MMP (AppsFlyer, Adjust) hoặc Firebase chính là mức trần UA được phép trả cho mỗi lượt cài ở giai đoạn đó."
+        }
+      }
+    ],
+    "summary_3": [
+      "Công thức sống còn của Mobile Ads là Doanh thu ads = Số user × Imps/User × eCPM ÷ 1.000, trong đó eCPM = CTR × CPC × 1.000; 95% user không trả tiền nên hầu hết app đều cần IAA kết hợp Mediation (AdMob, MAX, LevelPlay).",
+      "Đọc bệnh hệ thống quảng cáo theo đúng phễu Request → Matched (Match rate) → Impression (Show rate) → Click (CTR) → Revenue, và luôn tách bạch AU (tính ARPU/ARPDAU) với AV (tính ARPV, IMPS/AV).",
+      "Vòng UA – MO sống bằng bất đẳng thức LTV > CPI: dùng ad-level revenue và tín hiệu sớm D0 từ MO để kiểm soát bid, đồng thời định kỳ rà soát 9 hạng mục (ad unit, eCPM, ad source/Meta bidding, show rate, CTR AdMob Network, ARPV, IMPS/AV, so sánh version, đề xuất fix lỗi)."
+    ],
+    "ua_marketer_actions": [
+      "Mỗi khi nhận app mới, kiểm tra ngay đủ ad unit ở từng vị trí đúng format, đảm bảo mọi ad unit đều có request/impression và không có lỗi tích hợp bị bỏ sót.",
+      "Theo dõi eCPM theo từng ad unit và quốc gia so với tuần trước; nếu quốc gia nào sụt mạnh thì chủ động hạ bid ngay để giữ ROAS không tụt dưới ngưỡng.",
+      "Kiểm tra hiệu suất các ad source, đặc biệt Meta bidding (match rate, bid requests, bids in auction, tỷ lệ thắng); nếu Meta không trả giá thì kiểm tra Placement ID, adapter và app-ads.txt.",
+      "Trước khi roll out bản update mới rộng rãi, luôn so sánh eCPM, Show rate, ARPV và IMPS/AV giữa bản cũ–mới (nhớ chỉ đọc CTR của AdMob Network) rồi ghi đề xuất fix lỗi gửi dev."
+    ],
+    "quiz": [
+      {
+        "question": "Theo ví dụ tính tay ở Slide 18 (AU = 10.000, AV = 8.000, Request = 60.000, Matched = 54.000, Impression = 40.000, Click = 600, Doanh thu = $320), cặp chỉ số eCPM và ARPU đúng là?",
+        "options": [
+          "eCPM = $8 và ARPU = $0,032",
+          "eCPM = $5,9 và ARPU = $0,04",
+          "eCPM = $80 và ARPU = $0,32",
+          "eCPM = $3,2 và ARPU = $0,008"
+        ],
+        "answer_index": 0,
+        "explanation": "eCPM = Doanh thu ÷ Impression × 1.000 = $320 ÷ 40.000 × 1.000 = $8. ARPU = Doanh thu ÷ AU = $320 ÷ 10.000 = $0,032 (trong khi ARPV = $320 ÷ 8.000 = $0,04)."
+      },
+      {
+        "question": "Khi Bidding và Waterfall chạy chung trên AdMob (Slide 21), nếu giá thắng bidding là Meta $9, còn trong Waterfall có Network X ($12), Network Y ($10) và Network Z ($5), thứ tự gọi quảng cáo diễn ra thế nào?",
+        "options": [
+          "Gọi Meta $9 trước, không bao giờ gọi Network X hay Y",
+          "Gọi Network X ($12) rồi Network Y ($10) trước; nếu cả hai không có ad thì hiển thị Meta ($9), không gọi Network Z ($5)",
+          "Gọi Network Z ($5) trước để tiết kiệm chi phí",
+          "Cộng dồn giá của cả 4 network lại thành $36"
+        ],
+        "answer_index": 1,
+        "explanation": "Quy tắc kết hợp trong Slide 21: giá thắng bidding được chèn vào Waterfall theo eCPM. Các nguồn Waterfall cao hơn $9 (X=$12, Y=$10) được gọi trước; nếu đều không có ad thì đến lượt Meta ($9) hiển thị và dừng, không gọi Z ($5)."
+      },
+      {
+        "question": "Trong ví dụ vòng UA – MO ở Slide 22, app có ARPU $0,078/ngày và user active 6 ngày (LTV D30 ≈ $0,47). Nếu team UA mua user với CPI $0,60 thì kết quả ra sao?",
+        "options": [
+          "ROAS ≈ 117% — có lãi",
+          "ROAS ≈ 100% — hòa vốn",
+          "ROAS ≈ 78% — lỗ",
+          "Không thể tính ROAS vì thiếu giá Banner"
+        ],
+        "answer_index": 2,
+        "explanation": "ROAS ≈ LTV ÷ CPI = $0,47 ÷ $0,60 ≈ 78%, tức đang lỗ. Chỉ khi CPI thấp hơn LTV (ví dụ $0,40 → ROAS ≈ 117%) thì chiến dịch mới có lãi."
+      },
+      {
+        "question": "Theo checklist kiểm tra chỉ số MO cho UA ở Slide 25, vì sao khi kiểm tra CTR bạn chỉ nên xem của AdMob Network?",
+        "options": [
+          "Vì các network khác không có nút bấm trên quảng cáo",
+          "Vì báo cáo AdMob không lấy được CTR của Meta",
+          "Vì CTR của AdMob luôn bằng đúng 100%",
+          "Vì Google cấm xem CTR vào thứ Hai"
+        ],
+        "answer_index": 1,
+        "explanation": "Slide 25 nêu rõ: chỉ xem CTR của AdMob Network vì báo cáo AdMob không lấy được CTR của Meta; ngoài ra nếu CTR thấp bất thường thì xem lại vị trí, cao bất thường thì nghi click nhầm."
+      }
+    ]
+  }
+}

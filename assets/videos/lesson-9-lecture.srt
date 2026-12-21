@@ -1,0 +1,818 @@
+1
+00:00:00,400 --> 00:00:06,960
+Chào mừng bạn đến với bài giảng đầy đủ số 9 trong lộ trình UA Insider: Bí
+kíp sinh tồn với Google Ads Policy.
+
+2
+00:00:07,180 --> 00:00:19,340
+Bài học này thuộc Chặng 3, trọng tâm về Chỉ số, Tài chính & Đọc số, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:20,480 --> 00:00:24,880
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:25,100 --> 00:00:35,260
+Bài viết là bản đồ sống còn giúp UA Marketer vận hành Google Ads (App
+Campaigns) an toàn, tránh bị từ chối quảng cáo (Ad Disapproved), ăn gậy
+(Strike) hoặc khóa tài khoản.
+
+5
+00:00:35,480 --> 00:00:47,320
+Nền tảng video/YouTube trước đây giúp bạn hiểu nhanh cơ chế kiểm duyệt tự
+động của Google; nay ở vai trò UA Marketer, bạn dùng kiến thức này để viết
+brief chuẩn Policy, duyệt asset đầu vào và xử lý kháng cáo đúng luật.
+
+6
+00:00:48,260 --> 00:00:59,620
+Thuật ngữ số 1: Ad Disapproved (Quảng cáo bị từ chối). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Ad Disapproved (Quảng cáo bị từ chối).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+7
+00:00:59,840 --> 00:01:10,480
+Thuật ngữ số 2: Strike (Cảnh cáo vi phạm tài khoản). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Strike (Cảnh cáo vi phạm tài khoản).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+8
+00:01:10,700 --> 00:01:34,210
+Thuật ngữ số 3: Misleading Ad Design / Misrepresentation (Thiết kế dụ
+click giả). Bộ quy tắc của Google, Meta (Facebook), Apple, TikTok về nội
+dung được phép quảng cáo (chống lừa đảo, nút giả, nội dung 18+, bản
+quyền...). Giống gậy bản quyền/community strike trên YouTube! UA Marketer
+phải soát Policy ngay từ khâu duyệt kịch bản & video trước khi bấm chạy để
+bảo vệ tài khoản quảng cáo của cả công ty.
+
+9
+00:01:35,150 --> 00:01:48,990
+Thuật ngữ số 4: Destination Not Working (Link đích lỗi / không crawl
+được). Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: Destination
+Not Working (Link đích lỗi / không crawl được). Theo dõi kỹ phần giải
+thích và ví dụ thực tế ngay bên trong bài giảng.
+
+10
+00:01:49,210 --> 00:02:02,250
+Thuật ngữ số 5: Clickbait / Shocking Content (Giật tít / hình gây sốc).
+Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: Clickbait / Shocking
+Content (Giật tít / hình gây sốc). Theo dõi kỹ phần giải thích và ví dụ
+thực tế ngay bên trong bài giảng.
+
+11
+00:02:02,470 --> 00:02:14,950
+Thuật ngữ số 6: Trademark / Copyright (Nhãn hiệu / Bản quyền). Thuật ngữ
+cốt lõi xuất hiện trực tiếp trong bài học: Trademark / Copyright (Nhãn
+hiệu / Bản quyền). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên
+trong bài giảng.
+
+12
+00:02:15,170 --> 00:02:28,940
+Thuật ngữ số 7: Unidentified Business (Không rõ tên app/thương hiệu).
+Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: Unidentified Business
+(Không rõ tên app/thương hiệu). Theo dõi kỹ phần giải thích và ví dụ thực
+tế ngay bên trong bài giảng.
+
+13
+00:02:29,160 --> 00:02:39,960
+Thuật ngữ số 8: Appeal (Kháng cáo xét duyệt lại). Thuật ngữ cốt lõi xuất
+hiện trực tiếp trong bài học: Appeal (Kháng cáo xét duyệt lại). Theo dõi
+kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+14
+00:02:40,900 --> 00:02:45,540
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+15
+00:02:46,430 --> 00:03:14,150
+Nếu bạn làm UA đủ lâu, chắc chắn đã từng gặp cảm giác “cay” khi vừa setup
+xong camp, creative ngon, CTR ấn tượng và rồi… Google gửi mail: “Ad
+Disapproved – Misleading Content.” Khoảnh khắc đó, tâm trạng chắc cũng
+chẳng khác gì fan MU mỗi cuối tuần: biết là sẽ có chuyện, nhưng vẫn hy
+vọng lần này khác.Nhiều bạn phản ứng theo bản năng: “Thôi tạo lại adgroup
+khác cho nhanh.”Nhưng cứ né mãi mà không hiểu luật chơi của Google Ads,
+đến một ngày, bạn sẽ gặp thứ nặng hơn disapprove: Strike, rồi Account
+Suspension.
+
+16
+00:03:15,040 --> 00:03:25,840
+Trong lúc đào tạo team, mình nhận ra phần khiến nhiều bạn “đuối” nhất
+chính là Google Ads Policy. Không phải vì nó khó, mà vì… nó khô. Toàn là
+chữ, quy định, link support, đọc một lần là muốn ngủ.
+
+17
+00:03:26,060 --> 00:03:32,380
+Nhưng nghịch lý ở chỗ: chính phần khô khan này lại là phần sống còn để bạn
+có thể làm đúng và sống khoẻ với Google Ads.
+
+18
+00:03:32,600 --> 00:03:42,440
+Vì nếu bạn không hiểu policy, bạn không thể setup đúng. Không setup đúng,
+bạn không thể chạy ổn. Và không chạy ổn, tài khoản của bạn sẽ “chết” trước
+khi kịp tối ưu CPI hay ROAS gì hết.
+
+19
+00:03:43,330 --> 00:03:54,770
+Thế nên trong bài này, mình sẽ gom lại những lỗi policy mà dân UA hay dính
+nhất, kèm ví dụ thực tế và cách xử lý cụ thể, để các bạn vừa hiểu, làm
+được và quan trọng hơn hết: chơi đúng luật của Google và sống khỏe.
+
+20
+00:03:55,660 --> 00:03:59,100
+Phần tiếp theo: Phần 1. Vì sao người làm UA cần hiểu Policy.
+
+21
+00:03:59,320 --> 00:04:05,560
+Google không cấm bạn quá khắt khe tới mức không chạy được ads. Họ chỉ muốn
+quảng cáo của bạn không làm ảnh hưởng đến trải nghiệm người dùng.
+
+22
+00:04:05,780 --> 00:04:15,460
+Nhưng vấn đề là: UA marketer thường lười đọc policy, mà chỉ học “truyền
+miệng” kiểu “creative này chạy được, creative kia không”. Đến khi ads bị
+reject, lại đổ cho Google khó tính.
+
+23
+00:04:15,680 --> 00:04:22,800
+Thực tế, 90% lỗi policy là có thể tránh được nếu bạn hiểu đúng.Còn 10% còn
+lại kháng được nếu bạn nắm được bản chất.
+
+24
+00:04:23,690 --> 00:04:29,130
+Góc nhìn UA Marketer số 1: 4 nhóm luật Google Ads giống như Luật Cộng đồng
++ Chuẩn Kiếm tiền trên YouTube.
+
+25
+00:04:29,350 --> 00:04:43,190
+Google chia chính sách thành 4 nhóm: Nội dung cấm (Prohibited Content),
+Hành vi cấm (Prohibited Practices), Nội dung giới hạn (Restricted Content
+— tài chính, rượu, sức khỏe, trẻ em...) và Hình thức/Kỹ thuật (Editorial &
+Technical).
+
+26
+00:04:43,410 --> 00:04:55,010
+Trong vận hành thực tế, team UA dính lỗi nhiều nhất ở nhóm thứ 4 — toàn
+những chi tiết nhỏ như ký tự text ad, nút bấm giả, chất lượng asset hay
+logo lại cực dễ bị bot quét rớt và làm gián đoạn phân phối ngân sách.
+
+27
+00:04:55,900 --> 00:05:02,780
+Google chia toàn bộ chính sách quảng cáo thành 4 nhóm lớn. Chỉ cần bạn
+hiểu rõ 4 nhóm này, 80% vấn đề sẽ biến mất.
+
+28
+00:05:03,670 --> 00:05:09,670
+Đây là hình minh họa số 2 trong bài viết gốc của tác giả Long Phan cho
+phần Phần 2. 4 nhóm Policy chính của Google Ads.
+
+29
+00:05:10,560 --> 00:05:16,560
+• Prohibited Content (Nội dung bị cấm tuyệt đối): Hàng giả, hack tool,
+chính trị, khiêu dâm, bạo lực, vũ khí…
+
+30
+00:05:16,780 --> 00:05:24,060
+• Prohibited Practices (Hành vi bị cấm): Gian lận, lừa đảo, quảng cáo sai
+sự thật, thu thập data ẩn, redirect link mờ ám…
+
+31
+00:05:24,280 --> 00:05:30,280
+• Restricted Content (Được phép chạy nhưng có giới hạn): Rượu, tài chính,
+sức khỏe, gambling, app cho trẻ em, chính trị…
+
+32
+00:05:31,170 --> 00:05:39,010
+• Editorial & Technical (Lỗi hình thức / kỹ thuật): Ký tự đặc biệt, viết
+hoa toàn bộ, lỗi destination, misleading, trademark…
+
+33
+00:05:39,230 --> 00:05:48,030
+Trong thực tế, team UA gặp nhiều nhất ở nhóm cuối cùng vì đây là nơi mọi
+thứ “rất nhỏ nhưng dễ dính”. Mình cũng sẽ đi chi tiết và lấy ví dụ cụ thể
+để mọi người nắm được.
+
+34
+00:05:48,920 --> 00:05:55,000
+Góc nhìn UA Marketer số 2: Cấm tuyệt đối nút bấm giả hay popup hệ thống
+giả trong cả brief lẫn khâu duyệt creative.
+
+35
+00:05:55,220 --> 00:05:57,620
+Đây là lỗi nặng nhất Google soi trong ngành app.
+
+36
+00:05:57,840 --> 00:06:09,760
+Khi brief hoặc duyệt asset từ team editor/designer, UA Marketer phải loại
+ngay mọi đồ họa giả nút “Download”, “Install”, nút “X” đóng quảng cáo, nút
+Play giả, cảnh báo pin yếu/virus giả hoặc checkbox IQ test giả.
+
+37
+00:06:09,980 --> 00:06:17,260
+Bạn vẫn được dùng câu kêu gọi hành động dạng text/CTA bình thường như
+“Download app now” hay “Play Now”, miễn không giả lập giao diện bấm được.
+
+38
+00:06:18,150 --> 00:06:27,670
+Đây là lỗi nặng nhất mà Google theo dõi sát trong ngành app. “Dụ dỗ”
+người dùng tương tác với quảng cáo. Cụ thể là các creative khiến
+người dùng nghĩ họ có thể tương tác, nhưng thực ra là không.
+
+39
+00:06:28,560 --> 00:06:35,520
+Đây là hình minh họa số 3 trong bài viết gốc của tác giả Long Phan cho
+phần 1. Misleading Ad Design – Quảng cáo “dụ click”.
+
+40
+00:06:36,410 --> 00:06:36,970
+Ví dụ:
+
+41
+00:06:37,190 --> 00:06:39,350
+• Hình có nút “Download”, “Install”, “X” giả. ❌
+
+42
+00:06:39,570 --> 00:06:44,850
+• Ảnh mô phỏng thông báo hệ thống, dropdown, checkbox IQ test, play
+button, hay popup message. ❌
+
+43
+00:06:45,740 --> 00:06:48,620
+• “Download app now” trong text, không nằm trên nút ảo. ✅
+
+44
+00:06:48,840 --> 00:06:51,880
+• “Play Now” dùng như CTA bình thường, không mô phỏng UI. ✅
+
+45
+00:06:52,100 --> 00:06:59,620
+Google gọi đây là “Misrepresentation” tức là “lừa người dùng click”. Nếu
+dính nhiều lần thì cảnh báo tài khoản, rồi strike, rồi bay màu.
+
+46
+00:07:00,510 --> 00:07:06,830
+Đây là hình minh họa số 4 trong bài viết gốc của tác giả Long Phan cho
+phần 1. Misleading Ad Design – Quảng cáo “dụ click”.
+
+47
+00:07:07,720 --> 00:07:14,200
+Đây là hình minh họa số 5 trong bài viết gốc của tác giả Long Phan cho
+phần 1. Misleading Ad Design – Quảng cáo “dụ click”.
+
+48
+00:07:15,090 --> 00:07:21,330
+Đây là hình minh họa số 6 trong bài viết gốc của tác giả Long Phan cho
+phần 1. Misleading Ad Design – Quảng cáo “dụ click”.
+
+49
+00:07:22,220 --> 00:07:29,260
+Đây là hình minh họa số 7 trong bài viết gốc của tác giả Long Phan cho
+phần 1. Misleading Ad Design – Quảng cáo “dụ click”.
+
+50
+00:07:30,150 --> 00:07:36,870
+Đây là hình minh họa số 8 trong bài viết gốc của tác giả Long Phan cho
+phần 1. Misleading Ad Design – Quảng cáo “dụ click”.
+
+51
+00:07:37,760 --> 00:07:38,560
+Cách xử lý:
+
+52
+00:07:38,780 --> 00:07:44,060
+• Khi bị disapprove, hãy soi kỹ creative: có chi tiết nào khiến người dùng
+tưởng là có thể bấm không?
+
+53
+00:07:44,280 --> 00:07:48,520
+• Nếu có, sửa lại và appeal và tuyệt đối không cố tạo adgroup mới để “né
+tránh”.
+
+54
+00:07:49,410 --> 00:07:53,970
+Phần tiếp theo: 2. Destination Not Working – Đích đến lỗi hoặc không truy
+cập được.
+
+55
+00:07:54,190 --> 00:08:00,190
+Lỗi này nghe đơn giản mà cực nguy hiểm. Google đánh giá link tải app hoặc
+landing page theo hệ thống crawler toàn cầu.
+
+56
+00:08:00,410 --> 00:08:08,410
+Nếu crawler của họ trả về các mã lỗi như 404, 500, 403, hoặc “site not
+accessible in your location” sẽ bị reject.
+
+57
+00:08:08,630 --> 00:08:10,230
+Ngoài ra, các lỗi thường gặp:
+
+58
+00:08:11,120 --> 00:08:19,120
+Đây là hình minh họa số 9 trong bài viết gốc của tác giả Long Phan cho
+phần 2. Destination Not Working – Đích đến lỗi hoặc không truy cập được.
+
+59
+00:08:20,010 --> 00:08:26,890
+• Destination mismatch ( Trang đích không khớp): URL hiển thị không khớp
+với URL cuối cùng hoặc URL di động.
+
+60
+00:08:27,110 --> 00:08:36,470
+• Destination not crawlable (Không thể thu thập thông tin): Các đích đến
+mà Google Ads không thể thu thập thông tin, Sử dụng tệp loại trừ (chẳng
+hạn như ‘robots.txt’)
+
+61
+00:08:36,690 --> 00:08:39,090
+• Redirect nhiều lớp, tracking URL lạ.
+
+62
+00:08:39,980 --> 00:08:42,140
+• Popup chặn, countdown trước khi truy cập.
+
+63
+00:08:42,360 --> 00:08:46,200
+• Dùng IP hoặc ký tự đặc biệt trong URL (!, *, #, @…).
+
+64
+00:08:46,420 --> 00:08:47,060
+Cách né:
+
+65
+00:08:47,950 --> 00:08:49,870
+• Dùng domain sạch, theo chuẩn Google.
+
+66
+00:08:50,090 --> 00:08:52,250
+• Kiểm tra LP bằng VPN ở nhiều vùng.
+
+67
+00:08:52,470 --> 00:08:55,030
+• Tránh redirect quá nhiều hoặc gắn tracking rối.
+
+68
+00:08:55,920 --> 00:09:02,960
+Góc nhìn UA Marketer số 3: Soát sạch Headline/Description và text
+on-screen kiểu spam dấu chấm than, ký tự lạ.
+
+69
+00:09:03,180 --> 00:09:19,660
+Không chỉ ở video của editor mà cả phần Headline/Description bạn tự nhập
+trên Google Ads: viết “FREE!!!”, “Download NOW!!??”, dùng ký tự thay chữ
+(“f1owers”, “fl@wers”, “<3”, “∞”) hoặc viết IN HOA tràn lan đều khiến ad
+bị reject lặp đi lặp lại.
+
+70
+00:09:19,880 --> 00:09:33,720
+Ngoại lệ hợp lệ gồm tên thương hiệu vốn viết hoa nhất quán trên app &
+landing page (VD: CAPCUT, SNAPCHAT), cụm số quen thuộc (24/7, Buy 1 Get 1)
+hoặc từ viết tắt phổ biến (ASAP, USA).
+
+71
+00:09:34,610 --> 00:09:37,970
+Đây là lỗi nhẹ nhưng tốn thời gian nhất vì bị lặp lại liên tục.
+
+72
+00:09:38,190 --> 00:09:39,390
+Ví dụ bị reject:
+
+73
+00:09:39,610 --> 00:09:44,010
+• Viết “FREE!!!”, “Download NOW!!??”, “BEST APP EVER!!!”.
+
+74
+00:09:44,900 --> 00:09:49,940
+• Dùng ký tự đặc biệt: “<3”, “@home”, “∞”, “f1owers”, “fl@wers”.
+
+75
+00:09:50,160 --> 00:09:53,040
+• Viết hoa toàn bộ tên công ty hoặc app mà không nhất quán.
+
+76
+00:09:53,930 --> 00:10:02,330
+Đây là hình minh họa số 10 trong bài viết gốc của tác giả Long Phan cho
+phần 3. Symbols, Punctuation & Capitalization – Lỗi hình thức “xàm”.
+
+77
+00:10:03,220 --> 00:10:04,180
+Ngoại lệ được phép:
+
+78
+00:10:04,400 --> 00:10:09,280
+• Brand name chính thức viết hoa (VD: “CAPCUT”, “SNAPCHAT”).
+
+79
+00:10:09,500 --> 00:10:12,460
+• Dạng số thường dùng: “24/7”, “Buy 1 Get 1”.
+
+80
+00:10:13,350 --> 00:10:17,590
+• Coupon code, từ viết tắt (ASAP, USA, v.v.)
+
+81
+00:10:17,810 --> 00:10:18,530
+Cách sửa:
+
+82
+00:10:18,750 --> 00:10:21,310
+• Chuẩn hoá ad text và metadata trên store.
+
+83
+00:10:22,200 --> 00:10:24,040
+• Viết đúng format, đúng chính tả.
+
+84
+00:10:24,260 --> 00:10:29,300
+• Nếu brand của bạn thực sự viết hoa toàn bộ, cần phải thể hiện nhất quán
+trong app + landing page.
+
+85
+00:10:30,190 --> 00:10:32,750
+Phần tiếp theo: 4. Clickbait Messaging.
+
+86
+00:10:32,970 --> 00:10:35,850
+Google cấm các ad dạng kích thích tò mò quá mức, ví dụ:
+
+87
+00:10:36,070 --> 00:10:37,590
+• “You won’t believe what happened…”
+
+88
+00:10:37,810 --> 00:10:39,090
+• “Click here to find out.”
+
+89
+00:10:39,980 --> 00:10:43,100
+• Ảnh “before–after”, cận mặt, tai nạn, shock visual.
+
+90
+00:10:43,990 --> 00:10:49,190
+Đây là hình minh họa số 11 trong bài viết gốc của tác giả Long Phan cho
+phần 4. Clickbait Messaging.
+
+91
+00:10:50,080 --> 00:10:58,960
+Đây là nhóm policy tên chính thức là “Shocking Content” hoặc “Clickbait”.
+Tưởng là lỗi nhỏ, nhưng nếu spam hàng loạt, bạn sẽ bị đánh vào ad account
+reputation.
+
+92
+00:10:59,850 --> 00:11:06,170
+Góc nhìn UA Marketer số 4: Kiểm duyệt bản quyền trước khi upload — và bắt
+buộc Endcard có đủ nhận diện app!.
+
+93
+00:11:06,390 --> 00:11:20,310
+Tương tự khâu rà bản quyền trước khi đăng YouTube, UA Marketer phải kiểm
+tra cả ad text lẫn hình ảnh/video xem có lọt logo, icon hay từ khóa thương
+hiệu như Gucci, iPhone, TikTok khi chưa có phép không — chủ thương hiệu
+khiếu nại là ad bay hàng loạt.
+
+94
+00:11:20,530 --> 00:11:31,490
+Ngược lại (mục Unidentified Business ngay dưới), khi duyệt file cuối hãy
+luôn yêu cầu team editor gắn rõ logo/tên app kèm badge “Available on
+Google Play / App Store” ở endcard.
+
+95
+00:11:32,380 --> 00:11:41,420
+Nếu creative hoặc text chứa từ khoá thương hiệu có bản quyền (như “Gucci”,
+“iPhone”, “TikTok”) mà không có quyền sử dụng, Google sẽ restrict hoặc
+disapprove.
+
+96
+00:11:41,640 --> 00:11:45,160
+Và nếu chủ thương hiệu gửi khiếu nại, ads của bạn sẽ bị xoá hàng loạt.
+
+97
+00:11:46,050 --> 00:11:52,050
+Đây là hình minh họa số 12 trong bài viết gốc của tác giả Long Phan cho
+phần 5. Trademark / Copyright.
+
+98
+00:11:52,940 --> 00:11:53,740
+Cách xử lý:
+
+99
+00:11:53,960 --> 00:11:56,280
+• Không mượn thương hiệu để mô tả (trừ khi được phép).
+
+100
+00:11:56,500 --> 00:11:59,940
+• Với app, tuyệt đối không dùng icon hoặc text trùng app nổi tiếng.
+
+101
+00:12:00,830 --> 00:12:04,910
+Phần tiếp theo: 6. Unidentified Business – Doanh nghiệp không xác định.
+
+102
+00:12:05,130 --> 00:12:07,450
+App ad hoặc LP mà không hiển thị rõ:
+
+103
+00:12:07,670 --> 00:12:11,910
+• Tên app, logo, hoặc nguồn tải (Play Store / App Store) sẽ bị từ chối.
+
+104
+00:12:12,130 --> 00:12:15,170
+• Quảng cáo hoặc trang đích quảng bá sản phẩm, dịch vụ không nêu tên
+
+105
+00:12:16,060 --> 00:12:22,940
+Đây là hình minh họa số 13 trong bài viết gốc của tác giả Long Phan cho
+phần 6. Unidentified Business – Doanh nghiệp không xác định.
+
+106
+00:12:23,830 --> 00:12:24,550
+Cách khắc phục:
+
+107
+00:12:24,770 --> 00:12:29,490
+• Luôn có logo + “Available on Google Play / App Store” ở khung cuối
+creative.
+
+108
+00:12:29,710 --> 00:12:32,190
+• Không dùng ảnh trắng tinh, không có brand nào xuất hiện.
+
+109
+00:12:33,080 --> 00:12:40,360
+Đây là hình minh họa số 14 trong bài viết gốc của tác giả Long Phan cho
+phần 6. Unidentified Business – Doanh nghiệp không xác định.
+
+110
+00:12:41,250 --> 00:12:47,730
+Góc nhìn UA Marketer số 5: Chốt kỹ chất lượng asset trước khi lên camp —
+tránh đổi thumbnail/độ dài gây re-scan.
+
+111
+00:12:47,950 --> 00:12:55,310
+Google từ chối ảnh mờ, collage lộn xộn, lộn ngược, GIF, chữ khó đọc và
+video bị để Private/xóa/chất lượng kém trên YouTube.
+
+112
+00:12:55,530 --> 00:13:11,850
+Mẹo vận hành cực quan trọng cho UA Marketer: kiểm tra kỹ video đã để
+Public/Unlisted đúng quy định, độ nét, chữ và độ dài TRƯỚC khi đưa vào
+chiến dịch — vì đổi thumbnail hoặc độ dài sau khi upload sẽ khiến Google
+coi là asset mới và re-scan duyệt lại từ đầu, làm xáo trộn hiệu suất phân
+phối.
+
+113
+00:13:12,740 --> 00:13:13,780
+Google không thích:
+
+114
+00:13:14,000 --> 00:13:17,840
+• Ảnh mờ, collage, lộn ngược, gif, hoặc text mờ không đọc được.
+
+115
+00:13:18,060 --> 00:13:21,260
+• Video bị private, xoá, livestream, hoặc chất lượng kém.
+
+116
+00:13:22,150 --> 00:13:29,910
+Tip:Đừng sửa thumbnail hoặc đổi độ dài video sau khi đã upload lên Google
+Ads, hệ thống sẽ coi đó là asset khác và re-scan toàn bộ.
+
+117
+00:13:30,800 --> 00:13:33,760
+Phần tiếp theo: Phần 4. Khi nào nên “cãi”, khi nào nên “né”.
+
+118
+00:13:33,980 --> 00:13:35,580
+Câu này team mình vẫn hay đùa nhau:
+
+119
+00:13:35,800 --> 00:13:37,400
+“Đúng – thì cãi, sai – thì né.”
+
+120
+00:13:37,620 --> 00:13:39,220
+Nhưng đằng sau đó là quy tắc:
+
+121
+00:13:40,110 --> 00:13:45,630
+• Quảng cáo bị từ chối vì lỗi rõ ràng: Sửa creative, text, các lỗi báo
+vàng hoặc báo đỏ rồi submit lại
+
+122
+00:13:45,850 --> 00:13:49,610
+• Bạn chắc chắn creative hợp lệ: Appeal ngay trong tài khoản Google Ads
+
+123
+00:13:49,830 --> 00:13:55,350
+• Appeal 3 lần vẫn lỗi: Check lại xem mình đúng thật chưa, vẫn kháng và
+nhắn thêm cho Google Team Support.
+
+124
+00:13:56,240 --> 00:14:05,200
+• Biết sai nhưng cố tình né, tạo adgroup mới liên tục: Nên bỏ đi mà làm
+người bạn ạ, rủi ro suspend tài khoản cao, hiệu quả performance của camp
+cũng sẽ giảm.
+
+125
+00:14:06,090 --> 00:14:12,090
+Đây là hình minh họa số 15 trong bài viết gốc của tác giả Long Phan cho
+phần Phần 4. Khi nào nên “cãi”, khi nào nên “né”.
+
+126
+00:14:12,980 --> 00:14:20,020
+Điều Google không thích không phải là việc bạn sai sót, mà là thiếu minh
+bạch và lặp lại sai phạm. Họ có hệ thống theo dõi tần suất vi phạm.
+
+127
+00:14:20,240 --> 00:14:23,600
+Một tài khoản bị “strike” 3 lần trong 90 ngày có nguy cơ khóa vĩnh viễn.
+
+128
+00:14:24,490 --> 00:14:27,850
+Phần tiếp theo: Kết bài: Hiểu luật để chơi lâu, và scale thật “trâu”.
+
+129
+00:14:28,070 --> 00:14:33,110
+Làm nghề UA không phải cuộc đua xem ai “đốt tiền” nhanh hơn, mà là cuộc
+chơi đường dài của những người hiểu luật.
+
+130
+00:14:33,330 --> 00:14:42,450
+Nhiều bạn mới vào nghề hay than: “Google khó quá, policy lắm quá.” Nhưng
+thật ra, Google không khó, họ chỉ nghiêm để giữ cho hệ thống sạch, người
+dùng an toàn, và quảng cáo có chất lượng.
+
+131
+00:14:42,670 --> 00:14:43,630
+Vậy nên hãy nhớ:
+
+132
+00:14:43,850 --> 00:14:46,090
+• Cãi đúng – là đang bảo vệ quyền lợi của mình.
+
+133
+00:14:46,980 --> 00:14:49,140
+• Né đúng – là đang bảo vệ tài khoản của mình.
+
+134
+00:14:49,360 --> 00:14:51,760
+Hiểu luật để chơi lâu, và scale thật “trâu”
+
+135
+00:14:51,980 --> 00:14:54,700
+Đó là mindset mà bất kỳ UA nào cũng cần khắc ghi.
+
+136
+00:14:55,590 --> 00:15:04,150
+Chuỗi UA Insider là nơi mình chia sẻ góc nhìn thực chiến của dân UA. Nếu
+bạn muốn mình khai thác thêm chủ đề nào, cứ comment phía dưới, biết đâu đó
+lại là bài tiếp theo.
+
+137
+00:15:05,040 --> 00:15:08,240
+Chúng ta chốt lại bài số 9 với Tóm tắt 3 ý cốt lõi.
+
+138
+00:15:08,460 --> 00:15:19,740
+Ý thứ 1: 90% lỗi Google Ads Policy có thể chặn trước nếu UA Marketer nắm
+chắc 4 nhóm chính sách (đặc biệt là Editorial & Technical — nơi chiến dịch
+app hay vướng lỗi nhất).
+
+139
+00:15:19,960 --> 00:15:36,360
+Ý thứ 2: Các lỗi thường gặp cần soát ở cả ad text (UA viết) lẫn hình
+ảnh/video (UA duyệt) gồm: nút bấm/thông báo giả (Misleading Ad Design),
+spam ký tự/chấm than, clickbait phản cảm, vi phạm trademark/copyright,
+thiếu endcard nhận diện app và asset mờ/lỗi/Private.
+
+140
+00:15:36,580 --> 00:15:47,540
+Ý thứ 3: Nguyên tắc vận hành sống còn: “Đúng thì cãi (Appeal), sai thì
+sửa/né”. Tuyệt đối không tạo adgroup/campaign mới để lách luật vì 3 Strike
+trong 90 ngày có nguy cơ khóa tài khoản vĩnh viễn.
+
+141
+00:15:48,480 --> 00:15:52,320
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+142
+00:15:52,540 --> 00:16:08,060
+Việc 1: Đưa checklist Google Ads Policy vào ngay template brief giao team
+editor/designer: cấm nút Download/Install/X/Play giả, cấm thông báo hệ
+thống giả, cấm before-after/clickbait phản cảm, bắt buộc có endcard logo
+app + badge Google Play/App Store.
+
+143
+00:16:08,280 --> 00:16:22,640
+Việc 2: Rà soát toàn bộ Headline/Description trước khi bật campaign: loại
+bỏ dấu chấm than lặp (!!!), ký tự đặc biệt (<3, fl@wers), không viết IN
+HOA tràn lan trừ tên brand/từ viết tắt hợp lệ, và không chèn tên thương
+hiệu bên thứ ba không có quyền.
+
+144
+00:16:22,860 --> 00:16:34,860
+Việc 3: Trước khi add asset video lên Google Ads, kiểm tra trạng thái
+video (không để Private/bị xóa), độ nét chữ và thời lượng cuối cùng để
+tránh phải sửa thumbnail hoặc cắt lại độ dài gây re-scan toàn bộ.
+
+145
+00:16:35,080 --> 00:16:46,600
+Việc 4: Thiết lập quy trình xử lý Disapproved theo nguyên tắc “Đúng thì
+Appeal, sai thì sửa”: ghi nhật ký lỗi Policy theo tài khoản để kiểm soát
+ngưỡng 3 Strike/90 ngày, tuyệt đối không nhân bản adgroup lách duyệt.
+
+146
+00:16:47,590 --> 00:17:11,820
+Câu hỏi tự kiểm tra số 1: Chi tiết thiết kế nào sau đây VI PHẠM chính sách
+Misleading Ad Design của Google Ads? Đáp án A: Ghi câu text “Play Now”
+bình thường không mô phỏng nút giao diện. Đáp án B: Chèn nút “Install”
+hoặc dấu “X” đóng quảng cáo giả để người dùng tưởng bấm được. Đáp án C:
+Hiện logo app kèm dòng “Available on Google Play” ở cuối video. Đáp án D:
+Dùng cụm từ viết tắt quen thuộc như “24/7” trong câu giới thiệu.
+
+147
+00:17:12,040 --> 00:17:13,480
+Bạn có 5 giây suy nghĩ.
+
+148
+00:17:18,700 --> 00:17:33,070
+Đáp án đúng là B: Chèn nút “Install” hoặc dấu “X” đóng quảng cáo giả để
+người dùng tưởng bấm được. Giải thích: Google cấm mọi yếu tố đồ họa khiến
+người dùng tưởng có thể tương tác nhưng thực tế không được, như nút
+Download/Install/X giả, popup thông báo giả hoặc nút Play giả.
+
+149
+00:17:34,160 --> 00:17:59,240
+Câu hỏi tự kiểm tra số 2: Vì sao UA Marketer không nên đổi thumbnail hoặc
+chỉnh độ dài video sau khi đã upload lên Google Ads? Đáp án A: Vì hệ thống
+Google Ads sẽ tự động xóa vĩnh viễn kênh YouTube của công ty. Đáp án B: Vì
+Google sẽ tính phí lưu trữ gấp đôi cho video mới. Đáp án C: Vì hệ thống sẽ
+coi đó là một asset khác và re-scan (quét duyệt lại) toàn bộ. Đáp án D: Vì
+video sẽ tự động bị chuyển sang tỷ lệ khung hình 1:1.
+
+150
+00:17:59,460 --> 00:18:00,740
+Bạn có 5 giây suy nghĩ.
+
+151
+00:18:05,960 --> 00:18:19,000
+Đáp án đúng là C: Vì hệ thống sẽ coi đó là một asset khác và re-scan (quét
+duyệt lại) toàn bộ. Giải thích: Tip trong mục 7 nêu rõ: đổi thumbnail hoặc
+độ dài sau khi upload khiến Google Ads coi là asset khác và quét lại từ
+đầu.
+
+152
+00:18:20,090 --> 00:18:44,010
+Câu hỏi tự kiểm tra số 3: Để tránh lỗi “Unidentified Business” (Doanh
+nghiệp không xác định), UA Marketer nên yêu cầu team editor luôn thêm gì ở
+khung cuối creative? Đáp án A: Logo + tên app kèm “Available on Google
+Play / App Store”. Đáp án B: Một màn hình trắng tinh để tăng sự tò mò. Đáp
+án C: Tên và logo của một ứng dụng nổi tiếng khác để người dùng dễ hình
+dung. Đáp án D: Dòng chữ kêu gọi “Click here to find out”.
+
+153
+00:18:44,230 --> 00:18:45,670
+Bạn có 5 giây suy nghĩ.
+
+154
+00:18:50,890 --> 00:19:03,050
+Đáp án đúng là A: Logo + tên app kèm “Available on Google Play / App
+Store”. Giải thích: Mục 6 hướng dẫn luôn hiển thị rõ logo + nguồn tải
+(Google Play / App Store) ở khung cuối creative để xác định rõ sản phẩm
+quảng bá.
+
+155
+00:19:04,140 --> 00:19:30,460
+Câu hỏi tự kiểm tra số 4: Khi quảng cáo bị từ chối vì một lỗi vi phạm rõ
+ràng, cách xử lý đúng theo nguyên tắc “Đúng thì cãi, sai thì né” là gì?
+Đáp án A: Cố tình nhân bản sang thật nhiều adgroup mới để lọt lưới kiểm
+duyệt. Đáp án B: Đợi 90 ngày rồi đăng lại đúng file video cũ. Đáp án C:
+Nhắn thẳng cho đối thủ cạnh tranh để hỏi cách chạy. Đáp án D: Sửa lại đúng
+creative/text bị lỗi rồi submit lại — tuyệt đối không cố lách luật vì 3
+lần Strike trong 90 ngày có thể khóa tài khoản.
+
+156
+00:19:30,680 --> 00:19:32,120
+Bạn có 5 giây suy nghĩ.
+
+157
+00:19:37,340 --> 00:19:56,340
+Đáp án đúng là D: Sửa lại đúng creative/text bị lỗi rồi submit lại — tuyệt
+đối không cố lách luật vì 3 lần Strike trong 90 ngày có thể khóa tài
+khoản. Giải thích: Bài viết cảnh báo việc cố né bằng cách tạo adgroup mới
+liên tục rất rủi ro suspend tài khoản; Google theo dõi tần suất vi phạm và
+3 strike trong 90 ngày có nguy cơ khóa vĩnh viễn.
+
+158
+00:19:57,430 --> 00:20:03,910
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+9: Bí kíp sinh tồn với Google Ads Policy.
+
+159
+00:20:04,130 --> 00:20:13,410
+Hẹn gặp bạn ở bài tiếp theo: Facebook Ads Policy: Cẩm nang sống còn mà mọi
+UA Marketer cần nắm rõ. Xin ghi công toàn bộ nội dung gốc thuộc về tác giả
+Long Phan.

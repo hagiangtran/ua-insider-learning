@@ -1,0 +1,1120 @@
+1
+00:00:00,400 --> 00:00:06,800
+Chào mừng bạn đến với bài giảng đầy đủ số 25 trong lộ trình UA Insider:
+Ngăn Chặn Mobile Fraud: Cứu Sống ROAS.
+
+2
+00:00:07,020 --> 00:00:20,060
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:21,200 --> 00:00:25,600
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:25,820 --> 00:00:35,260
+Bài này bóc trần thế giới ngầm của gian lận quảng cáo di động (Mobile
+Fraud) — giống tình trạng mua view ảo hoặc bot traffic làm đẹp lượt xem
+trên YouTube nhưng watch time và doanh thu bằng 0.
+
+5
+00:00:35,480 --> 00:00:43,880
+Với UA Marketer, hiểu bài này giúp bạn phát hiện sớm lưu lượng rác trên
+MMP, chặn Site ID gian lận và bảo vệ ngân sách lẫn ROAS của chiến dịch.
+
+6
+00:00:44,820 --> 00:01:02,590
+Thuật ngữ số 1: Mobile Fraud. Các thủ đoạn gian lận (bot cài ảo, click
+spam, click injection...) nhằm cướp tiền quảng cáo mà không mang lại người
+dùng thật. Giống nạn buff view ảo trên YouTube. Nhiệm vụ của UA Marketer
+là kiểm tra bất thường qua MMP, chặn các sub-publisher gian lận và đòi
+hoàn tiền (clawback) để cứu ROAS.
+
+7
+00:01:02,810 --> 00:01:12,890
+Thuật ngữ số 2: Last-click attribution. Thuật ngữ cốt lõi xuất hiện trực
+tiếp trong bài học: Last-click attribution. Theo dõi kỹ phần giải thích và
+ví dụ thực tế ngay bên trong bài giảng.
+
+8
+00:01:13,110 --> 00:01:32,320
+Thuật ngữ số 3: MMP (Mobile Measurement Partner). Đối tác đo lường bên thứ
+ba độc lập (như AppsFlyer, Adjust, Singular) đứng giữa xác nhận lượt cài
+đặt và doanh thu đến từ kênh quảng cáo nào. Công cụ làm việc hằng ngày của
+UA Marketer (thay cho việc chỉ nhìn số liệu tự báo của Facebook/TikTok) để
+chống đếm trùng và phát hiện gian lận.
+
+9
+00:01:33,260 --> 00:01:48,480
+Thuật ngữ số 4: Postback. Cơ chế tự động gửi tín hiệu hành vi trong app
+(cài app, mở app, xem quảng cáo, mua hàng...) từ MMP ngược về mạng quảng
+cáo (Google, Meta, TikTok). Không bật postback = AI quảng cáo bị 'bịt
+mắt', không biết ai là người dùng xịn để đi tìm thêm người giống họ.
+
+10
+00:01:48,700 --> 00:02:08,170
+Thuật ngữ số 5: Click Spamming / Click Injection. Các thủ đoạn gian lận
+(bot cài ảo, click spam, click injection...) nhằm cướp tiền quảng cáo mà
+không mang lại người dùng thật. Giống nạn buff view ảo trên YouTube. Nhiệm
+vụ của UA Marketer là kiểm tra bất thường qua MMP, chặn các sub-publisher
+gian lận và đòi hoàn tiền (clawback) để cứu ROAS.
+
+11
+00:02:08,390 --> 00:02:20,310
+Thuật ngữ số 6: Device Farms / SDK Spoofing. Thuật ngữ cốt lõi xuất hiện
+trực tiếp trong bài học: Device Farms / SDK Spoofing. Theo dõi kỹ phần
+giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+12
+00:02:20,530 --> 00:02:38,190
+Thuật ngữ số 7: CTIT (Click-to-Install Time). Khoảng thời gian tính từ lúc
+người dùng bấm vào quảng cáo đến khi cài xong và mở app lần đầu. Vũ khí
+soi Fraud cơ bản nhất của UA Marketer: nếu phân phối CTIT bất thường (dồn
+cục ở 0–5 giây hoặc trải đều cả chục tiếng), cần nghi ngờ Click Injection
+/ Click Spam.
+
+13
+00:02:38,410 --> 00:02:48,250
+Thuật ngữ số 8: Site ID Blacklist. Thuật ngữ cốt lõi xuất hiện trực tiếp
+trong bài học: Site ID Blacklist. Theo dõi kỹ phần giải thích và ví dụ
+thực tế ngay bên trong bài giảng.
+
+14
+00:02:49,190 --> 00:02:56,150
+Bạn bước vào văn phòng vào sáng thứ Hai, tay cầm ly cà phê, mở báo cáo của
+một mạng quảng cáo mới mà bạn vừa trích ngân sách thử nghiệm vào tuần
+trước.
+
+15
+00:02:56,370 --> 00:03:07,890
+Màn hình hiển thị những con số trong mơ: Chiến dịch tiêu hết 5.000$, mang
+về 50.000 lượt tải cho ứng dụng mới nhất của công ty. Giá CPI chạm đáy ở
+mức 0.1$ tại thị trường Mỹ. Tỷ lệ CTR cao ngất ngưởng.
+
+16
+00:03:08,110 --> 00:03:09,870
+Bạn mỉm cười và chuẩn bị đi “gáy”.
+
+17
+00:03:10,090 --> 00:03:14,250
+Nhưng nụ cười đó vụt tắt khi bạn mở MMP để kiểm tra chất lượng tệp người
+dùng.
+
+18
+00:03:15,140 --> 00:03:25,620
+Trong số 50.000 người dùng vừa tải ứng dụng ngày hôm qua, tỷ lệ mở ứng
+dụng lần đầu (First Open) chỉ đạt 5%. Tỷ lệ giữ chân sang ngày hôm sau
+(Retention D1) bằng không tròn trĩnh.
+
+19
+00:03:25,840 --> 00:03:32,880
+Không có một lượt xem quảng cáo nào phát sinh. Không có bất kỳ ai hoàn
+thành nhiệm vụ, và dĩ nhiên, không có một giao dịch thanh toán nào được
+thực hiện.
+
+20
+00:03:33,770 --> 00:03:37,770
+Bạn vừa ném 5.000$ qua cửa sổ. Những người dùng bạn vừa mua hoàn toàn
+không tồn tại.
+
+21
+00:03:37,990 --> 00:03:43,350
+Chào mừng bạn bước vào mảng tối khốc liệt nhất của ngành công nghiệp ứng
+dụng di động: Mobile Fraud (Gian lận quảng cáo di động).
+
+22
+00:03:43,570 --> 00:03:54,210
+Bài viết này sẽ lột trần toàn bộ cơ chế hoạt động của ngành công nghiệp
+ngầm tỷ đô này, cách chúng thao túng hệ thống đo lường của bạn, và quan
+trọng nhất là cách một nhà quản lý tăng trưởng thiết lập vành đai bảo vệ
+dòng tiền.
+
+23
+00:03:55,100 --> 00:03:59,420
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+24
+00:04:00,310 --> 00:04:02,950
+Phần tiếp theo: 1. Bản chất của ngành công nghiệp gian lận.
+
+25
+00:04:03,170 --> 00:04:12,850
+Nhiều người mới làm nghề thường có cái nhìn rất ngây thơ về gian lận quảng
+cáo. Họ nghĩ rằng đó là một vài lỗi hệ thống của các nền tảng, hoặc do một
+vài cá nhân rảnh rỗi click nhầm vào quảng cáo.
+
+26
+00:04:13,740 --> 00:04:15,260
+Sự thật hoàn toàn trái ngược.
+
+27
+00:04:15,480 --> 00:04:25,480
+Gian lận quảng cáo di động là một ngành công nghiệp ngầm có tổ chức, được
+vận hành bởi những kỹ sư phần mềm lão luyện, sở hữu hệ thống máy chủ khổng
+lồ và thuật toán tinh vi không kém gì Google hay Meta.
+
+28
+00:04:25,700 --> 00:04:32,420
+Mục tiêu duy nhất của chúng là đục khoét dòng tiền khổng lồ mà các nhà
+phát triển ứng dụng đang đổ vào thị trường User Acquisition.
+
+29
+00:04:33,310 --> 00:04:36,990
+Phần tiếp theo: 1.1 Lỗ hổng chí mạng: Mô hình phân bổ nhấp chuột cuối
+cùng.
+
+30
+00:04:37,210 --> 00:04:42,730
+Để hiểu tại sao kẻ gian có thể cướp tiền của bạn, bạn phải hiểu cách bạn
+đang trả tiền cho các mạng quảng cáo.
+
+31
+00:04:42,950 --> 00:04:51,910
+Toàn bộ hệ sinh thái quảng cáo ứng dụng hiện tại hoạt động dựa trên sự
+phân xử của các nền tảng đo lường bên thứ ba (MMP như AppsFlyer, Adjust,
+Singular).
+
+32
+00:04:52,130 --> 00:04:57,810
+Khi một người dùng tải ứng dụng, MMP sẽ nhìn lại lịch sử xem người dùng
+này đã nhấp vào quảng cáo của mạng lưới nào trước đó.
+
+33
+00:04:58,700 --> 00:05:08,540
+Luật chơi chung của ngành là: Mạng quảng cáo nào sở hữu cú nhấp chuột cuối
+cùng (Last-click attribution) trước khi người dùng cài đặt ứng dụng, mạng
+quảng cáo đó sẽ được ghi nhận công trạng và nhận được tiền.
+
+34
+00:05:09,430 --> 00:05:14,150
+Góc nhìn UA Marketer số 1: Lỗ hổng "nhấp chuột cuối cùng" giống view ảo
+cướp công kênh thật.
+
+35
+00:05:14,370 --> 00:05:22,290
+Hãy tưởng tượng bạn đầu tư cả một video công phu kéo khán giả đến sát nút
+Subscribe, nhưng luật trả thưởng lại chỉ tính cho kẻ lén chen link spam ở
+giây cuối.
+
+36
+00:05:22,510 --> 00:05:32,350
+Trong Mobile UA, kẻ gian lợi dụng đúng kẽ hở Last-click đó: chúng không
+cần quảng cáo thuyết phục, chỉ chèn một cú click giả sát lúc user mở app
+nhằm cướp công từ kênh Paid UA thật của bạn.
+
+37
+00:05:32,570 --> 00:05:36,250
+Hiểu lỗ hổng này giúp UA Marketer không trả tiền oan cho nguồn traffic
+bẩn.
+
+38
+00:05:37,140 --> 00:05:44,340
+Chính quy tắc nhấp chuột cuối cùng này là kẽ hở tử huyệt. Những kẻ lừa đảo
+không cần phải tạo ra một quảng cáo thuyết phục để người dùng tải ứng
+dụng.
+
+39
+00:05:44,560 --> 00:05:50,400
+Chúng chỉ cần tìm cách nhét một tín hiệu nhấp chuột giả mạo vào hệ thống
+ngay trước khoảnh khắc người dùng tải ứng dụng thành công.
+
+40
+00:05:50,620 --> 00:05:56,700
+Bằng cách đó, chúng cướp trắng công sức của các kênh truyền thông chân
+chính hoặc cướp luôn lượng người dùng tự nhiên Organic của bạn.
+
+41
+00:05:57,590 --> 00:06:01,590
+Phần tiếp theo: 1.2 Thảm họa kép: Chảy máu tài chính và Phá vỡ thuật toán.
+
+42
+00:06:01,810 --> 00:06:12,610
+Sự tàn phá của Mobile Fraud không chỉ dừng lại ở việc bạn mất đi vài ngàn
+đô la ngân sách hiển thị. Nếu không phát hiện kịp thời, nó sẽ tạo ra một
+hiệu ứng domino phá hủy toàn bộ hệ thống tăng trưởng của dự án.
+
+43
+00:06:12,830 --> 00:06:16,590
+• Chảy máu dòng tiền trực tiếp: Bạn đang trả tiền thật để mua những con
+bot vô tri.
+
+44
+00:06:16,810 --> 00:06:24,410
+Chi phí sở hữu khách hàng của bạn bị đẩy lên cao một cách ảo tưởng, trong
+khi giá trị vòng đời LTV của tệp người dùng này là một con số không tròn
+trĩnh.
+
+45
+00:06:24,630 --> 00:06:27,830
+Bạn cạn kiệt ngân sách trước khi chạm đến được nhóm khách hàng thật sự.
+
+46
+00:06:28,720 --> 00:06:39,280
+• Đầu độc hệ thống máy học: Đây mới là đòn chí mạng nhất. Hãy nhớ lại cơ
+chế hoạt động của Google Ads và Meta Advantage+ ở các bài viết trước. Hệ
+thống AI cần dữ liệu chuyển đổi để học hỏi.
+
+47
+00:06:39,500 --> 00:06:48,700
+Khi MMP của bạn ghi nhận những lượt tải giả mạo là thành công và gửi tín
+hiệu phản hồi (Postback) về cho Google hoặc Facebook, bạn đang dạy cho AI
+một bài học sai lệch.
+
+48
+00:06:48,920 --> 00:06:57,400
+Thuật toán sẽ phân tích hồ sơ của những con bot này, nhầm tưởng đây là
+khách hàng mục tiêu, và tiếp tục dồn toàn bộ ngân sách còn lại để săn lùng
+những con bot tương tự.
+
+49
+00:06:57,620 --> 00:07:01,220
+Chiến dịch của bạn chính thức rơi vào một vòng lặp chết chóc không thể cứu
+vãn.
+
+50
+00:07:02,110 --> 00:07:05,390
+Phần tiếp theo: 2. Phân tích 4 kỹ thuật cướp ngân sách kinh điển.
+
+51
+00:07:05,610 --> 00:07:12,730
+Để phòng thủ, bạn không thể hành động theo cảm tính. Bạn phải biết rõ kẻ
+thù đang sử dụng vũ khí gì để xâm nhập vào phễu dữ liệu của bạn.
+
+52
+00:07:12,950 --> 00:07:17,350
+Dưới đây là phân tích kỹ thuật của 4 hình thức gian lận phổ biến và tàn
+khốc nhất hiện nay.
+
+53
+00:07:18,240 --> 00:07:22,720
+Phần tiếp theo: Hình thức 1: Tràn ngập nhấp chuột (Click Spamming / Click
+Flooding).
+
+54
+00:07:22,940 --> 00:07:27,340
+Đây là hình thức gian lận phổ biến nhất, hoạt động dựa trên triết lý rải
+lưới bắt cá diện rộng.
+
+55
+00:07:27,560 --> 00:07:38,280
+Kẻ gian lận nhắm vào việc cướp công của những người dùng tự nhiên (Organic
+Users) những người tự chủ động lên cửa hàng ứng dụng để tải sản phẩm của
+bạn thông qua việc tìm kiếm từ khóa tối ưu hóa cửa hàng ASO.
+
+56
+00:07:39,170 --> 00:07:46,530
+Cơ chế hoạt động: Những kẻ lừa đảo tạo ra hàng loạt các ứng dụng tiện ích
+rác (như ứng dụng đèn pin, la bàn, hình nền) và đẩy lên cửa hàng.
+
+57
+00:07:46,750 --> 00:07:51,630
+Khi người dùng thật tải các ứng dụng rác này về, mã độc ẩn bên trong sẽ
+liên tục hoạt động ngầm.
+
+58
+00:07:51,850 --> 00:08:00,410
+Nó tự động phát đi hàng triệu tín hiệu nhấp chuột quảng cáo ảo vào hệ
+thống MMP của bạn, mặc dù người dùng không hề nhìn thấy hay nhấp vào bất
+kỳ quảng cáo nào trên màn hình.
+
+59
+00:08:01,300 --> 00:08:07,300
+Mục đích của việc này là để ghi dấu ấn (Cookie stuffing hoặc Device ID
+matching) lên thiết bị của người dùng.
+
+60
+00:08:07,520 --> 00:08:19,040
+Vài ngày sau, nếu người dùng đó tình cờ nghe bạn bè giới thiệu và tự lên
+cửa hàng tải ứng dụng của bạn về, hệ thống MMP sẽ đối chiếu và thấy rằng:
+À, thiết bị này đã từng có một lượt nhấp chuột từ mạng lưới quảng cáo của
+kẻ lừa đảo.
+
+61
+00:08:19,260 --> 00:08:26,380
+MMP lập tức tính đây là một lượt tải trả phí. Kết quả là, bạn phải trả
+tiền cho một lượt tải mà lẽ ra bạn có được hoàn toàn miễn phí.
+
+62
+00:08:27,270 --> 00:08:30,870
+Phần tiếp theo: Hình thức 2: Tiêm nhiễm nhấp chuột (Click Injection).
+
+63
+00:08:31,090 --> 00:08:37,330
+Đây là phiên bản nâng cấp, tinh vi và độc ác hơn rất nhiều so với Click
+Spamming, đặc biệt hoành hành trên hệ điều hành Android.
+
+64
+00:08:37,550 --> 00:08:44,270
+Thay vì bắn nhấp chuột mù quáng và chờ đợi sự may mắn, Click Injection
+biết chính xác thời điểm nào cần ra tay để cướp công.
+
+65
+00:08:45,160 --> 00:08:51,960
+Cơ chế hoạt động: Hình thức này lợi dụng một lỗ hổng trong hệ điều hành
+Android gọi là Broadcast Receiver (Bộ thu phát sóng).
+
+66
+00:08:52,180 --> 00:09:01,540
+Khi một người dùng bắt đầu tải một ứng dụng bất kỳ từ Google Play, hệ điều
+hành sẽ phát ra một tín hiệu thông báo cho các ứng dụng khác trên máy biết
+rằng có một tiến trình cài đặt đang diễn ra.
+
+67
+00:09:02,430 --> 00:09:07,790
+Mã độc của kẻ lừa đảo (đang nằm vùng trong các ứng dụng rác trên máy người
+dùng) sẽ lắng nghe tín hiệu này.
+
+68
+00:09:08,010 --> 00:09:17,290
+Ngay tại khoảnh khắc ứng dụng của bạn vừa được tải xong 100% nhưng người
+dùng chưa kịp nhấn nút mở, mã độc sẽ chớp lấy phần nghìn giây đó để bắn ra
+một tín hiệu nhấp chuột quảng cáo.
+
+69
+00:09:17,510 --> 00:09:22,790
+Theo nguyên tắc Last-click, hệ thống MMP luôn ghi nhận cú nhấp chuột gần
+nhất với thời điểm mở ứng dụng.
+
+70
+00:09:23,010 --> 00:09:30,290
+Cú nhấp chuột tiêm nhiễm này hiển nhiên trở thành cú nhấp cuối cùng, cướp
+đoạt công sức của chiến dịch Facebook hoặc Google thực sự đã mang người
+dùng đó về.
+
+71
+00:09:31,180 --> 00:09:35,660
+Góc nhìn UA Marketer số 2: Phân biệt nhanh 4 chiêu trò rút ruột ngân sách
+UA.
+
+72
+00:09:35,880 --> 00:09:56,040
+Bạn có thể hình dung 4 kiểu gian lận như các dạng cày fake views/bot
+traffic trên YouTube: Click Spamming (rải hàng triệu click rác cầu may
+trúng user thật), Click Injection (canh đúng lúc Android tải xong app rồi
+chèn click cướp công), Device Farms (dàn hàng trăm máy thật cài–gỡ liên
+tục như trại cày view) và SDK Spoofing (hack gói dữ liệu để bắn số liệu
+ảo).
+
+73
+00:09:56,260 --> 00:10:03,620
+Là UA Marketer, bạn phải đọc ra từng chiêu trò này trên dashboard thay vì
+vội vàng đổ lỗi cho creative hay tắt nhầm chiến dịch tốt.
+
+74
+00:10:04,510 --> 00:10:07,630
+Phần tiếp theo: Hình thức 3: Nông trại thiết bị (Device Farms).
+
+75
+00:10:07,850 --> 00:10:18,250
+Nếu hai hình thức trên lợi dụng người dùng thật và phần mềm ẩn, thì Device
+Farms là hình thức gian lận vật lý và thủ công. Đây là những cơ sở hoạt
+động ngầm, thường đặt tại các quốc gia có chi phí nhân công rẻ.
+
+76
+00:10:18,470 --> 00:10:23,350
+Cơ chế hoạt động: Kẻ lừa đảo xếp hàng trăm, hàng ngàn chiếc điện thoại
+thông minh thật lên các giá đỡ.
+
+77
+00:10:23,570 --> 00:10:28,930
+Các thiết bị này được kết nối với phần mềm điều khiển tự động hoặc do
+những công nhân được thuê với giá rẻ vận hành liên tục.
+
+78
+00:10:29,820 --> 00:10:51,200
+Quy trình của chúng diễn ra như một dây chuyền công nghiệp: Mở phần mềm
+thay đổi địa chỉ mạng (VPN) để giả mạo vị trí sang các quốc gia có giá
+thầu cao như Mỹ hay Anh -> Nhấp vào quảng cáo của bạn -> Tải ứng dụng ->
+Mở ứng dụng lên để MMP ghi nhận lượt tải -> Gỡ cài đặt ứng dụng -> Xóa
+toàn bộ dữ liệu máy và thay đổi mã định danh quảng cáo của thiết bị
+(Device ID) -> Đổi IP và lặp lại vòng lặp.
+
+79
+00:10:52,090 --> 00:10:59,770
+Vì chúng sử dụng thiết bị thật và kết nối mạng thật, các hệ thống phòng
+chống gian lận cơ bản rất khó phát hiện ra hình thức này trong giai đoạn
+đầu.
+
+80
+00:11:00,660 --> 00:11:05,380
+Phần tiếp theo: Hình thức 4: Giả mạo máy chủ (SDK Spoofing / Botnet).
+
+81
+00:11:05,600 --> 00:11:15,520
+Đây là trùm cuối của hệ sinh thái gian lận. Nó không cần thiết bị thật,
+không cần người dùng, không cần nhấp chuột. Mọi thứ được tạo ra từ không
+khí bởi những kỹ sư phần mềm thế giới ngầm.
+
+82
+00:11:15,740 --> 00:11:22,780
+Cơ chế hoạt động: Thay vì can thiệp vào hành vi người dùng, kẻ lừa đảo
+nhắm thẳng vào hệ thống giao tiếp giữa ứng dụng của bạn và máy chủ của
+MMP.
+
+83
+00:11:23,000 --> 00:11:32,040
+Chúng sử dụng kỹ thuật dịch ngược mã nguồn (Reverse Engineering) để bẻ
+khóa gói công cụ phát triển phần mềm (SDK) của hệ thống đo lường được tích
+hợp trong ứng dụng.
+
+84
+00:11:32,930 --> 00:11:42,530
+Khi đã hiểu rõ cấu trúc các gói tin dữ liệu, chúng sử dụng các mạng lưới
+máy chủ khổng lồ (Botnet) để mô phỏng và bắn hàng loạt các gói dữ liệu giả
+mạo trực tiếp vào máy chủ của MMP.
+
+85
+00:11:42,750 --> 00:11:49,630
+Sự nguy hiểm tột độ của hình thức này nằm ở chỗ: Chúng không chỉ giả mạo
+lượt tải, mà chúng còn giả mạo được các sự kiện sâu bên trong ứng dụng.
+
+86
+00:11:49,850 --> 00:11:56,970
+Trên báo cáo của bạn, bạn sẽ thấy người dùng hoàn thành màn chơi, xem hàng
+chục quảng cáo, thậm chí thực hiện các giao dịch mua hàng trị giá hàng
+trăm đô la.
+
+87
+00:11:57,190 --> 00:12:03,030
+Bảng điều khiển của bạn xanh mượt với mức lợi nhuận (ROAS) khổng lồ. Thuật
+toán đua nhau đẩy tiền vào chiến dịch.
+
+88
+00:12:03,250 --> 00:12:08,050
+Nhưng khi đối soát với tài khoản ngân hàng thực tế của dự án, bạn không
+nhận được một đồng doanh thu nào.
+
+89
+00:12:08,940 --> 00:12:12,540
+Phần tiếp theo: 3. Đọc dữ liệu thị trường - Tìm dấu vết kẻ gian.
+
+90
+00:12:12,760 --> 00:12:17,400
+Một chuyên gia UA không bao giờ phó mặc sinh mệnh tài khoản cho các bộ lọc
+tự động của mạng quảng cáo.
+
+91
+00:12:17,620 --> 00:12:23,300
+Các mạng lưới cấp thấp thường nhắm mắt làm ngơ trước gian lận vì họ cũng
+được chia phần trăm lợi nhuận từ lưu lượng truy cập đó.
+
+92
+00:12:23,520 --> 00:12:30,960
+Bạn phải tự trang bị cho mình bộ kỹ năng làm thám tử dữ liệu. Dưới đây là
+các chỉ báo sinh tử giúp bạn bóc trần những điểm bất thường trên báo cáo
+phân tích.
+
+93
+00:12:31,850 --> 00:12:36,650
+Phần tiếp theo: 3.1 Phân tích chỉ số thời gian CTIT (Click-to-Install
+Time).
+
+94
+00:12:36,870 --> 00:12:46,150
+Thời gian từ lúc nhấp chuột đến lúc cài đặt là vũ khí mạnh nhất trong kho
+tàng chống gian lận. Nó đo lường khoảng thời gian từ khi người dùng nhấp
+vào quảng cáo cho đến lần đầu tiên họ mở ứng dụng.
+
+95
+00:12:47,040 --> 00:12:51,920
+Góc nhìn UA Marketer số 3: CTIT: Chiếc đồng hồ vạch mặt bot & fake
+traffic.
+
+96
+00:12:52,140 --> 00:13:00,460
+Khi người dùng thật xem quảng cáo, họ phải bấm sang Store, chờ tải app
+50MB rồi mới mở lần đầu — giống như xem xong trailer rồi mới mua vé vào
+rạp.
+
+97
+00:13:00,680 --> 00:13:11,720
+Nếu MMP báo hàng loạt lượt tải hoàn tất dưới 10 giây, hoặc rải phẳng đều
+suốt 24 giờ như traffic máy chạy tự động, UA Marketer cần khoanh vùng ngay
+Site ID đó để tạm dừng và kiểm tra nguồn lưu lượng.
+
+98
+00:13:12,610 --> 00:13:18,370
+Công thức trọng tâm: CTIT = Thời điểm mở app lần đầu (First Open) − Thời
+điểm nhấp quảng cáo (Click).
+
+99
+00:13:18,590 --> 00:13:23,550
+Giải nghĩa: Khoảng thời gian trôi qua từ khi người dùng chạm vào quảng cáo
+cho đến lần đầu tiên mở ứng dụng.
+
+100
+00:13:23,770 --> 00:13:32,730
+Ví dụ tính nhanh: User click quảng cáo lúc 10:00:00, tải app và mở lúc
+10:02:30 → CTIT = 2 phút 30 giây (hành vi bình thường).
+
+101
+00:13:32,950 --> 00:13:44,230
+Ý nghĩa cao thấp: Người thật thường tập trung hình chuông ở mốc 1–5 phút.
+Đột biến dưới 10 giây (30–40% lượt tải) = nghi Click Injection; trải phẳng
+1–24 giờ = nghi Click Spamming.
+
+102
+00:13:45,220 --> 00:13:55,540
+Hành vi của một con người bình thường tuân theo một phân phối chuông tiêu
+chuẩn. Khi tôi thấy quảng cáo của bạn, tôi nhấp vào, cửa hàng ứng dụng mở
+ra, tôi đợi tải dung lượng 50MB, và tôi mở ứng dụng lên.
+
+103
+00:13:55,760 --> 00:14:00,640
+Quá trình này thường diễn ra trong khoảng từ 1 phút đến 5 phút, tùy thuộc
+vào tốc độ mạng wifi.
+
+104
+00:14:00,860 --> 00:14:04,620
+Hãy nhìn vào biểu đồ CTIT trên hệ thống MMP của bạn để bắt bệnh:
+
+105
+00:14:05,510 --> 00:14:15,990
+• Dấu hiệu của Click Injection (Tiêm nhiễm): Nếu bạn thấy một biểu đồ có
+một cột đột biến khổng lồ ở mốc thời gian dưới 10 giây (chiếm đến 30-40%
+tổng số lượt tải). Đó chắc chắn là máy móc.
+
+106
+00:14:16,210 --> 00:14:23,410
+Không một con người nào có thể nhấp quảng cáo, tải xong ứng dụng và mở lên
+trong vòng chưa tới 10 giây. Mã độc đã tiêm nhấp chuột vào đúng phút chót.
+
+107
+00:14:24,300 --> 00:14:37,180
+• Dấu hiệu của Click Spamming (Tràn ngập): Thay vì tập trung ở mốc 1-5
+phút, biểu đồ phân bổ thời gian CTIT của bạn là một đường thẳng nằm ngang
+kéo dài đều đặn từ 1 giờ, 5 giờ, thậm chí sang tận 24 giờ sau khi nhấp
+chuột.
+
+108
+00:14:37,400 --> 00:14:43,240
+Điều này chứng tỏ nhấp chuột giả đã được bắn vào máy người dùng từ hôm
+qua, và hôm nay họ mới vô tình tải ứng dụng tự nhiên.
+
+109
+00:14:44,130 --> 00:14:49,010
+Phần tiếp theo: 3.2 Sự phi lý của Tỷ lệ chuyển đổi (CVR - Conversion
+Rate).
+
+110
+00:14:49,230 --> 00:14:56,670
+Trong quá trình vận hành, bạn luôn phải so sánh tỷ lệ nhấp chuột (CTR) và
+tỷ lệ cài đặt thành công (CVR) của các nguồn phân phối khác nhau.
+
+111
+00:14:56,890 --> 00:15:06,890
+• Nếu một nguồn báo cáo mang về 1.000.000 lượt nhấp chuột, nhưng chỉ có
+vỏn vẹn 5 lượt tải (CVR ở mức 0.0005%). Đây là bằng chứng rõ ràng nhất của
+Click Spamming.
+
+112
+00:15:07,110 --> 00:15:10,230
+Nguồn này đang bắn nhấp chuột rác rưởi trên diện rộng để cầu may.
+
+113
+00:15:11,120 --> 00:15:20,160
+• Ngược lại, nếu một nguồn chỉ có 100 lượt nhấp chuột nhưng mang về tới 98
+lượt tải (CVR lên tới 98%). Điều này cũng hoàn toàn phi lý đối với hành vi
+con người.
+
+114
+00:15:20,380 --> 00:15:30,540
+Người dùng luôn có tỷ lệ rơi rụng ở khâu mở cửa hàng ứng dụng. CVR cao bất
+thường là dấu hiệu của Click Injection, khi nhấp chuột chỉ được tạo ra khi
+ứng dụng chắc chắn đã được tải xuống.
+
+115
+00:15:31,430 --> 00:15:36,630
+Góc nhìn UA Marketer số 4: Soi CVR để phân biệt lỗi Creative hay traffic
+rác.
+
+116
+00:15:36,850 --> 00:15:44,130
+Người làm YouTube quen nhìn CTR cao là mừng, nhưng sang làm UA Marketing
+bạn bắt buộc phải ghép CTR với CVR trên MMP.
+
+117
+00:15:44,350 --> 00:15:53,550
+Nếu một nguồn có 1.000.000 click mà chỉ 5 lượt tải, hoặc ngược lại 100
+click mà tới 98 lượt tải, đó là dấu hiệu kỹ thuật của gian lận chứ không
+phải lỗi video hay trang Store.
+
+118
+00:15:53,770 --> 00:15:58,490
+Soi kỹ CVR giúp bạn bảo vệ ngân sách và không yêu cầu team Creative sửa
+kịch bản oan.
+
+119
+00:15:59,380 --> 00:16:04,740
+Công thức trọng tâm: CVR = (Số lượt cài đặt / Số lượt nhấp chuột) × 100%.
+
+120
+00:16:04,960 --> 00:16:09,200
+Giải nghĩa: Tỷ lệ người dùng đã nhấp vào quảng cáo và thực sự hoàn tất cài
+đặt ứng dụng.
+
+121
+00:16:09,420 --> 00:16:18,540
+Ví dụ tính nhanh: 100 click → 10 lượt tải thì CVR = 10%. 1.000.000 click →
+5 lượt tải thì CVR = 0,0005%.
+
+122
+00:16:18,760 --> 00:16:34,640
+Ý nghĩa cao thấp: CVR thấp bất thường (≈0,0005%) nghi Click Spamming; CVR
+cao phi lý (gần 98%) nghi Click Injection. Luôn kiểm tra Site ID và biểu
+đồ CTIT trên MMP trước khi kết luận creative kém.
+
+123
+00:16:35,630 --> 00:16:39,710
+Phần tiếp theo: 3.3 Biểu đồ rớt giữ chân người dùng (Retention Drop-off).
+
+124
+00:16:39,930 --> 00:16:53,770
+Tập người dùng thật, dù chất lượng kém đến đâu, cũng sẽ có một tỷ lệ giữ
+chân tự nhiên. Ví dụ: Ngày 1 (D1) là 30%, Ngày 3 (D3) là 15%, Ngày 7 (D7)
+là 8%. Biểu đồ giữ chân luôn là một đường cong lài.
+
+125
+00:16:54,660 --> 00:17:00,980
+Tuy nhiên, nếu bạn mua lưu lượng truy cập từ các Nông trại thiết bị
+(Device Farms), biểu đồ này sẽ giống như một vách đá thẳng đứng.
+
+126
+00:17:01,200 --> 00:17:07,760
+Ngày 0 (lúc tải) là 100%, nhưng bước sang Ngày 1, con số rớt thẳng xuống
+0% hoặc 1%.
+
+127
+00:17:07,980 --> 00:17:14,540
+Bot không có nhu cầu mở lại ứng dụng của bạn vào ngày hôm sau, vì thiết bị
+đó đã bị cài lại trắng tinh để chuẩn bị cho một vòng lừa đảo mới.
+
+128
+00:17:15,430 --> 00:17:18,950
+Phần tiếp theo: 3.4 Sự bất thường về không gian và thời gian.
+
+129
+00:17:19,170 --> 00:17:22,530
+Bạn đang chạy chiến dịch nhắm mục tiêu vào đối tượng nhân viên văn phòng
+tại Mỹ.
+
+130
+00:17:22,750 --> 00:17:37,170
+Tuy nhiên, dữ liệu trả về cho thấy số lượng lượt tải lại tăng vọt vào lúc
+3 giờ sáng theo giờ New York, hoặc có hàng ngàn lượt tải đến từ các dải
+địa chỉ IP không xác định hoặc máy chủ trung tâm dữ liệu (Data Center IP)
+thay vì IP của các nhà mạng viễn thông.
+
+131
+00:17:37,390 --> 00:17:40,990
+Kẻ gian lận đã quên điều chỉnh múi giờ cho các hệ thống giả lập của chúng.
+
+132
+00:17:41,880 --> 00:17:45,080
+Phần tiếp theo: 4. Thiết lập vành đai phòng thủ cấp độ doanh nghiệp.
+
+133
+00:17:45,300 --> 00:17:53,940
+Nhận biết được gian lận là một chuyện, nhưng chặn đứng nó để bảo vệ dòng
+tiền lại là câu chuyện của thiết lập hệ thống. Bạn không thể ngồi dò từng
+địa chỉ IP bằng tay mỗi ngày.
+
+134
+00:17:54,160 --> 00:17:58,640
+Dưới đây là phác đồ phòng thủ toàn diện mà mọi đội ngũ UA quy mô lớn đều
+phải áp dụng.
+
+135
+00:17:59,530 --> 00:18:03,610
+Phần tiếp theo: Tầng 1: Chuyển dịch mục tiêu tối ưu hóa (Shift the
+Goalpost).
+
+136
+00:18:03,830 --> 00:18:11,910
+Nếu chiến dịch của bạn chỉ tối ưu hóa dựa trên lượt cài đặt, bạn là con
+mồi ngon nhất của bọn lừa đảo. Tạo ra một lượt tải giả cực kỳ rẻ và dễ
+dàng.
+
+137
+00:18:12,130 --> 00:18:23,090
+Chiến thuật cốt lõi để loại bỏ 80% lưu lượng truy cập rác là phải tăng chi
+phí và độ khó cho kẻ gian lận. Bạn phải thiết lập các chiến dịch tối ưu
+hóa vào sâu trong phễu hành vi (In-app Events).
+
+138
+00:18:23,980 --> 00:18:31,900
+• Đấu thầu theo hành động giá trị (CPA/ROAS): Chuyển mục tiêu chiến dịch
+sang tối ưu hóa lượt Thanh toán (Purchase) hoặc Đăng ký định kỳ
+(Subscription).
+
+139
+00:18:32,120 --> 00:18:43,160
+Việc giả mạo một giao dịch thanh toán qua thẻ tín dụng có hệ thống xác
+thực bảo mật 2 lớp của Google Play Billing hay Apple App Store là vô cùng
+phức tạp, đòi hỏi rủi ro pháp lý cao và chi phí lớn đối với kẻ lừa đảo.
+
+140
+00:18:43,380 --> 00:18:49,940
+Khi chúng nhận ra chiến dịch của bạn không trả tiền cho lượt tải đơn
+thuần, chúng sẽ tự động chuyển mục tiêu sang các nhà quảng cáo dễ xơi hơn.
+
+141
+00:18:50,830 --> 00:18:55,870
+Phần tiếp theo: Tầng 2: Vô hiệu hóa tại nguồn (Blacklisting & Site ID
+Blocking).
+
+142
+00:18:56,090 --> 00:19:04,490
+Khi chạy quảng cáo qua các mạng lưới trung gian (Ad Networks, Affiliate),
+hệ thống của họ thường phân phối quảng cáo của bạn qua hàng ngàn ứng dụng
+con (Sub-publishers).
+
+143
+00:19:04,710 --> 00:19:08,150
+Dữ liệu này được báo cáo thông qua một thông số gọi là Site ID.
+
+144
+00:19:09,040 --> 00:19:19,760
+Nếu bạn phát hiện một Site ID có tỷ lệ chuyển đổi bất thường (CVR quá cao
+hoặc quá thấp) hoặc tỷ lệ giữ chân bằng 0%, hãy ngay lập tức đưa Site ID
+đó vào danh sách đen (Blacklist).
+
+145
+00:19:19,980 --> 00:19:29,420
+Bạn có thể thiết lập luật tự động trên trình quản lý chiến dịch: “Nếu Site
+ID tiêu quá 20$ mà không có bất kỳ hành động nào trong ứng dụng, tự động
+ngừng phân phối quảng cáo vào nguồn đó”.
+
+146
+00:19:29,640 --> 00:19:33,880
+Việc cắt đứt nguồn thu của các ứng dụng rác sẽ giúp làm sạch tệp dữ liệu
+máy học của bạn.
+
+147
+00:19:34,770 --> 00:19:39,410
+Phần tiếp theo: Tầng 3: Sử dụng khiên chắn từ đối tác đo lường (MMP Fraud
+Shield).
+
+148
+00:19:39,630 --> 00:19:50,830
+Đối phó với SDK Spoofing hay Click Injection đòi hỏi năng lực phân tích dữ
+liệu khổng lồ theo thời gian thực mà các đội ngũ UA nội bộ không thể tự
+xây dựng. Đây là lúc bạn cần đến sức mạnh của các nền tảng MMP.
+
+149
+00:19:51,050 --> 00:19:59,850
+Các hệ thống đo lường hàng đầu đều cung cấp các gói dịch vụ chống gian lận
+chuyên sâu (như Protect360 của AppsFlyer hay Fraud Prevention Suite của
+Adjust).
+
+150
+00:20:00,070 --> 00:20:03,510
+Bạn bắt buộc phải bật các tính năng này khi chi tiêu ngân sách lớn.
+
+151
+00:20:04,400 --> 00:20:15,120
+• Cơ chế bảo vệ chủ động: Khi một lượt tải diễn ra, hệ thống khiên chắn
+này sẽ lập tức kiểm tra hàng chục tín hiệu: Dải IP có nằm trong danh sách
+đen của máy chủ đám mây không? Thời gian CTIT có hợp lý không?
+
+152
+00:20:15,340 --> 00:20:21,740
+Thiết bị có dấu hiệu bị can thiệp nhân tạo không? Nếu phát hiện vi phạm,
+MMP sẽ từ chối ghi nhận (Reject) lượt tải đó.
+
+153
+00:20:22,630 --> 00:20:30,550
+• Bảo vệ máy học: Quan trọng nhất, khi MMP từ chối ghi nhận lượt tải rác,
+nó sẽ không gửi tín hiệu thành công (Postback) về cho Google hay Facebook.
+
+154
+00:20:30,770 --> 00:20:36,290
+Điều này giúp bảo vệ thuật toán của mạng quảng cáo không bị ô nhiễm, đảm
+bảo máy học vẫn đi đúng hướng tìm kiếm người dùng thật.
+
+155
+00:20:37,180 --> 00:20:41,820
+Góc nhìn UA Marketer số 5: Dữ liệu sạch cứu sống thuật toán và bảo vệ
+ROAS.
+
+156
+00:20:42,040 --> 00:20:53,080
+Giống như một kênh YouTube bơm fake views sẽ làm thuật toán đề xuất sai
+tệp khán giả, khi nguồn bẩn đẩy Postback giả về Google/Meta, AI sẽ học sai
+hồ sơ khách hàng và tiếp tục đốt tiền đi săn thêm bot.
+
+157
+00:20:53,300 --> 00:21:02,580
+Là UA Marketer, bật bộ lọc chống gian lận trên MMP giúp chặn đứng Postback
+rác, giữ sạch dữ liệu Retention D1 lẫn ROAS để chiến dịch tối ưu vào người
+dùng thật.
+
+158
+00:21:03,470 --> 00:21:10,750
+Công thức trọng tâm: Retention D1 = (Số user quay lại mở app ngày hôm sau
+/ Tổng user mở app Ngày 0) × 100%.
+
+159
+00:21:10,970 --> 00:21:15,770
+Giải nghĩa: Đo lường tỷ lệ người dùng thật sự hứng thú và quay lại sử dụng
+ứng dụng sau 1 ngày cài đặt.
+
+160
+00:21:15,990 --> 00:21:28,870
+Ví dụ tính nhanh: 1.000 user mở app Ngày 0, sang Ngày 1 có 300 người mở
+lại → D1 = 30%. Với Device Farm: 1.000 user Ngày 0, Ngày 1 còn 0–10 người
+→ D1 ≈ 0–1%.
+
+161
+00:21:29,090 --> 00:21:43,090
+Ý nghĩa cao thấp: Người dùng thật giảm dần dạng đường cong lài (ví dụ D1:
+30%, D3: 15%, D7: 8%). Rớt thẳng đứng như vách đá về 0–1% ở D1 là báo động
+đỏ về bot/nông trại thiết bị.
+
+162
+00:21:44,080 --> 00:21:48,240
+Phần tiếp theo: Tầng 4: Xây dựng quy trình hoàn tiền (Refund Protocol).
+
+163
+00:21:48,460 --> 00:21:54,620
+Trong trường hợp hệ thống phòng thủ bị xuyên thủng và bạn đã mất tiền cho
+mạng quảng cáo, quy trình xử lý khủng hoảng phải được kích hoạt.
+
+164
+00:21:54,840 --> 00:21:59,480
+1. Lập tức tạm dừng toàn bộ chiến dịch trên mạng quảng cáo nghi ngờ để bảo
+toàn ngân sách còn lại.
+
+165
+00:21:59,700 --> 00:22:08,340
+2. Export toàn bộ dữ liệu thô từ hệ thống MMP, lọc ra danh sách các thiết
+bị, thời gian nhấp chuột, thời gian cài đặt và các điểm bất thường về
+CTIT.
+
+166
+00:22:09,230 --> 00:22:17,630
+3. Gửi báo cáo đối soát này cho người quản lý tài khoản (Account Manager)
+của mạng quảng cáo và kiên quyết yêu cầu bồi hoàn số tiền đã chi trả cho
+các lượt tải giả mạo.
+
+167
+00:22:17,850 --> 00:22:22,730
+Các mạng lưới uy tín sẽ luôn có chính sách bồi hoàn nếu bạn đưa ra được
+bằng chứng dữ liệu rõ ràng.
+
+168
+00:22:23,620 --> 00:22:24,980
+Phần tiếp theo: Kết luận.
+
+169
+00:22:25,200 --> 00:22:36,320
+Làm User Acquisition không phải là việc đếm số lượt tải hiển thị trên bề
+mặt để báo cáo thành tích. Đó là một cuộc chiến khốc liệt không có hồi kết
+giữa những người xây dựng sản phẩm và những tổ chức trục lợi.
+
+170
+00:22:37,210 --> 00:22:46,810
+Trong thế giới tăng trưởng ứng dụng, Dữ liệu sạch quan trọng hơn Dữ liệu
+lớn. Một chiến dịch mang về 1.000 người dùng thật có thể giúp hệ thống máy
+học tìm ra công thức sinh lời hàng triệu đô la.
+
+171
+00:22:47,030 --> 00:22:54,870
+Trong khi một chiến dịch 50.000 người dùng ảo không chỉ đốt sạch vốn liếng
+hiện tại mà còn phá hủy hoàn toàn khả năng tối ưu hóa trong tương lai của
+tài khoản quảng cáo.
+
+172
+00:22:55,760 --> 00:23:02,480
+Tuy nhiên, dù bạn có phòng thủ kỹ đến đâu, việc chạy quảng cáo trả phí
+(Paid UA) ngày càng trở nên đắt đỏ và tiềm ẩn nhiều rủi ro.
+
+173
+00:23:02,700 --> 00:23:10,700
+Sẽ đến một lúc, để cân bằng lại chi phí vòng đời khách hàng và bảo vệ biên
+lợi nhuận của toàn bộ dự án, bạn không thể chỉ phụ thuộc vào việc vung
+tiền mua lưu lượng.
+
+174
+00:23:10,920 --> 00:23:18,040
+Bạn cần một nguồn người dùng hoàn toàn miễn phí, có chất lượng tuyệt đối
+và miễn nhiễm với mọi loại gian lận hiển thị. Khách hàng phải tự tìm đến
+bạn.
+
+175
+00:23:18,930 --> 00:23:21,650
+Đó chính là vũ khí tối thượng của mảng tối ưu hóa tìm kiếm.
+
+176
+00:23:21,870 --> 00:23:34,270
+Trong bài viết tiếp theo, chúng ta sẽ tạm gác lại các nền tảng đốt tiền để
+bước vào một lãnh địa mới: [UA Insider #26] App Store Optimization (ASO):
+Mỏ vàng tăng trưởng tự nhiên hay nghệ thuật thao túng từ khóa.
+
+177
+00:23:34,490 --> 00:23:42,170
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+178
+00:23:43,060 --> 00:23:46,100
+Chúng ta chốt lại bài số 25 với Tóm tắt 3 ý cốt lõi.
+
+179
+00:23:46,320 --> 00:23:58,480
+Ý thứ 1: Mobile Fraud không chỉ làm chảy máu ngân sách trực tiếp (CPI siêu
+rẻ nhưng D1 bằng 0) mà còn đầu độc máy học (AI) thông qua Postback giả,
+khiến Google/Meta tiếp tục đi săn bot thay vì người dùng thật.
+
+180
+00:23:58,700 --> 00:24:13,980
+Ý thứ 2: Bốn kỹ thuật gian lận kinh điển gồm Click Spamming, Click
+Injection (Android), Device Farms và SDK Spoofing; dấu vết dễ phát hiện
+nhất nằm ở biểu đồ CTIT, tỷ lệ CVR phi lý, Retention D1 rớt thẳng đứng và
+bất thường IP/múi giờ.
+
+181
+00:24:14,200 --> 00:24:30,720
+Ý thứ 3: Hệ thống phòng thủ doanh nghiệp gồm 4 tầng: chuyển tối ưu hóa sâu
+vào sự kiện thanh toán (CPA/ROAS), chặn Site ID rác, bật khiên chống gian
+lận của MMP (Protect360/Fraud Prevention Suite) và chạy quy trình đòi hoàn
+tiền (Refund Protocol) bằng dữ liệu thô.
+
+182
+00:24:31,660 --> 00:24:35,500
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+183
+00:24:35,720 --> 00:24:47,720
+Việc 1: Kiểm tra định kỳ biểu đồ CTIT, CVR và Retention D1 theo từng Site
+ID/Publisher trên MMP — tuyệt đối không đánh giá hiệu suất nguồn traffic
+chỉ qua CTR cao hay CPI rẻ.
+
+184
+00:24:47,940 --> 00:25:00,180
+Việc 2: Khóa sớm nguồn bẩn: đưa ngay các Site ID có CTIT đột biến (<10
+giây hoặc trải phẳng 1–24 giờ), CVR phi lý hoặc D1 rớt về 0–1% vào
+Blacklist để ngừng rò rỉ ngân sách.
+
+185
+00:25:00,400 --> 00:25:10,880
+Việc 3: Ưu tiên triển khai tầng phòng thủ Tầng 1 bằng cách chuyển mục tiêu
+tối ưu sang sự kiện sâu hơn (In-app Event / Purchase / Subscription) để
+loại bỏ phần lớn lưu lượng bot và bảo vệ ROAS.
+
+186
+00:25:11,100 --> 00:25:25,180
+Việc 4: Bật khiên chống gian lận của MMP (Protect360 / Fraud Prevention
+Suite) và xuất dữ liệu thô (CTIT, IP, múi giờ, dòng máy) làm bằng chứng
+chạy quy trình đòi hoàn tiền (Refund Protocol) với Account Manager.
+
+187
+00:25:26,170 --> 00:25:51,970
+Câu hỏi tự kiểm tra số 1: Tại sao mô hình phân bổ nhấp chuột cuối cùng
+(Last-click attribution) lại là lỗ hổng lớn nhất mà kẻ gian lợi dụng? Đáp
+án A: Vì kẻ gian chỉ cần chèn một click giả ngay trước khi user mở app là
+cướp được công và tiền.. Đáp án B: Vì hệ thống MMP không bao giờ lưu lịch
+sử cài đặt trên điện thoại Android.. Đáp án C: Vì người dùng luôn nhấp ít
+nhất 5 quảng cáo trước khi tải một ứng dụng.. Đáp án D: Vì mô hình này chỉ
+áp dụng cho ứng dụng trả phí trên Apple App Store..
+
+188
+00:25:52,190 --> 00:25:53,630
+Bạn có 5 giây suy nghĩ.
+
+189
+00:25:58,850 --> 00:26:13,010
+Đáp án đúng là A: Vì kẻ gian chỉ cần chèn một click giả ngay trước khi
+user mở app là cướp được công và tiền.. Giải thích: Last-click trao toàn
+bộ công trạng cho cú nhấp gần nhất trước khi cài đặt, nên kẻ gian chỉ cần
+nhét click giả vào phút chót để cướp công.
+
+190
+00:26:14,100 --> 00:26:30,810
+Câu hỏi tự kiểm tra số 2: Biểu đồ CTIT có cột đột biến 30–40% số lượt tải
+nằm dưới mốc 10 giây là dấu hiệu điển hình của hình thức gian lận nào? Đáp
+án A: SDK Spoofing. Đáp án B: Click Injection. Đáp án C: Device Farms. Đáp
+án D: Click Spamming.
+
+191
+00:26:31,030 --> 00:26:32,550
+Bạn có 5 giây suy nghĩ.
+
+192
+00:26:37,770 --> 00:26:49,690
+Đáp án đúng là B: Click Injection. Giải thích: Click Injection lắng nghe
+tiến trình cài đặt trên Android và bắn click ngay lúc app vừa tải xong
+100% trước khi user bấm mở, tạo CTIT siêu ngắn dưới 10 giây.
+
+193
+00:26:50,780 --> 00:27:09,030
+Câu hỏi tự kiểm tra số 3: Nếu một nguồn có 1.000.000 lượt nhấp nhưng chỉ 5
+lượt tải (CVR = 0,0005%), nguồn đó đang nghi ngờ mắc kiểu gian lận nào?
+Đáp án A: Device Farms. Đáp án B: SDK Spoofing. Đáp án C: Click Spamming /
+Click Flooding. Đáp án D: Lỗi quay video creative.
+
+194
+00:27:09,250 --> 00:27:10,770
+Bạn có 5 giây suy nghĩ.
+
+195
+00:27:15,990 --> 00:27:24,950
+Đáp án đúng là C: Click Spamming / Click Flooding. Giải thích: CVR siêu
+thấp do nguồn bắn hàng triệu click rác diện rộng để cầu may trùng với
+người dùng tự nhiên.
+
+196
+00:27:26,040 --> 00:27:53,560
+Câu hỏi tự kiểm tra số 4: Vì sao tầng phòng thủ 'Chuyển dịch mục tiêu tối
+ưu hóa' (tối ưu Purchase/Subscription thay vì Install) lại loại bỏ được
+khoảng 80% lưu lượng rác? Đáp án A: Vì nền tảng sẽ tự động tặng miễn phí
+chi phí video quảng cáo.. Đáp án B: Vì bot không thể xem video dài hơn 15
+giây trên TikTok.. Đáp án C: Vì Google Play sẽ chặn toàn bộ quảng cáo dạng
+Banner.. Đáp án D: Vì giả mạo một giao dịch thanh toán qua Apple/Google
+Billing rất khó, tốn kém và rủi ro pháp lý cao..
+
+197
+00:27:53,780 --> 00:27:55,300
+Bạn có 5 giây suy nghĩ.
+
+198
+00:28:00,520 --> 00:28:13,400
+Đáp án đúng là D: Vì giả mạo một giao dịch thanh toán qua Apple/Google
+Billing rất khó, tốn kém và rủi ro pháp lý cao.. Giải thích: Tạo lượt tải
+giả thì dễ và rẻ, nhưng giả mạo thanh toán có xác thực bảo mật 2 lớp khiến
+kẻ gian mất lợi thế kinh tế.
+
+199
+00:28:14,490 --> 00:28:38,880
+Câu hỏi tự kiểm tra số 5: Hậu quả nguy hiểm nhất khi MMP vô tình gửi tín
+hiệu Postback của các lượt tải bot về cho Google hoặc Meta là gì? Đáp án
+A: Ứng dụng bị xóa logo khỏi trang cửa hàng ngay lập tức.. Đáp án B: Video
+quảng cáo bị giảm độ phân giải xuống 480p.. Đáp án C: Hệ thống máy học
+(AI) học sai hồ sơ khách hàng và tiếp tục dồn ngân sách đi săn bot.. Đáp
+án D: Tỷ lệ lấp đầy quảng cáo Banner tăng lên 100%..
+
+200
+00:28:39,100 --> 00:28:40,540
+Bạn có 5 giây suy nghĩ.
+
+201
+00:28:45,760 --> 00:28:58,720
+Đáp án đúng là C: Hệ thống máy học (AI) học sai hồ sơ khách hàng và tiếp
+tục dồn ngân sách đi săn bot.. Giải thích: Postback giả đầu độc thuật toán
+máy học, biến chiến dịch thành vòng lặp chết chóc khi AI liên tục tìm thêm
+người dùng giống con bot.
+
+202
+00:28:59,810 --> 00:29:06,530
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+25: Ngăn Chặn Mobile Fraud: Cứu Sống ROAS.
+
+203
+00:29:06,750 --> 00:29:12,190
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

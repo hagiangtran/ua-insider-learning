@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi" data-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -8,11 +8,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261221h">
+  <link rel="stylesheet" href="css/styles.css?v=20261221p">
 </head>
 <body>
+  <!-- Login Security Gate (blocks #appShell until authenticated) -->
+  <div id="authGate" class="auth-gate" hidden></div>
   <a href="#mainContent" class="skip-link">Chuyển nhanh tới nội dung chính</a>
-  <div class="app">
+  <div class="app" id="appShell">
     <!-- Sidebar Overlay (Mobile) -->
     <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
@@ -61,13 +63,14 @@
       </div>
 
       <div class="sidebar-list" id="sidebarList"></div>
+      <div class="sidebar-footer" id="sidebarFooter"></div>
     </aside>
 
     <!-- Main Column -->
     <div class="main-wrap">
       <!-- Sticky Topbar -->
       <header class="topbar">
-        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Mở menu">
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="sidebar">
           <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
 
@@ -75,7 +78,8 @@
           <span class="search-icon" aria-hidden="true">
             <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           </span>
-          <input type="text" id="searchInput" placeholder="Tìm bài, thuật ngữ (Ctrl+K)" autocomplete="off">
+          <input type="text" id="searchInput" placeholder="Tìm bài, thuật ngữ..." autocomplete="off" aria-label="Tìm bài học và thuật ngữ">
+          <kbd class="search-kbd" id="searchKbd" aria-hidden="true">Ctrl K</kbd>
           <button type="button" class="search-clear" id="searchClear" aria-label="Xóa tìm kiếm">
             <svg class="ic" style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
           </button>
@@ -137,7 +141,47 @@
   </div>
 
   <!-- Offline-compatible data bundle (works via file:// and http://) -->
-  <script src="data/site-data.js?v=20261221h"></script>
-  <script src="js/app.js?v=20261221h"></script>
+  <script src="data/site-data.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-1-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-2-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-3-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-4-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-5-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-6-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-7-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-8-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-9-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-10-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-11-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-12-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-13-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-14-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-15-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-16-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-17-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-18-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-19-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-20-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-21-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-22-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-23-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-24-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-25-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-26-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-27-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-28-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-29-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-30-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-31-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-32-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-33-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-34-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-35-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-36-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-37-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-38-lecture-cues.js?v=20261221o"></script>
+  <script src="assets/videos/lesson-39-lecture-cues.js?v=20261221p"></script>
+  <script src="js/auth.js?v=20261221q"></script>
+  <script src="js/app.js?v=20261221q"></script>
 </body>
 </html>

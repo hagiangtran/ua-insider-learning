@@ -1,0 +1,1816 @@
+1
+00:00:00,400 --> 00:00:10,240
+Chào mừng bạn đến với tài liệu bổ sung BS5 trong lộ trình UA Insider:
+Seedance 2.0: Hướng dẫn sử dụng, tính chi phí Token & 5 Case Study làm
+Video AI.
+
+2
+00:00:10,460 --> 00:00:22,460
+Bài giảng này được biên soạn từ nguồn Notion nội bộ (Seedance Hướng dẫn &
+Case Study 2026), giữ trọn 100 phần trăm nội dung gốc kèm phần phân tích
+góc nhìn UA Marketer và câu hỏi tự kiểm tra cuối bài.
+
+3
+00:00:23,600 --> 00:00:27,440
+Trước khi đi vào chi tiết, chúng ta cùng nắm bối cảnh ở phần Trước khi
+đọc.
+
+4
+00:00:27,660 --> 00:00:49,870
+Cẩm nang sản xuất video quảng cáo bằng AI (Seedance 2.0) cực thực chiến:
+cách dự toán ngân sách token (test 720p ~9kđ trước khi render 1080p
+~20,5kđ), đặt brief chuẩn với khung Prompt & Storyboard, và 5 kỹ thuật
+nhân bản video viral / tạo UGC / nối cảnh hook để cung cấp đạn creative
+tốc độ cao cho team UA test.
+
+5
+00:00:50,810 --> 00:01:18,470
+Thuật ngữ số 1: Seedance. Mô hình tạo và chỉnh sửa video bằng AI thế hệ
+mới trên nền tảng BytePlus ModelArk, hỗ trợ nạp đa phương thức (ảnh, video
+mẫu, audio) qua cú pháp @image/@video để giữ đúng nhân vật, góc máy và
+nhịp chuyển động. Công cụ giúp UA Marketer biến 1 ý tưởng thắng (winning
+hook) thành hàng loạt biến thể nhân vật, bối cảnh, UGC review chỉ với vài
+nghìn đồng/video 5 giây (BS5) — rút ngắn chu kỳ test creative từ vài ngày
+xuống vài giờ.
+
+6
+00:01:18,690 --> 00:01:37,930
+Thuật ngữ số 2: UGC. Nội dung quảng cáo theo phong cách người dùng thật tự
+quay bằng điện thoại (review, trải nghiệm, phản ứng chân thực), trông
+không giống quảng cáo studio. Khi brief UGC cho creator hoặc team editor,
+phải ghi rõ yêu cầu sự tự nhiên kiểu TikTok/YouTube Shorts — tránh để team
+làm quá bóng bẩy kiểu TVC dễ bị người dùng lướt qua.
+
+7
+00:01:38,150 --> 00:01:54,280
+Thuật ngữ số 3: Hook 3 giây. Ba giây mở đầu của video quảng cáo quyết định
+người dùng dừng lại xem tiếp hay lướt qua — yếu tố ảnh hưởng trực tiếp tới
+Hook Rate và CTR. Luôn đặt cảnh cao trào, kết quả bất ngờ hoặc nỗi đau rõ
+ràng ngay từ khung hình đầu tiên, tận dụng lợi thế tư duy cắt nhịp từ
+Video Editor.
+
+8
+00:01:55,220 --> 00:02:13,250
+Thuật ngữ số 4: A/B Testing. So sánh 2 phiên bản (A và B) chỉ khác nhau
+ĐÚNG 1 yếu tố để đo xem bản nào hiệu quả hơn bằng dữ liệu. Y hệt tính năng
+A/B test thumbnail/tiêu đề trên YouTube! Quy tắc sống còn của UA: test có
+kiểm soát (chỉ đổi 1 biến), đủ ngân sách/mẫu thống kê rồi mới chốt winner.
+
+9
+00:02:13,470 --> 00:02:35,900
+Thuật ngữ số 5: Creative Fatigue. Hiện tượng một video quảng cáo từng chạy
+rất hiệu quả nhưng sau một thời gian bị giảm CTR, tăng CPI/CPA do người
+dùng đã xem quá nhiều lần. UA Marketer theo dõi Frequency, CPM và CTR mỗi
+ngày để phát hiện sớm dấu hiệu bão hòa và chủ động đặt hàng concept/biến
+thể mới TRƯỚC khi hiệu quả tụt dốc.
+
+10
+00:02:36,120 --> 00:02:55,530
+Thuật ngữ số 6: Policy. Bộ quy tắc của Google, Meta (Facebook), Apple,
+TikTok về nội dung được phép quảng cáo (chống lừa đảo, nút giả, nội dung
+18+, bản quyền...). Giống gậy bản quyền/community strike trên YouTube! UA
+Marketer phải soát Policy ngay từ khâu duyệt kịch bản & video trước khi
+bấm chạy để bảo vệ tài khoản quảng cáo của cả công ty.
+
+11
+00:02:56,470 --> 00:03:14,950
+Thuật ngữ số 7: Storyboard. Bản phác thảo chuỗi khung hình theo trình tự
+thời gian (góc quay, hành động, lời thoại, chuyển cảnh) trước khi quay
+hoặc render video AI. Khi sản xuất video bằng Seedance 2.0, chuẩn bị
+Storyboard rõ ràng giúp tiết kiệm đáng kể token render và giữ đúng mạch kể
+chuyện Hook–Body–CTA.
+
+12
+00:03:15,170 --> 00:03:36,750
+Thuật ngữ số 8: Motion Ref. Video mẫu được nạp vào AI (qua @video1) để sao
+chép chính xác cú máy, góc quay, nhịp cắt và động tác của nhân vật gốc
+sang nhân vật hoặc bối cảnh mới. Bí kíp Remake Trend siêu tốc của team UA
+(BS5): lấy 1 video viral đang win giữ nguyên nhịp hook & chuyển động qua
+Motion Ref, chỉ thay nhân vật/outfit/object cho khớp game hoặc app của
+mình.
+
+13
+00:03:37,690 --> 00:03:57,530
+Nguồn nguyên bản 100%: Notion — Seedance: Hướng dẫn sử dụng & Case study
+2026 (đã giữ nguyên 100% nội dung, bố cục cột đôi/ba, 19 bảng, 7 công
+thức, 31 ảnh offline & 28 video mẫu MP4 H.264 phát trực tiếp; chỉ ẩn ID
+đăng nhập BytePlus nội bộ để an toàn trên repo public).
+
+14
+00:03:58,390 --> 00:04:04,070
+Phần tiếp theo: QUY TRÌNH SỬ DỤNG SEEDANCE 2.0 TRÊN BYTEPLUS.
+
+15
+00:04:04,290 --> 00:04:07,410
+Bước 1: Truy cập console.byteplus.com
+
+16
+00:04:07,630 --> 00:04:15,950
+• Đăng nhập bằng tài khoản công ty:
+https://console.byteplus.com/auth/login/user/[đã ẩn ID nội bộ]
+
+17
+00:04:16,810 --> 00:04:23,770
+Đây là hình minh họa số 1 trong phần QUY TRÌNH SỬ DỤNG SEEDANCE 2.0 TRÊN
+BYTEPLUS.
+
+18
+00:04:24,610 --> 00:04:28,290
+• Vào mục ModelArk → Playground → Seedance 2.0:
+
+19
+00:04:29,150 --> 00:04:36,190
+Đây là hình minh họa số 2 trong phần QUY TRÌNH SỬ DỤNG SEEDANCE 2.0 TRÊN
+BYTEPLUS.
+
+20
+00:04:37,030 --> 00:04:48,390
+Bước 2: Upload file: click biểu tượng đính kèm → chọn ảnh hoặc video từ
+máy. ⚠️ Quy tắc giới hạn tệp: Có thể upload tối đa 9 ảnh,3 video, 3 audio.
+Tổng số lượng file không vượt quá 12 tệp cùng lúc.
+
+21
+00:04:48,610 --> 00:04:52,530
+Tổng thời lượng video \le 15s và tổng thời lượng audio \le 15s.
+
+22
+00:04:53,390 --> 00:04:59,550
+Đây là hình minh họa số 3 trong phần QUY TRÌNH SỬ DỤNG SEEDANCE 2.0 TRÊN
+BYTEPLUS.
+
+23
+00:05:00,390 --> 00:05:11,110
+Phần tiếp theo: 🛑 CÁCH DÙNG NGƯỜI THẬT ĐỂ TẠO RA VIDEO TRÊN SEEDANCE VÀ
+CÁCH KHẮC PHỤC ( Lỗi Dính người thật): Ở bước này có 1 lỗi thường hay gặp
+chính là lỗi tải ảnh dính người thật.
+
+24
+00:05:11,330 --> 00:05:15,650
+Nếu tải ảnh và video nên mà có thông báo như hình dưới ⇒ lỗi dính tải ảnh
+người thật.
+
+25
+00:05:16,510 --> 00:05:22,990
+Đây là hình minh họa số 4 trong phần 🛑 CÁCH DÙNG NGƯỜI THẬT ĐỂ TẠO RA
+VIDEO TRÊN SEEDANCE VÀ CÁCH KHẮC....
+
+26
+00:05:23,830 --> 00:05:30,390
+Đây là video mẫu số 1 minh họa kết quả cho phần Cách khắc Phục ở video
+dưới đây: Chọn My asset => chọn tag Virtual....
+
+27
+00:05:31,280 --> 00:05:37,200
+Bước 3: Viết prompt theo công thức, click Generate. Seedance render trong
+60–120 giây
+
+28
+00:05:38,060 --> 00:05:45,660
+Đây là hình minh họa số 5 trong phần 🕹️ CHẾ ĐỘ TẠO (GENERATION MODE):
+Seedance 2.0 có 2 chế độ tạo:.
+
+29
+00:05:46,500 --> 00:05:50,340
+• Thao tác: chỉ tải lên ảnh đầu (First frame) và ảnh cuối (Last frame)
+
+30
+00:05:50,560 --> 00:05:56,560
+• Mục đích: Kiểm soát tuyệt đối điểm đầu và điểm cuối: Đảm bảo video bắt
+đầu từ đâu và kết thúc chính xác ở góc hình nào.
+
+31
+00:05:56,780 --> 00:06:04,220
+• Ứng dụng: Kích hoạt khi cần nạp đồng thời tổ hợp nhiều nguyên liệu đầu
+vào bao gồm: Ảnh gốc + Video mẫu (Motion Ref) + Nhạc nền (Audio).
+
+32
+00:06:04,440 --> 00:06:14,040
+• Tính năng cốt lõi: Trích xuất và sao chép chính xác các cú máy khó, góc
+quay phức tạp hoặc nhịp chuyển động đặc trưng từ video gốc. Đây là chế độ
+bắt buộc khi thực hiện các dự án Remake Trend.
+
+33
+00:06:14,900 --> 00:06:17,540
+Bước 4: Tải về ngay sau khi hoàn thành (Download)
+
+34
+00:06:17,760 --> 00:06:27,360
+⚠️Quan trọng: URL video của Seedance hết hạn sau 24 giờ. Luôn tải về ngay
+sau khi generate xong. Không tải kịp = phải generate lại, tốn thêm token.
+
+35
+00:06:28,220 --> 00:06:33,100
+Đây là hình minh họa số 6 trong phần II.Quy Trình Tính Chi Phí Token (Ngân
+Sách Render).
+
+36
+00:06:33,940 --> 00:06:39,140
+Phần tiếp theo: 1. Công thức cốt lõi từ hệ thống (Video Token Calculation
+Formula).
+
+37
+00:06:39,360 --> 00:06:44,720
+Hệ thống tính toán lượng Token tiêu hao dựa trên các thông số pixel và
+thời gian theo công thức sau:
+
+38
+00:06:44,940 --> 00:06:52,620
+Đơn giá cố định: 0.0033 USD/K token (tức là 1.000 tokens sẽ tốn 0.0033
+USD).
+
+39
+00:06:53,480 --> 00:06:56,280
+Phần tiếp theo: 2. Ví dụ cách tính chi phí thực tế.
+
+40
+00:06:56,500 --> 00:07:07,300
+🟩 VÍ DỤ 1: TẠO 1 VIDEO 5S Ở ĐỘ PHÂN GIẢI 720P tỷ lệ 9x16, width=720px,
+height=1280px, Frame rate:24 fps,
+
+41
+00:07:07,520 --> 00:07:09,760
+Bước 1: Tính số lượng Tokens tiêu hao
+
+42
+00:07:09,980 --> 00:07:12,540
+Bước 2: Quy đổi ra chi phí tiền USD
+
+43
+00:07:12,760 --> 00:07:25,080
+🟨 VÍ DỤ 2: TẠO 1 VIDEO 5S Ở ĐỘ PHÂN GIẢI 1080P tỷ lệ 9x16, width=1080px,
+height=1920px, Frame rate: 24 fps
+
+44
+00:07:25,940 --> 00:07:28,180
+Bước 1: Tính số lượng Tokens tiêu hao
+
+45
+00:07:28,400 --> 00:07:30,640
+Bước 2: Quy đổi ra chi phí tiền USD
+
+46
+00:07:31,500 --> 00:07:33,580
+Phần tiếp theo: 🛠 Mẹo tối ưu chi phí.
+
+47
+00:07:33,800 --> 00:07:51,360
+• Test ở 720p, 480p trước, final mới render 1080p. 1080p tốn gấp đôi
+token. Cùng một video 5 giây, xuất 720p chỉ tốn ~9.000 VNĐ, trong khi
+1080p tốn tới ~20.500 VNĐ.
+
+48
+00:07:51,580 --> 00:07:58,860
+• Luôn để Video Count = 1: Không bấm xuất hàng loạt bản biến thể khi chưa
+chắc chắn về chất lượng visual để tránh nhân đôi, nhân ba chi phí vô ích.
+
+49
+00:07:59,080 --> 00:08:07,080
+• Bật Smart Length cho chuyển động ngắn: Để AI tự động cắt clip ngay khi
+hành động của nhân vật kết thúc, giảm số giây thực tế phát sinh ⇒ giảm
+token.
+
+50
+00:08:07,940 --> 00:08:11,380
+Phần tiếp theo: 1.Khung Prompt Toàn Năng (All-in-One Framework).
+
+51
+00:08:11,600 --> 00:08:18,320
+Subject + Motion + Environment* + Camera Movement* + Aesthetic* + Audio\*
+
+52
+00:08:19,180 --> 00:08:22,460
+Bảng số 2: 1.Khung Prompt Toàn Năng (All-in-One Framework).
+
+53
+00:08:22,680 --> 00:08:29,560
+Phần: Subject · Trạng thái: ✓ Bắt buộc · Ý nghĩa: WHO — ai/cái gì · Ví dụ:
+A warrior in red armor
+
+54
+00:08:29,780 --> 00:08:37,220
+Phần: Motion · Trạng thái: ✓ Bắt buộc · Ý nghĩa: WHAT ACTION — làm gì · Ví
+dụ: runs forward and attacks
+
+55
+00:08:37,440 --> 00:08:44,400
+Phần: Environment · Trạng thái: Tuỳ chọn · Ý nghĩa: Không gian, ánh sáng ·
+Ví dụ: neon-lit dungeon at midnight
+
+56
+00:08:44,620 --> 00:08:50,380
+Phần: Camera · Trạng thái: Tuỳ chọn · Ý nghĩa: Góc máy, chuyển động · Ví
+dụ: slow push-in, aerial dive
+
+57
+00:08:50,600 --> 00:08:57,880
+Phần: Aesthetic · Trạng thái: Tuỳ chọn · Ý nghĩa: Phong cách hình ảnh · Ví
+dụ: cinematic 4K, anime styleAudio
+
+58
+00:08:58,100 --> 00:09:03,860
+Phần: Audio · Trạng thái: Tuỳ chọn · Ý nghĩa: Âm thanh ambient · Ví dụ:
+intense battle music
+
+59
+00:09:04,750 --> 00:09:08,670
+Phần tiếp theo: 2.Cách khai báo File Tham Chiếu (Reference) đúng chuẩn.
+
+60
+00:09:08,890 --> 00:09:17,450
+Phải chỉ rõ vai trò của từng tệp bằng cú pháp @. Nếu không khai báo,
+Seedance sẽ tự đoán mò dẫn đến kết quả render bị lỗi (ngẫu nhiên). ✓ KHAI
+BÁO ĐÚNG:
+
+61
+00:09:17,670 --> 00:09:25,990
+@image1 as character reference @video1 as camera movement reference A
+warrior runs through a forest. Same energy as @video1.
+
+62
+00:09:26,210 --> 00:09:37,570
+Prompt gợi ý:. Use character reference from @image1 for the warrior's
+appearance and gear. Match the exact camera movement, sweeping angles, and
+energetic pacing of @video1.
+
+63
+00:09:37,790 --> 00:09:44,750
+A warrior running through a dense, sun-dappled forest, high-speed motion,
+action-oriented, dynamic tracking shot
+
+64
+00:09:44,970 --> 00:09:46,250
+✗ SAI — không khai báo
+
+65
+00:09:47,110 --> 00:09:51,350
+@image1 @video1 A warrior runs through a forest.
+
+66
+00:09:52,210 --> 00:09:58,290
+Góc nhìn UA Marketer số 2: Vũ khí tối thượng chống Creative Fatigue & bắt
+trend TikTok/Reels.
+
+67
+00:09:58,510 --> 00:10:15,550
+Thay vì tốn 3 ngày quay dựng lại 1 trend viral mới, UA Marketer có thể
+giao brief cho team VEAI giữ nguyên cấu trúc Hook & nhịp máy của video
+viral gốc (@Video1), chỉ thay nhân vật, outfit hoặc bối cảnh cho hợp sản
+phẩm — kịp tung đợt test trước khi trend nguội và tiết kiệm mạnh chi phí
+sản xuất.
+
+68
+00:10:16,440 --> 00:10:20,280
+Thay thế element trong video đang có. Video gốc giữ nguyên phần không được
+chỉ định.
+
+69
+00:10:21,140 --> 00:10:54,820
+💡Ứng dụng quy trình nhân bản Video Viral (Remake Trend) ⇒ Game/app Remake
+từ Video Viral: Sử dụng Video Viral làm gốc → Giữ nguyên khung nội dung và
+cấu trúc "Hook" → Dùng AI để thay thế Nhân vật (KOLs, người bắt trend),
+Thay Face, Đổi Background, Đổi tóc/Outfit, Thêm/Bớt đối tượng ⇒ tạo ra
+nhiều bản khác nhau để test ⇒Hiệu quả: • Sản xuất hàng loạt (Mass
+Production) hàng chục biến thể cực nhanh để UA test, bắt kịp các trend
+Marketing ngắn hạn trên TikTok/Reels • Thời gian sản xuất nhanh do không
+phải làm mới, có video mẫu tham chiếu chi phí sản xuất giảm.
+
+70
+00:10:55,040 --> 00:10:55,760
+Prompt chung
+
+71
+00:10:56,620 --> 00:11:04,060
+Replace [X] in @Video 1 with [Y] from @image1, with all original motions
+and camera work preserved.
+
+72
+00:11:04,920 --> 00:11:07,320
+Phần tiếp theo: 1.1.1 Thay nhân vật.
+
+73
+00:11:07,540 --> 00:11:08,500
+📋 Prompt thay nhân vật
+
+74
+00:11:08,720 --> 00:11:18,240
+Replace the main character in @Video 1 with the character from @Image 1.
+with all original motions, camera work, background and lighting preserved.
+
+75
+00:11:18,460 --> 00:11:22,620
+Case: Remake video viral thay nhân vật ⇒ Áp dụng app “ Blood pressure”
+
+76
+00:11:22,840 --> 00:11:23,400
+Prompt
+
+77
+00:11:24,260 --> 00:11:36,180
+Use the uploaded reference @Video1 as the main reference Only replace the
+original character in@Video1 with the female character from the provided
+image reference @Image1.
+
+78
+00:11:36,400 --> 00:11:42,960
+Keep the same woman consistent in every shot. All visible hands must be
+the same woman’s hands, female hands only.
+
+79
+00:11:43,180 --> 00:11:44,060
+Video ref
+
+80
+00:11:44,920 --> 00:11:49,320
+Đây là video mẫu số 2 minh họa kết quả cho phần 1.1.1 Thay nhân vật.
+
+81
+00:11:50,210 --> 00:11:50,850
+Image
+
+82
+00:11:51,710 --> 00:11:55,150
+Đây là hình minh họa số 7 trong phần 1.1.1 Thay nhân vật.
+
+83
+00:11:55,990 --> 00:11:56,630
+Video
+
+84
+00:11:57,490 --> 00:12:02,210
+Đây là video mẫu số 3 minh họa kết quả cho phần 1.1.1 Thay nhân vật.
+
+85
+00:12:03,100 --> 00:12:16,060
+Use the uploaded video as the motion source and the uploaded character
+image as the appearance reference. Replace only the main character in the
+@video with the character from the reference image @image.
+
+86
+00:12:16,280 --> 00:12:27,480
+Keep the original motion, camera movement, timing, effects, background,
+lighting, and scene composition as close as possible. Realistic, seamless,
+stable character across all frames.
+
+87
+00:12:28,340 --> 00:12:33,060
+Đây là video mẫu số 4 minh họa kết quả cho phần 1.1.1 Thay nhân vật.
+
+88
+00:12:33,950 --> 00:12:37,710
+Đây là hình minh họa số 8 trong phần 1.1.1 Thay nhân vật.
+
+89
+00:12:38,550 --> 00:12:42,870
+Đây là video mẫu số 5 minh họa kết quả cho phần 1.1.1 Thay nhân vật.
+
+90
+00:12:43,760 --> 00:12:46,320
+Phần tiếp theo: 1.1.2 Thay face.
+
+91
+00:12:46,540 --> 00:12:47,500
+📋 Prompt thay face
+
+92
+00:12:47,720 --> 00:13:00,840
+Replace the face of the main character in @Video 1 with the face from
+@Image 1. Keep the body, clothing, movement, and expression timing
+unchanged. Maintain facial lighting consistency with the scene lighting.
+
+93
+00:13:01,060 --> 00:13:07,460
+Case: Áp dụng trend mùa world cup cụ thể camera quay các fan girl đi xem
+bóng đá ⇒ Áp dụng app 668
+
+94
+00:13:07,680 --> 00:13:08,320
+Prompt
+
+95
+00:13:09,180 --> 00:13:18,700
+Replace the face of the main character in @Video 1 with the face from
+@Image 1 with all original body motions, camera work,and background
+preserved.
+
+96
+00:13:18,920 --> 00:13:19,800
+Video ref
+
+97
+00:13:20,660 --> 00:13:25,060
+Đây là video mẫu số 6 minh họa kết quả cho phần 1.1.2 Thay face.
+
+98
+00:13:25,950 --> 00:13:26,670
+Image
+
+99
+00:13:27,530 --> 00:13:31,290
+Đây là hình minh họa số 9 trong phần 1.1.2 Thay face.
+
+100
+00:13:32,130 --> 00:13:33,170
+Video kết quả
+
+101
+00:13:34,030 --> 00:13:38,270
+Đây là video mẫu số 7 minh họa kết quả cho phần 1.1.2 Thay face.
+
+102
+00:13:39,160 --> 00:13:41,880
+Phần tiếp theo: 1.1.3 Thay outfit và trang điểm.
+
+103
+00:13:42,100 --> 00:13:42,660
+📋 Prompt
+
+104
+00:13:42,880 --> 00:13:52,080
+Replace the original outfit and makeup in @Video1 with the outfit and
+makeup style from @Image1, with all original motions and camera work
+preserved.
+
+105
+00:13:52,300 --> 00:13:57,660
+Case: áp dụng trend Girl xinh nhảy ⇒ áp dụng cho app “AI Art Generator:
+Photo Magic”
+
+106
+00:13:57,880 --> 00:13:58,520
+Prompt
+
+107
+00:13:59,380 --> 00:14:10,020
+Use the uploaded video as the motion source. Replace the original outfit,
+makeup in @Video1 with the outfit, makeup style and add white angel wings
+from @Image1.
+
+108
+00:14:10,240 --> 00:14:22,880
+Keep the original face, body, motion, camera movement, timing, background,
+lighting, and scene composition as close as possible to the source video.
+Realistic, seamless, and stable across all frames.
+
+109
+00:14:23,100 --> 00:14:23,900
+Video ref
+
+110
+00:14:24,760 --> 00:14:29,720
+Đây là video mẫu số 8 minh họa kết quả cho phần 1.1.3 Thay outfit và trang
+điểm.
+
+111
+00:14:30,610 --> 00:14:31,490
+Image
+
+112
+00:14:32,350 --> 00:14:36,510
+Đây là hình minh họa số 10 trong phần 1.1.3 Thay outfit và trang điểm.
+
+113
+00:14:37,350 --> 00:14:38,070
+Video
+
+114
+00:14:38,930 --> 00:14:44,050
+Đây là video mẫu số 9 minh họa kết quả cho phần 1.1.3 Thay outfit và trang
+điểm.
+
+115
+00:14:44,940 --> 00:14:47,020
+1.2 Thay đổi đối tượng (object)
+
+116
+00:14:47,240 --> 00:14:47,800
+📋 Prompt
+
+117
+00:14:48,020 --> 00:14:57,380
+Replace [mô tả object cần thay] in @Video 1 with [mô tả object mới / from
+@Image 1], with all original motions and camera work preserved.
+
+118
+00:14:57,600 --> 00:15:00,720
+Case: Thay car trong video đang chạy viral bằng 1 car khác
+
+119
+00:15:01,580 --> 00:15:02,140
+Prompt
+
+120
+00:15:02,360 --> 00:15:17,320
+Replace the car in @Video1 with the vehicle from @Image1, @Image2,
+@Image3, @Image4, @Image5, @Image6, @Image7 Keep same lighting reflections
+on the car body.
+
+121
+00:15:17,540 --> 00:15:22,020
+Preserve all original camera work, background and motion unchanged.
+
+122
+00:15:22,240 --> 00:15:23,120
+Video ref
+
+123
+00:15:23,980 --> 00:15:28,860
+Đây là video mẫu số 10 minh họa kết quả cho phần 1.1.3 Thay outfit và
+trang điểm.
+
+124
+00:15:29,750 --> 00:15:30,310
+Image
+
+125
+00:15:31,170 --> 00:15:35,490
+Đây là hình minh họa số 11 trong phần 1.1.3 Thay outfit và trang điểm.
+
+126
+00:15:36,330 --> 00:15:40,170
+Đây là hình minh họa số 12 trong phần 1.1.3 Thay outfit và trang điểm.
+
+127
+00:15:41,010 --> 00:15:45,730
+Đây là hình minh họa số 13 trong phần 1.1.3 Thay outfit và trang điểm.
+
+128
+00:15:46,570 --> 00:15:50,650
+Đây là hình minh họa số 14 trong phần 1.1.3 Thay outfit và trang điểm.
+
+129
+00:15:51,490 --> 00:15:55,650
+Đây là hình minh họa số 15 trong phần 1.1.3 Thay outfit và trang điểm.
+
+130
+00:15:56,490 --> 00:16:00,810
+Đây là hình minh họa số 16 trong phần 1.1.3 Thay outfit và trang điểm.
+
+131
+00:16:01,650 --> 00:16:02,290
+Video
+
+132
+00:16:03,150 --> 00:16:08,190
+Đây là video mẫu số 11 minh họa kết quả cho phần 1.1.3 Thay outfit và
+trang điểm.
+
+133
+00:16:09,080 --> 00:16:12,680
+chất lượng video đã nén giảm dung lượng do k tải quá 5MB nên
+
+134
+00:16:13,540 --> 00:16:15,780
+Phần tiếp theo: 1.3 Thay background.
+
+135
+00:16:16,000 --> 00:16:16,560
+📋 Prompt
+
+136
+00:16:16,780 --> 00:16:24,140
+Replace the background in @Video 1 with the scene from @Image 1. Keep
+subject unchanged: silhouette, color, motion.
+
+137
+00:16:25,000 --> 00:16:32,920
+Phần tiếp theo: CASE 2: COPY MOTION & CAMERA REFERENCE.
+
+138
+00:16:33,140 --> 00:16:36,020
+Sao chép chuyển động từ video bất kỳ sang nội dung của mình
+
+139
+00:16:36,880 --> 00:16:41,200
+Phần tiếp theo: 2.1 Copy MOTION (chuyển động nhân vật / object).
+
+140
+00:16:41,420 --> 00:16:42,060
+📋 Prompt
+
+141
+00:16:42,280 --> 00:16:48,920
+Refer to the [motion description] from @Video 1 to generate [scene
+description], keeping the motion details consistent.
+
+142
+00:16:49,780 --> 00:16:54,820
+Phần tiếp theo: 2.1.1 Copy action nhân vật: Combat, dance, parkour,
+reaction.
+
+143
+00:16:55,040 --> 00:17:04,400
+Video viral là video nhân vật dance theo trending nhạc world Cup 2026 ⇒
+copy dance cho nhân vật mới ⇒ Áp dụng app668
+
+144
+00:17:04,620 --> 00:17:05,180
+Prompt
+
+145
+00:17:05,400 --> 00:17:16,680
+Refer to the character movements and shot language in @Video1 to create a
+scene with the character from @Image1. Same energy, same pacing. Keep her
+original soccer stadium background.
+
+146
+00:17:16,900 --> 00:17:17,700
+Video ref
+
+147
+00:17:18,560 --> 00:17:26,080
+Đây là video mẫu số 12 minh họa kết quả cho phần 2.1.1 Copy action nhân
+vật: Combat, dance, parkour, reaction.
+
+148
+00:17:26,970 --> 00:17:27,690
+Image
+
+149
+00:17:28,550 --> 00:17:35,350
+Đây là hình minh họa số 17 trong phần 2.1.1 Copy action nhân vật: Combat,
+dance, parkour, reaction.
+
+150
+00:17:36,190 --> 00:17:36,830
+Video
+
+151
+00:17:37,690 --> 00:17:44,730
+Đây là video mẫu số 13 minh họa kết quả cho phần 2.1.1 Copy action nhân
+vật: Combat, dance, parkour, reaction.
+
+152
+00:17:45,620 --> 00:17:49,060
+chất lượng video đã nén giảm dung lượng do k tải quá 5MB nên
+
+153
+00:17:49,920 --> 00:17:52,880
+Phần tiếp theo: 2.1.2 Copy chuyển động object.
+
+154
+00:17:53,100 --> 00:17:59,660
+Case copy chuyển động, hiệu ứng của thẻ card ở video cho thẻ card mới ⇒ Áp
+dụng cho app “Anime TCG Battle Game”
+
+155
+00:17:59,880 --> 00:18:00,520
+Prompt
+
+156
+00:18:01,380 --> 00:18:20,670
+Refer to the wrapper tearing and card reveal motion from @Video1 to
+generate a vertical 9:16 anime TCG promo scene where a white cartoon hand
+cursor taps and smoothly tears open the booster pack from @Image1 to
+reveal card an anime character @Image2 card rising to the center.
+
+157
+00:18:20,890 --> 00:18:38,490
+The revealed card must match the same anime girl identity and style from
+the uploaded image reference @Image2 , and it should rise out of the pack
+and settle in the exact center as the main focus, keeping the motion
+details consistent, clean, and polished like a premium mobile gacha
+reward.
+
+158
+00:18:38,710 --> 00:18:39,510
+Video ref
+
+159
+00:18:40,370 --> 00:18:45,730
+Đây là video mẫu số 14 minh họa kết quả cho phần 2.1.2 Copy chuyển động
+object.
+
+160
+00:18:46,620 --> 00:18:47,260
+Image
+
+161
+00:18:48,120 --> 00:18:52,680
+Đây là hình minh họa số 18 trong phần 2.1.2 Copy chuyển động object.
+
+162
+00:18:53,520 --> 00:18:58,160
+Đây là hình minh họa số 19 trong phần 2.1.2 Copy chuyển động object.
+
+163
+00:18:59,000 --> 00:18:59,640
+Video
+
+164
+00:19:00,500 --> 00:19:05,540
+Đây là video mẫu số 15 minh họa kết quả cho phần 2.1.2 Copy chuyển động
+object.
+
+165
+00:19:06,430 --> 00:19:09,950
+chất lượng video đã nén giảm dung lượng do k tải quá 5MB nên
+
+166
+00:19:10,810 --> 00:19:13,850
+Phần tiếp theo: 2.2 Copy VFX effect.
+
+167
+00:19:14,070 --> 00:19:14,630
+📋 Prompt
+
+168
+00:19:14,850 --> 00:19:22,050
+Refer to the [VFX Effects Description] from [Video N] to generate [Scene
+Description], keeping the special effects consistent.
+
+169
+00:19:22,270 --> 00:19:28,510
+Case copy chuyển động, hiệu ứng của thẻ card ở video cho thẻ card mới ⇒ Áp
+dụng cho app “Anime TCG Battle Game”
+
+170
+00:19:28,730 --> 00:19:29,450
+Prompt
+
+171
+00:19:30,310 --> 00:19:45,750
+Refer to the VFX effects description and motion from Video 1: card appears
+in center → white cartoon hand taps → card scales up and tilts with
+sparkle burst → current card slides out → next card slides into center
+with "NEW" label → repeat.
+
+172
+00:19:45,970 --> 00:20:01,810
+Use @Image 1 as the master card template. Crucial: Keep the exact same UI
+layout, frame, and border for all subsequent characters, only swapping the
+artwork to match @Image 2, @Image 3, and @Image 4.
+
+173
+00:20:02,670 --> 00:20:12,270
+Scene & Style: Vertical 9:16 anime TCG reward reveal. Fantasy neon hall,
+dark purple-pink lighting, glowing magic circle on the floor.
+
+174
+00:20:12,490 --> 00:20:18,970
+Ending features a bright glowing white mystery card rotating in 3D with
+edge glow. Premium mobile gacha feel.
+
+175
+00:20:19,190 --> 00:20:19,910
+Video ref
+
+176
+00:20:20,770 --> 00:20:25,890
+Đây là video mẫu số 16 minh họa kết quả cho phần 2.2 Copy VFX effect.
+
+177
+00:20:26,780 --> 00:20:27,500
+Image
+
+178
+00:20:28,360 --> 00:20:33,320
+Đây là hình minh họa số 20 trong phần 2.2 Copy VFX effect.
+
+179
+00:20:34,160 --> 00:20:38,480
+Đây là hình minh họa số 21 trong phần 2.2 Copy VFX effect.
+
+180
+00:20:39,320 --> 00:20:43,800
+Đây là hình minh họa số 22 trong phần 2.2 Copy VFX effect.
+
+181
+00:20:44,640 --> 00:20:49,040
+Đây là hình minh họa số 23 trong phần 2.2 Copy VFX effect.
+
+182
+00:20:49,880 --> 00:20:50,520
+Video
+
+183
+00:20:51,380 --> 00:20:56,980
+Đây là video mẫu số 17 minh họa kết quả cho phần 2.2 Copy VFX effect.
+
+184
+00:20:57,870 --> 00:21:02,910
+Phần tiếp theo: 2.3 Copy CAMERA MOVEMENT (góc quay).
+
+185
+00:21:03,130 --> 00:21:03,610
+📋 Prompt
+
+186
+00:21:03,830 --> 00:21:11,030
+Refer to the [Camera Movement Description] from [Video N] to generate
+[Scene Description], keeping the cinematography consistent.
+
+187
+00:21:11,250 --> 00:21:17,010
+Case copy CAMERA MOVEMENT từ video ref sang xe ô tô màu đỏ ⇒ Game car
+racing
+
+188
+00:21:17,230 --> 00:21:17,870
+Prompt
+
+189
+00:21:18,730 --> 00:21:28,570
+Refer to the Camera Movement Description from @Video1 to generate a
+footage of the red sports car from @Image1, keeping the cinematography
+consistent.
+
+190
+00:21:28,790 --> 00:21:29,590
+Video ref
+
+191
+00:21:30,450 --> 00:21:38,370
+Đây là video mẫu số 18 minh họa kết quả cho phần 2.3 Copy CAMERA MOVEMENT
+(góc quay).
+
+192
+00:21:39,260 --> 00:21:40,060
+Image
+
+193
+00:21:40,920 --> 00:21:47,000
+Đây là hình minh họa số 24 trong phần 2.3 Copy CAMERA MOVEMENT (góc quay).
+
+194
+00:21:47,840 --> 00:21:48,480
+Video
+
+195
+00:21:49,340 --> 00:21:56,460
+Đây là video mẫu số 19 minh họa kết quả cho phần 2.3 Copy CAMERA MOVEMENT
+(góc quay).
+
+196
+00:21:57,350 --> 00:22:03,430
+Phần tiếp theo: CASE 3: TẠO VIDEO TỪ ẢNH REFERENCE (Image Reference).
+
+197
+00:22:03,650 --> 00:22:10,610
+Mục đích: Dùng ảnh làm nguồn tham chiếu để tạo video mới Khác với Case 1
+(sửa video có sẵn) — Case 3 tạo video từ đầu từ ảnh
+
+198
+00:22:10,830 --> 00:22:13,790
+📋 Prompt Image Reference → Video Generation
+
+199
+00:22:14,010 --> 00:22:21,530
+Refer to / Extract / Combine / Use the [Subject] from [Image N] to
+generate [Scene Description], maintaining consistent [Subject] features.
+
+200
+00:22:22,390 --> 00:22:25,750
+Phần tiếp theo: 3.1 Tạo video từ các ảnh (Image Reference _.
+
+201
+00:22:25,970 --> 00:22:29,970
+Dùng khi muốn nhặt các phần khác nhau từ nhiều ảnh ráp lại thành một video
+có nội dung
+
+202
+00:22:30,190 --> 00:22:31,870
+Case tạo hooks cho dòng game:
+
+203
+00:22:32,090 --> 00:22:36,810
++ Rc18 theo chủ đề Poppy Playtime Chapter 5 từ input đầu vào là ảnh ingame
+
+204
+00:22:37,030 --> 00:22:37,510
+Prompt
+
+205
+00:22:38,370 --> 00:22:45,330
+Use the environment and atmosphere including the red flashing lights and
+dark abandoned toy factory setting, and.
+
+206
+00:22:45,550 --> 00:23:01,550
+Use the character designs for the main character and creepy monsters from
+@Image 1, @Image 2, @Image 3, @Image 4, and @Image 5 to generate a
+ultra-realistic cinematic horror game short for Poppy Playtime Chapter 5 .
+
+207
+00:23:01,770 --> 00:23:09,050
+The scene features the main character in a deep, emotional confrontation
+with the monsters, discussing a backstory of betrayal.
+
+208
+00:23:09,270 --> 00:23:17,430
+This conversation leads to the reveal of the boss, who begins a dramatic
+transformation sequence, setting up for an epic final battle.
+
+209
+00:23:17,650 --> 00:23:30,210
+The dialogue is cinematic and full of suspense, building towards the
+confrontation. The entire piece has a high-quality, ultra-realistic
+animation style, fitting for a trending 2026 game short.
+
+210
+00:23:31,070 --> 00:23:31,790
+Image
+
+211
+00:23:32,650 --> 00:23:38,090
+Đây là hình minh họa số 25 trong phần 3.1 Tạo video từ các ảnh (Image
+Reference _.
+
+212
+00:23:38,930 --> 00:23:44,290
+Đây là hình minh họa số 26 trong phần 3.1 Tạo video từ các ảnh (Image
+Reference _.
+
+213
+00:23:45,130 --> 00:23:50,090
+Đây là hình minh họa số 27 trong phần 3.1 Tạo video từ các ảnh (Image
+Reference _.
+
+214
+00:23:50,930 --> 00:23:56,130
+Đây là hình minh họa số 28 trong phần 3.1 Tạo video từ các ảnh (Image
+Reference _.
+
+215
+00:23:56,970 --> 00:24:02,090
+Đây là hình minh họa số 29 trong phần 3.1 Tạo video từ các ảnh (Image
+Reference _.
+
+216
+00:24:02,930 --> 00:24:04,050
+Video kết quả
+
+217
+00:24:04,910 --> 00:24:10,750
+Đây là video mẫu số 20 minh họa kết quả cho phần 3.1 Tạo video từ các ảnh
+(Image Reference _.
+
+218
+00:24:11,640 --> 00:24:13,960
++ Tạo Hooks theo kịch bản cho BF13
+
+219
+00:24:14,180 --> 00:24:14,820
+Prompt
+
+220
+00:24:15,040 --> 00:24:28,880
+Use the masked male character wearing the orange hoodie, the beautiful
+woman in the red dress, and the thief in the green hoodie from @Image 1 to
+generate a GTA-style 3D game cinematic cutscene set in an open-world
+downtown city.
+
+221
+00:24:29,740 --> 00:24:37,420
+Extract the stylized GTA game graphics, third-person camera angles, and
+action movie lighting from Image 1 to maintain the scene layout.
+
+222
+00:24:37,640 --> 00:24:43,720
+The video sequence begins with the thief in the green hoodie suddenly
+robbing the woman's brown purse on the sidewalk.
+
+223
+00:24:43,940 --> 00:24:53,220
+Next, the camera cuts to the masked male character from Image 1 engaging
+in a high-speed motorcycle chase through the city streets, pursued by
+police cars.
+
+224
+00:24:53,440 --> 00:25:01,600
+The final sequence transitions to a dramatic dialogue scene with an
+emotional conversation between the masked character and the woman in the
+red dress.
+
+225
+00:25:01,820 --> 00:25:05,580
+Maintain consistent features for all subjects throughout the footage.
+
+226
+00:25:06,440 --> 00:25:07,240
+Image
+
+227
+00:25:08,100 --> 00:25:13,060
+Đây là hình minh họa số 30 trong phần 3.1 Tạo video từ các ảnh (Image
+Reference _.
+
+228
+00:25:13,900 --> 00:25:14,700
+Video
+
+229
+00:25:15,560 --> 00:25:21,080
+Đây là video mẫu số 21 minh họa kết quả cho phần 3.1 Tạo video từ các ảnh
+(Image Reference _.
+
+230
+00:25:21,970 --> 00:25:27,250
+Phần tiếp theo: 3.1 Tạo video từ ảnh STORYBOARD ( Nâng cao).
+
+231
+00:25:27,470 --> 00:25:38,110
+Dùng khi muốn bắt AI chạy video theo đúng kịch bản phân cảnh, thứ tự các ô
+truyện có sẵn trong ảnh. Upload ảnh storyboard → Seedance tạo video theo
+đúng từng shot, đúng thứ tự. Không cần prompt phức tạp.
+
+232
+00:25:38,330 --> 00:25:41,210
+Tạo ảnh storyboard theo kịch bản bằng Chat GPT Image.
+
+233
+00:25:41,430 --> 00:25:43,030
+📋 Prompt Storyboard Reference
+
+234
+00:25:43,250 --> 00:25:52,930
+Refer to/ Use the storyboard in Image 1 to create [scene description]. All
+storyboard frame compositions shall be presented in strict predefined
+order.
+
+235
+00:25:53,150 --> 00:25:58,350
+Case Tạo Video ads cho app “ Spy Camera Detector & Scanner” bằng ảnh
+storyboard reference
+
+236
+00:25:59,210 --> 00:25:59,850
+Prompt
+
+237
+00:26:00,710 --> 00:26:14,710
+Use the storyboard in @Image 1 to create a realistic live-action vertical
+9:16 mobile app ad for "Spy Camera Detector & Scanner". All storyboard
+frame compositions shall be presented in strict predefined order.
+
+238
+00:26:14,930 --> 00:26:19,730
+Concept:A young woman enters a shopping mall fitting room for a try-on
+session.
+
+239
+00:26:19,950 --> 00:26:35,230
+Before getting started, she pauses and does a quick privacy safety check
+with the app.Character:A young woman with a realistic everyday look,
+natural makeup, casual shopping outfit, light cardigan over a modest tank
+top, jeans or casual pants.
+
+240
+00:26:35,450 --> 00:26:37,770
+She carries clothes and a shopping bag.
+
+241
+00:26:37,990 --> 00:26:47,350
+Keep the scene tasteful, fully covered, and privacy-focused.Setting:Modern
+shopping mall fitting room with mirror, wall hooks, ceiling light, door
+gap, small bench, curtain
+
+242
+00:26:48,210 --> 00:26:49,730
+Storyboard Reference
+
+243
+00:26:50,590 --> 00:26:56,910
+Đây là hình minh họa số 31 trong phần 3.1 Tạo video từ ảnh STORYBOARD (
+Nâng cao).
+
+244
+00:26:57,750 --> 00:26:58,390
+Video
+
+245
+00:26:59,250 --> 00:27:06,610
+Đây là video mẫu số 22 minh họa kết quả cho phần 3.1 Tạo video từ ảnh
+STORYBOARD ( Nâng cao).
+
+246
+00:27:07,500 --> 00:27:12,700
+Góc nhìn UA Marketer số 3: UGC AI — Lưu ý vàng về Policy & độ chân thực
+UI.
+
+247
+00:27:12,920 --> 00:27:19,240
+Dạng video người thật cầm máy chơi gameplay thật (@Video1) cực dễ tạo niềm
+tin và đẩy CTR/IPM.
+
+248
+00:27:19,460 --> 00:27:30,980
+Tuy nhiên với vai trò UA Marketer, khi duyệt video AI bạn bắt buộc soi kỹ:
+UI app/game có bị méo không, bàn tay có thừa ngón không, và có dính Policy
+deepfake / lừa đảo gây khóa tài khoản quảng cáo hay không!
+
+249
+00:27:31,870 --> 00:27:39,470
+Mục đích: Dùng video ingame/ inapp để tạo→Seedance generate thêm người
+thật ⇒ video dạng UGC dạng người chơi thật ngoài đời
+
+250
+00:27:39,690 --> 00:27:41,290
+Input tốt nhất cho case này:
+
+251
+00:27:41,510 --> 00:27:48,470
+• Video 1 = Gameplay screen recording: Nên có action rõ, colorful, dễ nhận
+ra → Tránh UI quá phức tạp che khuất
+
+252
+00:27:48,690 --> 00:27:54,210
+• Image 1 = Ảnh người chơi muốn generate → Hoặc để Seedance tự tạo người
+(không upload ảnh)
+
+253
+00:27:55,070 --> 00:27:57,310
+📋 Prompt tham khảo tạo video UGC
+
+254
+00:27:57,530 --> 00:28:08,250
+Use @Video1 as the gameplay screen content. Generate a UGC-style vertical
+video of a real person casually playing this mobile game on their phone
+while sitting on a couch.
+
+255
+00:28:08,470 --> 00:28:16,950
+Show authentic hand movements tapping the screen. Natural indoor lighting.
+Casual, spontaneous feel — not staged. 9:16 vertical.
+
+256
+00:28:17,170 --> 00:28:23,090
+Case áp dụng cho game Dre57 tạo video dạng UGC em bé chơi game hoặc dùng
+bút/ngón tay chơi game.
+
+257
+00:28:23,310 --> 00:28:23,870
+Prompt
+
+258
+00:28:24,730 --> 00:28:35,450
+Vertical 9:16 realistic UGC mobile game ad, 10 seconds. Use my uploaded
+gameplay video @video1 as the exact phone screen content. Keep the game UI
+unchanged.
+
+259
+00:28:35,670 --> 00:28:47,670
+American kids at home are happily playing a colorful kids beauty salon
+makeover game on a smartphone/tablet. Close-up handheld camera, natural
+daylight, cozy US bedroom/living room.
+
+260
+00:28:47,890 --> 00:29:01,490
+One child taps the screen to choose hairstyles, makeup, hair colors, and
+accessories, while another child smiles and watches excitedly.Realistic
+hands, clear device screen, cheerful family-friendly mood, casual TikTok
+ad style.
+
+261
+00:29:01,710 --> 00:29:07,470
+No distorted screen, no fake UI, no unreadable text, no warped fingers, no
+adult themes
+
+262
+00:29:08,330 --> 00:29:09,290
+Video ref
+
+263
+00:29:10,150 --> 00:29:19,350
+Đây là video mẫu số 23 minh họa kết quả cho phần CASE 4: ỨNG DỤNG SEEDANCE
+VÀO SẢN XUẤT VIDEO DẠNG UGC REVIEW CHƠI....
+
+264
+00:29:20,240 --> 00:29:21,440
+Video kêt quả
+
+265
+00:29:22,300 --> 00:29:34,460
+Đây là video mẫu số 24 minh họa kết quả cho phần CASE 4: ỨNG DỤNG SEEDANCE
+VÀO SẢN XUẤT VIDEO DẠNG UGC REVIEW CHƠI....
+
+266
+00:29:35,350 --> 00:29:35,910
+Prompt
+
+267
+00:29:36,770 --> 00:29:52,210
+Vertical 9:16 realistic UGC mobile game ad, 12s.One American kid at home
+plays a colorful kids beauty salon game on a large iPad. Use my uploaded
+gameplay video @Video1 as the content inside the iPad screen.
+
+268
+00:29:52,430 --> 00:30:11,360
+Keep the game UI unchanged.The kid uses an Apple Pencil / stylus to tap
+and draw on the screen, coloring and decorating a cartoon girl, choosing
+hairstyles, makeup, hair colors, and accessories.Close-up handheld camera,
+natural daylight, cozy US bedroom/living room, cheerful family-friendly
+TikTok style.
+
+269
+00:30:11,580 --> 00:30:26,540
+Only one child playing, only one pair of hands visible.Clear iPad screen,
+realistic hands and stylus.No cropped screen, no distorted screen, no fake
+UI, no unreadable text, no warped fingers, no extra fingers, no many kids,
+no adult themes.
+
+270
+00:30:27,400 --> 00:30:28,200
+Video ref
+
+271
+00:30:29,060 --> 00:30:38,980
+Đây là video mẫu số 25 minh họa kết quả cho phần CASE 4: ỨNG DỤNG SEEDANCE
+VÀO SẢN XUẤT VIDEO DẠNG UGC REVIEW CHƠI....
+
+272
+00:30:39,870 --> 00:30:40,670
+Video
+
+273
+00:30:41,530 --> 00:30:51,850
+Đây là video mẫu số 26 minh họa kết quả cho phần CASE 4: ỨNG DỤNG SEEDANCE
+VÀO SẢN XUẤT VIDEO DẠNG UGC REVIEW CHƠI....
+
+274
+00:30:52,740 --> 00:30:55,540
+Phần tiếp theo: 📌 Lưu ý: Nên áp dụng cho dạng game nào?.
+
+275
+00:30:55,760 --> 00:30:57,440
+Dễ thực hiện nhất — Nên thử trước:
+
+276
+00:30:57,660 --> 00:31:03,980
+• Hair Salon / Makeover / Beauty game — Visual transform rõ, màu sắc nổi
+bật, thao tác tay dễ nhận ra
+
+277
+00:31:04,200 --> 00:31:08,760
+• Dress up / Fashion game — Action chọn đồ rõ ràng, colorful, không cần
+giải thích
+
+278
+00:31:08,980 --> 00:31:12,580
+• Cooking / Baking game — Food visual hấp dẫn, click action đơn giản
+
+279
+00:31:13,440 --> 00:31:16,960
+• Merge game / Idle game — Kéo thả đơn giản, visual reward nổi bật
+
+280
+00:31:17,180 --> 00:31:21,580
+• Puzzle casual (Candy Crush style) — Màu block tươi sáng, match action dễ
+nhận ra
+
+281
+00:31:21,800 --> 00:31:26,600
+• ASMR / Satisfying game — Không cần hiểu gameplay, visual đã đủ hook
+
+282
+00:31:27,460 --> 00:31:30,900
+Phần tiếp theo: CASE 5: Video Extension từ Video Reference.
+
+283
+00:31:31,120 --> 00:31:39,920
+Mục đích: Kéo dài video có sẵn ( mở rộng phía trước, phía sau )mà video
+gốc không bị generate lại, Seedance chỉ tạo phần mới và ghép seamless tự
+động.
+
+284
+00:31:40,780 --> 00:31:43,180
+Phần tiếp theo: Thêm cảnh phía SAU video gốc.
+
+285
+00:31:43,400 --> 00:31:44,200
+Cú pháp chuẩn:
+
+286
+00:31:44,420 --> 00:31:47,620
+Generate the content after Video 1: [mô tả cảnh tiếp theo]
+
+287
+00:31:47,840 --> 00:31:49,840
+Ứng dụng thực tế cho game/app hook:
+
+288
+00:31:50,060 --> 00:31:52,460
+Prompt 1 — Thêm CTA + logo cuối hook:
+
+289
+00:31:53,320 --> 00:32:02,120
+Generate the content after Video 1: The character looks directly at camera
+and smiles. The game logo fades in at center screen with golden light
+particles.
+
+290
+00:32:02,340 --> 00:32:07,940
+Text appears: "[Download Free / Play Now]" Same character design and
+environment as Video 1.
+
+291
+00:32:08,160 --> 00:32:10,480
+Prompt 2 — Thêm cảnh kết thúc có dialogue:
+
+292
+00:32:10,700 --> 00:32:20,940
+Generate the content after Video 1: Two latecomers run toward the group.
+All characters meet up, talking and laughing happily in the same setting.
+Same visual style and lighting as Video 1.
+
+293
+00:32:21,160 --> 00:32:23,160
+Prompt 3 — Thêm cảnh hành động tiếp theo:
+
+294
+00:32:24,020 --> 00:32:36,420
+Generate the content after Video 1: The character continues the battle,
+delivers a final powerful attack, enemy is defeated with explosion effect.
+Victory pose. Same environment as Video 1.
+
+295
+00:32:36,640 --> 00:32:39,840
+Dùng khi: Thêm CTA, mở rộng thêm cảnh phia sau video
+
+296
+00:32:40,060 --> 00:32:47,420
+Case áp dụng cho App: Hv89b: Image Scanner - AI Analyzer tạo nội dung mở
+rộng từ video thực tế người real theo nội dung app
+
+297
+00:32:47,640 --> 00:32:48,280
+Prompt
+
+298
+00:32:49,140 --> 00:32:51,380
+Generate the content after Video 1:
+
+299
+00:32:51,600 --> 00:33:02,080
+The same couple continues the scene in the same hotel bathroom. They kiss
+and embrace romantically. The man suddenly remembers and says, “Wait… we
+forgot to check for hidden cameras in the hotel.
+
+300
+00:33:02,300 --> 00:33:03,580
+Let me use this app.”
+
+301
+00:33:03,800 --> 00:33:15,720
+He takes out his phone, opens Hidden Camera: Secure Detector, and slowly
+scans the room, ceiling corners, mirror, and bathroom objects. The app
+detects a hidden camera near the mirror frame.
+
+302
+00:33:15,940 --> 00:33:19,300
+Both characters become shocked and quickly step back.
+
+303
+00:33:19,520 --> 00:33:23,440
+Keep the same characters, environment, visual style, and lighting.
+
+304
+00:33:24,300 --> 00:33:25,260
+Video ref
+
+305
+00:33:26,120 --> 00:33:30,520
+Đây là video mẫu số 27 minh họa kết quả cho phần Thêm cảnh phía SAU video
+gốc.
+
+306
+00:33:31,410 --> 00:33:32,610
+Video kêt quả
+
+307
+00:33:32,830 --> 00:33:34,430
+https://drive.google.com/drive/folders/1ZfTYlYL6kchRpC_HFu-pfV5J38hOhK4u
+
+308
+00:33:35,290 --> 00:33:39,930
+Đây là video mẫu số 28 minh họa kết quả cho phần Thêm cảnh phía SAU video
+gốc.
+
+309
+00:33:40,820 --> 00:33:45,620
+Góc nhìn UA Marketer số 4: Mẹo tạo hàng loạt Hook 3s mới từ 1 thân video
+đang thắng.
+
+310
+00:33:45,840 --> 00:33:51,920
+Khi 1 video có Hold Rate tốt nhưng Hook Rate bắt đầu bão hòa (Creative
+Fatigue), bạn không cần vứt bỏ cả video!
+
+311
+00:33:52,140 --> 00:34:01,900
+Dùng Backward Extension để yêu cầu team nối thêm 3–5 cảnh mở đầu/problem
+hook khác nhau vào trước @Video1 — nhân bản nhanh nhiều biến thể A/B test
+rẻ tiền mà hiệu quả.
+
+312
+00:34:02,790 --> 00:34:05,110
+Phần tiếp theo: Thêm cảnh phía TRƯỚC video gốc.
+
+313
+00:34:05,330 --> 00:34:06,130
+Cú pháp chuẩn:
+
+314
+00:34:06,350 --> 00:34:10,510
+Extend the opening segment of Video 1: [mô tả cảnh setup/intro]
+
+315
+00:34:10,730 --> 00:34:11,850
+Ứng dụng thực tế:
+
+316
+00:34:12,070 --> 00:34:14,070
+Prompt 1 — Thêm cảnh dialogue intro:
+
+317
+00:34:14,930 --> 00:34:25,490
+Extend the opening segment of Video 1: Set up an over-the-shoulder shot of
+the character. The character says in a determined voice: "[dialogue line]"
+Then the action in Video 1 begins.
+
+318
+00:34:25,710 --> 00:34:28,030
+Prompt 2 — Thêm cảnh setup problem hook:
+
+319
+00:34:28,250 --> 00:34:41,210
+Extend the opening segment of Video 1: The character stands alone
+surveying a dangerous battlefield. Camera slowly pushes in. Expression
+shows tension and determination. Then cuts into the action of Video 1.
+
+320
+00:34:41,430 --> 00:34:43,590
+Prompt 3 — Thêm cảnh giới thiệu nhân vật:
+
+321
+00:34:44,450 --> 00:34:53,330
+Extend the opening segment of Video 1: Wide establishing shot of the game
+world. Character walks into frame from the left. Stops and faces camera.
+
+322
+00:34:53,550 --> 00:34:57,310
+Brief moment of eye contact before the action of Video 1 begins.
+
+323
+00:34:57,530 --> 00:35:02,810
+Dùng khi: Thêm intro · Setup context · Problem hook trước action ·
+Dialogue setup
+
+324
+00:35:03,670 --> 00:35:05,830
+Bảng số 18: Bảng so sánh 2 dạng.
+
+325
+00:35:06,050 --> 00:35:12,210
+Cú pháp · Forward: Generate the content after Video 1: · Backward: Extend
+the opening segment of Video 1:
+
+326
+00:35:12,430 --> 00:35:15,550
+Vị trí thêm · Forward: Phía sau · Backward: Phía trước
+
+327
+00:35:15,770 --> 00:35:21,690
+Dùng cho · Forward: CTA · logo · ending · Backward: Intro · setup ·
+problem hook
+
+328
+00:35:22,580 --> 00:35:24,740
+Phần tiếp theo: Rule chung cho cả 3 dạng.
+
+329
+00:35:24,960 --> 00:35:46,110
+✅ Video gốc tối đa 15 giây ✅ Đoạn mới tạo thêm tối đa 15 giây ✅ Mô tả rõ
+cảnh mới — nhân vật làm gì, ở đâu, cảm xúc gì ✅ Thêm "same character
+design, same environment" để Seedance giữ consistency ⚠️ URL video hết hạn
+sau 24h — tải về ngay ⚠️ Dạng 3 phải upload Audio 1 trước khi viết prompt
+⚠️ Không thể thêm cả trước lẫn sau trong 1 lần generate → Làm 2 lần tuần
+tự
+
+330
+00:35:46,970 --> 00:35:50,010
+Bảng số 19: V. Các lỗi gay gặp và cách Fix.
+
+331
+00:35:50,230 --> 00:35:59,590
+Lỗi: Nhân vật bị drift: mặt thay đổi giữa các shot · Nguyên nhân: Chỉ dùng
+1 ảnh reference, thiếu góc nghiêng · Cách fix: Upload 3 ảnh: mặt trước +
+nghiêng 45° + full body
+
+332
+00:35:59,810 --> 00:36:09,170
+Lỗi: Text trong video bị sai: chữ biến dạng, ký tự ngẫu nhiên · Nguyên
+nhân: AI không render text đáng tin cậy, đặc biệt tiếng Việt · Cách fix:
+Đừng prompt text quan trọng.
+
+333
+00:36:09,390 --> 00:36:15,870
+Thêm text/subtitle trong CapCut sau khi generate. Hoặc phần hiển thị text
+nên có 1 ảnh riêng tham chiếu @image
+
+334
+00:36:16,090 --> 00:36:26,890
+Lỗi: Output không giống reference · Nguyên nhân: Không khai báo @asset job
+rõ ràng · Cách fix: Luôn viết "@image1 as [character/camera/mood]
+reference"
+
+335
+00:36:27,110 --> 00:36:36,470
+Lỗi: Background bị thay nhưng nhân vật cũng thay đổi · Nguyên nhân: Thiếu
+constraint bảo vệ nhân vật · Cách fix: Thêm: Keep subject unchanged:
+silhouette, color, motion
+
+336
+00:36:36,690 --> 00:36:50,610
+Lỗi: Lỗi file upload lên để tham chiếu dính người thật ở ảnh và video ·
+Nguyên nhân: Bộ lọc kiểm duyệt của Seedance cực kỳ nhạy cảm với gương mặt
+người thật (Real Human Face) để tránh deepfake. · Cách fix: Tải ảnh và
+video đó nên Assets.
+
+337
+00:36:50,830 --> 00:36:57,470
+Vào My Asset ⇒ chọn Virtual Portrait ⇒ Manage Assets Đã có video hướng dẫn
+ở mục I: Hướng dẫn sử dụng nhanh
+
+338
+00:36:58,360 --> 00:36:59,320
+Tài liệu tham khảo
+
+339
+00:36:59,540 --> 00:37:02,900
+• Dreamina Seedance 2.0 Prompt Guide — ByteDance (chính thức)
+
+340
+00:37:03,120 --> 00:37:06,960
+• Seedance 2.0 User Manual — ByteDanceBytePlus
+
+341
+00:37:07,180 --> 00:37:09,740
+• Console: console.byteplus.com
+
+342
+00:37:10,600 --> 00:37:15,640
+Góc nhìn UA Marketer số 1: Quản lý ngân sách sản xuất Creative AI như quản
+lý ngân sách Ads.
+
+343
+00:37:15,860 --> 00:37:23,540
+Là UA Marketer, bạn không chỉ đếm chi phí CPI/CPM chạy ads mà còn quản lý
+chi phí sản xuất creative (Production Cost).
+
+344
+00:37:23,760 --> 00:37:35,120
+Quy tắc 'Test 720p, Video Count = 1, bật Smart Length' giúp giảm hơn 55%
+tiền đốt token khi thử concept mới — chỉ render 1080p cho các bản đã được
+duyệt đi test thật!
+
+345
+00:37:36,010 --> 00:37:46,010
+Công thức trọng tâm: Tokens = (W × H × FPS × Duration × Count) ÷ 1024 |
+Giá = (Tokens ÷ 1.000) × $0.0033.
+
+346
+00:37:46,230 --> 00:37:59,030
+Giải nghĩa: W/H là độ phân giải pixel (720×1280 hoặc 1080×1920), FPS
+thường 24, Duration là số giây, Count là số biến thể xuất.
+
+347
+00:37:59,250 --> 00:38:21,030
+Ví dụ tính nhanh: Video 5s dọc 720p (24 fps, Count=1): (720×1280×24×5) ÷
+1024 = 108.000 tokens → ~$0.36 (~9.000 VNĐ). Lên 1080p tăng gấp 2.25 lần →
+~$0.80 (~20.500 VNĐ).
+
+348
+00:38:21,250 --> 00:38:31,730
+Ý nghĩa cao thấp: Test nháp bắt buộc ở 480p/720p với Count=1. Đạt ~9.000đ
+cho 1 shot 5s giúp team UA thử hàng chục hook trend cực rẻ!
+
+349
+00:38:32,720 --> 00:38:36,320
+Chúng ta chốt lại tài liệu BS5 với Tóm tắt 3 ý cốt lõi.
+
+350
+00:38:36,540 --> 00:38:54,860
+Ý thứ 1: Nắm công thức Token Seedance 2.0: luôn test ý tưởng ở 720p/480p
+với Video Count = 1 (~9.000đ/5s), bật Smart Length, tải video về trước 24
+giờ kẻo mất link và chỉ render 1080p (~20.500đ/5s) cho bản final.
+
+351
+00:38:55,080 --> 00:39:07,880
+Ý thứ 2: Khai báo prompt chuẩn All-in-One (Subject + Motion + Environment
++ Camera + Aesthetic + Audio) và luôn gán rõ vai trò từng file tham chiếu
+(@image1, @video1) để tránh AI đoán mò.
+
+352
+00:39:08,100 --> 00:39:24,420
+Ý thứ 3: 5 đòn bẩy sản xuất đạn creative cho UA: Remake Trend (Case 1),
+Copy Motion/VFX/Camera (Case 2), Storyboard/Image Ref (Case 3), UGC Review
+gameplay (Case 4) và Forward/Backward Extension để nối hook/CTA (Case 5).
+
+353
+00:39:25,360 --> 00:39:29,440
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+354
+00:39:29,660 --> 00:39:42,780
+Việc 1: Khi order video AI cho team VEAI, ghi rõ chế độ (First/Last frame
+vs Reference), chuẩn bị sẵn file ref đặt tên không dấu (image1, video1) và
+tách rõ phần chữ/subtitle để chèn lại bằng CapCut.
+
+355
+00:39:43,000 --> 00:39:52,360
+Việc 2: Kiểm soát ngân sách sản xuất: bắt buộc test ở 720p (Count=1) và
+lưu ý quy tắc tải về trong vòng 24h tránh render lại lãng phí token.
+
+356
+00:39:52,580 --> 00:40:03,780
+Việc 3: Dùng Case 1 (Remake Trend) & Case 5 (Backward Extension) để xử lý
+nhanh khi creative đang win bị fatigue — thay hook/nhân vật/outfit thay vì
+làm lại từ số 0.
+
+357
+00:40:04,000 --> 00:40:12,240
+Việc 4: Duyệt kỹ chất lượng & Policy trước khi bấm chạy ads: soi UI game
+có bị biến dạng, ngón tay/khuôn mặt có drift hay nhạy cảm Real Human Face
+không.
+
+358
+00:40:13,230 --> 00:40:42,240
+Câu hỏi tự kiểm tra số 1: Tại sao quy tắc vàng khi test video trên
+Seedance 2.0 là luôn chạy ở 720p thay vì 1080p? Đáp án A: Vì 1080p không
+có âm thanh. Đáp án B: Vì 1080p tốn hơn gấp đôi số token (~20.500đ vs
+~9.000đ cho video 5s 9:16). Đáp án C: Vì 720p không bao giờ hết hạn URL.
+Đáp án D: Vì TikTok cấm đăng video 1080p.
+
+359
+00:40:42,460 --> 00:40:43,820
+Bạn có 5 giây suy nghĩ.
+
+360
+00:40:49,040 --> 00:41:11,920
+Đáp án đúng là B: Vì 1080p tốn hơn gấp đôi số token (~20.500đ vs ~9.000đ
+cho video 5s 9:16). Giải thích: Với cùng video 5s dọc 24 fps, 720p tốn
+108.000 tokens (~$0.36) còn 1080p tốn 243.000 tokens (~$0.80 — gấp 2.25
+lần).
+
+361
+00:41:13,010 --> 00:41:24,530
+Câu hỏi tự kiểm tra số 2: URL video xuất ra trên Seedance 2.0 sẽ hết hạn
+sau bao lâu? Đáp án A: 24 giờ. Đáp án B: 30 ngày. Đáp án C: 1 năm. Đáp án
+D: Không bao giờ hết hạn.
+
+362
+00:41:24,750 --> 00:41:26,190
+Bạn có 5 giây suy nghĩ.
+
+363
+00:41:31,410 --> 00:41:40,450
+Đáp án đúng là A: 24 giờ. Giải thích: URL video của Seedance hết hạn sau
+24 giờ, nếu không tải về kịp sẽ phải generate lại và tốn thêm token.
+
+364
+00:41:41,540 --> 00:42:03,760
+Câu hỏi tự kiểm tra số 3: Khi gặp lỗi 'dính người thật' (Real Human Face)
+lúc upload ảnh/video tham chiếu, cách khắc phục chuẩn là gì? Đáp án A: Đổi
+đuôi file sang .txt. Đáp án B: Upload qua My Asset → Virtual Portrait →
+Manage Asset → New Asset Group. Đáp án C: Tăng độ phân giải lên 4K. Đáp án
+D: Bỏ hết prompt tiếng Anh.
+
+365
+00:42:03,980 --> 00:42:05,420
+Bạn có 5 giây suy nghĩ.
+
+366
+00:42:10,640 --> 00:42:25,360
+Đáp án đúng là B: Upload qua My Asset → Virtual Portrait → Manage Asset →
+New Asset Group. Giải thích: Tài liệu hướng dẫn xử lý bằng cách đưa
+ảnh/video có khuôn mặt thật vào Virtual Portrait trong My Asset rồi mới
+tham chiếu.
+
+367
+00:42:26,450 --> 00:42:47,910
+Câu hỏi tự kiểm tra số 4: Để thêm một cảnh mở đầu (problem hook) mới vào
+PHÍA TRƯỚC một thân video đang thắng, nên dùng kỹ thuật nào trong Case 5?
+Đáp án A: Forward Extension (Generate the content after Video 1). Đáp án
+B: Backward Extension (Extend the opening segment of Video 1). Đáp án C:
+Chỉ thay background bằng ảnh tĩnh. Đáp án D: Xóa bỏ file gameplay gốc.
+
+368
+00:42:48,130 --> 00:42:49,490
+Bạn có 5 giây suy nghĩ.
+
+369
+00:42:54,710 --> 00:43:09,110
+Đáp án đúng là B: Backward Extension (Extend the opening segment of Video
+1). Giải thích: Backward Extension dùng để mở rộng thêm intro, context
+hoặc problem hook vào phía trước Video 1; Forward Extension thêm
+CTA/ending vào phía sau.
+
+370
+00:43:10,200 --> 00:43:19,640
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm tài liệu bổ sung BS5:
+Seedance 2.0: Hướng dẫn sử dụng, tính chi phí Token & 5 Case Study làm
+Video AI.
+
+371
+00:43:19,860 --> 00:43:26,180
+Tiếp theo: Fresher Monetization: Mobile Ads, Mediation, eCPM & Vòng UA–MO.

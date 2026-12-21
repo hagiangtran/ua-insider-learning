@@ -1,0 +1,528 @@
+1
+00:00:00,400 --> 00:00:06,080
+Chào mừng bạn đến với bài giảng đầy đủ số 32 trong lộ trình UA Insider: Sự
+thật về tỷ lệ rời bỏ.
+
+2
+00:00:06,300 --> 00:00:19,340
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:20,480 --> 00:00:24,880
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:25,100 --> 00:00:42,220
+Khách hàng trung thành rồi cũng có ngày giảm tương tác — bài này chỉ bạn
+cách đọc tín hiệu cảnh báo sớm (Drifting) để biết nguồn user UA nào rẻ
+nhưng Churn cao, cách phối hợp hỏi lý do thật thay vì đoán mò, vì sao phải
+tôn trọng trải nghiệm hủy gói và cái bẫy đốt ngân sách khi vung mã giảm
+giá trong chiến dịch win-back.
+
+5
+00:00:43,160 --> 00:00:54,840
+Thuật ngữ số 1: Drifting Signals (Tín hiệu xa lánh). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Drifting Signals (Tín hiệu xa lánh).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+6
+00:00:55,060 --> 00:01:10,210
+Thuật ngữ số 2: Churn (Tỷ lệ rời bỏ). Phần trăm người dùng ngừng sử dụng,
+hủy gói đăng ký hoặc xóa app sau một khoảng thời gian nhất định. Giúp bạn
+kiểm tra chất lượng nguồn user từng kênh/creative: kênh nào CPI rẻ nhưng
+Churn ngày đầu quá cao thường do lệch tệp hoặc quảng cáo gây hiểu nhầm kỳ
+vọng.
+
+7
+00:01:10,430 --> 00:01:22,830
+Thuật ngữ số 3: Cancellation Experience (Trải nghiệm hủy gói). Thuật ngữ
+cốt lõi xuất hiện trực tiếp trong bài học: Cancellation Experience (Trải
+nghiệm hủy gói). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên
+trong bài giảng.
+
+8
+00:01:23,770 --> 00:01:41,760
+Thuật ngữ số 4: Win-back Strategy (Chiến lược kéo khách quay lại). Các
+hoạt động thông báo, ưu đãi hoặc quảng cáo hướng tới người dùng cũ đã bỏ
+app để kéo họ quay trở lại. Một mảng chiến dịch riêng
+(Retargeting/Re-engagement) — bạn cần so sánh chi phí kéo lại user cũ với
+chi phí kéo user mới (CPI) để xem bên nào sinh lời tốt hơn.
+
+9
+00:01:42,700 --> 00:01:49,980
+Trong quá trình vận hành một ứng dụng di động, ngay cả những khách hàng
+trung thành và hài lòng nhất rồi cũng sẽ có thời điểm giảm dần mức độ
+tương tác.
+
+10
+00:01:50,200 --> 00:01:59,160
+Vấn đề cốt lõi của đội ngũ quản trị tăng trưởng là liệu bạn có đủ hệ thống
+dữ liệu để nhận ra các tín hiệu cảnh báo trước khi khách hàng chính thức
+ấn nút hủy gói gia hạn hay không.
+
+11
+00:02:00,050 --> 00:02:09,010
+Việc giữ chân một người dùng đang có dấu hiệu chán nản luôn tiết kiệm chi
+phí hơn gấp nhiều lần so với việc để họ rời đi rồi phải chi tiền chạy
+quảng cáo tìm kiếm một người dùng mới hoàn toàn.
+
+12
+00:02:09,230 --> 00:02:16,590
+Để ngăn chặn sự rò rỉ này, bạn cần hiểu rõ bản chất của giai đoạn xa lánh
+và có chiến lược lôi kéo bài bản thay vì phản ứng một cách hoảng loạn.
+
+13
+00:02:17,480 --> 00:02:22,120
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+14
+00:02:23,010 --> 00:02:25,890
+Phần tiếp theo: 1.Nhận diện tín hiệu xa lánh từ sớm.
+
+15
+00:02:26,110 --> 00:02:32,830
+Giai đoạn xa lánh xảy ra khi người dùng vẫn đang trả phí, chưa hủy gói
+đăng ký, nhưng tần suất sử dụng ứng dụng của họ đang tụt dốc.
+
+16
+00:02:33,050 --> 00:02:38,090
+Đây là hồi chuông cảnh báo sớm nhất và tình trạng này hoàn toàn có thể đảo
+ngược nếu bạn can thiệp kịp thời.
+
+17
+00:02:38,980 --> 00:02:48,980
+Để bắt đúng mạch, bạn phải quan sát dữ liệu hành vi. Dấu hiệu rõ ràng nhất
+là khoảng cách giữa các phiên truy cập ngày càng kéo dài. Một người từng
+mở ứng dụng mỗi ngày nay chuyển sang mở mỗi tuần một lần.
+
+18
+00:02:49,200 --> 00:02:58,080
+Tần suất thực hiện các hành động cốt lõi giảm sút mạnh, họ chuyển từ việc
+chủ động tạo ra giá trị sang lướt ứng dụng một cách thụ động và phớt lờ
+hoàn toàn các thông báo tiếp thị.
+
+19
+00:02:58,300 --> 00:03:04,860
+Khi thấy sự sụt giảm trong việc sử dụng các tính năng cao cấp, bạn phải
+hiểu rằng người dùng đang bước một chân ra khỏi hệ sinh thái của bạn.
+
+20
+00:03:05,750 --> 00:03:11,830
+Góc nhìn UA Marketer số 1: Dấu hiệu rời bỏ lộ ra từ trước — đừng đổ thêm
+ngân sách UA vào cái xô thủng.
+
+21
+00:03:12,050 --> 00:03:21,730
+Trên kênh YouTube, returning viewers hiếm khi biến mất trong 1 đêm: họ vẫn
+theo dõi kênh nhưng chuyển từ xem ngay lúc mới đăng sang 2 tuần mới xem 1
+lần, rồi lướt qua cả thông báo.
+
+22
+00:03:21,950 --> 00:03:31,070
+Trong UA cũng vậy: nếu một nguồn user kéo rất rẻ nhưng Churn Rate vọt cao
+vì user nhanh chóng giãn tần suất mở app, bơm thêm tiền mua user mới chỉ
+là đổ nước vào cái xô thủng.
+
+23
+00:03:31,290 --> 00:03:36,970
+Hãy theo dõi Churn theo từng kênh/campaign và báo sớm cho
+Product/Lifecycle từ giai đoạn Drifting.
+
+24
+00:03:37,860 --> 00:03:44,660
+Công thức trọng tâm: Churn Rate = (Số user trả phí hủy gói trong kỳ / Tổng
+số user trả phí đầu kỳ) × 100%.
+
+25
+00:03:44,880 --> 00:03:49,120
+Giải nghĩa: Thước đo tốc độ 'chảy máu' khách hàng trả phí của app trong
+một tháng hoặc một quý.
+
+26
+00:03:49,340 --> 00:03:59,020
+Ví dụ tính nhanh: Đầu tháng có 1.000 khách trả phí, cuối tháng có 60 người
+hủy gói → Churn Rate = (60 / 1.000) × 100% = 6%/tháng.
+
+27
+00:03:59,240 --> 00:04:07,640
+Ý nghĩa cao thấp: Giảm được vài phần trăm Churn thường giúp doanh thu tăng
+mạnh hơn nhiều so với cố tăng thêm ngân sách kéo khách mới, vì không phải
+liên tục đổ nước vào cái xô thủng.
+
+28
+00:04:08,630 --> 00:04:11,910
+Phần tiếp theo: 2.Chẩn đoán nguyên nhân và neo lại động lực ban đầu.
+
+29
+00:04:12,130 --> 00:04:18,290
+Người dùng chán nản vì rất nhiều lý do đa dạng. Họ có thể bị cạn kiệt nội
+dung do đã khám phá hết những gì ứng dụng cung cấp.
+
+30
+00:04:18,510 --> 00:04:23,950
+Họ có thể bị kiệt sức vì hệ thống trò chơi hóa ép buộc họ phải chạy theo
+các chuỗi ngày thành tích liên tục.
+
+31
+00:04:24,170 --> 00:04:32,410
+Đôi khi, lý do đơn giản là lối sống của họ thay đổi hoặc hệ điều hành trên
+thiết bị vừa cập nhật một tính năng gốc thay thế luôn chức năng ứng dụng
+của bạn.
+
+32
+00:04:33,300 --> 00:04:35,620
+Nguyên tắc ở đây là tuyệt đối không phỏng đoán.
+
+33
+00:04:35,840 --> 00:04:45,440
+Hãy triển khai các biểu mẫu khảo sát ngắn gọn ngay bên trong ứng dụng để
+hỏi trực tiếp lý do họ ít tương tác hơn, đồng thời cung cấp các trường văn
+bản mở để thu thập những vấn đề bạn chưa từng nghĩ tới.
+
+34
+00:04:45,660 --> 00:04:54,300
+Khi kéo người dùng trở lại, đừng gửi những thông báo van nài sáo rỗng. Bạn
+phải neo lại động lực ban đầu, nhắc nhở họ lý do thực sự khiến họ tải ứng
+dụng này từ ngày đầu tiên.
+
+35
+00:04:54,520 --> 00:05:02,040
+Cùng với đó, hãy linh hoạt giới thiệu các trường hợp sử dụng mới liền kề,
+phù hợp với sự thay đổi trong nhu cầu hiện tại của họ để tái thiết lập
+thói quen.
+
+36
+00:05:02,930 --> 00:05:08,450
+Góc nhìn UA Marketer số 2: Brief retargeting cho tệp Drifting: nhắc đúng
+nỗi đau gốc, đừng van nài.
+
+37
+00:05:08,670 --> 00:05:14,830
+Sai lầm hay gặp khi chạy chiến dịch retargeting kéo khách sắp rời bỏ là
+viết brief sướt mướt kiểu 'Chúng tôi nhớ bạn lắm!'.
+
+38
+00:05:15,050 --> 00:05:20,010
+Khán giả không quan tâm app nhớ họ hay không — họ chỉ quan tâm vấn đề của
+họ có được giải quyết tiếp không.
+
+39
+00:05:20,230 --> 00:05:30,150
+UA Marketer nên lấy kết quả khảo sát thật từ team Lifecycle để viết brief
+creative neo lại đúng lý do ban đầu khiến họ tải app (hoặc gợi ý cách dùng
+mới phù hợp nhịp sống hiện tại).
+
+40
+00:05:31,040 --> 00:05:33,440
+Phần tiếp theo: 3.Tôn trọng trải nghiệm rời bỏ.
+
+41
+00:05:33,660 --> 00:05:40,460
+Khi nỗ lực níu kéo thất bại và người dùng quyết định hủy gói, bạn phải
+chấp nhận sự thật. Tuy nhiên, sự rời bỏ không phải lúc nào cũng là vĩnh
+viễn.
+
+42
+00:05:40,680 --> 00:05:49,000
+Rất nhiều khách hàng rời đi chỉ vì yếu tố hoàn cảnh tạm thời như hết nhu
+cầu ngắn hạn hoặc thắt chặt chi tiêu. Khi hoàn cảnh sống thay đổi, họ hoàn
+toàn có thể quay lại.
+
+43
+00:05:49,890 --> 00:05:54,690
+Chiến lược quan trọng nhất lúc này là xây dựng một trải nghiệm hủy gói
+mượt mà và tôn trọng khách hàng.
+
+44
+00:05:54,910 --> 00:06:00,510
+Đội ngũ sản phẩm tuyệt đối không được sử dụng các thông điệp gây cảm giác
+tội lỗi hoặc làm khó dễ quy trình hủy.
+
+45
+00:06:00,730 --> 00:06:08,490
+Việc ép buộc chỉ tạo ra sự tức giận, khiến khách hàng mang theo ác cảm sâu
+sắc với thương hiệu và triệt tiêu hoàn toàn cơ hội thuyết phục họ quay lại
+trong tương lai.
+
+46
+00:06:08,710 --> 00:06:12,950
+Hãy biến khoảnh khắc chia tay thành cơ hội thu thập dữ liệu giá trị để cải
+thiện sản phẩm.
+
+47
+00:06:13,840 --> 00:06:19,680
+Góc nhìn UA Marketer số 3: Chia tay văn minh giống outro tôn trọng khán
+giả — giữ cửa cho Win-back.
+
+48
+00:06:19,900 --> 00:06:26,940
+Không ai thích một app cứ hỏi 'Bạn chắc chắn muốn đánh mất sức khỏe chứ?'
+bằng nút bấm gây tội lỗi hay giấu nút Hủy sau 7 lớp menu.
+
+49
+00:06:27,160 --> 00:06:30,680
+Cũng như trên YouTube: lời tạm biệt lịch sự giữ lại thiện cảm thương hiệu.
+
+50
+00:06:30,900 --> 00:06:41,940
+Với UA Marketer, trải nghiệm hủy gói văn minh giúp bảo vệ điểm rating trên
+App Store (tác động trực tiếp đến tỷ lệ cài đặt của quảng cáo!) và giữ
+thiện cảm để chiến dịch win-back sau này còn cơ hội kéo khách quay lại.
+
+51
+00:06:42,830 --> 00:06:45,550
+Phần tiếp theo: 4.Cái bẫy đắt đỏ của mã giảm giá.
+
+52
+00:06:45,770 --> 00:06:53,290
+Một chiến thuật sai lầm và tuyệt vọng nhất mà các nhà tiếp thị thường làm
+khi đối mặt với tỷ lệ rời bỏ là vung mã giảm giá vô tội vạ.
+
+53
+00:06:54,180 --> 00:07:00,180
+Góc nhìn UA Marketer số 4: Win-back bằng giảm giá sốc: dễ kéo tệp 'ăn xổi'
+và làm lỗ ngân sách UA.
+
+54
+00:07:00,400 --> 00:07:09,360
+Nếu chiến dịch win-back nào cũng chạy banner 'GIẢM 80% QUAY LẠI NGAY', bạn
+đang vô tình dạy khách cũ cứ hủy gói rồi ngồi chờ mã giảm giá — giống kênh
+YouTube sống bằng giveaway.
+
+55
+00:07:09,580 --> 00:07:14,300
+Tệ hơn, những người quay lại chỉ vì rẻ sẽ hủy tiếp ngay khi hết ưu đãi
+hoặc đòi hoàn tiền.
+
+56
+00:07:14,520 --> 00:07:24,040
+Là UA Marketer, hãy kiểm soát chặt offer: ưu tiên viết brief creative 'Bản
+cập nhật lớn kể từ lần cuối bạn ghé thăm' và chỉ scale nhóm có tỷ lệ gia
+hạn sau quay lại tốt.
+
+57
+00:07:24,930 --> 00:07:33,170
+Công thức trọng tâm: Win-back Rate = (Số user đã rời bỏ quay lại trả phí /
+Tổng số user rời bỏ được tiếp cận chiến dịch) × 100%.
+
+58
+00:07:33,390 --> 00:07:39,950
+Giải nghĩa: Đo xem chiến dịch kéo khách cũ quay lại thành công được bao
+nhiêu phần trăm trên tổng số người đã nhận quảng cáo/thông điệp.
+
+59
+00:07:40,170 --> 00:07:50,650
+Ví dụ tính nhanh: Tiếp cận 1.000 khách cũ đã hủy gói bằng chiến dịch giới
+thiệu tính năng mới, có 50 người quay lại trả phí → Win-back Rate = (50 /
+1.000) × 100% = 5%.
+
+60
+00:07:50,870 --> 00:08:01,430
+Ý nghĩa cao thấp: Đừng chỉ nhìn Win-back Rate cao hay thấp: một chiến dịch
+giảm giá 80% có thể kéo tỷ lệ này lên 12% nhưng lỗ vốn vì khách quay lại
+toàn săn rẻ rồi hủy tiếp và đòi hoàn tiền.
+
+61
+00:08:02,420 --> 00:08:11,620
+Việc liên tục tặng mã giảm giá sâu để níu kéo người dùng là một liều thuốc
+độc đối với giá trị vòng đời. Nó rèn luyện cho khách hàng thói quen trì
+hoãn gia hạn để chờ đợi đợt khuyến mãi.
+
+62
+00:08:11,840 --> 00:08:20,480
+Tệ hại hơn, nếu bạn dùng giảm giá để mồi chài những người dùng kém chất
+lượng, tức là những người vốn dĩ không cảm nhận được giá trị thực sự của
+sản phẩm, họ sẽ chỉ mua vì giá rẻ.
+
+63
+00:08:20,700 --> 00:08:25,180
+Ngay khi chu kỳ khuyến mãi kết thúc, tệp khách hàng này sẽ lập tức hủy gói
+thêm một lần nữa.
+
+64
+00:08:26,070 --> 00:08:34,630
+Vòng lặp này tạo ra tỷ lệ rời bỏ đắt đỏ, làm lãng phí dòng tiền tiếp thị,
+tăng tỷ lệ yêu cầu hoàn tiền và làm nhiễu loạn toàn bộ dữ liệu dự phóng
+doanh thu của dự án.
+
+65
+00:08:34,850 --> 00:08:40,290
+Mã giảm giá chỉ nên được sử dụng như một cú hích cuối cùng sau khi mọi nỗ
+lực chứng minh giá trị đã thất bại.
+
+66
+00:08:40,510 --> 00:08:50,910
+Chiến lược lôi kéo thông minh nhất không nằm ở việc hạ giá, mà nằm ở việc
+cập nhật cho người dùng cũ biết về những tính năng mới đã được bổ sung và
+những lỗi kỹ thuật đã được khắc phục triệt để trong suốt thời gian họ vắng
+mặt.
+
+67
+00:08:51,800 --> 00:08:53,240
+Phần tiếp theo: Kết luận.
+
+68
+00:08:53,460 --> 00:09:00,820
+Quản trị việc user rời bỏ không phải là bài toán có thể giải quyết bằng
+các thủ thuật ngắn hạn. Đó là sự thấu hiểu chu kỳ tâm lý của con người.
+
+69
+00:09:01,040 --> 00:09:13,120
+Biết khi nào cần khơi gợi lại thói quen, biết khi nào cần để khách hàng ra
+đi trong sự hài lòng và biết cách bảo vệ giá trị cốt lõi của sản phẩm
+trước cám dỗ giảm giá chính là tư duy phân tích của một UA Marketer thực
+thụ.
+
+70
+00:09:13,340 --> 00:09:20,700
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+71
+00:09:21,590 --> 00:09:25,110
+Chúng ta chốt lại bài số 32 với Tóm tắt 3 ý cốt lõi.
+
+72
+00:09:25,330 --> 00:09:34,770
+Ý thứ 1: Khách hiếm khi rời đi đột ngột: tín hiệu Drifting (giãn cách
+phiên truy cập, lướt thụ động, bỏ qua tính năng Pro, phớt lờ thông báo)
+luôn hiện ra trước khi họ bấm hủy gói.
+
+73
+00:09:34,990 --> 00:09:45,150
+Ý thứ 2: Đừng đoán mò lý do khách chán mà hãy khảo sát ngắn ngay trong
+app, rồi kéo họ lại bằng cách neo đúng động lực ban đầu hoặc gợi ý tình
+huống sử dụng mới — tuyệt đối không van nài sáo rỗng.
+
+74
+00:09:45,370 --> 00:09:54,570
+Ý thứ 3: Tôn trọng trải nghiệm hủy gói (không gây tội lỗi, không làm khó
+dễ) và tránh vung mã giảm giá bừa bãi vì giảm giá rèn thói quen chờ sale
+và thu hút tệp khách chất lượng kém.
+
+75
+00:09:55,510 --> 00:09:59,590
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+76
+00:09:59,810 --> 00:10:09,330
+Việc 1: Bóc tách Churn Rate theo từng nguồn user, kênh và angle quảng cáo
+— mạnh dạn ngừng scale hoặc giảm bid ngay những nguồn có CPA ban đầu rẻ
+nhưng khách rời bỏ hàng loạt ở chu kỳ đầu.
+
+77
+00:10:09,550 --> 00:10:20,750
+Việc 2: Lấy dữ liệu khảo sát lý do giảm tương tác/hủy gói từ team
+Lifecycle & CS để cập nhật lại brief creative Acquisition (tránh hút sai
+kỳ vọng) và Retargeting (nhắc đúng nỗi đau thật).
+
+78
+00:10:20,970 --> 00:10:34,810
+Việc 3: Rà soát toàn bộ creative đang chạy cho tệp Drifting/Win-back: loại
+bỏ ngôn từ gây tội lỗi (guilt-tripping), đồng thời tách 2 hướng A/B test
+rõ ràng: Hướng 1 (Tính năng mới / đã sửa lỗi) vs Hướng 2 (Ưu đãi nhỏ có
+điều kiện).
+
+79
+00:10:35,030 --> 00:10:45,430
+Việc 4: Đánh giá hiệu quả chiến dịch win-back bằng Win-back Rate đi kèm tỷ
+lệ gia hạn tiếp theo và Refund Rate, tuyệt đối không dồn ngân sách chỉ vì
+một offer giảm sâu tạo nhiều lượt mua quay lại ảo.
+
+80
+00:10:46,420 --> 00:11:12,680
+Câu hỏi tự kiểm tra số 1: Khi phát hiện người dùng đang có dấu hiệu giảm
+tương tác (xa lánh), bước đầu tiên đội ngũ nên làm là gì? Đáp án A: Tự
+phỏng đoán một lý do chung chung rồi bắn mã giảm giá cho toàn bộ người
+dùng.. Đáp án B: Triển khai khảo sát ngắn gọn trong app (kèm ô trả lời mở)
+để hỏi thẳng lý do họ ít tương tác.. Đáp án C: Khóa tạm tài khoản vài ngày
+để tạo cảm giác khan hiếm và tò mò.. Đáp án D: Bỏ qua nhóm này vì chắc
+chắn họ sẽ hủy gói dù làm gì đi nữa..
+
+81
+00:11:12,900 --> 00:11:14,260
+Bạn có 5 giây suy nghĩ.
+
+82
+00:11:19,480 --> 00:11:33,720
+Đáp án đúng là B: Triển khai khảo sát ngắn gọn trong app (kèm ô trả lời
+mở) để hỏi thẳng lý do họ ít tương tác.. Giải thích: Nguyên tắc là tuyệt
+đối không phỏng đoán: khảo sát ngắn có ô mở giúp phát hiện đúng nguyên
+nhân thật như cạn nội dung, mệt vì streak hay đổi lối sống.
+
+83
+00:11:34,810 --> 00:12:00,010
+Câu hỏi tự kiểm tra số 2: Vì sao không nên dùng ngôn từ gây cảm giác tội
+lỗi hoặc làm khó dễ khi khách hàng muốn hủy gói? Đáp án A: Vì việc rời bỏ
+có thể chỉ là tạm thời; làm khó dễ sẽ gây tức giận và xóa sạch cơ hội họ
+quay lại sau này.. Đáp án B: Vì điều đó làm tăng thời lượng video hướng
+dẫn hủy gói lên quá 1 phút.. Đáp án C: Vì khách hàng chưa bao giờ đọc chữ
+hiển thị trên màn hình hủy gói.. Đáp án D: Vì hệ thống thanh toán sẽ tự
+động tặng miễn phí 1 năm cho khách hàng..
+
+84
+00:12:00,230 --> 00:12:01,750
+Bạn có 5 giây suy nghĩ.
+
+85
+00:12:06,970 --> 00:12:22,530
+Đáp án đúng là A: Vì việc rời bỏ có thể chỉ là tạm thời; làm khó dễ sẽ gây
+tức giận và xóa sạch cơ hội họ quay lại sau này.. Giải thích: Rời bỏ không
+phải lúc nào cũng vĩnh viễn. Chia tay mượt mà và tôn trọng giúp giữ thiện
+cảm thương hiệu và thu thập dữ liệu quý để sửa sản phẩm.
+
+86
+00:12:23,620 --> 00:12:46,230
+Câu hỏi tự kiểm tra số 3: Tác hại nguy hiểm của việc vung mã giảm giá sâu
+để níu kéo người dùng rời bỏ là gì? Đáp án A: Làm ứng dụng bị giảm điểm
+hiển thị hình ảnh trên mạng xã hội.. Đáp án B: Khiến người dùng hiện tại
+tự nguyện nâng cấp lên gói đắt nhất.. Đáp án C: Rèn thói quen trì hoãn gia
+hạn chờ khuyến mãi, hút tệp mua vì rẻ rồi hủy tiếp và làm nhiễu dự phóng
+doanh thu.. Đáp án D: Giúp loại bỏ hoàn toàn tỷ lệ yêu cầu hoàn tiền trong
+dự án..
+
+87
+00:12:46,450 --> 00:12:48,050
+Bạn có 5 giây suy nghĩ.
+
+88
+00:12:53,270 --> 00:13:06,510
+Đáp án đúng là C: Rèn thói quen trì hoãn gia hạn chờ khuyến mãi, hút tệp
+mua vì rẻ rồi hủy tiếp và làm nhiễu dự phóng doanh thu.. Giải thích: Giảm
+giá vô tội vạ biến win-back thành vòng lặp rời bỏ đắt đỏ, tăng yêu cầu
+hoàn tiền và phá hỏng dữ liệu dự báo doanh thu.
+
+89
+00:13:07,600 --> 00:13:30,930
+Câu hỏi tự kiểm tra số 4: Theo bài viết, chiến lược kéo người dùng cũ quay
+lại thông minh nhất là gì? Đáp án A: Gửi thông báo van nài mỗi ngày cho
+đến khi họ mở lại ứng dụng.. Đáp án B: Đổi tên ứng dụng liên tục để người
+dùng cũ tưởng là app mới.. Đáp án C: Chỉ dùng mã giảm giá từ 70% trở lên
+ngay từ thông báo đầu tiên.. Đáp án D: Cập nhật cho họ biết những tính
+năng mới đã bổ sung và lỗi kỹ thuật đã khắc phục từ lúc họ vắng mặt..
+
+90
+00:13:31,150 --> 00:13:32,510
+Bạn có 5 giây suy nghĩ.
+
+91
+00:13:37,730 --> 00:13:51,970
+Đáp án đúng là D: Cập nhật cho họ biết những tính năng mới đã bổ sung và
+lỗi kỹ thuật đã khắc phục từ lúc họ vắng mặt.. Giải thích: Mã giảm giá chỉ
+nên là cú hích cuối cùng sau khi mọi nỗ lực chứng minh giá trị đã thất
+bại; thuyết phục bằng cải tiến thật mới kéo được khách chất lượng.
+
+92
+00:13:53,060 --> 00:13:58,740
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+32: Sự thật về tỷ lệ rời bỏ.
+
+93
+00:13:58,960 --> 00:14:04,720
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

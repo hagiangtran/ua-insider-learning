@@ -1,0 +1,559 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:08.880
+Chào mừng bạn đến với bài giảng đầy đủ số 4 trong lộ trình UA Insider: Mô
+hình kiếm tiền trong ứng dụng: Ads, IAP, Subscription, Freemium....
+
+2
+00:00:09.100 --> 00:00:20.380
+Bài học này thuộc Chặng 1, trọng tâm về Tư duy & Nền tảng ngành UA, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:21.520 --> 00:00:25.760
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:25.980 --> 00:00:32.940
+Với UA Marketer, chọn kênh chạy ads, đặt mục tiêu ROAS hay viết brief cho
+editor đều phụ thuộc trực tiếp vào cách app kiếm tiền.
+
+5
+00:00:33.160 --> 00:00:42.360
+Giống như chọn cần câu và mồi trước khi thả dây (câu cá nhỏ ăn nhanh hay
+câu cá lớn cần chờ), bài này tổng hợp 4 mô hình kiếm tiền phổ biến nhất để
+bạn hoạch định chiến lược UA đúng ngay từ đầu.
+
+6
+00:00:43.300 --> 00:01:05.020
+Thuật ngữ số 1: Ads (Banner / Interstitial / Rewarded Video / Native Ads).
+Định dạng quảng cáo trong game/app mà người dùng TỰ NGUYỆN xem hết 15–30s
+để đổi lấy phần thưởng (mạng chơi, vàng, mở khóa tính năng). Thường mang
+về eCPM cao và giữ chân user tốt hơn Interstitial — khi chạy trên Ad
+Network, bạn cần hiểu user ở vị trí này có tâm thế sẵn sàng xem trọn vẹn
+thông điệp.
+
+7
+00:01:05.240 --> 00:01:26.120
+Thuật ngữ số 2: eCPM. Doanh thu quảng cáo thực tế mà nhà phát hành app thu
+được trên mỗi 1.000 lượt hiển thị quảng cáo trong app (quy đổi mọi mô hình
+tính tiền về cùng 1 thước đo). Nắm chắc eCPM theo từng quốc gia giúp bạn
+phân bổ ngân sách đúng thị trường có giá trị cao (Tier 1) và báo động sớm
+cho team Monetization nếu app bị Ad Limit/tụt eCPM.
+
+8
+00:01:26.340 --> 00:01:44.020
+Thuật ngữ số 3: IAP (In-App Purchase). Mô hình bán vật phẩm, tiền ảo, tính
+năng nâng cấp hoặc gói VIP ngay bên trong ứng dụng/game. Bạn cần tối ưu sự
+kiện mua hàng (Purchase/Value Optimization) trên Meta/Google và brief
+creative nhắm đúng nhóm người dùng có khả năng chi trả thay vì tệp ham
+miễn phí.
+
+9
+00:01:44.960 --> 00:02:01.700
+Thuật ngữ số 4: Subscription. Người dùng trả phí định kỳ (tuần/tháng/năm)
+để mở khóa tính năng app (thường kèm gói dùng thử miễn phí 3–7 ngày). UA
+Marketer phải đo sâu tới Trial Start, Conversion sang trả phí và tỷ lệ gia
+hạn (Renewal), chứ không dừng lại ở CPI hay lượt tải.
+
+10
+00:02:01.920 --> 00:02:16.490
+Thuật ngữ số 5: Churn Rate. Phần trăm người dùng ngừng sử dụng, hủy gói
+đăng ký hoặc xóa app sau một khoảng thời gian nhất định. Giúp bạn kiểm tra
+chất lượng nguồn user từng kênh/creative: kênh nào CPI rẻ nhưng Churn ngày
+đầu quá cao thường do lệch tệp hoặc quảng cáo gây hiểu nhầm kỳ vọng.
+
+11
+00:02:16.710 --> 00:02:31.910
+Thuật ngữ số 6: Freemium. Cho tải và dùng miễn phí các tính năng cơ bản,
+nhưng thu tiền nếu muốn mở khóa tính năng cao cấp hoặc bỏ quảng cáo. Khi
+lập kế hoạch test creative, cần chia nhóm góc độ nhấn mạnh lợi ích miễn
+phí (kéo lượng) và góc độ nhấn mạnh giá trị bản Pro (kéo chất lượng trả
+tiền).
+
+12
+00:02:32.130 --> 00:02:46.440
+Thuật ngữ số 7: Onboarding. Những màn hình đầu tiên chào đón và hướng dẫn
+người dùng khi họ vừa mở app lần đầu tiên. Là điểm rơi của traffic quảng
+cáo. UA Marketer phải kiểm tra xem thông điệp trong creative có khớp với
+trải nghiệm Onboarding hay không để chặn đứt gãy phễu.
+
+13
+00:02:47.380 --> 00:02:51.940
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+14
+00:02:52.830 --> 00:03:00.190
+Làm app mà không nghĩ đến chuyện kiếm tiền thì... cũng được thôi, nhưng
+không phải mình. Nên bài này chúng ta sẽ cùng nhau bàn về cách kiếm tiền
+trong ứng dụng.
+
+15
+00:03:00.410 --> 00:03:06.010
+Việc chọn mô hình kiếm tiền ngay từ đầu giống như đi câu cá. Bạn cần biết
+mình đang câu ở đâu – hồ nhỏ hay biển lớn?
+
+16
+00:03:06.230 --> 00:03:17.190
+Bạn muốn câu loại cá nào – cá bé tầng nông cắn mồi rất nhanh hay cá to
+tầng thấp nhưng cần chờ lâu mới cắn mồi? Từ đó, bạn mới biết nên chuẩn bị
+mồi gì, câu vào giờ nào, dùng cần câu loại nào cho phù hợp.
+
+17
+00:03:18.080 --> 00:03:18.880
+App cũng vậy.
+
+18
+00:03:19.100 --> 00:03:29.980
+Tùy vào loại sản phẩm, thị trường và user mục tiêu mà bạn chọn mô hình
+kiếm tiền khác nhau: chạy quảng cáo (Ads), bán tính năng (IAP), thu phí
+định kỳ (Subscription), hay để dùng miễn phí rồi upsell dần (Freemium).
+
+19
+00:03:30.200 --> 00:03:37.480
+Bài viết này sẽ chia sẻ góc nhìn cá nhân của mình về từng mô hình – ưu
+nhược điểm, và quan trọng hơn: nó ảnh hưởng đến chiến lược UA như thế nào.
+
+20
+00:03:38.370 --> 00:03:40.850
+Phần tiếp theo: 1. Ads: Kiếm tiền từ quảng cáo.
+
+21
+00:03:41.070 --> 00:03:48.830
+Phổ biến nhất với các app free, nhất là app game, app tiện ích. Doanh thu
+đến từ các mạng quảng cáo như AdMob, Max, Unity Ads, AppLovin...
+
+22
+00:03:49.050 --> 00:03:50.010
+Các loại ads:
+
+23
+00:03:50.230 --> 00:03:50.950
+• Banner
+
+24
+00:03:51.840 --> 00:03:54.320
+• Interstitial (quảng cáo toàn màn hình)
+
+25
+00:03:54.540 --> 00:03:55.820
+• Rewarded video
+
+26
+00:03:56.040 --> 00:03:57.160
+• Native ads
+
+27
+00:03:58.050 --> 00:04:03.250
+Góc nhìn UA Marketer số 1: Hiểu 4 vị trí ads để vừa mua traffic vừa tính
+bài toán thu hồi vốn.
+
+28
+00:04:03.470 --> 00:04:14.510
+App miễn phí kiếm tiền từ 4 dạng quảng cáo: Banner (dải nhỏ), Interstitial
+(che toàn màn hình), Native ads (hòa vào giao diện) và Rewarded video
+(user chủ động xem hết video để nhận thưởng như mạng chơi, xu...).
+
+29
+00:04:14.730 --> 00:04:31.210
+Góc nhìn UA Marketer có 2 chiều: một là nắm cách app đối tác kiếm tiền nhờ
+tần suất xem ads của user bạn kéo về; hai là khi mua quảng cáo chạy trên
+Interstitial/Rewarded của mạng khác, bạn phải brief team editor làm nhịp
+rõ ràng và có endcard/CTA sắc nét cho khung hình tập trung toàn màn hình.
+
+30
+00:04:32.100 --> 00:04:32.820
+Ưu điểm:
+
+31
+00:04:33.040 --> 00:04:35.280
+• Càng nhiều user, doanh thu ads càng cao
+
+32
+00:04:35.500 --> 00:04:37.980
+• User không cần mua gì, chỉ cần xem ads
+
+33
+00:04:38.870 --> 00:04:39.590
+Nhược điểm:
+
+34
+00:04:39.810 --> 00:04:41.410
+• User chất lượng thường thấp hơn
+
+35
+00:04:41.630 --> 00:04:45.070
+• Phụ thuộc nhiều vào match rate, show rate, eCPM của ad network
+
+36
+00:04:45.960 --> 00:04:51.880
+Góc nhìn UA Marketer số 2: 3 chỉ số bên Monetization có thể khiến chiến
+dịch UA bỗng dưng… lỗ.
+
+37
+00:04:52.100 --> 00:05:07.380
+Khi làm việc với team Monetization trên app kiếm tiền bằng Ads, bạn cần
+theo dõi 3 chỉ số này: match rate (tỉ lệ mạng ads tìm được quảng cáo phù
+hợp trả về), show rate (tỉ lệ quảng cáo thực sự hiển thị được tới user) và
+eCPM (số tiền app thu được trên mỗi 1.000 lượt hiển thị ads).
+
+38
+00:05:07.600 --> 00:05:17.040
+Nếu eCPM hoặc show rate tụt mạnh, doanh thu mỗi user giảm dù CPI của bạn
+không đổi — lúc đó UA Marketer phải chủ động hạ bid hoặc rà soát lại thị
+trường.
+
+39
+00:05:17.930 --> 00:05:18.970
+UA cần lưu ý:
+
+40
+00:05:19.190 --> 00:05:21.270
+• Tìm nguồn user có thói quen xem ads
+
+41
+00:05:21.490 --> 00:05:26.850
+• Theo dõi metric: impressions/user, ARPU, eCPM, LTV, CPI
+
+42
+00:05:27.740 --> 00:05:30.860
+Phần tiếp theo: 2. In-App Purchase (IAP): Bán hàng trong app.
+
+43
+00:05:31.080 --> 00:05:39.080
+User dùng miễn phí, nhưng muốn có trải nghiệm tốt hơn thì phải mua. Thường
+dùng trong game (mua vật phẩm, nâng cấp...) hoặc app tiện ích (mua bổ sung
+tính năng).
+
+44
+00:05:39.300 --> 00:05:39.940
+Ưu điểm:
+
+45
+00:05:40.160 --> 00:05:41.760
+• Doanh thu trực tiếp từ user
+
+46
+00:05:42.650 --> 00:05:44.650
+• Khá linh hoạt trong việc thiết kế gói bán
+
+47
+00:05:44.870 --> 00:05:45.590
+Nhược điểm:
+
+48
+00:05:45.810 --> 00:05:47.250
+• Phần lớn user không mua
+
+49
+00:05:48.140 --> 00:05:49.980
+• Phụ thuộc nhiều vào tỉ lệ conversion
+
+50
+00:05:50.200 --> 00:05:51.320
+UA cần lưu ý:
+
+51
+00:05:51.540 --> 00:05:54.580
+• Đánh giá user theo LTV, ROI chính xác
+
+52
+00:05:55.470 --> 00:05:57.630
+• Tìm nguồn user có xu hướng chi tiêu cao
+
+53
+00:05:58.520 --> 00:06:02.040
+Phần tiếp theo: 3. Subscription: Thu tiền theo tháng/năm.
+
+54
+00:06:02.260 --> 00:06:08.980
+User đăng ký trả phí để dùng toàn bộ tính năng của app. Phổ biến trong các
+app AI, productivity, học tập, Tool...
+
+55
+00:06:09.200 --> 00:06:09.920
+Ưu điểm:
+
+56
+00:06:10.140 --> 00:06:11.660
+• Doanh thu ổn định, dài hạn
+
+57
+00:06:12.550 --> 00:06:15.350
+• Tỷ suất LTV cao nếu giữ được user
+
+58
+00:06:15.570 --> 00:06:16.290
+Nhược điểm:
+
+59
+00:06:16.510 --> 00:06:17.950
+• Đòi hỏi chất lượng app cao
+
+60
+00:06:18.840 --> 00:06:21.720
+• Tỷ lệ hủy subscription cao nếu onboarding tệ
+
+61
+00:06:22.610 --> 00:06:27.090
+Góc nhìn UA Marketer số 3: Cẩn thận bẫy 'hứa quá đà' trong brief cho app
+Subscription.
+
+62
+00:06:27.310 --> 00:06:32.030
+App AI, học tập hay Tool thường cho dùng thử (trial) rồi mới thu phí
+tháng/năm.
+
+63
+00:06:32.250 --> 00:06:43.530
+Nếu bạn duyệt một creative phóng đại quá xa thực tế (giống clickbait gây
+thất vọng trên YouTube), user tải về xong thấy khác xa quảng cáo và hủy
+gói ngay ở bước onboarding — đẩy churn rate tăng vọt, phá hỏng ROAS dài
+hạn.
+
+64
+00:06:43.750 --> 00:06:47.510
+Hãy làm việc sát với Product để đảm bảo lời hứa trong ads khớp với trải
+nghiệm thật.
+
+65
+00:06:48.400 --> 00:06:49.440
+UA cần lưu ý:
+
+66
+00:06:49.660 --> 00:06:51.980
+• Theo dõi conversion sau trial, churn rate
+
+67
+00:06:52.200 --> 00:06:55.720
+• Tối ưu creative, targeting để thu hút user sẵn sàng chi tiền
+
+68
+00:06:56.610 --> 00:06:59.730
+Phần tiếp theo: 4. Freemium: Dùng thử trước, trả phí sau.
+
+69
+00:06:59.950 --> 00:07:08.670
+App cho dùng miễn phí một số tính năng. Muốn dùng đủ, user phải mua gói
+hoặc sub. Cách làm phổ biến để thu hút lượt cài, sau đó chạy flow
+onboarding để đẩy conversion.
+
+70
+00:07:08.890 --> 00:07:09.610
+Ưu điểm:
+
+71
+00:07:09.830 --> 00:07:12.470
+• Lượt cài cao, dễ test AB, thu thập data
+
+72
+00:07:13.360 --> 00:07:15.120
+• Tối ưu được conversion funnel
+
+73
+00:07:15.340 --> 00:07:16.060
+Nhược điểm:
+
+74
+00:07:16.280 --> 00:07:17.960
+• Cần thiết kế onboarding khéo
+
+75
+00:07:18.850 --> 00:07:21.250
+• Nếu free tính năng quá tốt, user không mua
+
+76
+00:07:21.470 --> 00:07:22.590
+UA cần lưu ý:
+
+77
+00:07:22.810 --> 00:07:24.570
+• Tối ưu cost install ban đầu
+
+78
+00:07:25.460 --> 00:07:27.700
+• Theo dõi conversion từ free đến pay user
+
+79
+00:07:28.590 --> 00:07:33.790
+Góc nhìn UA Marketer số 4: Tối ưu phễu Freemium: vừa kéo quy mô vừa nhắm
+khoảnh khắc nâng cấp.
+
+80
+00:07:34.010 --> 00:07:39.450
+Freemium giống như các phần mềm dựng phim bạn từng dùng (bản cơ bản miễn
+phí, hiệu ứng xịn thì nâng cấp Pro).
+
+81
+00:07:39.670 --> 00:07:50.470
+Với mô hình này, UA Marketer không thể chỉ đếm install — bạn phải theo dõi
+sát tỉ lệ chuyển đổi từ free lên pay user và trao đổi với Product nếu phần
+free quá 'ngon' khiến user không chịu mua gói.
+
+82
+00:07:50.690 --> 00:07:56.690
+Trong brief creative, hãy yêu cầu làm nổi bật đúng tính năng trả phí giải
+quyết nỗi đau để kéo user sẵn sàng nâng cấp.
+
+83
+00:07:57.580 --> 00:07:58.940
+Phần tiếp theo: Kết lại.
+
+84
+00:07:59.160 --> 00:08:03.000
+Không có mô hình nào là tốt nhất. Mỗi sản phẩm phù hợp với cách kiếm tiền
+khác nhau.
+
+85
+00:08:03.220 --> 00:08:12.580
+Việc hiểu rõ mô hình monetization sẽ giúc UA lên chiến lược phù hợp, tính
+toán được ROAS mục tiêu, biết rõ khi nào CPI thấp mà vô nghĩa, khi nào có
+thể scale.
+
+86
+00:08:12.800 --> 00:08:19.760
+Bài sau trong chuỗi #UAInsider sẽ là về CPI, Retention & LTV – các chỉ số
+cốt lõi quyết định hiệu quả UA.
+
+87
+00:08:20.650 --> 00:08:23.770
+Chúng ta chốt lại bài số 4 với Tóm tắt 3 ý cốt lõi.
+
+88
+00:08:23.990 --> 00:08:37.270
+Ý thứ 1: Bốn mô hình kiếm tiền chính của app gồm: Ads (quảng cáo trong
+app), IAP (bán vật phẩm/tính năng lẻ), Subscription (thu phí định kỳ
+tháng/năm) và Freemium (dùng miễn phí một phần rồi nâng cấp bản trả phí).
+
+89
+00:08:37.490 --> 00:08:49.330
+Ý thứ 2: Không có mô hình nào tối ưu tuyệt đối — mỗi mô hình quyết định
+một bài toán kinh tế khác nhau (Ads dễ gom volume nhưng doanh thu/user
+thấp hơn; Subscription bền vững dài hạn nhưng đòi hỏi onboarding và giữ
+chân tốt).
+
+90
+00:08:49.550 --> 00:08:58.990
+Ý thứ 3: Hiểu đúng mô hình kiếm tiền giúp UA Marketer đặt chuẩn KPI, chọn
+geo/kênh hợp lý, viết brief creative sát sản phẩm và tính chính xác điểm
+hòa vốn ROAS.
+
+91
+00:08:59.930 --> 00:09:03.930
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+92
+00:09:04.150 --> 00:09:15.910
+Việc 1: Ghi rõ mô hình kiếm tiền của app ngay ở đầu bản kế hoạch UA để xác
+định ưu tiên: kéo volume/engagement (Ads), tối ưu buyer intent (IAP), hay
+quản trị trial & giữ chân (Subscription).
+
+93
+00:09:16.130 --> 00:09:28.610
+Việc 2: Họp định kỳ với team Monetization để cập nhật eCPM, match rate,
+show rate (với app Ads) hoặc free-to-paid conversion & churn rate (với
+Subscription/Freemium) trước khi điều chỉnh bid/ngân sách.
+
+94
+00:09:28.830 --> 00:09:38.190
+Việc 3: Rà soát độ khớp giữa creative ads và màn hình onboarding thật
+trong app; thẳng tay loại bỏ các góc quảng cáo 'nổ' quá lố để bảo vệ chất
+lượng user và hạn chế hủy gói.
+
+95
+00:09:38.410 --> 00:09:48.650
+Việc 4: Viết brief tách riêng format cho từng vị trí chạy: ví dụ nếu mua
+inventory Rewarded/Interstitial thì yêu cầu rõ thông điệp cốt lõi, nhịp
+nhanh và endcard có CTA rõ ràng.
+
+96
+00:09:49.640 --> 00:10:08.300
+Câu hỏi tự kiểm tra số 1: Bốn loại quảng cáo phổ biến trong mô hình kiếm
+tiền bằng Ads được liệt kê trong bài là gì? Đáp án A: Banner,
+Interstitial, Rewarded video, Native ads. Đáp án B: Pop-up, Email, SMS,
+Billboard. Đáp án C: Livestream, Affiliate, SEO, PR. Đáp án D: Trial,
+Annual plan, Bundle, Discount.
+
+97
+00:10:08.520 --> 00:10:09.880
+Bạn có 5 giây suy nghĩ.
+
+98
+00:10:15.100 --> 00:10:26.460
+Đáp án đúng là A: Banner, Interstitial, Rewarded video, Native ads. Giải
+thích: Bài viết liệt kê 4 loại ads gồm: Banner, Interstitial (quảng cáo
+toàn màn hình), Rewarded video và Native ads.
+
+99
+00:10:27.550 --> 00:10:44.030
+Câu hỏi tự kiểm tra số 2: Mô hình kiếm tiền nào phổ biến nhất trong các
+app AI, productivity, học tập hoặc Tool? Đáp án A: Chỉ gắn Banner ads. Đáp
+án B: Bán vật phẩm game theo lượt. Đáp án C: Subscription (thu tiền theo
+tháng/năm). Đáp án D: Không thu tiền người dùng dưới mọi hình thức.
+
+100
+00:10:44.250 --> 00:10:45.770
+Bạn có 5 giây suy nghĩ.
+
+101
+00:10:50.990 --> 00:11:05.710
+Đáp án đúng là C: Subscription (thu tiền theo tháng/năm). Giải thích: Mô
+hình Subscription (thu phí định kỳ tháng/năm) phổ biến ở các app AI,
+productivity, học tập và Tool, đem lại doanh thu ổn định, dài hạn nếu giữ
+được user.
+
+102
+00:11:06.800 --> 00:11:26.200
+Câu hỏi tự kiểm tra số 3: Đâu là nhược điểm của mô hình Freemium mà UA
+Marketer cần lưu ý khi làm việc với Product? Đáp án A: Rất khó có lượt cài
+ban đầu. Đáp án B: Không thể chạy thử nghiệm A/B testing. Đáp án C: Hoàn
+toàn không thu thập được dữ liệu người dùng. Đáp án D: Nếu để miễn phí các
+tính năng quá tốt, user sẽ không mua gói trả phí.
+
+103
+00:11:26.420 --> 00:11:27.860
+Bạn có 5 giây suy nghĩ.
+
+104
+00:11:33.080 --> 00:11:46.280
+Đáp án đúng là D: Nếu để miễn phí các tính năng quá tốt, user sẽ không mua
+gói trả phí. Giải thích: Freemium có ưu điểm là lượt cài cao và dễ test
+A/B, nhưng cần onboarding khéo và nếu phần free quá tốt thì user không có
+lý do nâng cấp.
+
+105
+00:11:47.370 --> 00:12:10.010
+Câu hỏi tự kiểm tra số 4: Vì sao tác giả so sánh việc chọn mô hình kiếm
+tiền giống như đi câu cá? Đáp án A: Vì làm app phải ngồi chờ may mắn mới
+có người tải. Đáp án B: Vì cần biết mình câu ở đâu, nhắm loại cá nào (cá
+bé cắn nhanh hay cá to chờ lâu) để chuẩn bị mồi và cách câu phù hợp. Đáp
+án C: Vì ai đi câu cũng chỉ nên dùng một loại cần câu đắt nhất. Đáp án D:
+Vì không ai có thể dự đoán trước chiến lược UA.
+
+106
+00:12:10.230 --> 00:12:11.750
+Bạn có 5 giây suy nghĩ.
+
+107
+00:12:16.970 --> 00:12:32.950
+Đáp án đúng là B: Vì cần biết mình câu ở đâu, nhắm loại cá nào (cá bé cắn
+nhanh hay cá to chờ lâu) để chuẩn bị mồi và cách câu phù hợp. Giải thích:
+Tùy sản phẩm, thị trường và user mục tiêu mà chọn mô hình kiếm tiền phù
+hợp, từ đó quyết định chiến lược UA, brief creative và mục tiêu doanh thu
+tương ứng.
+
+108
+00:12:34.040 --> 00:12:42.280
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+4: Mô hình kiếm tiền trong ứng dụng: Ads, IAP, Subscription, Freemium....
+
+109
+00:12:42.500 --> 00:12:50.580
+Hẹn gặp bạn ở bài tiếp theo: CPI: Chỉ số đầu tiên bạn biết – nhưng dễ
+khiến bạn hiểu sai nhất. Xin ghi công toàn bộ nội dung gốc thuộc về tác
+giả Long Phan.

@@ -1,0 +1,719 @@
+1
+00:00:00,400 --> 00:00:12,880
+Chào mừng bạn đến với tài liệu bổ sung BS4 trong lộ trình UA Insider:
+Unity Ads Playbook: Setup MMP, Install/ROAS/Testing/Retention & Creative
+Packs.
+
+2
+00:00:13,100 --> 00:00:23,660
+Bài giảng này được biên soạn từ nguồn Google Slides nội bộ (UNITY ADS),
+giữ trọn 100 phần trăm nội dung gốc kèm phần phân tích góc nhìn UA
+Marketer và câu hỏi tự kiểm tra cuối bài.
+
+3
+00:00:24,800 --> 00:00:28,400
+Trước khi đi vào chi tiết, chúng ta cùng nắm bối cảnh ở phần Trước khi
+đọc.
+
+4
+00:00:28,620 --> 00:00:51,280
+Playbook 24 slide vận hành Unity Ads từ con số 0: tích hợp MMP
+(AppsFlyer/Adjust), hiểu 4 loại chiến dịch (Install, ROAS, Creative
+Testing, Retention), chọn Optimization Window (D0/D7/D28), xây ma trận
+Creative Packs (6–10 pack khởi đầu, tối đa 3 Learning cùng lúc) và quy tắc
+chỉnh budget/target ±15%.
+
+5
+00:00:52,220 --> 00:01:09,660
+Thuật ngữ số 1: MMP. Đối tác đo lường bên thứ ba độc lập (như AppsFlyer,
+Adjust, Singular) đứng giữa xác nhận lượt cài đặt và doanh thu đến từ kênh
+quảng cáo nào. Công cụ làm việc hằng ngày của UA Marketer (thay cho việc
+chỉ nhìn số liệu tự báo của Facebook/TikTok) để chống đếm trùng và phát
+hiện gian lận.
+
+6
+00:01:09,880 --> 00:01:27,140
+Thuật ngữ số 2: AppsFlyer. Đối tác đo lường bên thứ ba độc lập (như
+AppsFlyer, Adjust, Singular) đứng giữa xác nhận lượt cài đặt và doanh thu
+đến từ kênh quảng cáo nào. Công cụ làm việc hằng ngày của UA Marketer
+(thay cho việc chỉ nhìn số liệu tự báo của Facebook/TikTok) để chống đếm
+trùng và phát hiện gian lận.
+
+7
+00:01:27,360 --> 00:01:50,460
+Thuật ngữ số 3: ROAS. Tỷ lệ doanh thu thu về trên mỗi đồng chi cho quảng
+cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) × 100%. Ví dụ ROAS 120%
+nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn quyết định tăng tiền
+(Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS theo mốc ngày (D0, D7,
+D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+8
+00:01:51,400 --> 00:02:10,180
+Thuật ngữ số 4: CPI. Chi phí trung bình để có được 1 lượt cài đặt app.
+Công thức: Tổng tiền quảng cáo ÷ Số lượt cài đặt. Giống 'giá vốn để có 1
+người đăng ký mới'. Là UA Marketer, bạn không chỉ săn CPI rẻ mà luôn phải
+đối chiếu CPI với chất lượng user (Retention, LTV) để tránh kéo về người
+dùng tải xong xóa.
+
+9
+00:02:10,400 --> 00:02:28,160
+Thuật ngữ số 5: Playable. Định dạng quảng cáo tương tác ngắn (thường
+15–30s) cho phép người dùng bấm chơi thử mini-game ngay trên quảng cáo
+trước khi tải app. Định dạng bắt buộc phải test trên các Ad Network như
+AppLovin/Unity/ironSource vì thường kéo về IPM và chất lượng user cao vượt
+trội.
+
+10
+00:02:28,380 --> 00:02:44,670
+Thuật ngữ số 6: Endcard. Khung hình cuối cùng của video quảng cáo hiển thị
+logo app, nút kêu gọi hành động (Install/Play Now), sao đánh giá hoặc
+minigame nhỏ. Một hạng mục A/B test rẻ nhưng lợi hại: giữ nguyên thân
+video đang thắng, chỉ đặt team làm thêm Endcard mới để tối ưu thêm CVR
+phút chót.
+
+11
+00:02:45,610 --> 00:03:03,470
+Thuật ngữ số 7: Learning Phase. Khoảng thời gian đầu (thường cần ~50 sự
+kiện tối ưu trong 7 ngày trên Meta) để thuật toán AI tìm hiểu xem nhóm
+người nào hợp với quảng cáo của bạn. Kỷ luật thép của người chạy ads: đừng
+táy máy sửa ngân sách, bid hoặc tắt/bật campaign liên tục khi thuật toán
+chưa học xong, vì nó sẽ reset lại từ đầu.
+
+12
+00:03:03,690 --> 00:03:24,900
+Thuật ngữ số 8: Creative Fatigue. Hiện tượng một video quảng cáo từng chạy
+rất hiệu quả nhưng sau một thời gian bị giảm CTR, tăng CPI/CPA do người
+dùng đã xem quá nhiều lần. UA Marketer theo dõi Frequency, CPM và CTR mỗi
+ngày để phát hiện sớm dấu hiệu bão hòa và chủ động đặt hàng concept/biến
+thể mới TRƯỚC khi hiệu quả tụt dốc.
+
+13
+00:03:25,840 --> 00:03:43,480
+Thuật ngữ số 9: Retention. Phần trăm người dùng vẫn quay lại mở app sau 1
+ngày (D1), 7 ngày (D7), hoặc 30 ngày (D30) kể từ lúc cài đặt. Giống chỉ số
+Returning Viewers trên YouTube. Dù bạn chạy ads giỏi đến đâu, nếu sản phẩm
+Retention D1/D7 quá thấp thì không bao giờ scale có lãi bền vững được.
+
+14
+00:03:43,700 --> 00:04:01,350
+Thuật ngữ số 10: A/B Testing. So sánh 2 phiên bản (A và B) chỉ khác nhau
+ĐÚNG 1 yếu tố để đo xem bản nào hiệu quả hơn bằng dữ liệu. Y hệt tính năng
+A/B test thumbnail/tiêu đề trên YouTube! Quy tắc sống còn của UA: test có
+kiểm soát (chỉ đổi 1 biến), đủ ngân sách/mẫu thống kê rồi mới chốt winner.
+
+15
+00:04:02,290 --> 00:04:06,450
+Slide 01: UNITY ADS — Điều kiện mở khóa Campaign.
+
+16
+00:04:06,670 --> 00:04:39,230
+UNITY ADS Hiện tại để mở được các loại camp khác thì bắt buộc phải chạy
+camp CPI đầu tiên - Camp IAA ROAS: Đủ 200 install/geo từ khi chạy camp CPI
+thì sẽ eligible tạo camp ROAS (bất cứ geo nào đủ 200 install thì sẽ
+available để add vào camp ROAS) - Camp IAP ROAS: đủ 10 depositors/geo
+(unique paid users) - Camp D7 Retention: đủ 100 install/geo và D7
+retention > 1% ● Sắp tới Unity sẽ launch feature cho phép test camp ROAS
+ngay từ đầu Update: Đã có thể lên camp ROAS ngày từ đầu
+
+17
+00:04:39,450 --> 00:04:46,970
+Ghi chú: Unity Ads cực mạnh cho game/app IAA. Nắm rõ điều kiện unlock giúp
+UA Marketer phân bổ ngân sách test không bị kẹt.
+
+18
+00:04:47,860 --> 00:04:52,340
+Góc nhìn UA Marketer số 1: Cách mở khóa nhanh ROAS trên Unity Ads.
+
+19
+00:04:52,560 --> 00:05:06,160
+Trên Unity Ads, để chạy được camp ROAS trước đây bắt buộc tích lũy đủ
+ngưỡng (200 install/geo cho IAA ROAS, 10 depositors/geo cho IAP ROAS, 100
+install/geo + D7 > 1% cho Retention).
+
+20
+00:05:06,380 --> 00:05:13,500
+Dù Unity đã cập nhật cho phép chạy ROAS sớm, bạn vẫn cần theo dõi sát dữ
+liệu hậu cài đặt qua MMP để máy học không bị đói tín hiệu.
+
+21
+00:05:14,390 --> 00:05:17,990
+Slide 02: Tạo campaign cho app mới chưa có trên Unity.
+
+22
+00:05:18,210 --> 00:05:21,250
+1 2 3 Tạo campaign cho app mới, chưa có trên Unity
+
+23
+00:05:21,470 --> 00:05:25,950
+Ghi chú: Luôn kiểm tra đúng App Store / Google Play ID trước khi tạo
+campaign.
+
+24
+00:05:26,840 --> 00:05:29,640
+Slide 03: Giao diện khai báo thông tin ứng dụng.
+
+25
+00:05:29,860 --> 00:05:33,940
+Màn hình cấu hình thông tin app trên Unity Ads (slide gốc chỉ chứa hình
+ảnh).
+
+26
+00:05:34,160 --> 00:05:37,760
+Ghi chú: Bấm vào ảnh để mở Lightbox phóng to 1:1 xem từng trường điền.
+
+27
+00:05:38,650 --> 00:05:42,010
+Slide 04: Chọn MMP: Adjust hoặc AppsFlyer.
+
+28
+00:05:42,230 --> 00:05:45,110
+Chọn MMP: Adjust hoặc Appsflyer
+
+29
+00:05:45,330 --> 00:05:49,490
+Ghi chú: MMP là bắt buộc để chạy được ROAS trên Unity Ads.
+
+30
+00:05:50,380 --> 00:05:53,500
+Slide 05: Lấy Attribution Link từ AppsFlyer.
+
+31
+00:05:53,720 --> 00:06:00,040
+Vào Appsflyer, phần config attribution link, paste click URL, unity sẽ tự
+gen ra link bên dưới
+
+32
+00:06:00,260 --> 00:06:05,460
+Ghi chú: Copy chính xác Click URL để không bị mất lượt ghi nhận cài đặt
+(attribution).
+
+33
+00:06:06,350 --> 00:06:09,550
+Slide 06: Cấu hình Attribution trên Unity.
+
+34
+00:06:09,770 --> 00:06:14,650
+Màn hình hoàn tất gắn tracking link từ MMP vào Unity Ads (slide gốc chỉ
+chứa hình ảnh).
+
+35
+00:06:14,870 --> 00:06:17,510
+Ghi chú: Đảm bảo link không dư khoảng trắng khi dán.
+
+36
+00:06:18,400 --> 00:06:21,440
+Slide 07: Set up trên MMP (AppsFlyer).
+
+37
+00:06:21,660 --> 00:06:28,700
+Set up trên MMP Tối thiểu là set 6 tháng, tối ưu nhất là set: lifetime Có
+thể chọn “session” nếu ko thấy “appOpen”
+
+38
+00:06:28,920 --> 00:06:34,600
+Ghi chú: Set lifetime giúp Unity học được dữ liệu dài hạn của người dùng
+để tối ưu bid chính xác hơn.
+
+39
+00:06:35,490 --> 00:06:39,170
+Slide 08: Thông tin kết nối API Unity (ĐÃ ẨN BẢO MẬT).
+
+40
+00:06:39,390 --> 00:06:52,910
+Slide gốc chứa Organization Core ID, Service Account Key ID và Service
+Account Secret Key. [ĐÃ ẨN TOÀN BỘ GIÁ TRỊ NHẠY CẢM ĐỂ AN TOÀN TRÊN REPO
+PUBLIC — vui lòng lấy trực tiếp từ trang quản trị Unity Ads nội bộ.]
+
+41
+00:06:53,130 --> 00:06:59,690
+CẢNH BÁO BẢO MẬT: Không bao giờ dán Secret Key lên file public. Nên xoay
+(rotate) Secret Key cũ trong Unity Console.
+
+42
+00:07:00,580 --> 00:07:03,940
+Slide 09: Chọn Campaign Type (4 loại chiến dịch chính).
+
+43
+00:07:04,160 --> 00:07:10,720
+Chọn campaign type: có 4 loại camp chính nhắm đến mục tiêu khác nhau -
+ROAS - Install - Creative testing - Retention
+
+44
+00:07:10,940 --> 00:07:19,580
+Ghi chú: Mỗi mục tiêu chọn đúng campaign type: kéo volume/mở khóa →
+Install; tối ưu tiền → ROAS; so sánh ad → Creative testing.
+
+45
+00:07:20,470 --> 00:07:23,430
+Slide 10: I. Install Campaign (CPI).
+
+46
+00:07:23,650 --> 00:07:28,770
+I. Install Campaign Install camp chia thành 2 loại: 1. Max bid: thả bid
+auto 2.
+
+47
+00:07:28,990 --> 00:07:38,670
+Manual: tự set bid cho từng country → Dùng max bid nếu muốn nhanh đạt số
+lượng install yêu cầu để chạy camp ROAS Install Campaign (CPI) là chiến
+dịch thu hút người dùng mặc định.
+
+48
+00:07:38,890 --> 00:07:43,450
+Mục tiêu của chiến dịch này là tạo ra càng nhiều lượt cài đặt cho ứng dụng
+của bạn càng tốt.
+
+49
+00:07:43,670 --> 00:07:50,150
+Ghi chú: Bí kíp thực chiến: dùng Max bid ở giai đoạn cần data gấp, chuyển
+sang Manual bid khi cần kiểm soát CPI từng nước.
+
+50
+00:07:51,040 --> 00:07:55,120
+Slide 11: II. ROAS Campaign (3 loại & Optimization Window).
+
+51
+00:07:55,340 --> 00:07:56,220
+II.
+
+52
+00:07:56,440 --> 00:08:23,350
+ROAS Campaign -Phù hợp cho các app kiếm tiền bằng IAP -Optimization
+windows:D7, D28 -Phù hợp cho các app kiếm tiền bằng IAA - Optimization
+windows: D0,D7 → Bên mình hầu hết sử dụng loại này -Phù hợp cho các app
+kiếm tiền bằng cả IAA + IAP - Optimization windows:D7 ROAS Campaign là
+chiến dịch nhắm đến người dùng được dự đoán có khả năng cao tạo ra doanh
+thu thông qua mua hàng trong ứng dụng, doanh thu quảng cáo hoặc cả hai.
+
+53
+00:08:23,570 --> 00:08:29,010
+ROAS campaign được chia thành 3 loại Optimization window sẽ xác định khung
+doanh thu cho người dùng.
+
+54
+00:08:29,230 --> 00:08:37,630
+Ví dụ, nếu bạn chọn window D7 cho campaign, hệ thống sẽ dự đoán người dùng
+sẽ tạo ra bao nhiêu doanh thu quảng cáo trong 7 ngày sau khi cài đặt ứng
+dụng của bạn.
+
+55
+00:08:37,850 --> 00:08:46,730
+Ghi chú: Window D0 giúp quay vòng vốn & test nhanh (2–3 ngày); Window D7
+nuôi người dùng giá trị dài hạn hơn nhưng cần đợi data ổn định (~9 ngày).
+
+56
+00:08:47,620 --> 00:08:51,700
+Slide 12: IAA ROAS Campaign — Chiến lược D0 & D7.
+
+57
+00:08:51,920 --> 00:08:58,000
+IAA Roas Campaign Nên start với camp D0 trước, sau đó lên thêm camp D7
+chạy song song và so sánh hiệu quả
+
+58
+00:08:58,220 --> 00:09:04,940
+Ghi chú: Chạy song song D0 + D7 giúp UA Marketer so sánh tốc độ hoàn vốn
+vs biên lợi nhuận tổng thể.
+
+59
+00:09:05,830 --> 00:09:08,950
+Slide 13: Hoàn tất 3 phần để xong 1 campaign cơ bản.
+
+60
+00:09:09,170 --> 00:09:12,130
+Set xong 3 phần này là xong 1 campaign cơ bản 2 1 3
+
+61
+00:09:12,350 --> 00:09:17,390
+Ghi chú: Quy trình set Unity Ads cực gọn — chỉ cần chắc chắn 3 khối này
+khớp KPI.
+
+62
+00:09:18,280 --> 00:09:20,920
+Slide 14: Add Creative Pack (3 loại định dạng).
+
+63
+00:09:21,140 --> 00:09:43,130
+Add creative pack: có 3 loại - Video & Endcard (loại này dễ làm nhất) -
+Playable - Video & Playable end card - Video có thể lựa chọn up 1 trong 2
+định dạng (9:16 và 16:9) nhưng nên up cả 2 Lưu ý: video k thể dài quá 60s
+End card có thể lựa chọn option square (800x800) hoặc portrait&lanscape
+Bắt buộc phải chọn ngôn ngữ cho creative, thường thì sẽ chọn English
+
+64
+00:09:43,350 --> 00:09:53,190
+Ghi chú: Khi brief cho team editor làm Unity Ads: luôn yêu cầu cả 9:16 +
+16:9 (≤60s) và Endcard rõ nút CTA.
+
+65
+00:09:54,080 --> 00:09:56,320
+Slide 15: Add Countries & Bids.
+
+66
+00:09:56,540 --> 00:10:05,900
+Add Countries & Bids Tick chọn country và set mức target ROAS, mỗi quốc
+gia có thể set mức ROAS khác nhau Sau khi set xong target cho các nước thì
+bấm Add là xong
+
+67
+00:10:06,120 --> 00:10:12,520
+Ghi chú: Tách target ROAS theo Tier thị trường (US/Tier 1 vs Tier 2/3)
+thay vì dùng chung 1 con số.
+
+68
+00:10:13,410 --> 00:10:17,330
+Slide 16: Set Budget (Unlimited Total + Daily Budget).
+
+69
+00:10:17,550 --> 00:10:31,630
+Set budget - Campaign budget nên để unlimited, còn mình control budget
+bằng việc set daily budget - Ban đầu nên set daily budget cho all country,
+sau khi camp ổn định, có data rồi thì có thể tối ưu theo country tuỳ chiến
+lược Set xong nhớ bấm Save
+
+70
+00:10:31,850 --> 00:10:36,810
+Ghi chú: Daily budget giúp bạn khống chế rủi ro chi tiêu mỗi ngày mà không
+bị dừng camp giữa chừng.
+
+71
+00:10:37,700 --> 00:10:40,740
+Slide 17: Go Live & Bắt đầu Learning Phase.
+
+72
+00:10:40,960 --> 00:10:45,840
+Sau khi set xong hết , button go live campaign sẽ available để bắt đầu
+Learning phase
+
+73
+00:10:46,060 --> 00:10:50,860
+Ghi chú: Không sốt ruột tắt camp ngay sau vài giờ đầu — để hệ thống học đủ
+dữ liệu phân phối.
+
+74
+00:10:51,750 --> 00:10:55,430
+Slide 18: Tại sao bắt buộc tích hợp MMP để chạy ROAS?.
+
+75
+00:10:55,650 --> 00:11:01,330
+Để chạy chiến dịch ROAS, Unity cần dữ liệu về cách người dùng tương tác
+với ứng dụng của bạn sau khi cài đặt.
+
+76
+00:11:01,550 --> 00:11:08,990
+Dữ liệu sự kiện sau cài đặt này cho phép các mô hình học máy của Unity dự
+đoán doanh thu từ người dùng và tối ưu hóa chiến dịch.
+
+77
+00:11:09,210 --> 00:11:15,050
+Giải pháp tối ưu được khuyến nghị là tích hợp MMP, vì vậy việc tích hợp
+MMP với unity là bắt buộc.
+
+78
+00:11:15,270 --> 00:11:21,670
+Ghi chú: Không có dữ liệu hậu cài đặt (ad revenue / purchase postback),
+Unity chỉ tối ưu được lượt tải rác.
+
+79
+00:11:22,560 --> 00:11:26,480
+Slide 19: Optimal Creative Setup (1/3): Số lượng Pack.
+
+80
+00:11:26,700 --> 00:11:29,580
+Optimal creative setup for new apps 1.
+
+81
+00:11:29,800 --> 00:11:49,560
+Set up - Dùng 6-10 creative packs cho mỗi campaign ( thường bắt đầu với 8
+creative packs) - Add thêm 4-6 packs mới khi các packs trước đó reach
+5-10k starts - Scale từ từ đến khi campaign đạt được tổng 30 creative
+packs - Unity recommend set budget từ 50-100$ cho mỗi creative packs (
+recommend chứ k bắt buộc) Creative packs là cái phần này nè
+
+82
+00:11:49,780 --> 00:11:56,340
+Ghi chú: Đặt hàng Creative là mạch máu của Unity Ads: không nhồi 1 lúc 30
+pack cũng không chạy lẹt đẹt 1–2 pack.
+
+83
+00:11:57,230 --> 00:12:02,190
+Slide 20: Optimal Creative Setup (2/3): Đa dạng định dạng (Diversity).
+
+84
+00:12:02,410 --> 00:12:03,130
+2.
+
+85
+00:12:03,350 --> 00:12:19,670
+Diversity Hãy sử dụng đa dạng format với độ dài video khác nhau cho
+campaign để có thể tối ưu lượt reach: - Video + static end card - Video +
+playable / IEC (different lengths, clicks) - Standalone playable (longer
+gameplay) Optimal creative setup for new apps
+
+86
+00:12:19,890 --> 00:12:26,290
+Ghi chú: Playable / IEC (Interactive End Card) thường kéo IPM cực mạnh
+trên Unity Ads.
+
+87
+00:12:27,180 --> 00:12:31,900
+Slide 21: Optimal Creative Setup (3/3): Rotation & Budget Alignment.
+
+88
+00:12:32,120 --> 00:12:32,760
+3.
+
+89
+00:12:32,980 --> 00:12:46,020
+Rotation and testing - Nên resize, rotate creatives hàng tuần để làm mới
+creative, tránh bị fatigue - Upload new creative packs hàng tuần để mở
+rộng khả năng scale - Nên giữ tối đa 3 creative packs ở trạng thái
+“Learning phase” tại cùng 1 thời điểm 4.
+
+90
+00:12:46,240 --> 00:12:57,840
+Budget aligment - Nên set daily budget dựa trên số creative packs mà mình
+có để đảm bảo các packs sẽ được phân phối đầy đủ. (recommend Unity:
+50$/pack) Optimal creative setup for new apps
+
+91
+00:12:58,060 --> 00:13:03,660
+Ghi chú: Quy tắc vàng chống lãng phí: đừng ném 10 pack mới cùng lúc khi
+ngân sách chỉ đủ nuôi 3 pack học.
+
+92
+00:13:04,550 --> 00:13:10,310
+Slide 22: Optimization Tips (Quy tắc ±15% & Độ trễ D0/D7).
+
+93
+00:13:10,530 --> 00:13:25,670
+Optimization tips - Tránh điều chỉnh target và budget đột ngột vượt quá
+15% vì điều này có thể làm thay đổi lưu lượng truy cập và ảnh hưởng đến
+khả năng phân phối - Đối với camp target D0, hãy đợi dữ liệu D0/D1 ổn định
+rồi trước khi thực hiện bất kì thay đổi nào.
+
+94
+00:13:25,890 --> 00:13:34,050
+Có thể thay đổi sau mỗi 2-3 ngày nếu cần - Đối với camp target D7, cũng
+tương tự, đợi data ổn định và có thể thực hiện thay đổi sau mỗi 9 ngày.
+
+95
+00:13:34,270 --> 00:13:38,910
+Ngoại lệ: khi mới start campaign giai đoạn đầu có thể chỉnh sửa để đạt
+được target install
+
+96
+00:13:39,130 --> 00:13:47,850
+Ghi chú: Kỷ luật chỉnh số của UA Senior: chỉnh nhỏ (≤15%), giãn cách đủ xa
+(2–3 ngày với D0, 9 ngày với D7).
+
+97
+00:13:48,740 --> 00:13:54,260
+Góc nhìn UA Marketer số 4: Kỷ luật chỉnh Bid / Budget ±15% trên Unity.
+
+98
+00:13:54,480 --> 00:14:08,130
+Chỉnh ngân sách hoặc target ROAS quá mạnh (>15%) sẽ làm lệch luồng traffic
+và reset phân phối. Hãy giữ nhịp: chỉnh ≤15%, camp D0 đợi 2–3 ngày/lần,
+camp D7 đợi đủ 9 ngày/lần!
+
+99
+00:14:09,020 --> 00:14:12,380
+Slide 23: III. Creative Testing Campaign.
+
+100
+00:14:12,600 --> 00:14:13,480
+III.
+
+101
+00:14:13,700 --> 00:14:24,180
+Creative testing Khác với các loại chiến dịch khác, thay vì tập trung vào
+lượt cài đặt thì creative testing sẽ tập trung vào việc phân phối lượt
+hiển thị cho tất cả các creative pack với một tỷ lệ như nhau.
+
+102
+00:14:24,400 --> 00:14:32,320
+Từ đó bạn thể so sánh chính xác hiệu suất của các creative packs dựa trên
+nhiều chỉ số khác nhau như : clicks, conversion rate, and install.
+
+103
+00:14:32,540 --> 00:14:37,580
+Sử dụng loại chiến dịch này khi bạn muốn so sánh hiệu quả của các creative
+pack với một đối tượng cụ thể.
+
+104
+00:14:37,800 --> 00:14:44,600
+Ghi chú: Đây là 'phòng lab A/B test công bằng nhất' — tránh tình trạng
+thuật toán dồn hết tiền cho 1 video mà bỏ đói các video mới.
+
+105
+00:14:45,490 --> 00:14:48,450
+Slide 24: IV. Retention Campaign.
+
+106
+00:14:48,670 --> 00:14:57,390
+IV. Retention Mục tiêu của chiến dịch giữ chân người dùng nhắm đến những
+người dùng có khả năng tiếp tục sử dụng ứng dụng của bạn ít nhất bảy ngày
+sau khi cài đặt
+
+107
+00:14:57,610 --> 00:15:02,250
+Ghi chú: Phù hợp khi game đã ổn định monet và bạn muốn mua tệp người chơi
+trung thành thật sự.
+
+108
+00:15:03,140 --> 00:15:09,220
+Góc nhìn UA Marketer số 2: Chọn D0, D7 hay D28 — Quyết định tốc độ học vs
+lợi nhuận.
+
+109
+00:15:09,440 --> 00:15:25,190
+Optimization Window giống khoảng thời gian bạn chờ xem một video YouTube
+có kéo được subscriber không: D0 chốt nhanh (2–3 ngày chỉnh 1 lần, quay
+vòng vốn lẹ), D7 nhìn sâu hơn (cần chờ ~9 ngày dữ liệu chín), D28 dành cho
+app IAP/Subscription hoàn vốn chậm.
+
+110
+00:15:26,080 --> 00:15:30,800
+Góc nhìn UA Marketer số 3: Công thức nuôi Creative Packs không bị 'chết
+đói ngân sách'.
+
+111
+00:15:31,020 --> 00:15:37,020
+Nếu bạn ném 20 video cùng lúc vào 1 campaign ngân sách nhỏ, thuật toán sẽ
+chia vụn tiền khiến không video nào học nổi.
+
+112
+00:15:37,240 --> 00:15:48,280
+Chuẩn Unity: bắt đầu 6–10 packs (thường 8), thêm 4–6 packs khi nhóm cũ
+chạm 5–10k starts, tối đa chỉ để 3 packs mới trong Learning phase và nhắm
+mức ~$50/pack/ngày.
+
+113
+00:15:49,170 --> 00:15:52,450
+Chúng ta chốt lại tài liệu BS4 với Tóm tắt 3 ý cốt lõi.
+
+114
+00:15:52,670 --> 00:16:08,350
+Ý thứ 1: Unity Ads bắt buộc tích hợp MMP (AppsFlyer/Adjust, set
+attribution lifetime) để có dữ liệu sau cài đặt chạy 4 loại chiến dịch:
+Install (CPI), ROAS (D0/D7/D28), Creative Testing và Retention.
+
+115
+00:16:08,570 --> 00:16:25,540
+Ý thứ 2: Quy trình chuẩn cho app mới: mở 6–10 creative packs (đa dạng
+Video + Endcard 9:16/16:9 ≤60s, Video + Playable/IEC, Standalone
+Playable), giữ tối đa 3 packs trong Learning Phase cùng lúc và phân bổ
+~$50/pack/ngày.
+
+116
+00:16:25,760 --> 00:16:35,040
+Ý thứ 3: Kỷ luật tối ưu: không chỉnh target/budget quá 15%/lần; camp D0
+chờ ổn định 2–3 ngày mới chỉnh, camp D7 chờ 9 ngày mới chỉnh.
+
+117
+00:16:35,980 --> 00:16:40,060
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+118
+00:16:40,280 --> 00:16:48,760
+Việc 1: Gắn MMP chuẩn (AppsFlyer/Adjust, attribution lifetime, bật
+postback sự kiện) trước khi bật chiến dịch ROAS trên Unity Ads.
+
+119
+00:16:48,980 --> 00:16:57,140
+Việc 2: Chạy song song camp IAA ROAS D0 và D7 để so sánh tốc độ hoàn vốn
+và độ sâu LTV giữa hai cửa sổ tối ưu.
+
+120
+00:16:57,360 --> 00:17:11,120
+Việc 3: Viết brief creative cho team editor đủ bộ Unity: video cả 9:16 &
+16:9 (≤60s) + Endcard 800×800 hoặc dọc/ngang, và dần bổ sung Playable/IEC
+để tăng độ phủ.
+
+121
+00:17:11,340 --> 00:17:21,420
+Việc 4: Tuân thủ kỷ luật vận hành: xoay creative hằng tuần chống fatigue,
+dùng camp Creative Testing để A/B test công bằng, và chỉ chỉnh
+target/budget tối đa 15% mỗi đợt.
+
+122
+00:17:22,410 --> 00:17:38,550
+Câu hỏi tự kiểm tra số 1: Theo khuyến nghị của Unity Ads, một campaign mới
+nên khởi đầu với bao nhiêu Creative Packs? Đáp án A: Chỉ 1 pack duy nhất.
+Đáp án B: 6–10 creative packs (thường bắt đầu với 8 packs). Đáp án C: Ít
+nhất 50 packs ngay ngày đầu. Đáp án D: Không cần creative pack.
+
+123
+00:17:38,770 --> 00:17:40,210
+Bạn có 5 giây suy nghĩ.
+
+124
+00:17:45,430 --> 00:17:58,150
+Đáp án đúng là B: 6–10 creative packs (thường bắt đầu với 8 packs). Giải
+thích: Slide 19 ghi rõ nên dùng 6–10 creative packs (thường bắt đầu với 8
+packs), thêm dần 4–6 packs khi nhóm cũ reach 5–10k starts.
+
+125
+00:17:59,240 --> 00:18:21,070
+Câu hỏi tự kiểm tra số 2: Khi chạy camp ROAS cho app kiếm tiền bằng quảng
+cáo (IAA), Unity khuyên nên triển khai cặp Optimization Window nào? Đáp án
+A: Chỉ dùng D28. Đáp án B: Start với D0 trước, sau đó chạy song song thêm
+D7 để so sánh hiệu quả. Đáp án C: Chạy ngẫu nhiên không cần chọn window.
+Đáp án D: Dùng Install Auto bid mãi mãi.
+
+126
+00:18:21,290 --> 00:18:22,650
+Bạn có 5 giây suy nghĩ.
+
+127
+00:18:27,870 --> 00:18:41,960
+Đáp án đúng là B: Start với D0 trước, sau đó chạy song song thêm D7 để so
+sánh hiệu quả. Giải thích: Slide 11–12 hướng dẫn IAA ROAS dùng D0 và D7:
+start D0 trước rồi lên thêm D7 chạy song song để so sánh.
+
+128
+00:18:43,050 --> 00:18:57,210
+Câu hỏi tự kiểm tra số 3: Tối đa nên giữ bao nhiêu Creative Packs ở trạng
+thái 'Learning phase' tại cùng 1 thời điểm? Đáp án A: Tối đa 3 creative
+packs. Đáp án B: 10 creative packs. Đáp án C: 30 creative packs. Đáp án D:
+Không giới hạn.
+
+129
+00:18:57,430 --> 00:18:59,030
+Bạn có 5 giây suy nghĩ.
+
+130
+00:19:04,250 --> 00:19:13,450
+Đáp án đúng là A: Tối đa 3 creative packs. Giải thích: Slide 21 khuyên giữ
+tối đa 3 creative packs trong Learning phase cùng lúc để tránh phân tán
+ngân sách.
+
+131
+00:19:14,540 --> 00:19:34,430
+Câu hỏi tự kiểm tra số 4: Với camp target D7, sau khi thay đổi cần đợi
+khoảng bao lâu cho data ổn định trước khi chỉnh tiếp (và tối đa bao nhiêu
+%)? Đáp án A: Chỉnh 50% mỗi 2 tiếng. Đáp án B: Đợi 9 ngày, mỗi lần chỉnh
+không quá 15%. Đáp án C: Chỉnh 100% mỗi ngày. Đáp án D: Đợi 6 tháng mới
+được chỉnh.
+
+132
+00:19:34,650 --> 00:19:36,170
+Bạn có 5 giây suy nghĩ.
+
+133
+00:19:41,390 --> 00:19:54,430
+Đáp án đúng là B: Đợi 9 ngày, mỗi lần chỉnh không quá 15%. Giải thích:
+Slide 22 nêu rõ: tránh chỉnh target & budget quá 15%; camp D0 chờ 2–3
+ngày, camp D7 chờ 9 ngày cho data ổn định.
+
+134
+00:19:55,520 --> 00:20:06,800
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm tài liệu bổ sung BS4:
+Unity Ads Playbook: Setup MMP, Install/ROAS/Testing/Retention & Creative
+Packs.
+
+135
+00:20:07,020 --> 00:20:12,620
+Tiếp theo: Seedance 2.0: Hướng dẫn sử dụng, tính chi phí Token & 5 Case
+Study làm Video AI.

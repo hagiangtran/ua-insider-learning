@@ -1,0 +1,1061 @@
+1
+00:00:00,400 --> 00:00:09,840
+Chào mừng bạn đến với tài liệu bổ sung BS6 trong lộ trình UA Insider:
+Fresher Monetization: Mobile Ads, Mediation, eCPM & Vòng UA–MO.
+
+2
+00:00:10,060 --> 00:00:19,900
+Bài giảng này được biên soạn từ nguồn Tài liệu bổ sung · Fresher
+Monetization, giữ trọn 100 phần trăm nội dung gốc kèm phần phân tích góc
+nhìn UA Marketer và câu hỏi tự kiểm tra cuối bài.
+
+3
+00:00:21,040 --> 00:00:24,560
+Trước khi đi vào chi tiết, chúng ta cùng nắm bối cảnh ở phần Trước khi
+đọc.
+
+4
+00:00:24,780 --> 00:00:32,460
+Tài liệu nền tảng 25 slide giúp người mới bước vào Mobile App Marketing
+hiểu trọn vẹn nửa còn lại của bài toán tăng trưởng: Monetization (MO).
+
+5
+00:00:32,680 --> 00:00:55,800
+Đi từ khái niệm gốc IAA/IAP/Hybrid, cách hoạt động của Mediation (AdMob,
+MAX, LevelPlay), phân biệt các format quảng cáo, thuộc lòng hệ chỉ số
+(Match rate, Show rate, CTR, eCPM, ARPU, ARPV, IMPS/AU, IMPS/AV), cơ chế
+đấu giá Bidding × Waterfall, cho đến vòng lặp sống còn UA – MO và
+checklist 9 mục UA cần rà soát hàng tuần.
+
+6
+00:00:56,740 --> 00:01:18,110
+Thuật ngữ số 1: Monetization. Bộ phận hoặc hoạt động kiếm tiền từ người
+dùng đã tải app (gắn các mạng quảng cáo AdMob/Meta/AppLovin, sắp xếp vị
+trí quảng cáo, tối ưu Paywall/IAP). Đồng đội sát sườn nhất của UA
+Marketer! UA kéo người vào, Monet biến người đó thành tiền. Monet kiếm
+càng tốt (eCPM cao) thì UA càng có trần bid cao để scale.
+
+7
+00:01:18,330 --> 00:01:34,630
+Thuật ngữ số 2: LTV. Tổng số tiền trung bình một người dùng mang lại cho
+app trong suốt khoảng thời gian họ còn sử dụng app (tính từ lúc cài đến
+khi bỏ app). Trần chi tiêu của bạn! Biết LTV giúp UA Marketer xác định
+được mình được phép trả CPI tối đa bao nhiêu để vẫn có lãi khi scale ngân
+sách.
+
+8
+00:01:34,850 --> 00:01:51,960
+Thuật ngữ số 3: IAA. Mô hình kiếm tiền bằng cách hiển thị quảng cáo bên
+trong app/game (banner, interstitial, rewarded video) cho người dùng miễn
+phí. Với sản phẩm IAA, bạn cần chọn chiến dịch tối ưu số lượng user chịu
+xem quảng cáo (Ad Revenue / tROAS) thay vì chỉ chạy mỗi lượt cài giá rẻ.
+
+9
+00:01:52,900 --> 00:02:11,010
+Thuật ngữ số 4: Mediation. Hệ thống tự động tổ chức 'đấu giá' giữa nhiều
+mạng quảng cáo (AdMob, AppLovin, Unity Ads...) để chọn quảng cáo trả giá
+cao nhất (eCPM cao nhất) hiển thị trong app. Hiểu cơ chế Mediation giúp UA
+Marketer giao tiếp ăn ý với team Monetization khi cần đối chiếu doanh thu
+quảng cáo và tối ưu ROAS.
+
+10
+00:02:11,230 --> 00:02:28,880
+Thuật ngữ số 5: Bidding. Cơ chế đấu giá thời gian thực (in-app bidding):
+các ad network trả giá thật cho từng lượt hiển thị cùng lúc, bên trả cao
+nhất thắng. Khi chạy chung với Waterfall trên AdMob, giá thắng của bidding
+(ví dụ Meta $9) được chèn vào đúng vị trí eCPM trong Waterfall để cạnh
+tranh công bằng.
+
+11
+00:02:29,100 --> 00:02:51,040
+Thuật ngữ số 6: Waterfall. Cơ chế xếp các tầng giá quảng cáo (floor price)
+từ cao xuống thấp: mạng nào chấp nhận trả giá cao nhất sẽ được quyền hiển
+thị trước, nếu không có mới rơi xuống tầng thấp hơn. Trong BS3, khi team
+Monet gắn Waterfall (thường chiều Thứ 5), eCPM có thể tăng ×1,5–2,5 lần và
+đạt đỉnh Thứ 6–Thứ 7 — cơ hội vàng để UA bung ngân sách chiếm top!
+
+12
+00:02:51,980 --> 00:03:11,860
+Thuật ngữ số 7: eCPM. Doanh thu quảng cáo thực tế mà nhà phát hành app thu
+được trên mỗi 1.000 lượt hiển thị quảng cáo trong app (quy đổi mọi mô hình
+tính tiền về cùng 1 thước đo). Nắm chắc eCPM theo từng quốc gia giúp bạn
+phân bổ ngân sách đúng thị trường có giá trị cao (Tier 1) và báo động sớm
+cho team Monetization nếu app bị Ad Limit/tụt eCPM.
+
+13
+00:03:12,080 --> 00:03:32,870
+Thuật ngữ số 8: Match rate. Phần trăm số lần app gửi yêu cầu xin quảng cáo
+(ad request) và được mạng quảng cáo trả về một quảng cáo có thể hiển thị.
+Công thức: (Matched Requests ÷ Total Requests) × 100%. Nếu Match rate tụt
+(ví dụ khi Waterfall hạ nhiệt vào Chủ Nhật), doanh thu eCPM sẽ sụt theo —
+UA Marketer phải phát hiện kịp để giảm budget, tránh lỗ.
+
+14
+00:03:33,090 --> 00:03:51,440
+Thuật ngữ số 9: Show rate. Phần trăm số quảng cáo đã tải sẵn (matched) và
+thực sự xuất hiện trước mắt người dùng (impressions). Công thức:
+(Impressions ÷ Matched Requests) × 100%. Show rate thấp nghĩa là app xin
+quảng cáo xong nhưng user thoát/đổi màn trước khi kịp xem -> lãng phí cơ
+hội kiếm tiền (giảm eCPM & ROAS).
+
+15
+00:03:52,380 --> 00:04:06,680
+Thuật ngữ số 10: ARPU. Doanh thu trung bình trên mỗi người dùng trong một
+khoảng thời gian nhất định. Công thức: Tổng doanh thu ÷ Tổng số người
+dùng. Giúp bạn ước lượng nhanh doanh thu trên đầu người để so sánh hiệu
+quả giữa các quốc gia (Geo) hoặc giữa các chiến dịch UA khác nhau.
+
+16
+00:04:06,900 --> 00:04:28,190
+Thuật ngữ số 11: ARPV. Average Revenue Per Viewer — doanh thu quảng cáo
+chia cho số người thật sự xem quảng cáo (Ad viewers, AV): ARPV = IMPS/AV ×
+eCPM ÷ 1.000. Khác với ARPU (chia cho toàn bộ AU), ARPV giúp UA và MO soi
+đúng giá trị thực của nhóm user xem ad khi so giữa các quốc gia, nguồn
+user và version.
+
+17
+00:04:28,410 --> 00:04:44,160
+Thuật ngữ số 12: IMPS/AV. Số lượt hiển thị quảng cáo trung bình trên mỗi
+Ad Viewer — người thật sự xem quảng cáo (Impression ÷ Ad viewers). Nếu
+IMPS/AV tăng quá cao sau bản update mới, UA cần đối chiếu ngay với
+retention để tránh mất user vì quảng cáo quá dày.
+
+18
+00:04:45,100 --> 00:04:48,300
+Slide 01: Monetization Mobile Ads.
+
+19
+00:04:48,520 --> 00:04:50,600
+Monetization Mobile Ads
+
+20
+00:04:50,820 --> 00:04:58,340
+Ghi chú: Trang bìa tài liệu Fresher Monetization: nắm cách app kiếm tiền
+từ quảng cáo là nửa còn lại của bài toán tăng trưởng bên cạnh UA.
+
+21
+00:04:59,230 --> 00:05:02,190
+Slide 02: Phần 1 · Monetization là gì?.
+
+22
+00:05:02,410 --> 00:05:11,690
+Phần 1 · Khái niệm Monetization là gì? Monetization (MO) là cách biến
+người dùng của app thành doanh thu: từ quảng cáo, mua hàng trong app hoặc
+thu phí định kỳ.
+
+23
+00:05:11,910 --> 00:05:18,070
+Mục tiêu Tối đa giá trị mỗi user Đo bằng LTV, tổng tiền một user mang lại
+trong vòng đời, không phải doanh thu một ngày.
+
+24
+00:05:18,290 --> 00:05:28,530
+Nguyên tắc Cân bằng trải nghiệm Thêm quảng cáo tăng tiền hôm nay nhưng có
+thể làm user bỏ app ngày mai. Công thức gốc Doanh thu ads = Số user ×
+Imps/User × eCPM ÷ 1.000
+
+25
+00:05:28,750 --> 00:05:32,670
+Ghi chú: Góc nhìn UA & Video Editor: đừng chỉ nhìn CPI rẻ.
+
+26
+00:05:32,890 --> 00:05:42,890
+Một video kéo user rẻ nhưng user bỏ app sau 1 ngày sẽ làm LTV thấp hơn
+CPI; hiểu công thức gốc giúp bạn biết video cần thu hút nhóm user giữ chân
+lâu và xem quảng cáo đều.
+
+27
+00:05:43,780 --> 00:05:47,940
+Góc nhìn UA Marketer số 1: Công thức gốc biến người dùng thành doanh thu
+quảng cáo.
+
+28
+00:05:48,160 --> 00:05:59,840
+Toàn bộ mảng Monetization xoay quanh 3 đòn bẩy: kéo thêm user (vai trò
+chính của UA), tăng số lượt hiển thị hợp lý trên mỗi user (Imps/User), và
+tối ưu giá trên mỗi 1.000 lượt hiển thị (eCPM).
+
+29
+00:06:00,060 --> 00:06:06,940
+Nhớ nguyên tắc cân bằng: nhồi quảng cáo quá dày có thể tăng tiền hôm nay
+nhưng làm user bỏ app ngày mai khiến LTV tụt mạnh.
+
+30
+00:06:07,830 --> 00:06:13,510
+Công thức trọng tâm: Doanh thu ads = Số user × Imps/User × eCPM ÷ 1.000.
+
+31
+00:06:13,730 --> 00:06:21,330
+Giải nghĩa: Tổng tiền quảng cáo tạo ra phụ thuộc vào quy mô người dùng,
+mật độ hiển thị trên mỗi người và giá trung bình cho 1.000 lượt hiển thị
+(eCPM).
+
+32
+00:06:21,550 --> 00:06:33,390
+Ví dụ tính nhanh: App có 10.000 Active Users, trung bình mỗi user xem 4
+lượt (IMPS/AU = 4), eCPM là $8 → Doanh thu = 10.000 × 4 × 8 ÷ 1.000 =
+$320/ngày.
+
+33
+00:06:33,610 --> 00:06:42,410
+Ý nghĩa cao thấp: eCPM & Imps/User không được đẩy mù quáng: nếu Imps/User
+tăng quá cao làm retention rơi, tổng LTV cả vòng đời vẫn giảm.
+
+34
+00:06:43,400 --> 00:06:46,280
+Slide 03: Phần 1 · 4 cách monetize chính.
+
+35
+00:06:46,500 --> 00:06:59,060
+Phần 1 · Cách kiếm tiền 4 cách monetize chính Quảng cáo trong app In-app
+Ads (IAA) Hiển thị quảng cáo, advertiser trả tiền. User không phải trả.
+Mua trong app IAP Bán vật phẩm, gói, tính năng.
+
+36
+00:06:59,280 --> 00:07:08,640
+Thu phí định kỳ Subscription Tuần, tháng, năm. IAA + IAP Hybrid Kết hợp cả
+hai. Mô hình của đa số game hiện nay. Chỉ 2–5% user chịu trả tiền.
+
+37
+00:07:08,860 --> 00:07:14,380
+95% còn lại chỉ kiếm tiền được qua quảng cáo, vì vậy gần như app nào cũng
+cần IAA.
+
+38
+00:07:14,600 --> 00:07:24,920
+Ghi chú: Vì chỉ 2–5% user chịu trả tiền và 95% còn lại chỉ kiếm tiền qua
+quảng cáo, gần như mọi dự án game/app bạn làm creative đều liên quan đến
+IAA hoặc Hybrid.
+
+39
+00:07:25,810 --> 00:07:30,850
+Góc nhìn UA Marketer số 2: Vì sao app nào cũng phải hiểu IAA dù có làm
+IAP?.
+
+40
+00:07:31,070 --> 00:07:37,230
+Vì 95% người dùng không nạp tiền, quảng cáo trong app (IAA) giúp thu hồi
+vốn nhanh ngay trong tuần đầu.
+
+41
+00:07:37,450 --> 00:07:48,090
+Điều này giải thích tại sao các studio hyper-casual, casual, puzzle và app
+tiện ích (QR, PDF, ngôn ngữ, VPN) sống hoàn toàn dựa vào tốc độ quay vòng
+giữa CPI và doanh thu ads.
+
+42
+00:07:48,980 --> 00:07:53,140
+Slide 04: Phần 1 · In-app Ads: kiếm tiền từ người không trả tiền.
+
+43
+00:07:53,360 --> 00:08:24,430
+Phần 1 · Cách kiếm tiền In-app Ads: kiếm tiền từ người không trả tiền Đặc
+điểm Không cần user trả tiền, app nào cũng dùng được Doanh thu tăng theo
+số user và số lượt hiển thị Tiền về nhanh: phần lớn doanh thu ads của một
+user có ngay trong tuần đầu Phù hợp Game hyper-casual, casual, puzzle App
+tiện ích: QR, PDF, ngôn ngữ, VPN Nhóm user không trả tiền trong game
+Hybrid Rủi ro Quảng cáo quá dày làm user bỏ app Phụ thuộc fill, show rate
+và eCPM của network Vi phạm policy có thể bị giới hạn quảng cáo Muốn giảm
+phụ thuộc vào một network, ta dùng mediation.
+
+44
+00:08:24,650 --> 00:08:36,170
+Ghi chú: Tiền từ quảng cáo về nhanh ngay tuần đầu (đặc biệt với game
+hyper-casual, casual, puzzle và app tiện ích), giúp team UA xoay vòng ngân
+sách nhanh hơn nhưng phải cẩn thận không nhồi quảng cáo quá dày làm rớt
+retention.
+
+45
+00:08:37,060 --> 00:08:39,620
+Slide 05: Phần 2 · Mediation là gì?.
+
+46
+00:08:39,840 --> 00:08:47,360
+Phần 2 · Mediation Mediation là gì? Một nền tảng gom nhiều network quảng
+cáo vào app qua một SDK chính, để chúng cạnh tranh cho từng lượt hiển thị.
+
+47
+00:08:47,580 --> 00:08:54,700
+Tăng fill: nhiều nguồn, ít khi thiếu quảng cáo Tăng eCPM: network cạnh
+tranh, giá cao nhất thắng Mỗi network nối vào qua một adapter
+
+48
+00:08:54,920 --> 00:09:05,720
+Ghi chú: Hiểu nôm na mediation như 'sàn đấu giá tự động' ngay trong app:
+thay vì phụ thuộc 1 nguồn quảng cáo duy nhất, nhiều network cạnh tranh
+nhau để đẩy cả Fill/Match rate lẫn eCPM lên cao.
+
+49
+00:09:06,610 --> 00:09:13,330
+Góc nhìn UA Marketer số 3: Đọc đúng phễu Request → Matched → Impression →
+Click → Revenue.
+
+50
+00:09:13,550 --> 00:09:32,610
+Khi doanh thu sụt đột ngột, đừng đoán mò — hãy tách đúng 3 đoạn lỗi như
+bác sĩ khám bệnh: Request → Matched thấp là lỗi phía network hoặc giá sàn
+cao; Matched → Impression (Show rate) thấp là lỗi phía app (preload, gọi
+show sai lúc, ad hết hạn); Impression → Revenue thấp liên quan trực tiếp
+đến chất lượng user, thị trường và tương tác.
+
+51
+00:09:33,500 --> 00:09:40,140
+Công thức trọng tâm: Match rate = Matched ÷ Request | Show rate =
+Impression ÷ Matched | CTR = Click ÷ Impression.
+
+52
+00:09:40,360 --> 00:09:48,680
+Giải nghĩa: Ba tỷ lệ chuyển đổi cốt lõi đo nguồn cung quảng cáo (Match
+rate), hiệu quả dùng lại quảng cáo đã load (Show rate) và mức độ quan tâm
+của user (CTR).
+
+53
+00:09:48,900 --> 00:10:02,500
+Ví dụ tính nhanh: Slide 18 (1 ngày của app): Request 60.000, Matched
+54.000, Impression 40.000, Click 600 → Match rate = 90%, Show rate = 74%,
+CTR = 1,5%.
+
+54
+00:10:02,720 --> 00:10:12,640
+Ý nghĩa cao thấp: Match rate không nên so máy móc giữa các network vì cách
+đếm khác nhau. Show rate thấp: kiểm tra preload. CTR cao bất thường: nghi
+click nhầm & rủi ro policy.
+
+55
+00:10:13,630 --> 00:10:16,830
+Slide 06: Phần 2 · Các mediation phổ biến.
+
+56
+00:10:17,050 --> 00:10:42,250
+Phần 2 · Mediation Các mediation phổ biến Nền tảng Điểm mạnh Thường dùng
+cho Google AdMob Dễ tích hợp, nhu cầu quảng cáo Google lớn, có đủ format
+mới, bidding và waterfall trong cùng một mediation group App tiện ích,
+studio vừa và nhỏ, rất phổ biến ở Việt Nam AppLovin MAX Bidding mạnh, A/B
+test tích hợp sẵn, báo cáo chi tiết Game có ngân sách UA lớn Unity
+LevelPlay Tích hợp sâu với Unity, kế thừa ironSource Game làm bằng Unity
+
+57
+00:10:42,470 --> 00:10:54,150
+Ghi chú: Ở Việt Nam, app tiện ích và studio vừa–nhỏ dùng Google AdMob rất
+nhiều; game có ngân sách UA lớn thường dùng AppLovin MAX; game làm bằng
+Unity hay dùng Unity LevelPlay (kế thừa ironSource).
+
+58
+00:10:55,040 --> 00:10:58,160
+Slide 07: Phần 2 · Cấu trúc mediation trên AdMob.
+
+59
+00:10:58,380 --> 00:11:18,460
+Phần 2 · Mediation Cấu trúc mediation trên AdMob App Đăng ký app trên
+AdMob, nhận App ID → Ad unit Mỗi vị trí một ad unit, có giá sàn riêng →
+Mediation group Gom ad unit theo format, nền tảng, quốc gia → Ad sources
+Các network được gọi cho nhóm đó Ad source dạng 1 Bidding Network trả giá
+thật cho từng lượt, cùng lúc.
+
+60
+00:11:18,680 --> 00:11:29,080
+Ví dụ: AdMob Network, Meta Audience Network. Ad source dạng 2 Waterfall
+Network được xếp theo eCPM bạn nhập hoặc AdMob tự tối ưu, gọi lần lượt.
+Mỗi request Ai thắng?
+
+61
+00:11:29,300 --> 00:11:33,380
+Giá thắng của bidding được so với các dòng waterfall. Bên trả cao nhất
+được hiển thị.
+
+62
+00:11:33,600 --> 00:11:46,240
+Ghi chú: Nắm đúng 4 tầng App → Ad unit → Mediation group → Ad sources giúp
+UA Marketer đọc báo cáo và báo lỗi tích hợp đúng chỗ khi một vị trí quảng
+cáo bị tụt eCPM hoặc mất impression.
+
+63
+00:11:47,130 --> 00:11:50,090
+Slide 08: Phần 3 · Họ Banner: luôn nằm trên màn hình.
+
+64
+00:11:50,310 --> 00:12:01,910
+Phần 3 · Format quảng cáo Họ Banner: luôn nằm trên màn hình Banner /
+Adaptive Dải neo trên hoặc dưới. Adaptive tự tính chiều cao theo màn hình.
+Collapsible Banner Mở lớn lúc đầu, user thu nhỏ về banner.
+
+65
+00:12:02,130 --> 00:12:05,650
+Chỉ Google demand. MREC Khối lớn trong nội dung: màn pause, màn kết quả.
+
+66
+00:12:05,870 --> 00:12:17,230
+Ghi chú: Banner, Adaptive Banner, Collapsible Banner và MREC có mức làm
+phiền thấp. Khi cắt video gameplay hoặc showcase app, tránh để khung UI
+demo che mất vùng banner nếu sếp cần giữ tính thực tế.
+
+67
+00:12:18,120 --> 00:12:21,800
+Slide 09: Phần 3 · Họ Native: hoà vào giao diện app.
+
+68
+00:12:22,020 --> 00:12:32,900
+Phần 3 · Format quảng cáo Họ Native: hoà vào giao diện app Native Banner
+Icon + tiêu đề + nút, thay cho banner trong list. Native (Medium) Có ảnh
+hoặc video, đặt trong feed, thay cho MREC.
+
+69
+00:12:33,120 --> 00:12:36,880
+Native Full Screen Toàn màn hình kiểu stories, gần với interstitial.
+
+70
+00:12:37,100 --> 00:12:48,940
+Ghi chú: Native Banner, Native (Medium) và Native Full Screen hòa vào
+thiết kế app (list, feed, stories). Từ góc độ Editor, đây là định dạng mà
+creative đẹp, đúng phong cách feed sẽ cho CTR tự nhiên cao.
+
+71
+00:12:49,830 --> 00:12:54,150
+Slide 10: Phần 3 · Toàn màn hình và Rewarded: eCPM cao nhất.
+
+72
+00:12:54,370 --> 00:13:03,170
+Phần 3 · Format quảng cáo Toàn màn hình và Rewarded: eCPM cao nhất
+Interstitial Hiện khi chuyển màn, ở điểm dừng tự nhiên. App Open Hiện khi
+mở hoặc quay lại app.
+
+73
+00:13:03,390 --> 00:13:10,430
+Rewarded User tự chọn xem, xem hết thì nhận thưởng. Rewarded Interstitial
+Tự hiện ở điểm chuyển, có màn hình cho phép từ chối.
+
+74
+00:13:10,650 --> 00:13:23,530
+Ghi chú: Interstitial, App Open, Rewarded và Rewarded Interstitial là nhóm
+mang lại phần lớn doanh thu IAA. Đặc biệt Rewarded cho user tự chọn xem
+nên eCPM cao nhất mà ít gây khó chịu nhất.
+
+75
+00:13:24,420 --> 00:13:27,300
+Slide 11: Phần 3 · So sánh nhanh các format.
+
+76
+00:13:27,520 --> 00:14:00,220
+Phần 3 · Format quảng cáo So sánh nhanh các format Format eCPM Mức làm
+phiền Dùng khi nào Banner, Adaptive Thấp nhất Thấp Màn hình user ở lâu:
+menu, công cụ Collapsible Banner Cao hơn banner Vừa Lần đầu vào màn hình
+tĩnh MREC, Native Banner, Native Medium Trung bình Thấp List, feed, màn
+pause, màn kết quả Native Full Screen Cao Cao Feed dạng stories, màn
+chuyển tiếp Interstitial, App Open Cao Cao nhất Hết màn, game over, khi mở
+app Rewarded, Rewarded Interstitial Cao nhất Thấp Hồi sinh, x2 thưởng, mở
+khoá tạm Quy luật: chiếm càng nhiều màn hình, eCPM càng cao.
+
+77
+00:14:00,440 --> 00:14:02,920
+Rewarded là ngoại lệ vì user tự chọn xem.
+
+78
+00:14:03,140 --> 00:14:12,420
+Ghi chú: Quy luật vàng để nhớ: chiếm càng nhiều màn hình thì eCPM càng
+cao, riêng Rewarded là ngoại lệ vì user tự nguyện xem để nhận thưởng (hồi
+sinh, x2 thưởng, mở khóa tạm).
+
+79
+00:14:13,310 --> 00:14:16,510
+Slide 12: Phần 4 · Dòng tiền trong hệ sinh thái mobile app.
+
+80
+00:14:16,730 --> 00:14:20,090
+Phần 4 · Dòng tiền Dòng tiền trong hệ sinh thái mobile app
+
+81
+00:14:20,310 --> 00:14:29,670
+Ghi chú: Slide sơ đồ minh họa luồng tiền chạy từ advertiser qua các nền
+tảng quảng cáo/mediation về publisher (bấm phóng to ảnh gốc để xem chi
+tiết từng nút trong sơ đồ).
+
+82
+00:14:30,560 --> 00:14:34,240
+Slide 13: Phần 4 · Một quảng cáo đi từ request đến doanh thu.
+
+83
+00:14:34,460 --> 00:14:56,060
+Phần 4 · Quy trình request Một quảng cáo đi từ request đến doanh thu
+Request App gọi load quảng cáo → Đấu giá Mediation hỏi các network →
+Matched Có ad trả về, chờ hiển thị → Impression App gọi show, ad hiện lên
+→ Click User bấm vào ad → Revenue Tiền về Request → Matched Do network
+quyết định Lượng quảng cáo của network, thị trường của user, giá sàn bạn
+đặt.
+
+84
+00:14:56,280 --> 00:15:07,800
+Matched → Impression Do app quyết định Preload đúng lúc, vị trí hợp lý,
+gọi show đúng thời điểm. Impression → Revenue Do user và thị trường User
+có bấm không, advertiser trả bao nhiêu cho user đó.
+
+85
+00:15:08,020 --> 00:15:17,380
+Ghi chú: Khi doanh thu tụt, hãy chẩn đoán theo đúng 3 khúc: Request →
+Matched (do network), Matched → Impression (do app), Impression → Revenue
+(do user & thị trường).
+
+86
+00:15:18,270 --> 00:15:22,030
+Slide 14: Phần 4 · Request, Matched request, Match rate.
+
+87
+00:15:22,250 --> 00:15:29,450
+Phần 4 · Chỉ số Request, Matched request, Match rate Chỉ số Công thức · Ý
+nghĩa Tác nhân ảnh hưởng Request Số lần app xin quảng cáo.
+
+88
+00:15:29,670 --> 00:15:56,110
+Với AdMob, mỗi lần gọi load là 1 request Logic load của app: load quá dày,
+retry liên tục làm request tăng ảo Matched request Số request được trả về
+quảng cáo Lượng quảng cáo network có cho user đó, giá sàn Match rate
+Matched ÷ Request Network có đủ quảng cáo không Thị trường (Tier 1 thường
+cao hơn), format, số network trong mediation, giá sàn cao làm match rate
+giảm Mỗi network đếm request khác nhau, nên đừng so match rate giữa các
+network một cách máy móc.
+
+89
+00:15:56,330 --> 00:16:04,250
+Ghi chú: Lưu ý quan trọng khi đọc báo cáo: mỗi network đếm request theo
+cách khác nhau nên đừng so Match rate giữa các network một cách máy móc.
+
+90
+00:16:05,140 --> 00:16:09,220
+Slide 15: Phần 4 · Show rate, Impression, Click, CTR.
+
+91
+00:16:09,440 --> 00:16:36,610
+Phần 4 · Chỉ số Show rate, Impression, Click, CTR Chỉ số Công thức · Ý
+nghĩa Tác nhân ảnh hưởng Show rate Impression ÷ Matched App dùng hết quảng
+cáo đã load chưa Preload, thời điểm gọi show, quảng cáo hết hạn, nút
+rewarded khó thấy Impression Số lượt quảng cáo thật sự hiện lên Số user,
+số vị trí đặt quảng cáo, tần suất, show rate Click Số lượt user bấm vào
+quảng cáo Format, vị trí, độ hấp dẫn của quảng cáo CTR Click ÷ Impression
+User có quan tâm quảng cáo không Format, vị trí, tần suất.
+
+92
+00:16:36,830 --> 00:16:39,150
+CTR cao bất thường: nghi click nhầm
+
+93
+00:16:39,370 --> 00:16:48,490
+Ghi chú: Mẹo bắt bệnh nhanh: Show rate thấp thường do preload/thời điểm
+gọi show hoặc quảng cáo hết hạn; còn CTR cao bất thường phải nghi ngay
+click nhầm (dễ dính rủi ro policy).
+
+94
+00:16:49,380 --> 00:16:56,180
+Slide 16: Phần 4 · Chỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV.
+
+95
+00:16:56,400 --> 00:17:09,680
+Phần 4 · Chỉ số Chỉ số theo user: ARPU, IMPS/AU, ARPV, IMPS/AV Chỉ số Công
+thức Ý nghĩa ARPU Doanh thu ads ÷ Active users (AU) Mỗi user mang lại bao
+nhiêu.
+
+96
+00:17:09,900 --> 00:17:33,900
+Tính theo ngày gọi là ARPDAU IMPS/AU Impression ÷ Active users Mật độ
+quảng cáo trên mỗi user ARPV Doanh thu ads ÷ Ad viewers (AV) Mỗi người
+thật sự xem quảng cáo mang lại bao nhiêu IMPS/AV Impression ÷ Ad viewers
+Người xem quảng cáo xem trung bình bao nhiêu lượt ARPU = IMPS/AU × eCPM ÷
+1.000 ARPV = IMPS/AV × eCPM ÷ 1.000
+
+97
+00:17:34,120 --> 00:17:46,040
+Ghi chú: UA Marketer phải phân biệt rõ AU (tất cả người dùng active) và AV
+(người thật sự xem quảng cáo). ARPU/ARPDAU là cầu nối trực tiếp để tính
+LTV và so sánh với CPI.
+
+98
+00:17:46,930 --> 00:17:51,650
+Góc nhìn UA Marketer số 4: Tách bạch AU (người dùng) và AV (người xem
+quảng cáo).
+
+99
+00:17:51,870 --> 00:18:00,190
+ARPU (tính theo ngày gọi là ARPDAU) chia doanh thu cho toàn bộ Active
+Users để UA so sánh trực tiếp với CPI/LTV.
+
+100
+00:18:00,410 --> 00:18:12,570
+Trong khi đó ARPV và IMPS/AV chỉ tính trên nhóm Ad viewers — những người
+thật sự xem quảng cáo — giúp team MO và UA soi chính xác mật độ quảng cáo
+và chất lượng thị trường mà không bị pha loãng bởi user không xem ad.
+
+101
+00:18:13,460 --> 00:18:21,700
+Công thức trọng tâm: ARPU = IMPS/AU × eCPM ÷ 1.000 | ARPV = IMPS/AV × eCPM
+÷ 1.000.
+
+102
+00:18:21,920 --> 00:18:30,160
+Giải nghĩa: ARPU đo doanh thu ads trên mỗi Active User (AU); ARPV đo doanh
+thu ads trên mỗi người thật sự xem quảng cáo (AV).
+
+103
+00:18:30,380 --> 00:18:45,100
+Ví dụ tính nhanh: Slide 18: Doanh thu $320, AU 10.000, AV 8.000,
+Impression 40.000, eCPM $8 → IMPS/AU = 4, ARPU = $0,032; IMPS/AV = 5, ARPV
+= $0,04.
+
+104
+00:18:45,320 --> 00:18:55,800
+Ý nghĩa cao thấp: ARPV luôn ≥ ARPU khi AV ≤ AU. Nếu IMPS/AV tăng quá cao
+sau bản update mới, bắt buộc đối chiếu ngay với retention.
+
+105
+00:18:56,790 --> 00:19:00,310
+Slide 17: Phần 4 · eCPM và các tác nhân ảnh hưởng.
+
+106
+00:19:00,530 --> 00:19:50,370
+Phần 4 · Chỉ số eCPM và các tác nhân ảnh hưởng ① eCPM = Doanh thu ÷
+Impression × 1.000 ② Doanh thu = Click × CPC, mà Click = Impression × CTR
+→ Doanh thu = Impression × CTR × CPC ③ Thay vào ①: eCPM = (Impression ×
+CTR × CPC) ÷ Impression × 1.000 = CTR × CPC × 1.000 Advertiser trả bao
+nhiêu Giá trị user Tier 1 (Mỹ, Anh…) cao hơn Tier 3 (Việt Nam, Ấn Độ…) iOS
+thường cao hơn Android Q4 cao nhất, đầu tháng 1 giảm mạnh User có xem, có
+bấm không Tương tác Rewarded > Interstitial > Native > Banner Vị trí, thời
+điểm, tần suất hiển thị Hiện quá dày thì CTR và eCPM cùng giảm Bao nhiêu
+bên cùng trả giá Cạnh tranh Số network, có bidding hay không Giá sàn cao
+quá thì mất fill Vi phạm policy thì eCPM gần bằng 0
+
+107
+00:19:50,590 --> 00:20:05,950
+Ghi chú: Vì eCPM = CTR × CPC × 1.000 nên giá trị user (Tier 1 vs Tier 3,
+iOS vs Android, mùa Q4 vs đầu tháng 1), tương tác/tần suất và độ cạnh
+tranh mediation đều kéo eCPM lên hoặc xuống mạnh.
+
+108
+00:20:06,840 --> 00:20:12,120
+Góc nhìn UA Marketer số 5: Bóc tách eCPM để biết vì sao Mỹ trả cao hơn
+Việt Nam.
+
+109
+00:20:12,340 --> 00:20:17,460
+Từ hai phương trình cơ bản, ta rút ra eCPM = CTR × CPC × 1.000.
+
+110
+00:20:17,680 --> 00:20:31,120
+Điều này lý giải mọi biến động giá: Tier 1 (Mỹ, Anh…) có CPC cao hơn Tier
+3 (Việt Nam, Ấn Độ…); iOS thường cao hơn Android; mùa Q4 đỉnh điểm và đầu
+tháng 1 tụt mạnh; còn hiện quảng cáo quá dày sẽ làm cả CTR lẫn eCPM cùng
+giảm.
+
+111
+00:20:32,010 --> 00:20:38,570
+Công thức trọng tâm: eCPM = Doanh thu ÷ Impression × 1.000 = CTR × CPC ×
+1.000.
+
+112
+00:20:38,790 --> 00:20:46,630
+Giải nghĩa: Số tiền publisher kiếm được trên mỗi 1.000 lượt hiển thị quảng
+cáo, phản ánh đồng thời độ tương tác (CTR) và giá mỗi lượt click (CPC).
+
+113
+00:20:46,850 --> 00:20:59,410
+Ví dụ tính nhanh: Slide 18: Doanh thu $320 ÷ 40.000 Impression × 1.000 =
+$8. Cùng kết quả đó nếu CTR = 1,5% (0,015) và CPC ≈ $0,533.
+
+114
+00:20:59,630 --> 00:21:09,790
+Ý nghĩa cao thấp: Thứ tự eCPM phổ biến theo format: Rewarded >
+Interstitial > Native > Banner. Vi phạm policy có thể đẩy eCPM tụt về gần
+0.
+
+115
+00:21:10,780 --> 00:21:14,140
+Slide 18: Phần 4 · Ví dụ tính tay: một ngày của app.
+
+116
+00:21:14,360 --> 00:21:37,260
+Phần 4 · Chỉ số Ví dụ tính tay: một ngày của app Số liệu đầu vào AU:
+10.000 Ad viewers: 8.000 Request: 60.000 Matched: 54.000 Impression:
+40.000 Click: 600 Doanh thu: $320 90% Match rate 74% Show rate 1,5% CTR $8
+eCPM $0,032 ARPU 4 IMPS/AU $0,04 ARPV 5 IMPS/AV
+
+117
+00:21:37,480 --> 00:21:52,140
+Ghi chú: Hãy tự bấm lại toàn bộ 8 con số từ đầu vào (AU 10.000, AV 8.000,
+Request 60.000, Matched 54.000, Impression 40.000, Click 600, Doanh thu
+$320) để quen tay đọc dashboard AdMob/MMP.
+
+118
+00:21:53,030 --> 00:21:57,270
+Slide 19: Phần 5 · In-app bidding: Meta cạnh tranh với AdMob.
+
+119
+00:21:57,490 --> 00:22:01,570
+Phần 5 · Set up mediation In-app bidding: Meta cạnh tranh với AdMob
+
+120
+00:22:01,790 --> 00:22:09,950
+Ghi chú: Slide minh họa trực quan cơ chế in-app bidding giữa Meta Audience
+Network và AdMob (bấm phóng to ảnh gốc để theo dõi từng bước trả giá).
+
+121
+00:22:10,840 --> 00:22:15,560
+Slide 20: Phần 5 · Waterfall là gì? Hỏi lần lượt, từ giá cao xuống thấp.
+
+122
+00:22:15,780 --> 00:22:18,740
+Phần 5 · Set up mediation Waterfall là gì?
+
+123
+00:22:18,960 --> 00:22:32,640
+Hỏi lần lượt, từ giá cao xuống thấp ① Network A · $12 Không có quảng cáo,
+hỏi tiếp ② Network B · $8 Không có quảng cáo, hỏi tiếp ③ Network C · $5 Có
+quảng cáo: hiển thị và dừng ④ Network D · $2 Không được gọi Hoạt động thế
+nào?
+
+124
+00:22:32,860 --> 00:22:47,330
+Bạn xếp các network thành một danh sách, mỗi dòng có một mức eCPM Request
+đi từ trên xuống, dừng ở network đầu tiên trả về quảng cáo Hạn chế eCPM là
+số trung bình quá khứ, không phải giá thật của lượt này Hỏi lần lượt nên
+chậm, phải chỉnh tay theo quốc gia
+
+125
+00:22:47,550 --> 00:22:56,590
+Ghi chú: Waterfall dễ hiểu nhưng chậm và dựa vào eCPM trung bình quá khứ
+thay vì giá thật của lượt hiện tại, nên dễ bỏ lỡ giá cao hơn nếu xếp thứ
+tự chưa chuẩn.
+
+126
+00:22:57,480 --> 00:23:01,480
+Slide 21: Phần 5 · Waterfall và bidding chạy chung thế nào?.
+
+127
+00:23:01,700 --> 00:23:05,140
+Phần 5 · Set up mediation Waterfall và bidding chạy chung thế nào?
+
+128
+00:23:05,360 --> 00:23:34,960
+Bước 1 · đấu giá cùng lúc Bidding chạy trước AdMob Network trả $7 Meta
+Audience Network trả $9 Giá thắng: $9 (Meta) → Bước 2 · chèn giá thắng vào
+waterfall theo eCPM Network X · $12 Cao hơn $9 nên được gọi trước · không
+có ad Network Y · $10 Cao hơn $9 nên được gọi trước · không có ad Meta
+(bidding) · $9 Đến lượt giá thắng: hiển thị quảng cáo của Meta Network Z ·
+$5 Thấp hơn $9, không được gọi Quy tắc: nguồn waterfall có eCPM cao hơn
+giá thắng bidding sẽ được gọi trước.
+
+129
+00:23:35,180 --> 00:23:37,420
+Nếu X trả về ad ở $12, X thắng.
+
+130
+00:23:37,640 --> 00:23:50,120
+Ghi chú: Ghi nhớ quy tắc lai (hybrid): Bidding đấu giá trước để tìm giá
+thắng (ví dụ Meta $9), sau đó chèn mức $9 đó vào Waterfall — mọi nguồn
+Waterfall cao hơn $9 (như $12, $10) vẫn được gọi trước.
+
+131
+00:23:51,010 --> 00:23:56,050
+Góc nhìn UA Marketer số 6: Quy tắc lai Bidding × Waterfall mà UA cần thuộc
+lòng.
+
+132
+00:23:56,270 --> 00:24:04,110
+Trong cấu trúc hybrid mediation của AdMob, Bidding chạy cùng lúc trước để
+chọn ra người trả giá thật cao nhất (ví dụ Meta $9 thắng AdMob $7).
+
+133
+00:24:04,330 --> 00:24:14,170
+Sau đó mức $9 này được chèn đúng vị trí vào Waterfall — bất kỳ dòng
+Waterfall nào đặt cao hơn $9 (như $12, $10) vẫn được gọi trước, và nếu có
+quảng cáo thì bên đó thắng.
+
+134
+00:24:15,060 --> 00:24:19,940
+Slide 22: Phần 6 · Vòng UA – MO: LTV phải lớn hơn CPI.
+
+135
+00:24:20,160 --> 00:24:35,840
+Phần 6 · UA – MO Vòng UA – MO: LTV phải lớn hơn CPI UA mang user về. MO
+biến user thành tiền. Tiền quay lại để UA mua thêm user. Ví dụ ARPU
+$0,078/ngày × 6 ngày active = LTV D30 ≈ $0,47.
+
+136
+00:24:36,060 --> 00:24:44,380
+CPI $0,40 thì ROAS ≈ 117%: có lãi. CPI $0,60 thì ROAS ≈ 78%: lỗ.
+
+137
+00:24:44,600 --> 00:24:59,560
+Ghi chú: Đây là phương trình sống còn của toàn bộ nghề UA: LTV D30 ≈ $0,47
+thì mua CPI $0,40 mới lãi (ROAS ≈ 117%), còn mua CPI $0,60 là lỗ (ROAS ≈
+78%).
+
+138
+00:25:00,450 --> 00:25:05,570
+Góc nhìn UA Marketer số 7: Vòng lặp UA – MO: phương trình sống còn của
+studio.
+
+139
+00:25:05,790 --> 00:25:10,750
+UA mang user về, MO biến user thành tiền, tiền quay lại để UA mua thêm
+user.
+
+140
+00:25:10,970 --> 00:25:22,490
+Nhờ mediation gửi ad-level revenue về MMP/Firebase, UA đọc được ngay tín
+hiệu sớm từ D0 (eCPM, ARPU, IMPS/AU) thay vì chờ 30–60 ngày LTV ổn định.
+
+141
+00:25:23,380 --> 00:25:31,540
+Công thức trọng tâm: ROAS ≈ (LTV ÷ CPI) × 100% | LTV D30 ≈ ARPU/ngày × Số
+ngày active.
+
+142
+00:25:31,760 --> 00:25:40,320
+Giải nghĩa: So sánh tổng giá trị doanh thu một user mang lại (LTV) với chi
+phí bỏ ra để mua 1 lượt cài (CPI). Lớn hơn 100% là có lãi.
+
+143
+00:25:40,540 --> 00:25:58,730
+Ví dụ tính nhanh: Slide 22: ARPU $0,078/ngày × 6 ngày active = LTV D30 ≈
+$0,47. Nếu CPI = $0,40 → ROAS ≈ 117% (có lãi). Nếu CPI = $0,60 → ROAS ≈
+78% (lỗ).
+
+144
+00:25:58,950 --> 00:26:07,190
+Ý nghĩa cao thấp: LTV D7 trên MMP (AppsFlyer, Adjust) hoặc Firebase chính
+là mức trần UA được phép trả cho mỗi lượt cài ở giai đoạn đó.
+
+145
+00:26:08,180 --> 00:26:11,540
+Slide 23: Phần 6 · MO cung cấp gì cho UA?.
+
+146
+00:26:11,760 --> 00:26:22,880
+Phần 6 · UA – MO MO cung cấp gì cho UA? Dữ liệu Doanh thu từng lượt hiển
+thị Mediation gửi doanh thu ads của từng user về MMP, Firebase. Nhờ đó UA
+đo được ROAS theo từng nguồn.
+
+147
+00:26:23,100 --> 00:26:32,700
+Tín hiệu sớm eCPM, ARPU, IMPS/AU từ ngày đầu Có ngay D0, trong khi LTV cần
+30–60 ngày mới ổn định. Chia theo nguồn, quốc gia, nền tảng.
+
+148
+00:26:32,920 --> 00:26:45,720
+Ngưỡng giá LTV theo cohort LTV D7 = doanh thu 7 ngày đầu của nhóm user cài
+cùng ngày ÷ số install. Đây là mức UA trả tối đa cho mỗi lượt cài. Xem ở
+MMP (AppsFlyer, Adjust) hoặc Firebase.
+
+149
+00:26:45,940 --> 00:26:52,660
+Cảnh báo Biến động và thay đổi eCPM sụt ở thị trường nào, vi phạm policy,
+thay đổi tần suất quảng cáo ảnh hưởng LTV.
+
+150
+00:26:52,880 --> 00:27:07,120
+Ghi chú: Team MO cung cấp 4 vũ khí cho UA: dữ liệu ad-level revenue về
+MMP/Firebase, tín hiệu sớm ngay D0 (eCPM, ARPU, IMPS/AU), ngưỡng giá trần
+LTV theo cohort (D7), và cảnh báo biến động/policy.
+
+151
+00:27:08,010 --> 00:27:12,730
+Slide 24: Phần 6 · UA cần làm gì với chỉ số MO? (1/2).
+
+152
+00:27:12,950 --> 00:27:23,270
+Phần 6 · UA – MO UA cần làm gì với chỉ số MO? (1/2) Kiểm tra Cần chú ý 1 ·
+Đủ ad unit Mỗi vị trí có ad unit riêng, đúng format và đều có request.
+
+153
+00:27:23,490 --> 00:27:32,690
+Ad unit không có request hay impression là dấu hiệu lỗi tích hợp 2 · eCPM
+theo ad unit và quốc gia So với tuần trước và giữa các ad unit cùng
+format.
+
+154
+00:27:32,910 --> 00:27:40,590
+Quốc gia sụt mạnh thì giảm bid ở đó 3 · Ad source (gồm Meta bidding) Nguồn
+nào đang mang doanh thu, tỷ trọng mỗi nguồn, nguồn nào không có
+impression.
+
+155
+00:27:40,810 --> 00:27:53,290
+Với Meta bidding: xem match rate, bid requests, bids in auction, tỷ lệ
+thắng. Meta không trả giá thì kiểm tra Placement ID, adapter, app-ads.txt
+4 · Show rate Impression ÷ Matched theo từng ad unit.
+
+156
+00:27:53,510 --> 00:27:55,990
+Thấp thì kiểm tra preload và thời điểm gọi show
+
+157
+00:27:56,210 --> 00:28:06,690
+Ghi chú: 4 hạng mục kiểm tra đầu tiên khi nhận app hoặc tối ưu tuần: đủ ad
+unit, eCPM theo ad unit & quốc gia, hiệu suất ad source (kèm Meta
+bidding), và Show rate từng ad unit.
+
+158
+00:28:07,580 --> 00:28:12,300
+Slide 25: Phần 6 · UA cần làm gì với chỉ số MO? (2/2).
+
+159
+00:28:12,520 --> 00:28:26,200
+Phần 6 · UA – MO UA cần làm gì với chỉ số MO? (2/2) Kiểm tra Cần chú ý 5 ·
+CTR Chỉ xem CTR của AdMob Network, vì báo cáo AdMob không lấy được CTR của
+Meta. Thấp bất thường: xem lại vị trí.
+
+160
+00:28:26,420 --> 00:28:36,580
+Cao bất thường: nghi click nhầm 6 · ARPV Mỗi người xem quảng cáo mang lại
+bao nhiêu. So giữa các quốc gia, nguồn user 7 · IMPS/AV Người xem quảng
+cáo xem bao nhiêu lượt.
+
+161
+00:28:36,800 --> 00:28:54,000
+Tăng quá cao thì đối chiếu với retention 8 · So sánh version So eCPM, show
+rate, ARPV, IMPS/AV giữa bản cũ và bản mới trước khi roll out rộng 9 · Đề
+xuất fix lỗi Ghi lại lỗi tìm thấy (thiếu ad unit, show rate thấp, Meta
+không bid…), gửi đề xuất cho dev, theo dõi lại sau khi sửa
+
+162
+00:28:54,220 --> 00:29:06,940
+Ghi chú: 5 hạng mục kiểm tra tiếp theo: CTR (chỉ xem AdMob Network), ARPV,
+IMPS/AV (đối chiếu retention khi tăng cao), so sánh version trước khi roll
+out rộng, và ghi đề xuất fix lỗi gửi dev.
+
+163
+00:29:07,830 --> 00:29:11,350
+Chúng ta chốt lại tài liệu BS6 với Tóm tắt 3 ý cốt lõi.
+
+164
+00:29:11,570 --> 00:29:29,950
+Ý thứ 1: Công thức sống còn của Mobile Ads là Doanh thu ads = Số user ×
+Imps/User × eCPM ÷ 1.000, trong đó eCPM = CTR × CPC × 1.000; 95% user
+không trả tiền nên hầu hết app đều cần IAA kết hợp Mediation (AdMob, MAX,
+LevelPlay).
+
+165
+00:29:30,170 --> 00:29:45,130
+Ý thứ 2: Đọc bệnh hệ thống quảng cáo theo đúng phễu Request → Matched
+(Match rate) → Impression (Show rate) → Click (CTR) → Revenue, và luôn
+tách bạch AU (tính ARPU/ARPDAU) với AV (tính ARPV, IMPS/AV).
+
+166
+00:29:45,350 --> 00:30:05,820
+Ý thứ 3: Vòng UA – MO sống bằng bất đẳng thức LTV > CPI: dùng ad-level
+revenue và tín hiệu sớm D0 từ MO để kiểm soát bid, đồng thời định kỳ rà
+soát 9 hạng mục (ad unit, eCPM, ad source/Meta bidding, show rate, CTR
+AdMob Network, ARPV, IMPS/AV, so sánh version, đề xuất fix lỗi).
+
+167
+00:30:06,760 --> 00:30:10,840
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+168
+00:30:11,060 --> 00:30:20,740
+Việc 1: Mỗi khi nhận app mới, kiểm tra ngay đủ ad unit ở từng vị trí đúng
+format, đảm bảo mọi ad unit đều có request/impression và không có lỗi tích
+hợp bị bỏ sót.
+
+169
+00:30:20,960 --> 00:30:29,440
+Việc 2: Theo dõi eCPM theo từng ad unit và quốc gia so với tuần trước; nếu
+quốc gia nào sụt mạnh thì chủ động hạ bid ngay để giữ ROAS không tụt dưới
+ngưỡng.
+
+170
+00:30:29,660 --> 00:30:41,180
+Việc 3: Kiểm tra hiệu suất các ad source, đặc biệt Meta bidding (match
+rate, bid requests, bids in auction, tỷ lệ thắng); nếu Meta không trả giá
+thì kiểm tra Placement ID, adapter và app-ads.txt.
+
+171
+00:30:41,400 --> 00:30:53,640
+Việc 4: Trước khi roll out bản update mới rộng rãi, luôn so sánh eCPM,
+Show rate, ARPV và IMPS/AV giữa bản cũ–mới (nhớ chỉ đọc CTR của AdMob
+Network) rồi ghi đề xuất fix lỗi gửi dev.
+
+172
+00:30:54,630 --> 00:31:29,880
+Câu hỏi tự kiểm tra số 1: Theo ví dụ tính tay ở Slide 18 (AU = 10.000, AV
+= 8.000, Request = 60.000, Matched = 54.000, Impression = 40.000, Click =
+600, Doanh thu = $320), cặp chỉ số eCPM và ARPU đúng là? Đáp án A: eCPM =
+$8 và ARPU = $0,032. Đáp án B: eCPM = $5,9 và ARPU = $0,04. Đáp án C: eCPM
+= $80 và ARPU = $0,32. Đáp án D: eCPM = $3,2 và ARPU = $0,008.
+
+173
+00:31:30,100 --> 00:31:31,620
+Bạn có 5 giây suy nghĩ.
+
+174
+00:31:36,840 --> 00:31:58,030
+Đáp án đúng là A: eCPM = $8 và ARPU = $0,032. Giải thích: eCPM = Doanh thu
+÷ Impression × 1.000 = $320 ÷ 40.000 × 1.000 = $8. ARPU = Doanh thu ÷ AU =
+$320 ÷ 10.000 = $0,032 (trong khi ARPV = $320 ÷ 8.000 = $0,04).
+
+175
+00:31:59,120 --> 00:32:34,290
+Câu hỏi tự kiểm tra số 2: Khi Bidding và Waterfall chạy chung trên AdMob
+(Slide 21), nếu giá thắng bidding là Meta $9, còn trong Waterfall có
+Network X ($12), Network Y ($10) và Network Z ($5), thứ tự gọi quảng cáo
+diễn ra thế nào? Đáp án A: Gọi Meta $9 trước, không bao giờ gọi Network X
+hay Y. Đáp án B: Gọi Network X ($12) rồi Network Y ($10) trước; nếu cả hai
+không có ad thì hiển thị Meta ($9), không gọi Network Z ($5). Đáp án C:
+Gọi Network Z ($5) trước để tiết kiệm chi phí. Đáp án D: Cộng dồn giá của
+cả 4 network lại thành $36.
+
+176
+00:32:34,510 --> 00:32:35,950
+Bạn có 5 giây suy nghĩ.
+
+177
+00:32:41,170 --> 00:33:06,270
+Đáp án đúng là B: Gọi Network X ($12) rồi Network Y ($10) trước; nếu cả
+hai không có ad thì hiển thị Meta ($9), không gọi Network Z ($5). Giải
+thích: Quy tắc kết hợp trong Slide 21: giá thắng bidding được chèn vào
+Waterfall theo eCPM. Các nguồn Waterfall cao hơn $9 (X=$12, Y=$10) được
+gọi trước; nếu đều không có ad thì đến lượt Meta ($9) hiển thị và dừng,
+không gọi Z ($5).
+
+178
+00:33:07,360 --> 00:33:36,500
+Câu hỏi tự kiểm tra số 3: Trong ví dụ vòng UA – MO ở Slide 22, app có ARPU
+$0,078/ngày và user active 6 ngày (LTV D30 ≈ $0,47). Nếu team UA mua user
+với CPI $0,60 thì kết quả ra sao? Đáp án A: ROAS ≈ 117% — có lãi. Đáp án
+B: ROAS ≈ 100% — hòa vốn. Đáp án C: ROAS ≈ 78% — lỗ. Đáp án D: Không thể
+tính ROAS vì thiếu giá Banner.
+
+179
+00:33:36,720 --> 00:33:38,080
+Bạn có 5 giây suy nghĩ.
+
+180
+00:33:43,300 --> 00:34:02,230
+Đáp án đúng là C: ROAS ≈ 78% — lỗ. Giải thích: ROAS ≈ LTV ÷ CPI = $0,47 ÷
+$0,60 ≈ 78%, tức đang lỗ. Chỉ khi CPI thấp hơn LTV (ví dụ $0,40 → ROAS ≈
+117%) thì chiến dịch mới có lãi.
+
+181
+00:34:03,320 --> 00:34:25,990
+Câu hỏi tự kiểm tra số 4: Theo checklist kiểm tra chỉ số MO cho UA ở Slide
+25, vì sao khi kiểm tra CTR bạn chỉ nên xem của AdMob Network? Đáp án A:
+Vì các network khác không có nút bấm trên quảng cáo. Đáp án B: Vì báo cáo
+AdMob không lấy được CTR của Meta. Đáp án C: Vì CTR của AdMob luôn bằng
+đúng 100%. Đáp án D: Vì Google cấm xem CTR vào thứ Hai.
+
+182
+00:34:26,210 --> 00:34:27,490
+Bạn có 5 giây suy nghĩ.
+
+183
+00:34:32,710 --> 00:34:48,360
+Đáp án đúng là B: Vì báo cáo AdMob không lấy được CTR của Meta. Giải
+thích: Slide 25 nêu rõ: chỉ xem CTR của AdMob Network vì báo cáo AdMob
+không lấy được CTR của Meta; ngoài ra nếu CTR thấp bất thường thì xem lại
+vị trí, cao bất thường thì nghi click nhầm.
+
+184
+00:34:49,450 --> 00:34:58,650
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm tài liệu bổ sung BS6:
+Fresher Monetization: Mobile Ads, Mediation, eCPM & Vòng UA–MO.
+
+185
+00:34:58,870 --> 00:35:04,950
+Tiếp theo: Hoàn thành toàn bộ khóa học UA Insider & Tài liệu Bổ sung
+(BS1–BS6).

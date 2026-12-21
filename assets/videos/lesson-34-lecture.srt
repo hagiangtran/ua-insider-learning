@@ -1,0 +1,579 @@
+1
+00:00:00,400 --> 00:00:07,840
+Chào mừng bạn đến với tài liệu bổ sung BS1 trong lộ trình UA Insider: Thực
+chiến Google Ads (App Campaign): Launch Camp & Scale Camp.
+
+2
+00:00:08,060 --> 00:00:17,900
+Bài giảng này được biên soạn từ nguồn Tài liệu bổ sung (người dùng cung
+cấp), giữ trọn 100 phần trăm nội dung gốc kèm phần phân tích góc nhìn UA
+Marketer và câu hỏi tự kiểm tra cuối bài.
+
+3
+00:00:19,040 --> 00:00:22,640
+Trước khi đi vào chi tiết, chúng ta cùng nắm bối cảnh ở phần Trước khi
+đọc.
+
+4
+00:00:22,860 --> 00:00:36,140
+Cẩm nang thực chiến cầm tay chỉ việc để chạy Google Ads (App Campaign) từ
+lúc chuẩn bị sản phẩm, lên chiến dịch test CPI Global, dò Bid cho đến 3
+đòn bẩy Scale lớn bằng Ngân sách lớn + Bid thấp và chỉ số Tỷ lệ tương tác
+(Interaction Rate).
+
+5
+00:00:37,080 --> 00:00:55,510
+Thuật ngữ số 1: CPI. Chi phí trung bình để có được 1 lượt cài đặt app.
+Công thức: Tổng tiền quảng cáo ÷ Số lượt cài đặt. Giống 'giá vốn để có 1
+người đăng ký mới'. Là UA Marketer, bạn không chỉ săn CPI rẻ mà luôn phải
+đối chiếu CPI với chất lượng user (Retention, LTV) để tránh kéo về người
+dùng tải xong xóa.
+
+6
+00:00:55,730 --> 00:01:18,410
+Thuật ngữ số 2: ROAS. Tỷ lệ doanh thu thu về trên mỗi đồng chi cho quảng
+cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) × 100%. Ví dụ ROAS 120%
+nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn quyết định tăng tiền
+(Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS theo mốc ngày (D0, D7,
+D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+7
+00:01:18,630 --> 00:01:36,840
+Thuật ngữ số 3: CTR. Tỷ lệ người bấm vào quảng cáo sau khi nhìn thấy nó.
+Công thức: (Số lượt Click ÷ Số lượt hiển thị) × 100%. Y hệt CTR thumbnail
+trên YouTube! Dùng CTR để chẩn đoán sức hút phần mở đầu: CTR thấp nghĩa là
+bạn cần viết brief cho team editor thử hook/góc tiếp cận mới thay vì đổ
+thêm tiền chạy.
+
+8
+00:01:37,780 --> 00:02:00,150
+Thuật ngữ số 4: ASO. Tối ưu hóa trang ứng dụng trên App Store / Google
+Play (tên app, từ khóa, icon, screenshot, video preview, đánh giá) để tăng
+thứ hạng tìm kiếm và tỷ lệ tải. Giống SEO tiêu đề + thumbnail trên
+YouTube! UA Marketer cần phối hợp chặt với team ASO để tối ưu trang Store
+đồng bộ với ad creative, qua đó kéo tăng CVR và giảm CPI.
+
+9
+00:02:00,370 --> 00:02:19,120
+Thuật ngữ số 5: Policy. Bộ quy tắc của Google, Meta (Facebook), Apple,
+TikTok về nội dung được phép quảng cáo (chống lừa đảo, nút giả, nội dung
+18+, bản quyền...). Giống gậy bản quyền/community strike trên YouTube! UA
+Marketer phải soát Policy ngay từ khâu duyệt kịch bản & video trước khi
+bấm chạy để bảo vệ tài khoản quảng cáo của cả công ty.
+
+10
+00:02:19,340 --> 00:02:39,650
+Thuật ngữ số 6: AdMob. Mạng quảng cáo trong ứng dụng (In-App Advertising)
+của Google, giúp nhà phát triển kiếm tiền từ Banner, Interstitial,
+Rewarded và Native Ads. Là UA Marketer chạy game/app IAA, bạn cần theo dõi
+eCPM, Show rate và Match rate trên AdMob/Mediation để biết giá trị doanh
+thu quảng cáo mang về cho mỗi user.
+
+11
+00:02:40,590 --> 00:02:58,580
+Thuật ngữ số 7: Retention. Phần trăm người dùng vẫn quay lại mở app sau 1
+ngày (D1), 7 ngày (D7), hoặc 30 ngày (D30) kể từ lúc cài đặt. Giống chỉ số
+Returning Viewers trên YouTube. Dù bạn chạy ads giỏi đến đâu, nếu sản phẩm
+Retention D1/D7 quá thấp thì không bao giờ scale có lãi bền vững được.
+
+12
+00:02:58,800 --> 00:03:14,940
+Thuật ngữ số 8: Scale. Tăng tiền chi cho các chiến dịch/video quảng cáo
+đang có lãi để kéo về lượng người dùng lớn hơn nhiều lần mà vẫn giữ được
+ROAS. Nghệ thuật cân bằng 'đạp ga và phanh': tăng ngân sách theo ngưỡng an
+toàn, nhân bản có kiểm soát và liên tục nạp thêm creative mới để không vỡ
+KPI.
+
+13
+00:03:15,880 --> 00:03:19,160
+Phần tiếp theo: 1. Chuẩn bị sản phẩm trước khi chạy ads.
+
+14
+00:03:19,380 --> 00:03:28,900
+Để chạy ads có lãi thì việc đầu tiên cần có 1 sản phẩm tốt, ngoài chọn
+được ngách phù hợp thì sản phẩm của bạn về chất lượng ít nhất cũng phải
+bằng các sản phẩm đã sẵn có trên thị trường.
+
+15
+00:03:29,120 --> 00:03:39,440
+• Sản phẩm cần tuân thủ các chính sách của Gg play, admob để tránh đang
+chạy thì chết dev hoặc chết admob. Cái này thì các bạn cần test nhiều, gặp
+lỗi thì sửa hoặc hỏi các cao nhân đi trước.
+
+16
+00:03:39,660 --> 00:03:45,660
+• Sản phẩm cần tối ưu các mạng quảng cáo ít nhất gắn quảng cáo phải đúng
+policy của ggplay và các mạng quảng cáo.
+
+17
+00:03:45,880 --> 00:03:52,280
+• Sản phẩm cần tối ưu các thông tin trên store theo chuẩn của Google để có
+khả năng nhận được organic (tối ưu store listing).
+
+18
+00:03:53,140 --> 00:04:00,820
+• Loại Iran khỏi danh sách quốc gia publish sản phẩm vì quốc gia này không
+loại được khi chạy google ads nhưng đôi khi nó lại cắn rất nhiều tiền mà
+không hiệu quả.
+
+19
+00:04:01,680 --> 00:04:06,960
+Góc nhìn UA Marketer số 1: Vì sao phải chặn Iran ngay ở Store & loại 6
+nước khi test Global?.
+
+20
+00:04:07,180 --> 00:04:13,980
+Trên Google Ads, bạn không thể loại Iran ở cấp chiến dịch nhưng lại có thể
+bỏ chọn ngay khi publish app trên Google Play Console.
+
+21
+00:04:14,200 --> 00:04:28,440
+Tương tự, việc loại VN (nếu chưa nhắm VN), Nga/Ukraina (không có doanh thu
+quảng cáo) và Iraq/Pakistan/Bangladesh giúp ngân sách test không bị hút
+sạch vào những thị trường CPI cực rẻ nhưng gần như bằng 0 doanh thu AdMob.
+
+22
+00:04:29,330 --> 00:04:31,890
+Phần tiếp theo: 2. Bắt đầu chạy quảng cáo.
+
+23
+00:04:32,110 --> 00:04:45,390
+• Text: Nếu sản phẩm của bạn đặc thù liên quan đến keyword thì cần có các
+keyword đó trong chiến dịch quảng cáo, nếu sản phẩm của bạn chung chung
+thì có thể dùng ChatGPT lệnh cho nó viết 10 tiêu đề quảng cáo bằng tiếng
+anh cho ứng dụng, game xxx.
+
+24
+00:04:45,610 --> 00:04:48,010
+Nên nhập đủ 5 tiêu đề và 5 mô tả cho camp.
+
+25
+00:04:48,230 --> 00:04:55,830
+• Ảnh: Bạn cũng nên cho vào tối thiểu 3 ảnh với 3 kích thước dọc, vuông,
+ngang mà google khuyến nghị, ảnh nên chọn ảnh đẹp, mô tả gameplay hoặc
+tính năng nổi bật.
+
+26
+00:04:56,690 --> 00:05:10,300
+• Video: Vô cùng quan trọng, bạn cần làm video với 3 kích thước dọc,
+vuông, ngang để thêm vào chiến dịch, video cần hay, hấp dẫn để khuyến
+khích user tò mò click vào quảng cáo của bạn và cài đặt sản phẩm, thời
+lượng video 10s - 15s và 30s.
+
+27
+00:05:11,160 --> 00:05:15,880
+Góc nhìn UA Marketer số 2: Checklist brief tài nguyên bắt buộc cho Google
+App Campaign.
+
+28
+00:05:16,100 --> 00:05:25,940
+Khác với khi bạn từng chỉ xuất 1 bản video 16:9 cho YouTube, Google Ads tự
+động xoay vòng text + ảnh + video trên mọi vị trí (Search, YouTube, Play
+Store, Display).
+
+29
+00:05:26,160 --> 00:05:39,120
+Là UA Marketer, hãy luôn chuẩn hóa brief cho team designer/editor đủ 3
+kích thước (dọc 9:16, vuông 1:1, ngang 16:9) và độ dài 10s–15s–30s để máy
+học không bị 'thiếu nguyên liệu'.
+
+30
+00:05:40,010 --> 00:05:41,690
+Phần tiếp theo: 3. Theo dõi.
+
+31
+00:05:41,910 --> 00:05:59,640
+• Ngày đầu tiên sau khi lên camp nếu chiến dịch phân phối tốt và tiêu hết
+budget thì để nguyên 3-5 ngày tới, nếu chiến dịch không phân phối hoặc
+tiêu rất ít tiền thì cần xem lại các thành phần trong quảng cáo xem google
+có thông báo vi phạm gì hay không, nếu không vi phạm thì tiến hành tăng
+bid từ từ (thường k quá 20%).
+
+32
+00:05:59,860 --> 00:06:07,940
+Sau khi tăng bid tiếp tục theo dõi 1 ngày. Nếu vẫn tiếp tục không cắn hoặc
+cắn ít thì tăng bid lên thêm trong mỗi ngày tiếp theo. Tăng đến khi nào
+camp tiêu thì thôi.
+
+33
+00:06:08,160 --> 00:06:15,840
+Nếu đã set bid global cao mà vẫn chưa cắn thì 1 là sản phẩm của bạn cạnh
+tranh cao, 2 là bạn cần làm lại các nội dung quảng cáo sao cho hấp dẫn
+hơn.
+
+34
+00:06:16,700 --> 00:06:39,010
+• Sau khi cam cắn đều mỗi ngày và theo dõi trong 1 tuần, lúc này bạn đã có
+thể tracking được một số dữ liệu cơ bản trong firebase như tỉ lệ giữ chân
+người chơi, thời gian chơi trung bình và số phiên trên một người dùng từ
+đó tối ưu lại sản phẩm của mình hoặc bỏ đi làm sản phẩm khác, Admob cũng
+thu được một ít tiền và bạn cũng bắt đầu tìm ra và theo dõi một số nước
+tiềm năng mang lại doanh thu tốt, cũng như các chỉ số có thể cải thiện.
+
+35
+00:06:39,870 --> 00:06:46,430
+• Các thành phần trong quảng cáo bạn có thể bật và xem được thành phần đó
+ctr bao nhiêu và cpi cho từng text, ảnh và video.
+
+36
+00:06:46,650 --> 00:06:53,210
+Nội dung quảng cáo nào chưa tốt bạn cần thay để lọc được các nội dung
+quảng cáo có ctr cao, tỉ lệ chuyển đổi cao và cpi rẻ.
+
+37
+00:06:54,070 --> 00:07:06,230
+• Sau khi tối ưu được camp về bid, nội dung quảng cáo và ngân sách tiêu
+đều hàng ngày đều đặn, lúc này bạn mới copy camp và target vào các quốc
+gia có chỉ số người dùng và tiền admob tốt, hoặc copy camp mới target
+thẳng vào quốc gia mục tiêu của bạn.
+
+38
+00:07:06,450 --> 00:07:15,490
+Mỗi quốc gia có mức bid khác nhau thì chiến dịch mới cắn tiền nên bạn cần
+dò bid từ thấp lên cao, mục đích tìm ra mức bid thấp nhất mà tiêu được số
+tiền bạn đặt ra và có lãi.
+
+39
+00:07:16,350 --> 00:07:21,070
+Góc nhìn UA Marketer số 3: Quy tắc dò Bid 20% để không làm vỡ máy học.
+
+40
+00:07:21,290 --> 00:07:29,770
+Tăng bid quá sốc (ví dụ x2 ngay trong 1 ngày) giống như giật mạnh vô-lăng:
+Google sẽ tiêu tiền rất nhanh vào tệp người dùng chất lượng thấp hoặc đẩy
+CPI vọt trần.
+
+41
+00:07:29,990 --> 00:07:40,150
+Hãy tăng tối đa 15–20% mỗi 24 giờ, kiên nhẫn chờ 1 ngày để xem phản ứng
+phân phối, và nếu đang cắn đều rồi thì tuyệt đối để yên 3–5 ngày cho thuật
+toán ổn định.
+
+42
+00:07:41,040 --> 00:07:46,400
+Trên đây là các bước cơ bản và 1 số lưu ý khi bạn lên chiến dịch quảng cáo
+#Google_ads cho một sản phẩm mới.
+
+43
+00:07:46,620 --> 00:07:53,820
+Lên theo cách này giúp các bạn mới có thể vận hành được một chiến dịch và
+hiểu cơ bản được Google sẽ phân phối quảng cáo của các bạn như thế nào.
+
+44
+00:07:54,040 --> 00:08:03,800
+Còn để có lãi và tăng ngân sách lên các bạn cần đào sâu nghiên cứu và tối
+ưu nhiều hơn nữa, tiêu nhiều tiền hơn, test nhiều hơn sẽ giúp các bạn học
+hỏi, nâng cao kĩ năng và tối ưu tốt hơn.
+
+45
+00:08:04,660 --> 00:08:07,620
+Phần tiếp theo: PHẦN 2: SCALE CAMP.
+
+46
+00:08:07,840 --> 00:08:12,160
+Có 3 yếu tố chính quyết định đến camp của bạn có reach và tiêu được nhiều
+tiền hay không:
+
+47
+00:08:12,380 --> 00:08:25,020
+1. Bid: Đương nhiên rồi, bạn có tiền bạn có quyền làm phiền người khác →
+bid càng cao thì càng có cơ hội spend. Nếu bạn và đối thủ cùng chạy 1 dòng
+game, bạn bid cao hơn → bạn có cơ hội scale, đè đối thủ.
+
+48
+00:08:25,880 --> 00:08:31,880
+2. Ngân sách: Nếu 2 chiến dịch giống y như nhau thì chiến dịch có ngân
+sách lớn hơn sẽ được ưu tiên reach trước.
+
+49
+00:08:32,100 --> 00:08:42,980
+Nhưng thường tăng ngân sách là cpi cũng tăng theo, ở đây có 1 tip có thể
+tận dụng đặc điểm này của Google ads đó là hãy thử lên 1 cam với ngân sách
+lớn nhưng để bid rất thấp và theo dõi ngân sách tiêu được mỗi ngày.
+
+50
+00:08:43,200 --> 00:08:49,920
+Sau đó tăng bid lên dần, sẽ có 1 mức bid mà camp của bạn cắn được 1 lượng
+tiền kha khá mỗi ngày nhưng cpi vẫn khá ngon.
+
+51
+00:08:50,780 --> 00:08:58,620
+3. Creative: Khi bạn và đối thủ đặt bid giống nhau, ngân sách giống nhau
+thì thứ giúp camp của bạn chiến thắng và reach đè được đối thủ đó chính là
+nội dung quảng cáo.
+
+52
+00:08:58,840 --> 00:09:02,120
+Nội dung quảng cáo của 1 chiến dịch bao gồm Text, ảnh và video.
+
+53
+00:09:02,340 --> 00:09:15,220
+Nhiều bạn lên 1 chiến dịch đầy đủ như mình hướng dẫn nhưng không biết nội
+dung quảng cáo của mình đã đủ "ngon" hay chưa mà chỉ nhìn vào mỗi cpi xem
+đắt hay rẻ, chạy ngân sách nhỏ thì ok mà vít lên thì sml thì đây là câu
+trả lời dành cho bạn.
+
+54
+00:09:15,440 --> 00:09:20,960
+Đối với bid bạn có tiền bạn được Google cho phép làm phiền user của họ
+bằng cách show quảng cáo của bạn.
+
+55
+00:09:21,180 --> 00:09:30,700
+Nhưng có nhiều bạn làm nội dung quảng cáo quá tệ dẫn đến user thấy quảng
+cáo của bạn thấy nhạt và khó chịu từ đó bạn phải tăng bid lên để camp của
+bạn có thể reach hoặc thậm chí dừng reach.
+
+56
+00:09:30,920 --> 00:09:37,080
+Ngược lại khi nội dung quảng cáo ngon, user thấy ads của bạn mà không hề
+khó chịu thì lúc đó bạn sẽ được Gg Ads độ.
+
+57
+00:09:37,300 --> 00:09:48,020
+Điều này có thể nhận biết được khi camp của bạn tiêu tiền rất nhanh, 1-2
+cọc là hết ngân sách và đặc biệt cpi lại khá dễ chịu. Vậy làm cách nào để
+biết được nội dung của bạn có ngon đối với Gg Ads hay không?
+
+58
+00:09:48,240 --> 00:09:58,080
+Bạn vào phần cột và bật chỉ số tỉ lệ tương tác lên, chỉ số này cho thấy tỉ
+lệ user thấy ads của bạn và tương tác với quảng cáo. Tỉ lệ này càng cao
+thì GG ads sẽ bung reach cho bạn càng mạnh.
+
+59
+00:09:58,300 --> 00:10:12,430
+Tỉ lệ này bạn chỉ có thể xem ở cấp độ chiến dịch hoặc nhóm quảng cáo nên
+nội dung quảng cáo khác nhau bạn có thể chia ra làm nhiều nhóm quảng cáo
+để biết nhóm quảng cáo nào có tỉ lệ tương tác tốt từ đó biết được nội dung
+quảng cáo nào ngon mà tập trung ngân sách vào đó.
+
+60
+00:10:12,650 --> 00:10:23,530
+Bạn hãy làm thật nhiều nội dung quảng cáo khác nhau và test thật nhiều để
+tìm được nội dung có tỉ lệ tương tác cao, chỉ có nội dung quảng cáo có tỉ
+lệ tương tác cao mới giúp bạn tiêu được ngân sách lớn mà vẫn có lãi.
+
+61
+00:10:23,750 --> 00:10:30,390
+Tỉ lệ tương tác tầm trên 30% là tạm chấp nhận dc, tỉ lệ tương tác trên 50%
+là có thể vít ngon.
+
+62
+00:10:30,610 --> 00:10:37,010
+Ngoài ra một số bên app reach text nhiều thì tỉ lệ tương tác sẽ thấp hơn,
+bài hướng dẫn này chủ yếu tập trung vào chỉ số của video.
+
+63
+00:10:37,870 --> 00:10:42,350
+Góc nhìn UA Marketer số 4: Mẹo 'Ngân sách lớn + Bid thấp' (Sweet Spot
+Bidding).
+
+64
+00:10:42,570 --> 00:10:46,730
+Google Ads ưu tiên phân phối cho chiến dịch có ngân sách lớn (signal
+mạnh).
+
+65
+00:10:46,950 --> 00:10:59,820
+Thay vì tăng ngân sách từng chút một khiến CPI nhảy dựng, UA Marketer giàu
+kinh nghiệm thường mở trần ngân sách cao ngay từ đầu nhưng ghìm Bid thật
+thấp để lọc lượt cài rẻ nhất, rồi nâng Bid nhích dần đến đúng 'điểm ngọt'
+vừa tiêu được tiền lớn vừa giữ CPI có lãi.
+
+66
+00:11:00,710 --> 00:11:06,790
+Góc nhìn UA Marketer số 5: Tỷ lệ tương tác (Interaction Rate) — 'Thước đo
+YouTube' trên Google Ads.
+
+67
+00:11:07,010 --> 00:11:09,970
+Đây chính là nơi lợi thế làm YouTube cũ của bạn phát huy tối đa!
+
+68
+00:11:10,190 --> 00:11:16,270
+Tỷ lệ tương tác đo xem bao nhiêu % người thấy quảng cáo chịu dừng lại
+tương tác/bấm thay vì lướt bỏ khó chịu.
+
+69
+00:11:16,490 --> 00:11:24,490
+Chia mỗi concept video ra 1 nhóm quảng cáo (Ad Group) riêng để biết chính
+xác video nào vượt mốc 30%–50% rồi dồn tiền vào vít.
+
+70
+00:11:25,380 --> 00:11:31,460
+Công thức trọng tâm: Interaction Rate (%) = (Lượt tương tác ÷ Lượt hiển
+thị) × 100%.
+
+71
+00:11:31,680 --> 00:11:38,400
+Giải nghĩa: Số lượt người dùng tương tác thực với quảng cáo (xem video,
+bấm link, mở rộng...) chia cho tổng số lần quảng cáo hiển thị.
+
+72
+00:11:38,620 --> 00:11:49,340
+Ví dụ tính nhanh: Video có 10.000 lượt hiển thị (Impressions) và 5.200
+lượt tương tác → Interaction Rate = (5.200 ÷ 10.000) × 100% = 52%.
+
+73
+00:11:49,560 --> 00:12:01,720
+Ý nghĩa cao thấp: Dưới 30%: creative yếu, dễ tụt reach khi scale. 30%–50%:
+tạm chấp nhận được. Trên 50%: creative rất ngon, đủ điều kiện bung ngân
+sách mạnh (Scale/ROAS).
+
+74
+00:12:02,710 --> 00:12:11,270
+Đối với Google play thì trước tiên các bạn nên chạy cpi để sản phẩm đạt
+10-50k download. Dùng camp cpi để test các chỉ số và dùng camp Roas để
+scale.
+
+75
+00:12:11,490 --> 00:12:16,050
+Khi chạy Roas bạn chọn nội dung quảng cáo nào tỉ lệ tương tác tốt và mang
+về Roas cao để scale.
+
+76
+00:12:16,270 --> 00:12:19,790
+• Lưu ý: Nếu bạn chạy thấy vít dc phải vít ngay để chiếm thị phần.
+
+77
+00:12:20,650 --> 00:12:24,650
+Chúng ta chốt lại tài liệu BS1 với Tóm tắt 3 ý cốt lõi.
+
+78
+00:12:24,870 --> 00:12:37,430
+Ý thứ 1: Launch camp chuẩn phải đi từ nền tảng sạch: app đúng Policy
+Play/AdMob, tối ưu Store Listing, chặn Iran trên Play Console, và test
+Global (loại 6 nước rác/không ads) để tìm mức Bid cắn tiền.
+
+79
+00:12:37,650 --> 00:12:55,000
+Ý thứ 2: Lấp đầy mọi định dạng Google cần (5 tiêu đề, 5 mô tả, ảnh & video
+đủ 3 tỷ lệ dọc/vuông/ngang, 10s–15s–30s), dò Bid từ từ tối đa 20%/ngày và
+chờ đủ 1 tuần xem Retention trên Firebase + doanh thu AdMob trước khi tách
+camp từng nước.
+
+80
+00:12:55,220 --> 00:13:09,550
+Ý thứ 3: Khi Scale, ngoài Bid và mẹo 'Ngân sách lớn + Bid thấp', vũ khí
+tối thượng là Creative có Tỷ lệ tương tác > 50% (tách từng Ad Group để
+đo). Đạt 10–50k lượt tải bằng camp CPI rồi chuyển sang camp ROAS để vít
+mạnh chiếm thị phần.
+
+81
+00:13:10,490 --> 00:13:14,570
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+82
+00:13:14,790 --> 00:13:30,390
+Việc 1: Lập checklist Launch Google App Campaign: bỏ chọn Iran trên Google
+Play Console, loại 6 quốc gia test (VN nếu chưa target, Nga, Ukraina,
+Iraq, Pakistan, Bangladesh), kiểm tra đủ 5 tiêu đề + 5 mô tả + 3 kích
+thước ảnh/video.
+
+83
+00:13:30,610 --> 00:13:42,850
+Việc 2: Áp dụng quy tắc điều chỉnh Bid kỷ luật: nếu camp không cắn thì
+kiểm tra vi phạm Policy trước, sau đó chỉ tăng tối đa 20%/ngày; khi đã
+tiêu đều giữ nguyên 3–5 ngày rồi đọc Firebase & AdMob sau 1 tuần.
+
+84
+00:13:43,070 --> 00:13:54,510
+Việc 3: Bật cột Tỷ lệ tương tác (Interaction Rate) và tách Ad Group theo
+từng concept video để đánh giá & đặt brief mới cho team editor (mục tiêu >
+30% đạt, > 50% scale mạnh).
+
+85
+00:13:54,730 --> 00:14:07,450
+Việc 4: Lên lộ trình chuyển đổi chiến dịch: dùng camp CPI kéo 10–50k
+download đầu tiên để nuôi dữ liệu & lọc creative thắng, sau đó bật camp
+tROAS chọn đúng các creative có Interaction Rate + ROAS cao để vít chiếm
+thị phần.
+
+86
+00:14:08,440 --> 00:14:32,690
+Câu hỏi tự kiểm tra số 1: Tại sao tác giả khuyên phải loại Iran ngay từ
+danh sách quốc gia publish sản phẩm trên Google Play Console? Đáp án A: Vì
+người dùng Iran không thể cài game miễn phí. Đáp án B: Vì không thể loại
+trừ Iran trong cài đặt Google Ads nhưng đôi khi lại cắn nhiều tiền không
+hiệu quả. Đáp án C: Vì Google Ads yêu cầu phải có phụ đề tiếng Ba Tư. Đáp
+án D: Vì Iran không tính vào 10–50k download đầu tiên.
+
+87
+00:14:32,910 --> 00:14:34,430
+Bạn có 5 giây suy nghĩ.
+
+88
+00:14:39,650 --> 00:14:54,470
+Đáp án đúng là B: Vì không thể loại trừ Iran trong cài đặt Google Ads
+nhưng đôi khi lại cắn nhiều tiền không hiệu quả. Giải thích: Google Ads
+không cho phép loại trừ Iran ở cấp chiến dịch, nên bỏ chọn Iran ngay lúc
+publish app trên Play Console là cách duy nhất tránh lãng phí ngân sách.
+
+89
+00:14:55,560 --> 00:15:19,610
+Câu hỏi tự kiểm tra số 2: Ngày đầu lên camp Google Ads mà chiến dịch không
+cắn tiền (không có thông báo vi phạm Policy), UA Marketer nên làm gì? Đáp
+án A: Tăng Bid gấp 3 lần ngay lập tức để ép tiêu hết ngân sách. Đáp án B:
+Tắt ngay campaign và tạo tài khoản quảng cáo mới. Đáp án C: Tăng Bid từ từ
+(thường không quá 20%) rồi theo dõi tiếp 1 ngày. Đáp án D: Đổi toàn bộ ảnh
+sang duy nhất kích thước ngang 16:9.
+
+90
+00:15:19,830 --> 00:15:21,270
+Bạn có 5 giây suy nghĩ.
+
+91
+00:15:26,490 --> 00:15:39,610
+Đáp án đúng là C: Tăng Bid từ từ (thường không quá 20%) rồi theo dõi tiếp
+1 ngày. Giải thích: Tăng Bid tối đa khoảng 20% mỗi ngày giúp dò đúng
+ngưỡng cắn tiền mà không làm vỡ thuật toán hay đẩy CPI tăng vọt bất
+thường.
+
+92
+00:15:40,700 --> 00:16:01,150
+Câu hỏi tự kiểm tra số 3: Với video trên Google Ads, mức Tỷ lệ tương tác
+(Interaction Rate) bao nhiêu được xem là 'có thể vít ngon' khi scale ngân
+sách? Đáp án A: Từ 5% đến 10%. Đáp án B: Khoảng 15%. Đáp án C: Trên 50%.
+Đáp án D: Bắt buộc đạt 100%.
+
+93
+00:16:01,370 --> 00:16:02,970
+Bạn có 5 giây suy nghĩ.
+
+94
+00:16:08,190 --> 00:16:19,230
+Đáp án đúng là C: Trên 50%. Giải thích: Theo kinh nghiệm thực chiến trong
+bài: trên 30% là tạm chấp nhận được, còn trên 50% là video đủ hấp dẫn để
+Google bung reach và scale ngân sách lớn có lãi.
+
+95
+00:16:20,320 --> 00:16:45,590
+Câu hỏi tự kiểm tra số 4: Theo tài liệu, chiến lược chuyển tiếp từ Launch
+sang Scale trên Google Play nên đi theo thứ tự nào? Đáp án A: Chạy ngay
+camp ROAS từ 0 download để tiết kiệm thời gian. Đáp án B: Chạy camp CPI để
+đạt 10–50k download và test chỉ số trước, sau đó dùng camp ROAS để scale
+các creative thắng. Đáp án C: Chỉ chạy duy nhất text ads không cần video.
+Đáp án D: Tăng ngân sách thật cao kèm Bid thật cao ngay từ ngày đầu.
+
+96
+00:16:45,810 --> 00:16:47,250
+Bạn có 5 giây suy nghĩ.
+
+97
+00:16:52,470 --> 00:17:11,190
+Đáp án đúng là B: Chạy camp CPI để đạt 10–50k download và test chỉ số
+trước, sau đó dùng camp ROAS để scale các creative thắng. Giải thích: Camp
+CPI giúp tích lũy 10–50k lượt tải để kiểm chứng sản phẩm (Firebase/AdMob)
+và lọc ra creative tương tác cao, trước khi chuyển sang camp ROAS để scale
+bền vững.
+
+98
+00:17:12,280 --> 00:17:20,440
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm tài liệu bổ sung BS1:
+Thực chiến Google Ads (App Campaign): Launch Camp & Scale Camp.
+
+99
+00:17:20,660 --> 00:17:26,340
+Tiếp theo: Set up chạy Google Ads: Liên kết Firebase, MMP (AppsFlyer) &
+Import Event.

@@ -1,0 +1,567 @@
+1
+00:00:00,400 --> 00:00:09,280
+Chào mừng bạn đến với bài giảng đầy đủ số 23 trong lộ trình UA Insider:
+Cuộc săn Cá Voi: Khi 2% lượng người dùng gánh vác 98% doanh thu dự án.
+
+2
+00:00:09,500 --> 00:00:21,660
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:22,800 --> 00:00:27,200
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:27,420 --> 00:00:35,500
+Trong ngành app, không phải người dùng nào cũng tạo ra số tiền bằng nhau:
+đôi khi chỉ 2% người dùng ("Cá Voi" - Whales) gánh tới 98% doanh thu!
+
+5
+00:00:35,720 --> 00:00:48,520
+Giống trên YouTube nơi một nhóm nhỏ super-fan tạo phần lớn doanh thu hội
+viên hoặc tài trợ, bài này hướng dẫn UA Marketer thiết kế chiến dịch săn
+Cá Voi bằng value-based bidding và viết creative brief nhắm thẳng vào user
+có LTV cao.
+
+6
+00:00:49,460 --> 00:01:01,620
+Thuật ngữ số 1: Nguyên lý 98/2 (Pareto cực đoan). Thuật ngữ cốt lõi xuất
+hiện trực tiếp trong bài học: Nguyên lý 98/2 (Pareto cực đoan). Theo dõi
+kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+7
+00:01:01,840 --> 00:01:22,010
+Thuật ngữ số 2: Whales (Cá Voi - user chi tiêu lớn). Nhóm nhỏ người dùng
+(thường 1%–2% tổng số user) nhưng lại đóng góp phần lớn (50%–98%) tổng
+doanh thu trong các game/app IAP. Cần chuyển tư duy từ 'mua thật nhiều
+lượt tải giá rẻ' sang Value-Based Bidding và đặt hàng creative nhắm đúng
+tâm lý nhóm người chịu chi.
+
+8
+00:01:22,230 --> 00:01:46,960
+Thuật ngữ số 3: Target ROAS (Google Ads). Tỷ lệ doanh thu thu về trên mỗi
+đồng chi cho quảng cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) × 100%.
+Ví dụ ROAS 120% nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn quyết định
+tăng tiền (Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS theo mốc
+ngày (D0, D7, D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+9
+00:01:47,900 --> 00:02:02,180
+Thuật ngữ số 4: Highest Value (Đấu thầu giá trị cao nhất - Meta/TikTok).
+Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: Highest Value (Đấu
+thầu giá trị cao nhất - Meta/TikTok). Theo dõi kỹ phần giải thích và ví dụ
+thực tế ngay bên trong bài giảng.
+
+10
+00:02:02,400 --> 00:02:19,890
+Thuật ngữ số 5: Smart+ IAA. Mô hình kiếm tiền bằng cách hiển thị quảng cáo
+bên trong app/game (banner, interstitial, rewarded video) cho người dùng
+miễn phí. Với sản phẩm IAA, bạn cần chọn chiến dịch tối ưu số lượng user
+chịu xem quảng cáo (Ad Revenue / tROAS) thay vì chỉ chạy mỗi lượt cài giá
+rẻ.
+
+11
+00:02:20,110 --> 00:02:45,300
+Thuật ngữ số 6: ROAS D0 (Hoàn vốn ngày đầu). Tỷ lệ doanh thu thu về trên
+mỗi đồng chi cho quảng cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) ×
+100%. Ví dụ ROAS 120% nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn
+quyết định tăng tiền (Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS
+theo mốc ngày (D0, D7, D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+12
+00:02:45,520 --> 00:02:58,320
+Thuật ngữ số 7: Creative freshness (Độ mới của nội dung sáng tạo). Thuật
+ngữ cốt lõi xuất hiện trực tiếp trong bài học: Creative freshness (Độ mới
+của nội dung sáng tạo). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay
+bên trong bài giảng.
+
+13
+00:02:59,260 --> 00:03:06,060
+Trong ngành ứng dụng di động, nguyên lý Pareto 80/20 thường bị đẩy lên một
+mức độ cực đoan hơn rất nhiều: 98/2.
+
+14
+00:03:06,280 --> 00:03:12,600
+Điều này có nghĩa là 98 phần trăm doanh thu của toàn bộ dự án thường chỉ
+được tạo ra bởi 2 phần trăm lượng người dùng cốt lõi.
+
+15
+00:03:13,490 --> 00:03:19,170
+Góc nhìn UA Marketer số 1: Quy luật Cá Voi 98/2: Không phải install nào
+cũng đáng tiền như nhau.
+
+16
+00:03:19,390 --> 00:03:23,790
+Trên YouTube, 1.000 view ở ngách tài chính Mỹ kiếm gấp nhiều lần 10.000
+view giải trí đại trà.
+
+17
+00:03:24,010 --> 00:03:30,970
+Trong app cũng cực đoan không kém: phần lớn doanh thu thường nằm ở nhóm
+rất nhỏ user sẵn sàng mua gói năm 50$ hoặc nạp lớn ("Cá Voi").
+
+18
+00:03:31,190 --> 00:03:39,190
+Vì vậy, UA Marketer không được đặt KPI cào bằng số lượng install — hãy
+phân tích tỷ trọng doanh thu theo nhóm chi trả để ưu tiên đúng tệp giá trị
+cao.
+
+19
+00:03:40,080 --> 00:03:47,360
+Công thức trọng tâm: Tỷ trọng doanh thu Cá Voi = (Doanh thu từ nhóm top 2%
+user / Tổng doanh thu dự án) × 100%.
+
+20
+00:03:47,580 --> 00:03:55,100
+Giải nghĩa: Đo mức độ tập trung doanh thu vào nhóm khách hàng chi trả cao
+nhất (trong bài minh họa có thể lên tới quy luật cực đoan 98/2).
+
+21
+00:03:55,320 --> 00:04:09,050
+Ví dụ tính nhanh: Có 1.000 người tải app mang về tổng 1.000$, trong đó chỉ
+20 người (2%) mua gói 49$/năm = 980$ (98% tổng doanh thu), 980 người còn
+lại chỉ mang về 20$ từ xem ads.
+
+22
+00:04:09,270 --> 00:04:18,870
+Ý nghĩa cao thấp: Tỷ trọng càng lệch về nhóm trả phí cao (như
+IAP/Subscription/game), chiến dịch càng phải ưu tiên săn đúng "Cá Voi"
+thay vì ham số lượng cài đặt đại trà.
+
+23
+00:04:19,860 --> 00:04:26,340
+Trong giới User Acquisition, nhóm người dùng số ít nhưng mang lại giá trị
+khổng lồ này được gọi bằng một thuật ngữ kinh điển: Cá Voi
+
+24
+00:04:26,560 --> 00:04:36,400
+Một sai lầm phổ biến của những nhà quản lý tăng trưởng non trẻ là cố gắng
+đối xử công bằng với mọi lượt tải. Họ tối ưu hóa chiến dịch để mang về
+càng nhiều người dùng càng tốt với chi phí rẻ nhất.
+
+25
+00:04:36,620 --> 00:04:44,460
+Nhưng sự thật là, không phải người dùng nào cũng bình đẳng. Bài viết này
+sẽ bóc tách chiến lược điều hướng thuật toán để săn tìm nhóm khách hàng
+cao cấp nhất cho ứng dụng của bạn.
+
+26
+00:04:45,350 --> 00:04:49,910
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+27
+00:04:50,800 --> 00:04:54,480
+Phần tiếp theo: 1. Bản chất của cá voi trong hệ sinh thái ứng dụng.
+
+28
+00:04:54,700 --> 00:05:01,900
+Hãy hình dung bạn đang chạy quảng cáo cho một ứng dụng có tích hợp cả hai
+mô hình kiếm tiền: xem quảng cáo (IAA) và trả phí đăng ký (IAP).
+
+29
+00:05:02,120 --> 00:05:08,520
+Khi bạn thiết lập mục tiêu chiến dịch là tối đa hóa số lượng cài đặt, nền
+tảng sẽ mang về cho bạn hàng ngàn người dùng từ các thị trường giá rẻ.
+
+30
+00:05:08,740 --> 00:05:13,940
+Những người này có thể tải ứng dụng về, xem một vài quảng cáo mang lại một
+chút doanh thu, sau đó xóa ứng dụng.
+
+31
+00:05:14,830 --> 00:05:23,230
+Ngược lại, một người dùng Cá Voi là người tải ứng dụng, lập tức bị thuyết
+phục bởi tính năng cốt lõi và quyết định thanh toán ngay gói đăng ký trị
+giá 50$ cho một năm sử dụng.
+
+32
+00:05:23,450 --> 00:05:28,890
+Hoặc đối với các ứng dụng trò chơi, họ là những người liên tục nạp tiền
+mua vật phẩm với giá trị hàng ngàn đô la.
+
+33
+00:05:29,780 --> 00:05:34,580
+Chi phí để thu hút một khách hàng cao cấp luôn đắt đỏ hơn gấp nhiều lần so
+với người dùng thông thường.
+
+34
+00:05:34,800 --> 00:05:43,440
+Tuy nhiên, thay vì mua 100 người dùng rác không tạo ra giá trị, việc chi
+trả mức giá cao để mua được 1 người dùng chịu chi tiền sẽ mang lại ROAS
+thực tế lớn hơn rất nhiều.
+
+35
+00:05:44,330 --> 00:05:49,130
+Góc nhìn UA Marketer số 2: Thiết kế creative brief săn khách VIP thay vì
+tệp ham miễn phí.
+
+36
+00:05:49,350 --> 00:05:55,030
+Chi phí mua 1 Cá Voi đắt hơn nhiều lần user thường, nhưng ROI vượt xa gom
+100 user tải rồi xóa.
+
+37
+00:05:55,250 --> 00:06:08,420
+Khi viết creative brief, hãy chuyển hẳn giọng điệu: thay vì nhồi chữ neon,
+nhạc giật gân hay hứa "miễn phí 0 đồng" (kéo tệp săn hàng free), hãy brief
+hình ảnh tinh tế, giải quyết bài toán khó mà người dùng sẵn sàng trả tiền
+để mua hiệu suất và sự tiện lợi.
+
+38
+00:06:09,310 --> 00:06:12,590
+Phần tiếp theo: 2. Thuật toán săn tìm và đấu thầu giá trị.
+
+39
+00:06:12,810 --> 00:06:19,690
+Để lọc ra tệp khách hàng giá trị cao từ hàng tỷ người dùng trên toàn cầu,
+các nền tảng quảng cáo cung cấp cho bạn những vũ khí đấu thầu chuyên biệt.
+
+40
+00:06:19,910 --> 00:06:25,430
+Bạn phải từ bỏ việc tối ưu hóa theo chi phí CPA và chuyển sang tối ưu hóa
+theo giá trị ROAS.
+
+41
+00:06:26,320 --> 00:06:31,440
+Góc nhìn UA Marketer số 3: Vận hành Value-based Bidding: Target ROAS &
+Highest Value.
+
+42
+00:06:31,660 --> 00:06:48,080
+Chuyển từ CPA sang đấu thầu theo giá trị giúp AI tự học "mùi Cá Voi":
+Google Target ROAS sẽ săn hồ sơ giống user mang lại ROAS 30 thay vì ROAS
+3; Meta/TikTok có Highest Value (VD: Smart+ IAA), thường đạt trần ROAS D0
+vượt trội ở US và EU.
+
+43
+00:06:48,300 --> 00:06:58,700
+Nguyên tắc sống còn của người vận hành campaign: không bẻ lái mục tiêu
+ROAS đột ngột — chỉ nới nhẹ 5%–10%–20% sau khi giai đoạn máy học ổn định.
+
+44
+00:06:59,590 --> 00:07:03,750
+Công thức trọng tâm: ROAS = Doanh thu mang lại / Chi phí thu hút (CPA).
+
+45
+00:07:03,970 --> 00:07:12,370
+Giải nghĩa: So sánh giá trị thu về trên mỗi 1$ chi tiêu quảng cáo. Target
+ROAS hướng thuật toán săn người mang lại hệ số lớn hơn thay vì chỉ tìm CPA
+rẻ.
+
+46
+00:07:12,590 --> 00:07:27,520
+Ví dụ tính nhanh: User 1: CPA = 1$, doanh thu = 3$ → ROAS = 3 (300%). User
+2: CPA = 1$, doanh thu = 30$ → ROAS = 30 (3.000%). Thuật toán sẽ đuổi theo
+hồ sơ của User 2.
+
+47
+00:07:27,740 --> 00:07:37,580
+Ý nghĩa cao thấp: Tối ưu theo Target ROAS hay Highest Value giúp mở rộng
+ngân sách tốt hơn, nhưng mức trần lợi nhuận thường cao hơn rõ rệt tại thị
+trường Tier 1 (US, EU).
+
+48
+00:07:38,570 --> 00:07:46,970
+• Sức mạnh của Target ROAS trên Google Ads: Target ROAS là chiến lược đặt
+giá thầu giúp doanh nghiệp đạt được mục tiêu dựa trên lợi nhuận thu về cho
+mỗi đô la chi tiêu.
+
+49
+00:07:47,860 --> 00:07:57,620
+Điểm thông minh của thuật toán này nằm ở khả năng phân loại hiệu suất từ
+khóa và hồ sơ người dùng. Giả sử Google có thể mang về hai lượt bán hàng
+với cùng mức chi phí thu hút CPA là 1$.
+
+50
+00:07:57,840 --> 00:08:06,480
+Tuy nhiên, lượt bán hàng thứ nhất chỉ mang lại doanh thu 3$ (ROAS bằng 3),
+trong khi lượt bán hàng thứ hai mang lại doanh thu lên tới 30$ (ROAS bằng
+30).
+
+51
+00:08:06,700 --> 00:08:18,140
+Khi bạn áp dụng chiến lược target ROAS, hệ thống máy học sẽ tự động nhận
+diện mẫu hành vi của người dùng tạo ra 30$, từ đó ưu tiên dồn ngân sách
+phân phối quảng cáo đến những người có hồ sơ tương tự để tối đa hóa lợi
+nhuận.
+
+52
+00:08:19,030 --> 00:08:25,190
+Lưu ý khi vận hành: Khi muốn tăng quy mô doanh thu, bạn không được phép
+thay đổi mục tiêu ROAS một cách đột ngột.
+
+53
+00:08:25,410 --> 00:08:35,090
+Hãy đợi giai đoạn tìm hiểu ban đầu trôi qua hoàn toàn, sau đó mới nới lỏng
+mục tiêu theo các mức tăng dần từ 5%, 10% đến 20% và để hệ thống ổn định
+trong vài ngày.
+
+54
+00:08:35,980 --> 00:08:49,490
+• Chiến lược Đấu thầu Giá trị cao nhất (Highest Value) trên Meta và
+TikTok: Tương tự như Google, các chiến dịch tự động hóa trên TikTok hoặc
+Facebook (Smart+ IAA) cho phép bạn nhắm mục tiêu trực tiếp vào những người
+dùng có khả năng mang lại tổng giá trị cao nhất.
+
+55
+00:08:50,380 --> 00:08:57,100
+Các chiến dịch đấu thầu theo giá trị cao nhất thường có khả năng tiêu hao
+ngân sách rất tốt, hỗ trợ bạn mở rộng quy mô chi tiêu một cách hiệu quả.
+
+56
+00:08:57,320 --> 00:09:00,760
+Tuy nhiên, mức trần hiệu suất sẽ có sự chênh lệch lớn giữa các quốc gia.
+
+57
+00:09:00,980 --> 00:09:11,460
+Dữ liệu thực chiến cho thấy các thị trường phát triển như Mỹ (US) và Châu
+Âu (EU) thường có tỷ lệ đạt được mục tiêu lợi nhuận trong ngày đầu tiên
+(ROAS D0) cao hơn hẳn so với các khu vực khác.
+
+58
+00:09:12,350 --> 00:09:15,870
+Phần tiếp theo: 3. Nội dung sáng tạo - Mồi câu định đoạt thành bại.
+
+59
+00:09:16,090 --> 00:09:26,730
+Có một sự thật khắc nghiệt mà nhiều người làm UA bỏ qua: Thuật toán có thể
+giúp bạn tìm ra vùng biển có cá lớn, nhưng việc con cá đó có cắn mồi hay
+không hoàn toàn phụ thuộc vào chất lượng nội dung quảng cáo của bạn.
+
+60
+00:09:26,950 --> 00:09:38,870
+Dữ liệu đo lường hiệu suất thực tế từ các chiến dịch quy mô lớn khẳng định
+rằng: Khả năng duy trì mức ROAS ổn định bị giới hạn trực tiếp bởi độ mới
+của nội dung sáng tạo, chứ không phải bởi chiến lược đấu thầu hay cách bạn
+phân bổ ngân sách.
+
+61
+00:09:39,760 --> 00:09:45,360
+Góc nhìn UA Marketer số 4: Thuật toán tìm vùng biển, creative brief là mồi
+câu & nhịp giữ ROAS.
+
+62
+00:09:45,580 --> 00:09:57,500
+Đây là giao điểm vàng giữa nền tảng cũ của bạn và nghề UA: thuật toán
+value-based bidding chỉ đưa bạn tới "vùng biển có Cá Voi"; thứ quyết định
+ROAS có giữ vững khi scale hay không chính là độ mới và chất lượng của
+creative!
+
+63
+00:09:57,720 --> 00:10:01,080
+Brief hiệu quả cho chiến dịch săn high-LTV user phải có:
+
+64
+00:10:01,300 --> 00:10:03,460
+• Màn demo UI thật mượt mà, chuyên nghiệp.
+
+65
+00:10:03,680 --> 00:10:08,320
+• Hook xoáy thẳng vào pain point nâng cao của gói trả phí, khớp 100% trải
+nghiệm trong app.
+
+66
+00:10:09,210 --> 00:10:19,450
+Để thu hút tệp khách hàng sẵn sàng trả tiền, bạn không thể sử dụng những
+video mô phỏng tính năng phóng đại mang tính chất lừa dối người dùng
+Clickbait rẻ tiền. Khách hàng cao cấp đòi hỏi sự chuyên nghiệp.
+
+67
+00:10:19,670 --> 00:10:23,670
+• Nội dung video của bạn phải trình diễn được giao diện người dùng thực tế
+một cách mượt mà.
+
+68
+00:10:23,890 --> 00:10:31,170
+• Thông điệp mở đầu (Hook) phải đánh trực tiếp vào những bài toán phức tạp
+hoặc nhu cầu nâng cao mà chỉ có phiên bản trả phí của ứng dụng mới giải
+quyết được.
+
+69
+00:10:32,060 --> 00:10:37,180
+Chỉ khi thông điệp quảng cáo đồng nhất với trải nghiệm chất lượng cao bên
+trong ứng dụng, người dùng mới sẵn sàng trả tiền.
+
+70
+00:10:38,070 --> 00:10:39,510
+Phần tiếp theo: Kết luận.
+
+71
+00:10:39,730 --> 00:10:46,610
+Tư duy săn tìm khách hàng giá trị cao là bước chuyển mình bắt buộc để đưa
+một ứng dụng từ trạng thái hòa vốn sang trạng thái sinh lời đột phá.
+
+72
+00:10:46,830 --> 00:10:53,870
+Việc chấp nhận mua người dùng với giá thầu cao ở các thị trường phát triển
+không phải là đốt tiền, mà là một khoản đầu tư có tính toán dựa trên dữ
+liệu lợi nhuận.
+
+73
+00:10:54,760 --> 00:10:59,320
+Tuy nhiên, cuộc chơi tối ưu hóa lợi nhuận này đang gặp phải một rào cản
+cực kỳ lớn mang tên Apple.
+
+74
+00:10:59,540 --> 00:11:07,620
+Việc bảo mật quyền riêng tư trên các thiết bị iOS đã khiến thuật toán của
+các nền tảng quảng cáo gần như bị mù trong việc theo dấu hành vi của người
+dùng cao cấp.
+
+75
+00:11:07,840 --> 00:11:19,040
+Trong bài viết tiếp theo, chúng ta sẽ chính thức bước vào vùng đất khó
+nhằn nhất của ngành Mobile App: [UA Insider #24] SKAdNetwork (SKAN) và thế
+giới iOS: Nghệ thuật chạy quảng cáo khi bị bịt mắt.
+
+76
+00:11:19,930 --> 00:11:26,970
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+77
+00:11:27,860 --> 00:11:31,380
+Chúng ta chốt lại bài số 23 với Tóm tắt 3 ý cốt lõi.
+
+78
+00:11:31,600 --> 00:11:42,320
+Ý thứ 1: Nhiều app vận hành theo quy luật Cá Voi 98/2: số ít user chi trả
+cao gánh gần hết doanh thu, nên UA Marketer phải ưu tiên tối ưu giá trị
+thay vì ham lượng cài đặt giá rẻ đại trà.
+
+79
+00:11:42,540 --> 00:11:59,820
+Ý thứ 2: Để săn Cá Voi, hãy chuyển từ tối ưu CPA sang value-based bidding
+như Target ROAS (Google) và Highest Value / Smart+ IAA (Meta/TikTok), ưu
+tiên thị trường sức mua cao (US, EU) và chỉ nới target 5%–10%–20% sau giai
+đoạn học ổn định.
+
+80
+00:12:00,040 --> 00:12:10,920
+Ý thứ 3: Độ mới của creative giới hạn trực tiếp trần ROAS khi scale —
+brief phải tập trung vào UI thật mượt mà, hook đánh trúng nhu cầu nâng cao
+của bản trả phí và nhất quán tuyệt đối với trải nghiệm trong app.
+
+81
+00:12:11,860 --> 00:12:16,100
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+82
+00:12:16,320 --> 00:12:26,560
+Việc 1: Phân tích mức độ tập trung doanh thu trên MMP xem app có tuân theo
+quy luật Cá Voi (Whales) hay không, từ đó đặt KPI ưu tiên doanh thu/ROAS
+thay vì số lượng install rẻ.
+
+83
+00:12:26,780 --> 00:12:40,380
+Việc 2: Thiết kế chiến dịch value-based bidding đúng nền tảng: thử nghiệm
+Target ROAS trên Google Ads và Highest Value / Smart+ IAA trên
+Meta/TikTok, ưu tiên phân bổ ngân sách tại thị trường sức mua cao (US,
+EU).
+
+84
+00:12:40,600 --> 00:12:52,520
+Việc 3: Tuân thủ kỷ luật chỉnh giá thầu ROAS: tuyệt đối không tăng/giảm
+đột ngột làm vỡ learning phase; chỉ điều chỉnh nấc 5%–10%–20% rồi chờ hệ
+thống ổn định vài ngày trước khi hành động tiếp.
+
+85
+00:12:52,740 --> 00:13:06,420
+Việc 4: Viết creative brief săn high-LTV user (bỏ tone "free/clickbait",
+demo UI thật chuyên nghiệp, hook đánh đúng pain point trả phí) và duy trì
+lịch refresh creative đều đặn để giữ vững ROAS khi mở rộng ngân sách.
+
+86
+00:13:07,410 --> 00:13:30,700
+Câu hỏi tự kiểm tra số 1: Thuật ngữ "Cá Voi" (Whales) trong ngành User
+Acquisition dùng để chỉ nhóm người dùng nào? Đáp án A: Những người tải ứng
+dụng rồi xóa ngay trong 5 phút. Đáp án B: Nhóm người dùng số ít nhưng mang
+lại phần lớn doanh thu nhờ chi trả lớn (gói năm, nạp vật phẩm...). Đáp án
+C: Những tài khoản ảo chuyên xem quảng cáo miễn phí ở thị trường giá rẻ.
+Đáp án D: Đội ngũ nhân viên chạy quảng cáo của công ty.
+
+87
+00:13:30,920 --> 00:13:32,360
+Bạn có 5 giây suy nghĩ.
+
+88
+00:13:37,580 --> 00:13:52,100
+Đáp án đúng là B: Nhóm người dùng số ít nhưng mang lại phần lớn doanh thu
+nhờ chi trả lớn (gói năm, nạp vật phẩm...). Giải thích: Cá Voi là nhóm
+người dùng cốt lõi số ít (có thể chỉ chiếm ~2%) nhưng đóng góp phần lớn
+doanh thu (tới ~98%) cho ứng dụng.
+
+89
+00:13:53,190 --> 00:14:20,660
+Câu hỏi tự kiểm tra số 2: Khi chạy Target ROAS trên Google Ads và muốn
+tăng quy mô doanh thu, nguyên tắc điều chỉnh mục tiêu ROAS an toàn là gì?
+Đáp án A: Giảm mục tiêu ROAS về 0% ngay trong ngày đầu chạy. Đáp án B:
+Thay đổi mục tiêu ROAS đột ngột gấp đôi mỗi sáng. Đáp án C: Tắt chiến dịch
+rồi nhân bản lên 10 chiến dịch mới mỗi giờ. Đáp án D: Chờ qua giai đoạn
+học ban đầu rồi nới lỏng từ từ 5%, 10% đến 20% và để hệ thống ổn định vài
+ngày.
+
+90
+00:14:20,880 --> 00:14:22,320
+Bạn có 5 giây suy nghĩ.
+
+91
+00:14:27,540 --> 00:14:43,560
+Đáp án đúng là D: Chờ qua giai đoạn học ban đầu rồi nới lỏng từ từ 5%, 10%
+đến 20% và để hệ thống ổn định vài ngày. Giải thích: Không được thay đổi
+Target ROAS đột ngột vì sẽ làm vỡ giai đoạn học của thuật toán; cần nới
+từng nấc 5%–20% để máy ổn định.
+
+92
+00:14:44,650 --> 00:15:04,260
+Câu hỏi tự kiểm tra số 3: Theo dữ liệu thực chiến trong bài, khả năng duy
+trì mức ROAS ổn định ở các chiến dịch quy mô lớn bị giới hạn trực tiếp bởi
+yếu tố nào? Đáp án A: Độ mới của nội dung sáng tạo (creative). Đáp án B:
+Tên của chiến dịch quảng cáo. Đáp án C: Màu nền giao diện trình quản lý
+quảng cáo. Đáp án D: Số lượng múi giờ trên điện thoại của người làm UA.
+
+93
+00:15:04,480 --> 00:15:06,000
+Bạn có 5 giây suy nghĩ.
+
+94
+00:15:11,220 --> 00:15:23,140
+Đáp án đúng là A: Độ mới của nội dung sáng tạo (creative). Giải thích:
+Thuật toán giúp tìm vùng biển có cá lớn, nhưng khả năng giữ ROAS ổn định
+khi scale bị giới hạn trực tiếp bởi độ mới và chất lượng của nội dung sáng
+tạo.
+
+95
+00:15:24,230 --> 00:15:47,930
+Câu hỏi tự kiểm tra số 4: Để thu hút tệp khách hàng cao cấp sẵn sàng trả
+tiền, nội dung video cần đáp ứng hai tiêu chí nào? Đáp án A: Nhấn mạnh
+"miễn phí 100% mãi mãi" và giấu đi giao diện thật. Đáp án B: Dùng tối đa
+hiệu ứng giật tít clickbait để tăng CTR thật cao. Đáp án C: Trình diễn
+giao diện người dùng thực tế mượt mà và hook đánh trúng nhu cầu nâng cao
+của bản trả phí. Đáp án D: Chỉ sử dụng ảnh tĩnh chữ nhỏ không có âm thanh.
+
+96
+00:15:48,150 --> 00:15:49,590
+Bạn có 5 giây suy nghĩ.
+
+97
+00:15:54,810 --> 00:16:08,720
+Đáp án đúng là C: Trình diễn giao diện người dùng thực tế mượt mà và hook
+đánh trúng nhu cầu nâng cao của bản trả phí. Giải thích: Khách hàng giá
+trị cao đòi hỏi sự chuyên nghiệp và đồng nhất giữa quảng cáo với trải
+nghiệm trong app — UI mượt mà và hook đánh đúng bài toán nâng cao.
+
+98
+00:16:09,810 --> 00:16:19,170
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+23: Cuộc săn Cá Voi: Khi 2% lượng người dùng gánh vác 98% doanh thu dự án.
+
+99
+00:16:19,390 --> 00:16:24,830
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

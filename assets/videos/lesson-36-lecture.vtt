@@ -1,0 +1,631 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:10.240
+Chào mừng bạn đến với tài liệu bổ sung BS3 trong lộ trình UA Insider: Quy
+trình test game/app Google Ads & Bảng Benchmark thực tế (In-game / UA /
+Monet).
+
+2
+00:00:10.460 --> 00:00:20.220
+Bài giảng này được biên soạn từ nguồn Google Sheets nội bộ (Quy trình test
+game/app), giữ trọn 100 phần trăm nội dung gốc kèm phần phân tích góc nhìn
+UA Marketer và câu hỏi tự kiểm tra cuối bài.
+
+3
+00:00:21.360 --> 00:00:24.800
+Trước khi đi vào chi tiết, chúng ta cùng nắm bối cảnh ở phần Trước khi
+đọc.
+
+4
+00:00:25.020 --> 00:00:42.060
+SOP thực chiến trọn vòng đời một game/app từ ngày nhận sản phẩm đến lúc
+scale nghìn đô và giữ profit — đi kèm bảng Benchmark chuẩn (Retention D1,
+Time per user, CPI US, CVR, Match FAN, Showrate, eCPM US) để UA Marketer
+ra quyết định Go / No-Go bằng số liệu rõ ràng.
+
+5
+00:00:43.000 --> 00:01:02.830
+Thuật ngữ số 1: Storekit. Trọn bộ hình ảnh hiển thị trên App Store /
+Google Play gồm: Icon, dãy ảnh chụp màn hình (Screenshot), video giới
+thiệu (App Preview) và mô tả ngắn. Y hệt Thumbnail + Title trên YouTube!
+Đổi bộ Storekit hấp dẫn giúp tăng tỷ lệ người bấm tải (CVR) ngay cả khi
+không đổi video quảng cáo — từ đó kéo CPI giảm mạnh.
+
+6
+00:01:03.050 --> 00:01:22.760
+Thuật ngữ số 2: Monet. Bộ phận hoặc hoạt động kiếm tiền từ người dùng đã
+tải app (gắn các mạng quảng cáo AdMob/Meta/AppLovin, sắp xếp vị trí quảng
+cáo, tối ưu Paywall/IAP). Đồng đội sát sườn nhất của UA Marketer! UA kéo
+người vào, Monet biến người đó thành tiền. Monet kiếm càng tốt (eCPM cao)
+thì UA càng có trần bid cao để scale.
+
+7
+00:01:22.980 --> 00:01:39.370
+Thuật ngữ số 3: FAN. Mạng lưới quảng cáo của Meta dùng để hiển thị quảng
+cáo bên trong app/game mobile của nhà phát hành khác — thường trả eCPM rất
+cao cho các vị trí Native. Trong bảng BS3, 'Match FAN' cao nghĩa là app
+đang kiếm được nguồn tiền quảng cáo ngon từ Meta — đèn xanh để UA tự tin
+scale ngân sách.
+
+8
+00:01:40.310 --> 00:02:01.380
+Thuật ngữ số 4: Match rate. Phần trăm số lần app gửi yêu cầu xin quảng cáo
+(ad request) và được mạng quảng cáo trả về một quảng cáo có thể hiển thị.
+Công thức: (Matched Requests ÷ Total Requests) × 100%. Nếu Match rate tụt
+(ví dụ khi Waterfall hạ nhiệt vào Chủ Nhật), doanh thu eCPM sẽ sụt theo —
+UA Marketer phải phát hiện kịp để giảm budget, tránh lỗ.
+
+9
+00:02:01.600 --> 00:02:20.160
+Thuật ngữ số 5: Show rate. Phần trăm số quảng cáo đã tải sẵn (matched) và
+thực sự xuất hiện trước mắt người dùng (impressions). Công thức:
+(Impressions ÷ Matched Requests) × 100%. Show rate thấp nghĩa là app xin
+quảng cáo xong nhưng user thoát/đổi màn trước khi kịp xem -> lãng phí cơ
+hội kiếm tiền (giảm eCPM & ROAS).
+
+10
+00:02:20.380 --> 00:02:35.460
+Thuật ngữ số 6: imp/AV. Số lần quảng cáo trung bình mà mỗi người dùng hoạt
+động thực sự nhìn thấy trong một phiên/ngày. Giống số lượt mid-roll ads mà
+1 khán giả YouTube xem trong 1 video dài. Kết hợp imp/AV với eCPM để ước
+lượng xem mỗi user mang lại bao nhiêu tiền.
+
+11
+00:02:36.400 --> 00:02:58.320
+Thuật ngữ số 7: Waterfall. Cơ chế xếp các tầng giá quảng cáo (floor price)
+từ cao xuống thấp: mạng nào chấp nhận trả giá cao nhất sẽ được quyền hiển
+thị trước, nếu không có mới rơi xuống tầng thấp hơn. Trong BS3, khi team
+Monet gắn Waterfall (thường chiều Thứ 5), eCPM có thể tăng ×1,5–2,5 lần và
+đạt đỉnh Thứ 6–Thứ 7 — cơ hội vàng để UA bung ngân sách chiếm top!
+
+12
+00:02:58.540 --> 00:03:26.870
+Thuật ngữ số 8: native_open. Các vị trí quảng cáo gốc (Native Ads) trong
+app/game: native_open (lúc vừa mở app), native_full (tràn màn hình),
+native_collapse (thu gọn được), native_banner (thanh nhỏ), native_mrec (ô
+chữ nhật vừa), native_inter (xen kẽ). Mỗi loại có Benchmark khác nhau
+trong BS3 (ví dụ native_open CTR ~50%, native_banner CTR ~1% nhưng imp/AV
+cao tới ~10). Hiểu để đọc báo cáo Monet không bị nhầm.
+
+13
+00:03:27.090 --> 00:03:45.330
+Thuật ngữ số 9: Crash free. Phần trăm người dùng mở và sử dụng app hoàn
+toàn mượt mà, không gặp lỗi bị văng/đóng đột ngột (crash). Chuẩn bắt buộc
+trong bảng BS3 là > 99%. Nếu dưới mức này, user tải từ ads về sẽ bị văng
+app, chửi 1 sao và xóa luôn — đổ bao nhiêu tiền UA cũng thành đổ sông đổ
+biển.
+
+14
+00:03:46.270 --> 00:04:14.440
+Thuật ngữ số 10: ROI. Tỷ lệ lãi/lỗ ròng so với vốn bỏ ra: [(Doanh thu −
+Chi phí) ÷ Chi phí] × 100%. Khác ROAS: ROAS 70% = ROI −30% (đang lỗ 30%);
+ROAS 100% = ROI 0% (hòa vốn). Cực hay xuất hiện trong báo cáo sếp! Trong
+BS3: Test Week 2 mục tiêu ROI âm < 30% (tức ROAS > 70%); Scale lớn giữ ROI
+âm < 10% hoặc có lãi.
+
+15
+00:04:14.660 --> 00:04:35.870
+Thuật ngữ số 11: Conversion Window. Khoảng thời gian sau khi user bấm
+quảng cáo/cài app (ví dụ 7 ngày, 14 ngày, 30 ngày) mà Google Ads còn tính
+doanh thu/sự kiện đó cho chiến dịch. Trong BS3, nếu sau 3 ngày camp ROAS
+không chịu cắn tiền, một mẹo kỹ thuật là hạ Conversion Window xuống ngắn
+hơn (hoặc hạ Target ROAS) để thuật toán dễ đạt mục tiêu hơn.
+
+16
+00:04:36.090 --> 00:04:55.970
+Thuật ngữ số 12: Localize. Điều chỉnh ngôn ngữ, văn hóa, tiền tệ và ví dụ
+trên video quảng cáo + trang Store phù hợp riêng cho từng quốc gia/thị
+trường ROI cao. Mẹo scale kinh điển của UA Marketer khi camp Global đã tìm
+ra nước tiềm năng: nhân camp riêng cho nước đó và dịch text/voice/storekit
+sang tiếng bản địa để hạ CPI và đẩy ROAS.
+
+17
+00:04:56.910 --> 00:05:00.990
+Sheet Google ads: I. Nhận game mới — Test game + Nghiên cứu thị trường.
+
+18
+00:05:01.210 --> 00:05:01.770
+1.
+
+19
+00:05:01.990 --> 00:05:20.180
+Nghiên cứu thị trường (Tìm và test các app đối thủ cùng dòng) · UA: • Đối
+thủ đang chạy kênh nào, chạy creative loại gì (playable ads hay video,
+fake hay in-game...), chạy concept ads nào • Mức độ scale ra sao • Đang
+chạy thị trường nào • Xem bộ storekit họ dùng có giống với in-game không
+Lưu ý: Lưu lại link creative thắng làm đầu vào brief
+
+20
+00:05:21.070 --> 00:05:32.750
+1. Nghiên cứu thị trường (Tìm và test các app đối thủ cùng dòng) · Monet:
+• Đối thủ đang gắn ads thế nào? • Gắn ads những mạng nào? • Format ads
+nào? • Đặt ads ra sao? Lưu ý: So sánh mật độ ads với app mình
+
+21
+00:05:32.970 --> 00:05:44.010
+1. Nghiên cứu thị trường (Tìm và test các app đối thủ cùng dòng) ·
+In-game: • So sánh tính năng, feature của app họ so với mình • Họ có gì
+hay hơn mình cần học hỏi Lưu ý: Ghi chú gap tính năng cho PO/Dev
+
+22
+00:05:44.900 --> 00:05:45.540
+2.
+
+23
+00:05:45.760 --> 00:05:59.040
+Test app của mình · QA sản phẩm & ads: • Test tính năng: xem có bị
+giật/lag không, cần bổ sung tính năng gì không • Test ads: xem hiện đủ ads
+chưa, có giống kịch bản quảng cáo đã đưa ra không Lưu ý: Chưa đạt
+ads/crash -> báo fix trước khi chạy
+
+24
+00:05:59.260 --> 00:06:09.100
+3. Liên kết các tài khoản · Firebase, GG, AppsFlyer...: Báo share các tài
+khoản Firebase, GA4, Google Ads, AppsFlyer... Lưu ý: Xem chi tiết từng
+bước tại BS2
+
+25
+00:06:09.990 --> 00:06:17.830
+4. Báo cấu hình Monetize · Ad Networks: Nhận app xong thì báo cấu hình đầy
+đủ các mạng quảng cáo (Meta...) Lưu ý: Đảm bảo đã gắn đủ placement
+
+26
+00:06:18.050 --> 00:06:27.250
+5. Chuẩn bị tài nguyên UA · Creative Video: Ít nhất 20 link video YouTube
+để set up 2 campaign test trên GG ads Lưu ý: Phân rõ nhóm đối thủ nhiều
+view vs in-game
+
+27
+00:06:28.140 --> 00:06:33.340
+Góc nhìn UA Marketer số 1: Lợi thế cực lớn của người xuất thân
+YouTube/Video Editor!.
+
+28
+00:06:33.560 --> 00:06:40.040
+Ngay bước 5 trước khi tiêu 1 đồng ads, UA Marketer phải gom đủ 20 link
+video YouTube để nạp cho 2 campaign test.
+
+29
+00:06:40.260 --> 00:06:50.740
+Nếu hiểu rõ cách phân loại concept (1 camp mô phỏng concept đối thủ nhiều
+view, 1 camp bám sát in-game thực tế), bạn sẽ viết brief cực trúng đích
+cho team editor và tiết kiệm được cả tuần test mù.
+
+30
+00:06:51.630 --> 00:06:57.630
+Sheet Google ads: II. Set campaign test UA (2 tuần) — Mục tiêu: làm cho
+camp spend để có data.
+
+31
+00:06:57.850 --> 00:07:04.090
+Week 1 — Budget $150 (Bằng mọi cách phải làm cho camp ROAS spend để có số
+liệu đánh giá)
+
+32
+00:07:04.310 --> 00:07:20.390
+Camp lấy data · Set camp CPI, budget $5: Set campaign để lấy event
+ad_impression → Khi camp spend, thường xuyên xem trên Firebase đã hiện
+event chưa → Khi đã hiện rồi thì off camp CPI luôn Lưu ý: Tối đa 2 ngày
+phải hiện event → Nếu chưa hiện, báo lại
+
+33
+00:07:21.280 --> 00:07:27.120
+Góc nhìn UA Marketer số 2: Ngân sách $150/tuần — 'Tiền học phí mua dữ
+liệu' có kỷ luật.
+
+34
+00:07:27.340 --> 00:07:28.700
+Tuần 1 không ép lãi ngay!
+
+35
+00:07:28.920 --> 00:07:38.520
+Mục tiêu duy nhất của $150 đầu tiên ($20/ngày sau khi tắt camp CPI $5) là
+làm cho camp ROAS cắn tiền và đổ đủ data UA + Monet + In-game.
+
+36
+00:07:38.740 --> 00:07:46.100
+Nếu sau 3 ngày không chạy, bạn không hoảng — áp dụng ngay 3 thao tác kỹ
+thuật: nhân camp, hạ target ROAS, hạ conversion window.
+
+37
+00:07:46.990 --> 00:08:05.630
+Camp test chính · Set camp ROAS (7 days test): • Bắt đầu với 2 camp test,
+budget mỗi camp $10, set camp Global (3–5 ngày đầu giữ tổng tiêu $20/day
+để có dữ liệu) • Nên set 1 camp đối thủ nhiều view, 1 camp in-game Lưu ý:
+Sau 3 ngày không chạy → nhân camp, hạ target ROAS, hạ conversion window
+
+38
+00:08:06.520 --> 00:08:23.650
+Đánh giá sơ bộ · Sau khi camp GG đã spend: • UA: mốc ROAS nào thích hợp để
+spend, ROAS thực tế, CPI, CTR → có khả thi không? • Monet: Match FAN,
+Match rate, Show rate, CTR các Ad Units, đã hiện đủ ID ads chưa? •
+In-game: retention, time chơi, session, crash...
+
+39
+00:08:23.870 --> 00:08:26.430
+Lưu ý: Kiểm tra chéo UA × Monet × In-game
+
+40
+00:08:27.320 --> 00:08:37.400
+Chốt Week 1 · Báo cáo tuần 1: Trả lời 2 câu hỏi: 1. Có khả thi để tiếp tục
+chạy test thêm tuần thứ 2 không? 2. Để chạy test tiếp tuần 2 thì cần
+update thêm gì (Monet, in-game...)?
+
+41
+00:08:37.620 --> 00:08:42.100
+Lưu ý: REPORT CHẠY TEST GAME (có thể bỏ week 1)
+
+42
+00:08:42.320 --> 00:08:47.280
+Week 2 — Budget $150 (Optimize để ROI âm < 30%)
+
+43
+00:08:48.170 --> 00:08:50.090
+UA · 1. Tối ưu camp 2.
+
+44
+00:08:50.310 --> 00:09:04.870
+Set up camp mới: • Tăng ngân sách camp hiệu quả, off các camp số tệ → đánh
+giá dạng creative nào win để tìm concept cho camp mới • Test thêm dạng
+creative mới Lưu ý: Check: CPI, Conversion rate, Crash, Time chơi,
+Retention D1, Session/user
+
+45
+00:09:05.090 --> 00:09:16.130
+Monet & In-game · Theo dõi biến động: • Monet: Check match FAN đã tăng ổn
+định chưa, có biến động không • In-game: So sánh biến động so với Week 1 &
+check CVR trên Store Lưu ý: Đối chiếu tab Benchmark
+
+46
+00:09:17.020 --> 00:09:26.140
+Chốt Week 2 · Báo cáo tuần 2: Đưa ra report trả lời câu hỏi: Game có khả
+năng chạy tiếp để lãi không? Lưu ý: REPORT CHẠY TEST GAME
+
+47
+00:09:27.030 --> 00:09:32.390
+Sheet Google ads: III. Scale campaign — Phase 1 (Mục tiêu: camp spend và
+không lỗ).
+
+48
+00:09:32.610 --> 00:09:46.610
+Ngân sách mục tiêu · Scale Volume an toàn: Thông thường scale lên spend
+$1k/day (không lỗ). Nếu đẩy tốt tới mốc $2k–5k/day lỗ nhẹ vẫn ok (ROI âm <
+10%) Lưu ý: Ưu tiên giữ ROAS quanh mốc hòa vốn
+
+49
+00:09:47.500 --> 00:10:00.060
+Hành động scale · 5 đầu việc chính: 1. Tăng budget các camp trả ROAS tốt
+2. Set camp mới để test thêm creative 3. Nhân bản các camp tốt 4. Set camp
+localize (nước ROI cao): theo ngôn ngữ / theo country 5.
+
+50
+00:10:00.280 --> 00:10:09.560
+Thay creative low performance, set thêm ad group; camp kém -> off hoặc
+tăng target ROAS nếu còn tiềm năng Lưu ý: Chú ý test thêm storekit để tăng
+CVR
+
+51
+00:10:10.450 --> 00:10:17.330
+Sheet Google ads: III (tiếp). Scale campaign — Phase 2: Gắn Waterfall (3–7
+ngày) — Max Scale & ROI to.
+
+52
+00:10:17.550 --> 00:10:31.710
+Cơ hội vàng · Đỉnh sóng Waterfall: Monet sẽ gắn waterfall → eCPM có thể
+tăng ×1,5–2,5 lần → Tận dụng tối đa scale chiếm top thị trường & kéo thêm
+organic. Thường gắn gần cuối tuần để tận dụng double lợi thế.
+
+53
+00:10:31.930 --> 00:10:37.770
+Lưu ý: WTF thường đạt đỉnh 2–3 ngày sau khi gắn (eCPM + Match rate đỉnh)
+
+54
+00:10:37.990 --> 00:10:51.430
+Thứ 5 · Gắn WF: Nếu tối T5 thấy match rate WTF kha khá và eCPM WTF cao hơn
+đáng kể → tăng budget ngay tối T5 hoặc chờ qua 12h đêm để reset budget vào
+T6 Lưu ý: Theo dõi sát theo giờ/ngày
+
+55
+00:10:52.320 --> 00:10:58.240
+Góc nhìn UA Marketer số 3: Sóng vàng Waterfall (Thứ 5 → Chủ Nhật) — Kỹ
+năng canh thời điểm của UA.
+
+56
+00:10:58.460 --> 00:11:08.860
+Khi team Monetization gắn Waterfall (thường chiều Thứ 5), eCPM có thể nhảy
+vọt gấp 1,5–2,5 lần rồi đạt đỉnh Thứ 6–Thứ 7 trước khi hạ nhiệt vào Chủ
+Nhật.
+
+57
+00:11:09.080 --> 00:11:18.680
+Hiểu nhịp sóng này giúp UA Marketer dám 'mở van' ngân sách tối đa đúng
+đỉnh để chiếm top Store kiếm thêm organic, rồi chủ động kéo phanh ngay khi
+Match rate / eCPM hạ.
+
+58
+00:11:19.570 --> 00:11:25.170
+Công thức trọng tâm: ROI (%) = [(Doanh thu − Chi phí Ads) ÷ Chi phí Ads] ×
+100%.
+
+59
+00:11:25.390 --> 00:11:35.550
+Giải nghĩa: Chênh lệch lợi nhuận ròng trên tổng tiền quảng cáo đã chi
+(khác ROAS ở chỗ ROI 0% = hòa vốn, ROI âm 30% = đang lỗ 30% ngân sách).
+
+60
+00:11:35.770 --> 00:11:51.450
+Ví dụ tính nhanh: Tuần 2 chi $150 và thu về $115 → ROI = [(115 − 150) ÷
+150] × 100% = −23,3% (đạt ngưỡng mục tiêu lỗ < 30% để đi tiếp lên Scale).
+
+61
+00:11:51.670 --> 00:12:04.790
+Ý nghĩa cao thấp: Test Week 2: ROI âm < 30%. Scale Phase 1 ($2k–5k/ngày):
+ROI âm < 10%. Giai đoạn duy trì: giữ Profit ≥ $100/ngày.
+
+62
+00:12:05.780 --> 00:12:16.900
+Thứ 6 – Thứ 7 · Đạt đỉnh sóng: Con nào thấy tiền về tốt, eCPM tăng vọt →
+Cân nhắc apply budget GG suggest hoặc cao hơn nếu số trả về cực tốt Lưu ý:
+Cơ hội scale to nhất vòng đời game
+
+63
+00:12:17.120 --> 00:12:27.760
+Chủ Nhật · Hạ nhiệt dần: Có thể có dấu hiệu giảm dần (eCPM giảm / match
+rate waterfall giảm) → theo dõi sát để giảm budget kịp thời Lưu ý: Tránh
+hụt lãi khi WTF tụt
+
+64
+00:12:28.650 --> 00:12:34.890
+Sheet Google ads: IV. Duy trì campaign ổn định & tối ưu ROI (Ưu tiên
+PROFIT).
+
+65
+00:12:35.110 --> 00:12:52.980
+Mục tiêu lợi nhuận · Profit ≥ $100/ngày: • Sau đỉnh WTF, giảm budget về
+mốc game có thể lãi được (kể cả phải giảm một nửa ngân sách) • Camp nào tệ
+thì off luôn; review camp cũ & test creative mới liên tục • Test storekit
+thường xuyên để CVR tăng => giảm CPI Lưu ý: Chốt lợi nhuận bền vững
+
+66
+00:12:53.870 --> 00:12:55.630
+Sheet Benchmark: Benchmark.
+
+67
+00:12:55.850 --> 00:13:06.090
+4 tiêu chí tổng quát đánh giá game/app ngon: (1) Spend ngon · (2) CPI rẻ ·
+(3) ROAS ổn · (4) Monet tốt (eCPM, imp/AV ổn)
+
+68
+00:13:06.310 --> 00:13:12.230
+Nhóm In-game — Retention D1 — Ngưỡng: > 15% — Tỷ lệ user quay lại ngày hôm
+sau
+
+69
+00:13:12.450 --> 00:13:17.810
+Nhóm In-game — Session / user — Ngưỡng: > 1 — Số phiên mở app trung bình
+mỗi user
+
+70
+00:13:18.700 --> 00:13:24.780
+Nhóm In-game — Time per user — Ngưỡng: > 7 min (tối thiểu) — Thời lượng
+chơi/sử dụng đủ sâu để hiện ads
+
+71
+00:13:25.000 --> 00:13:30.040
+Nhóm In-game — Crash free — Ngưỡng: > 99% — Độ ổn định kỹ thuật — tránh
+tụt đánh giá
+
+72
+00:13:30.930 --> 00:13:32.370
+Sheet Benchmark: UA.
+
+73
+00:13:32.590 --> 00:13:39.870
+Nhóm UA — CPI US (scale < $1k) — Ngưỡng: < $0.70 — Mức giá cài đặt tham
+chiếu tại thị trường Mỹ
+
+74
+00:13:40.090 --> 00:13:45.770
+Nhóm UA — CVR (Store) — Ngưỡng: ~3% — Tỷ lệ bấm tải sau khi xem trang
+Store
+
+75
+00:13:46.660 --> 00:13:48.900
+Sheet Benchmark: Monet — Ad Units.
+
+76
+00:13:49.120 --> 00:13:56.000
+Nhóm Monet · Match FAN — native_full — Ngưỡng: ~25–30% — Tỷ lệ khớp quảng
+cáo Meta Audience Network
+
+77
+00:13:56.220 --> 00:14:01.500
+Nhóm Monet · Match FAN — native_open — Ngưỡng: 40–50% — Native ngay lúc mở
+app
+
+78
+00:14:01.720 --> 00:14:06.440
+Nhóm Monet · Match FAN — native_collapse — Ngưỡng: 20% — Native thu gọn
+
+79
+00:14:07.330 --> 00:14:13.730
+Nhóm Monet · Match FAN — native_banner (game ngang) — Ngưỡng: > 40% — Dành
+cho bố cục game ngang
+
+80
+00:14:13.950 --> 00:14:25.390
+Nhóm Monet · imp/AV — native_open / full / collapse / banner — Ngưỡng:
+open: ~2 · full: ~4 · collapse: ~3 · banner: ~10 — Số lượt hiển thị trên
+mỗi Active View
+
+81
+00:14:25.610 --> 00:14:39.210
+Nhóm Monet · CTR — native_open / full / collapse / banner — Ngưỡng: open:
+~50% · full: ~40% · collapse: ~25% · banner: ~1% — CTR tham chiếu từng
+format quảng cáo
+
+82
+00:14:40.100 --> 00:14:55.170
+Nhóm Monet · Showrate — native_open / full / collapse / banner — Ngưỡng:
+open: ~65% · full: ~45% · collapse: ~40% · banner: ~90% — native_mrec ít
+tiền chỉ cần match & show ads
+
+83
+00:14:55.390 --> 00:15:04.190
+Nhóm Monet · eCPM US — native_inter (tối thiểu) — Ngưỡng: ≥ $30 (30) — Sàn
+doanh thu quảng cáo US để tính bid UA
+
+84
+00:15:05.080 --> 00:15:10.200
+Góc nhìn UA Marketer số 4: Cách đọc bảng Benchmark để ra quyết định Go /
+No-Go không cảm tính.
+
+85
+00:15:10.420 --> 00:15:38.180
+Giống như khi xem YouTube Analytics để biết nên làm tiếp series hay đổi
+chủ đề, UA Marketer dựa vào 3 lớp số: (1) In-game đạt sàn chưa (Retention
+D1 > 15%, Time > 7 phút, Crash free > 99%), (2) UA kéo đủ rẻ chưa (CPI US
+< $0.70, CVR Store ~3%), và (3) Monet đủ khỏe chưa (Match FAN, Showrate,
+eCPM US native_inter ≥ $30).
+
+86
+00:15:38.400 --> 00:15:40.320
+Đạt cả 3 mới đổ tiền scale lớn!
+
+87
+00:15:41.210 --> 00:15:44.970
+Chúng ta chốt lại tài liệu BS3 với Tóm tắt 3 ý cốt lõi.
+
+88
+00:15:45.190 --> 00:15:57.750
+Ý thứ 1: Nhận game mới phải đi đủ 5 việc trước khi bấm chạy: soi đối thủ
+(UA/Monet/In-game), test app/ads thực tế, xin share tài khoản, báo cấu
+hình Monetize và chuẩn bị tối thiểu 20 link video YouTube.
+
+89
+00:15:57.970 --> 00:16:18.210
+Ý thứ 2: Quy trình 4 chặng rõ KPI: Test 2 tuần ($150/tuần, W2 tối ưu ROI
+âm < 30%) → Scale Phase 1 ($1k–5k/ngày) → Scale Phase 2 canh đỉnh
+Waterfall (T5–CN, eCPM ×1.5–2.5) → Duy trì profit tối thiểu $100/ngày.
+
+90
+00:16:18.430 --> 00:16:39.200
+Ý thứ 3: Mọi quyết định đi tiếp hay dừng lại dựa trên bảng Benchmark 3
+tầng: In-game (D1 > 15%, > 7 phút, Crash free > 99%), UA (CPI US < $0.70,
+CVR ~3%) và Monet (Match FAN, imp/AV, CTR, Showrate, eCPM US native_inter
+≥ $30).
+
+91
+00:16:40.140 --> 00:16:44.220
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+92
+00:16:44.440 --> 00:16:54.280
+Việc 1: Dùng quy trình 5 bước mục I làm checklist chuẩn mỗi lần nhận app
+mới và chuẩn bị sẵn 20 video (chia rõ 2 nhóm: concept đối thủ nhiều view
+vs in-game thực tế).
+
+93
+00:16:54.500 --> 00:17:06.820
+Việc 2: Theo dõi sát mốc cắt lỗ từng tuần: Week 1 mở camp CPI $5 tối đa 2
+ngày để lấy ad_impression rồi chuyển sang 2 camp ROAS ($10/camp); Week 2
+chốt báo cáo có đạt ROI âm < 30% hay không.
+
+94
+00:17:07.040 --> 00:17:16.240
+Việc 3: Phối hợp chặt với team Monetization vào chiều Thứ 5 khi gắn
+Waterfall để canh tăng ngân sách đúng đỉnh Thứ 6–Thứ 7 và chủ động hạ
+phanh vào Chủ Nhật.
+
+95
+00:17:16.460 --> 00:17:34.290
+Việc 4: Đối chiếu đều đặn chỉ số thực tế với bảng Benchmark (Retention D1
+> 15%, Time > 7p, CPI US < $0.70, CVR ~3%, eCPM US native_inter ≥ 30) để
+đề xuất sửa product, đổi storekit hoặc dừng sớm game yếu.
+
+96
+00:17:35.280 --> 00:17:52.150
+Câu hỏi tự kiểm tra số 1: Trong giai đoạn nhận game mới, tài nguyên tối
+thiểu cần chuẩn bị để setup 2 campaign test trên Google Ads là gì? Đáp án
+A: 5 bức ảnh banner tĩnh. Đáp án B: Ít nhất 20 link video YouTube. Đáp án
+C: 100 bài viết blog SEO. Đáp án D: 1 video trailer dài 10 phút.
+
+97
+00:17:52.370 --> 00:17:53.810
+Bạn có 5 giây suy nghĩ.
+
+98
+00:17:59.030 --> 00:18:11.430
+Đáp án đúng là B: Ít nhất 20 link video YouTube. Giải thích: Bảng quy
+trình ghi rõ mục 5: chuẩn bị ít nhất 20 link video YouTube để set up 2
+campaign test trên Google Ads (1 camp đối thủ nhiều view, 1 camp in-game).
+
+99
+00:18:12.520 --> 00:18:35.340
+Câu hỏi tự kiểm tra số 2: Trong Week 1 (budget $150), camp CPI budget $5
+được bật lên với mục đích chính là gì? Đáp án A: Để chạy mãi mãi kiếm
+doanh thu chính. Đáp án B: Để lấy event ad_impression (tối đa 2 ngày); khi
+Firebase hiện event thì tắt camp CPI ngay. Đáp án C: Để tăng thứ hạng tìm
+kiếm miễn phí cho app. Đáp án D: Để chặn đối thủ cạnh tranh ở Mỹ.
+
+100
+00:18:35.560 --> 00:18:37.080
+Bạn có 5 giây suy nghĩ.
+
+101
+00:18:42.300 --> 00:18:57.610
+Đáp án đúng là B: Để lấy event ad_impression (tối đa 2 ngày); khi Firebase
+hiện event thì tắt camp CPI ngay. Giải thích: Camp CPI $5 chỉ làm nhiệm vụ
+kích hoạt event ad_impression trên Firebase; vừa xuất hiện là tắt luôn để
+dồn ngân sách cho 2 camp ROAS.
+
+102
+00:18:58.700 --> 00:19:18.300
+Câu hỏi tự kiểm tra số 3: Trong Scale Phase 2 (gắn Waterfall), khoảng thời
+gian nào thường là giai đoạn eCPM đạt đỉnh để bung ngân sách mạnh nhất?
+Đáp án A: Sáng Thứ 2 hàng tuần. Đáp án B: Chỉ trong 1 giờ đầu tiên sau khi
+tạo app. Đáp án C: Thứ 6 và Thứ 7 (2–3 ngày sau khi gắn WF vào Thứ 5). Đáp
+án D: Cả tháng cố định không đổi.
+
+103
+00:19:18.520 --> 00:19:19.960
+Bạn có 5 giây suy nghĩ.
+
+104
+00:19:25.180 --> 00:19:40.090
+Đáp án đúng là C: Thứ 6 và Thứ 7 (2–3 ngày sau khi gắn WF vào Thứ 5). Giải
+thích: Theo SOP: Waterfall thường gắn vào Thứ 5, đạt đỉnh sau 2–3 ngày
+(Thứ 6–Thứ 7), và bắt đầu có dấu hiệu giảm dần vào Chủ Nhật nên cần theo
+dõi sát.
+
+105
+00:19:41.180 --> 00:20:14.330
+Câu hỏi tự kiểm tra số 4: Theo tab Benchmark, nhóm chỉ số In-game & UA nào
+sau đây ĐẠT chuẩn tham chiếu? Đáp án A: Retention D1 = 8%, Crash free =
+90%, CPI US = $2.50. Đáp án B: Retention D1 > 15%, Time per user > 7 phút,
+Crash free > 99%, CPI US < $0.70 (khi scale < $1k). Đáp án C: CVR = 0.2%,
+Session/user = 0.5. Đáp án D: eCPM US native_inter = $2.
+
+106
+00:20:14.550 --> 00:20:15.910
+Bạn có 5 giây suy nghĩ.
+
+107
+00:20:21.130 --> 00:20:51.920
+Đáp án đúng là B: Retention D1 > 15%, Time per user > 7 phút, Crash free >
+99%, CPI US < $0.70 (khi scale < $1k). Giải thích: Đúng theo bảng
+Benchmark: Retention D1 > 15%, Session/user > 1, Time per user > 7 phút,
+Crash free > 99%, CPI US < $0.70 khi scale dưới $1k, CVR ~3%, eCPM US
+native_inter tối thiểu 30.
+
+108
+00:20:53.010 --> 00:21:02.610
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm tài liệu bổ sung BS3:
+Quy trình test game/app Google Ads & Bảng Benchmark thực tế (In-game / UA
+/ Monet).
+
+109
+00:21:02.830 --> 00:21:10.030
+Tiếp theo: Unity Ads Playbook: Setup MMP, Install/ROAS/Testing/Retention &
+Creative Packs.

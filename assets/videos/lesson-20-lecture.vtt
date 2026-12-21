@@ -1,0 +1,593 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:09.120
+Chào mừng bạn đến với bài giảng đầy đủ số 20 trong lộ trình UA Insider:
+Dân Digital, Facebook Ads chuyển sang UA: Cú sốc văn hóa và cách thích
+nghi.
+
+2
+00:00:09.340 --> 00:00:21.420
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:22.560 --> 00:00:26.720
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:26.940 --> 00:00:35.660
+Nhiều marketer giỏi chạy bán hàng nội địa — và cả người từ nghề YouTube /
+Video Editor quen nhìn view ngày đầu — thường choáng váng khi chuyển sang
+làm UA cho app di động toàn cầu.
+
+5
+00:00:35.880 --> 00:00:49.080
+Bài này chỉ ra 3 "cú sốc chuyển ngành" lớn nhất để bạn nhanh chóng chuyển
+từ tư duy cảm tính/lượt xem sang tư duy UA Marketer: quản lý Retention,
+LTV, ROAS theo thị trường Global và biến creative thành đòn bẩy target số
+một.
+
+6
+00:00:50.020 --> 00:01:12.280
+Thuật ngữ số 1: UA (User Acquisition). Hoạt động kéo người dùng mới tải và
+sử dụng ứng dụng/game mobile (chủ yếu qua quảng cáo trả phí như Facebook,
+TikTok, Google, AppLovin...). Đây chính là nghề bạn đang chuyển sang: quản
+lý ngân sách, chọn kênh, đọc chỉ số (CPI, ROAS, LTV) và đặt hàng creative
+để kéo đúng người dùng sinh lời — giống như quản lý toàn bộ phễu tăng
+trưởng của một kênh YouTube lớn.
+
+7
+00:01:12.500 --> 00:01:30.700
+Thuật ngữ số 2: Retention (Tỷ lệ giữ chân). Phần trăm người dùng vẫn quay
+lại mở app sau 1 ngày (D1), 7 ngày (D7), hoặc 30 ngày (D30) kể từ lúc cài
+đặt. Giống chỉ số Returning Viewers trên YouTube. Dù bạn chạy ads giỏi đến
+đâu, nếu sản phẩm Retention D1/D7 quá thấp thì không bao giờ scale có lãi
+bền vững được.
+
+8
+00:01:30.920 --> 00:01:49.210
+Thuật ngữ số 3: LTV (Lifetime Value / Giá trị trọn đời). Tổng số tiền
+trung bình một người dùng mang lại cho app trong suốt khoảng thời gian họ
+còn sử dụng app (tính từ lúc cài đến khi bỏ app). Trần chi tiêu của bạn!
+Biết LTV giúp UA Marketer xác định được mình được phép trả CPI tối đa bao
+nhiêu để vẫn có lãi khi scale ngân sách.
+
+9
+00:01:50.150 --> 00:02:17.310
+Thuật ngữ số 4: ROAS D7 / D30 (Hoàn vốn ngày 7 / ngày 30). Tỷ lệ doanh thu
+thu về trên mỗi đồng chi cho quảng cáo. Công thức: (Doanh thu ÷ Chi phí
+quảng cáo) × 100%. Ví dụ ROAS 120% nghĩa là bỏ 100đ thu về 120đ. Thước đo
+sống còn quyết định tăng tiền (Scale) hay tắt campaign (Kill)! Luôn theo
+dõi ROAS theo mốc ngày (D0, D7, D30) để không cắt nhầm chiến dịch có lãi
+dài hạn.
+
+10
+00:02:17.530 --> 00:02:29.130
+Thuật ngữ số 5: Tier 1 (Thị trường phát triển: Mỹ, Anh...). Thuật ngữ cốt
+lõi xuất hiện trực tiếp trong bài học: Tier 1 (Thị trường phát triển: Mỹ,
+Anh...). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài
+giảng.
+
+11
+00:02:29.350 --> 00:02:48.730
+Thuật ngữ số 6: Creative is the new targeting. Chiến lược chạy quảng cáo
+không giới hạn sở thích hay hành vi thủ công, để AI tự tìm người phù hợp
+dựa trên chính nội dung quảng cáo (Creative). Tư duy hiện đại nhất của UA
+Marketer: bớt mất thời gian chỉnh sở thích thủ công, dồn sức xây dựng ma
+trận đa dạng góc tiếp cận (Creative Testing) để nuôi thuật toán AI.
+
+12
+00:02:48.950 --> 00:03:09.570
+Thuật ngữ số 7: MMP (Mobile Measurement Partner: AppsFlyer, Adjust). Đối
+tác đo lường bên thứ ba độc lập (như AppsFlyer, Adjust, Singular) đứng
+giữa xác nhận lượt cài đặt và doanh thu đến từ kênh quảng cáo nào. Công cụ
+làm việc hằng ngày của UA Marketer (thay cho việc chỉ nhìn số liệu tự báo
+của Facebook/TikTok) để chống đếm trùng và phát hiện gian lận.
+
+13
+00:03:09.790 --> 00:03:28.200
+Thuật ngữ số 8: IAA / IAP / Subscription. Mô hình kiếm tiền bằng cách hiển
+thị quảng cáo bên trong app/game (banner, interstitial, rewarded video)
+cho người dùng miễn phí. Với sản phẩm IAA, bạn cần chọn chiến dịch tối ưu
+số lượng user chịu xem quảng cáo (Ad Revenue / tROAS) thay vì chỉ chạy mỗi
+lượt cài giá rẻ.
+
+14
+00:03:29.140 --> 00:03:35.140
+Khi mở rộng quy mô đội ngũ nhân sự UA, nguồn ứng viên dồi dào nhất thường
+đến từ mảng Digital Marketing truyền thống.
+
+15
+00:03:35.360 --> 00:03:45.520
+Đó là những bạn đã có kinh nghiệm chạy Facebook Ads bán hàng online, làm
+tối ưu hóa công cụ tìm kiếm (SEO), chạy quảng cáo chuyển đổi lấy thông tin
+khách hàng (Lead) hoặc tin nhắn (Message).
+
+16
+00:03:45.740 --> 00:03:55.900
+Về mặt nền tảng, các bạn đã quen với giao diện trình quản lý quảng cáo. Về
+mặt tư duy, các bạn hiểu nguyên lý đấu giá. Nhìn bề ngoài, sự chuyển dịch
+từ Digital Marketing sang UA có vẻ rất mượt mà.
+
+17
+00:03:56.790 --> 00:03:58.790
+Tuy nhiên, thực tế lại chứng minh điều ngược lại.
+
+18
+00:03:59.010 --> 00:04:09.330
+Rất nhiều chuyên gia chạy quảng cáo chuyển đổi cực kỳ xuất sắc ở thị
+trường Việt Nam lại gặp khó khăn và rơi vào trạng thái hoang mang khi tiếp
+nhận một sản phẩm ứng dụng di động đánh ra thị trường toàn cầu.
+
+19
+00:04:09.550 --> 00:04:18.670
+Bài viết này sẽ giải phẫu những cú sốc văn hóa lớn nhất mà dân Digital
+truyền thống gặp phải khi bước chân vào lãnh địa UA, đồng thời đưa ra lộ
+trình để lột xác tư duy.
+
+20
+00:04:19.560 --> 00:04:24.120
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+21
+00:04:25.010 --> 00:04:28.450
+Phần tiếp theo: Cú sốc 1: Sự sụp đổ của hệ quy chiếu dữ liệu.
+
+22
+00:04:28.670 --> 00:04:37.310
+Trong tư duy của một người chạy Facebook Ads bán hàng hoặc dịch vụ, vòng
+đời của một chiến dịch quảng cáo kết thúc khi khách hàng để lại số điện
+thoại hoặc nhắn tin vào Fanpage.
+
+23
+00:04:37.530 --> 00:04:48.090
+Lúc đó, trách nhiệm chuyển đổi doanh thu được đẩy sang cho đội ngũ tư vấn
+bán hàng Telesales. Chỉ số quan tâm hàng đầu là tỷ lệ nhấp chuột CTR, giá
+trên mỗi lượt nhấp CPC và giá trên mỗi tin nhắn.
+
+24
+00:04:48.310 --> 00:04:54.310
+Nhưng trong ngành ứng dụng di động, hành vi người dùng tải ứng dụng
+Install không phải là đích đến, nó chỉ mới là điểm bắt đầu.
+
+25
+00:04:55.200 --> 00:04:59.840
+Khi chuyển sang làm UA, bạn sẽ bị ngợp bởi một ma trận chỉ số nằm sâu bên
+trong sản phẩm.
+
+26
+00:05:00.060 --> 00:05:09.260
+Bạn phải đối mặt với sự thật phũ phàng: Mua được một lượt tải với giá cực
+rẻ CPI thấp không mang lại bất kỳ ý nghĩa nào nếu người dùng đó mở ứng
+dụng lên rồi xóa ngay lập tức.
+
+27
+00:05:09.480 --> 00:05:20.680
+Bạn không còn đội ngũ bán hàng nào để gọi điện thuyết phục người dùng nạp
+tiền. Mọi thứ phải được đo lường bằng tỷ lệ giữ chân (Retention), giá trị
+trọn đời (LTV) và lợi nhuận trên chi tiêu quảng cáo (ROAS).
+
+28
+00:05:21.570 --> 00:05:26.290
+Góc nhìn UA Marketer số 1: Lượt tải chỉ như lượt click trên YouTube, chưa
+phải watch time.
+
+29
+00:05:26.510 --> 00:05:30.510
+Quảng cáo bán hàng thường xong việc khi khách nhắn tin cho Telesales.
+
+30
+00:05:30.730 --> 00:05:38.810
+Còn với app, Install mới chỉ giống cú bấm vào video trên YouTube — nếu
+người xem thoát ngay sau 5 giây thì retention sụp đổ và chẳng có doanh thu
+nào phát sinh.
+
+31
+00:05:39.030 --> 00:05:47.350
+Trong UA không có nhân viên gọi điện chốt đơn; nếu bạn duyệt những brief
+clickbait để kéo CPI thật rẻ nhưng user xóa app ngay, toàn bộ ngân sách
+coi như đổ sông đổ biển.
+
+32
+00:05:48.240 --> 00:05:52.560
+Phần tiếp theo: Cú sốc 2: Bầu trời toàn cầu và sự vô nghĩa của kinh nghiệm
+nội địa.
+
+33
+00:05:52.780 --> 00:06:02.700
+Một câu nói quen thuộc trong các buổi đào tạo nhân sự mới: Trước giờ em
+chỉ chạy thị trường Việt Nam hoặc Đông Nam Á, qua đây chạy toàn cầu Global
+thấy cách đọc chỉ số và hành xử khác hoàn toàn.
+
+34
+00:06:02.920 --> 00:06:09.320
+Khi bán một sản phẩm vật lý, bạn bị giới hạn bởi năng lực vận chuyển vật
+lý. Nhưng ứng dụng di động là sản phẩm kỹ thuật số.
+
+35
+00:06:09.540 --> 00:06:14.580
+Bạn có thể bán một ứng dụng tiện ích cho người dùng ở Mỹ, Brazil, Ấn Độ và
+Anh trong cùng một ngày.
+
+36
+00:06:15.470 --> 00:06:21.870
+Mỗi thị trường có một mức định giá người dùng hoàn toàn khác biệt. Ở Việt
+Nam, một lượt tải giá 1 đô la có thể bị coi là đắt đỏ.
+
+37
+00:06:22.090 --> 00:06:32.730
+Nhưng ở thị trường Tier 1 như Mỹ, bạn có thể phải trả 3 đến 5 đô la cho
+một lượt tải, và điều đó hoàn toàn bình thường nếu người dùng Mỹ sẵn sàng
+mua gói đăng ký (Subscription) trị giá 40 đô la một năm.
+
+38
+00:06:32.950 --> 00:06:40.550
+Việc mang tư duy tối ưu chi phí rẻ của thị trường nội địa áp đặt lên thị
+trường quốc tế sẽ khiến bạn không bao giờ mua được nhóm người dùng chất
+lượng cao.
+
+39
+00:06:41.440 --> 00:06:44.560
+Phần tiếp theo: Cú sốc 3: Mất đi quyền kiểm soát nhắm mục tiêu.
+
+40
+00:06:44.780 --> 00:06:48.380
+Những người chạy quảng cáo truyền thống rất tự hào về khả năng phân tích
+tệp đối tượng.
+
+41
+00:06:48.600 --> 00:06:57.800
+Họ dành hàng giờ để chia nhỏ chiến dịch, nhắm mục tiêu vào độ tuổi 18 đến
+24, sở thích mua sắm, thiết bị sử dụng iOS cao cấp và loại trừ các hành vi
+rác.
+
+42
+00:06:58.020 --> 00:07:06.660
+Khi bước sang chạy quảng cáo ứng dụng, đặc biệt là Google App Campaigns
+hay Meta Advantage+, nền tảng tước bỏ toàn bộ những công cụ nhắm mục tiêu
+thủ công đó.
+
+43
+00:07:06.880 --> 00:07:10.160
+Bạn bị ép buộc phải thả ngân sách vào một tệp đối tượng mở rộng khổng lồ.
+
+44
+00:07:11.050 --> 00:07:19.290
+Sự mất kiểm soát này gây ra hoảng loạn. Nhiều người cố gắng lách luật bằng
+cách ép hệ thống chạy theo cách cũ, kết quả là chiến dịch bị vỡ thuật toán
+và chi phí tăng vọt.
+
+45
+00:07:19.510 --> 00:07:26.870
+Họ chưa quen với triết lý: Nhắm mục tiêu không nằm ở thao tác thiết lập,
+mà nằm ở nội dung thông điệp video (Creative is the new targeting).
+
+46
+00:07:27.760 --> 00:07:32.640
+Góc nhìn UA Marketer số 2: Creative là audience signal thay cho nút target
+tay.
+
+47
+00:07:32.860 --> 00:07:41.900
+Ngày xưa marketer ngồi tick tay "nam 18–24, thích chụp ảnh, dùng iPhone".
+Nay Google App Campaigns và Meta Advantage+ gần như bỏ hết nút đó.
+
+48
+00:07:42.120 --> 00:07:54.840
+Lợi thế lớn nhất của người có nền tảng YouTube / Video Editor khi chuyển
+sang UA là bạn hiểu rất rõ cách chủ đề, thumbnail, giọng đọc, bối cảnh và
+hook 3 giây đầu gửi "audience signal" cho thuật toán tự nhận diện đúng tệp
+khán giả.
+
+49
+00:07:55.060 --> 00:07:59.060
+Giờ đây công việc của bạn là đưa tư duy đó vào creative brief và chiến
+lược test.
+
+50
+00:07:59.950 --> 00:08:03.870
+Phần tiếp theo: 2. Lộ trình lột xác thành UA Marketer thực thụ.
+
+51
+00:08:04.090 --> 00:08:11.450
+Để sinh tồn và phát triển trong hệ sinh thái Mobile App, một chuyên gia
+Digital Marketing cần thay đổi tư duy theo ba bước cốt lõi sau:
+
+52
+00:08:12.340 --> 00:08:19.620
+Bước 1: Chấp nhận tư duy vòng đời (Lifecycle Mindset) Hãy ngừng việc nhìn
+vào báo cáo vào cuối ngày và ăn mừng vì giá CPI rẻ.
+
+53
+00:08:19.840 --> 00:08:31.200
+Thay vào đó, hãy mở hệ thống đo lường của đối tác (MMP như AppsFlyer,
+Adjust) và đặt câu hỏi: Tập người dùng tải ứng dụng từ chiến dịch ngày hôm
+qua, hôm nay có bao nhiêu phần trăm quay lại mở ứng dụng?
+
+54
+00:08:31.420 --> 00:08:34.700
+Họ tạo ra bao nhiêu lượt xem quảng cáo và mang về bao nhiêu doanh thu?
+
+55
+00:08:35.590 --> 00:08:41.830
+Góc nhìn UA Marketer số 3: Tư duy vòng đời & đọc Cohort ROAS D7, D30 trên
+MMP.
+
+56
+00:08:42.050 --> 00:08:47.090
+Làm UA toàn cầu không thể chấm điểm chiến dịch chỉ sau 1 buổi tối giống
+đếm view ngày đầu trên YouTube.
+
+57
+00:08:47.310 --> 00:08:56.910
+Qua MMP (AppsFlyer, Adjust), bạn phải theo dõi nhóm người dùng (cohort)
+sau 7 ngày (D7) hoặc 30 ngày (D30) còn quay lại không và tạo ra bao nhiêu
+doanh thu.
+
+58
+00:08:57.130 --> 00:09:05.610
+Có những campaign CPI cao hơn hẳn ở Mỹ (Tier 1) nhưng user chịu mua gói
+40$/năm vẫn thắng áp đảo campaign CPI rẻ nhưng LTV thấp.
+
+59
+00:09:06.500 --> 00:09:13.060
+Công thức trọng tâm: ROAS Dn = (Tổng doanh thu tạo ra tính đến ngày n /
+Chi phí quảng cáo) × 100%.
+
+60
+00:09:13.280 --> 00:09:21.920
+Giải nghĩa: Đo tỷ lệ thu hồi vốn của một nhóm người dùng (cohort) sau n
+ngày kể từ lúc cài app (ví dụ D7 là sau 7 ngày, D30 là sau 30 ngày).
+
+61
+00:09:22.140 --> 00:09:36.620
+Ví dụ tính nhanh: Chi 1.000$ cho chiến dịch ở Mỹ; sau 7 ngày nhóm user đó
+tạo ra 650$ doanh thu (ROAS D7 = 65%), đến ngày 30 tạo ra 1.250$ (ROAS D30
+= 125%).
+
+62
+00:09:36.840 --> 00:09:48.360
+Ý nghĩa cao thấp: Dưới 100% là chưa hòa vốn tại mốc ngày đó (có thể chấp
+nhận được ở D1–D7 nếu đường tăng trưởng hướng tới >100% ở D30); trên 100%
+là bắt đầu có lãi.
+
+63
+00:09:49.350 --> 00:10:00.230
+Bạn phải học cách chấp nhận việc trả giá cao hơn cho một lượt tải ở hiện
+tại, miễn là dữ liệu chứng minh được người dùng đó sẽ mang lại lợi nhuận
+bền vững trong 7 ngày hoặc 30 ngày tiếp theo (ROAS D7, D30).
+
+64
+00:10:01.120 --> 00:10:08.960
+Bước 2: Hiểu sâu sắc về luồng kiếm tiền (Monetization) Bạn không thể làm
+UA giỏi nếu không hiểu ứng dụng của mình đang kiếm tiền bằng cách nào.
+
+65
+00:10:09.180 --> 00:10:16.700
+Nếu ứng dụng kiếm tiền bằng quảng cáo hiển thị (IAA), nhiệm vụ của bạn là
+tìm kiếm người dùng ở những thị trường có giá thầu rẻ nhưng eCPM ổn định.
+
+66
+00:10:16.920 --> 00:10:28.440
+Nếu ứng dụng kiếm tiền bằng mua hàng trong ứng dụng (IAP) hoặc đăng ký
+định kỳ (Subscription), bạn bắt buộc phải dồn lực vào các chiến dịch tối
+ưu hóa sự kiện sâu ở thị trường phát triển, dù chi phí ban đầu rất đắt đỏ.
+
+67
+00:10:28.660 --> 00:10:32.980
+Làm việc chặt chẽ với đội ngũ phát triển sản phẩm và đội ngũ kiếm tiền là
+kỹ năng bắt buộc.
+
+68
+00:10:33.870 --> 00:10:41.630
+Bước 3: Chuyển dịch năng lực sang sản xuất nội dung Khi thuật toán đã tự
+động hóa việc phân phối, giá trị của bạn không nằm ở kỹ năng nhấp chuột
+trên hệ thống.
+
+69
+00:10:41.850 --> 00:10:47.850
+Giá trị của bạn nằm ở khả năng nghiên cứu thị trường, hiểu văn hóa của
+từng quốc gia và xây dựng yêu cầu thiết kế chuẩn xác.
+
+70
+00:10:48.070 --> 00:10:57.670
+Bạn phải học cách làm việc với đội ngũ thiết kế, biết cách viết các câu
+lệnh cho AI để sản xuất hàng loạt các biến thể hình ảnh và video, nhằm
+liên tục cung cấp nguyên liệu mới cho máy học hoạt động.
+
+71
+00:10:58.560 --> 00:11:03.280
+Góc nhìn UA Marketer số 4: Global + AI: Thiết kế ma trận biến thể bản địa
+hóa.
+
+72
+00:11:03.500 --> 00:11:15.020
+Vận hành app toàn cầu nghĩa là cùng một ngày bạn phải tối ưu Mỹ, Anh,
+Brazil, Ấn Độ — mỗi nước có mặt bằng CPI và sức chi trả khác hẳn (1$ ở VN
+là đắt, nhưng 3–5$ ở Mỹ vẫn rẻ nếu LTV cao).
+
+73
+00:11:15.240 --> 00:11:26.440
+Thay vì đặt kỳ vọng vào 1 video "hoàn hảo", UA Marketer giỏi biết dùng
+prompt AI và brief ma trận biến thể (ngôn ngữ, nhân vật, bối cảnh bản địa,
+hook 3s) để nuôi máy học ở nhiều thị trường song song.
+
+74
+00:11:27.330 --> 00:11:28.770
+Phần tiếp theo: Kết luận.
+
+75
+00:11:28.990 --> 00:11:39.390
+Chuyển đổi từ Digital Marketing truyền thống sang User Acquisition là một
+bước nhảy vọt về mặt tư duy phân tích và quy mô quản lý dòng tiền. Nó khó
+khăn, ngợp số liệu và đòi hỏi sự kiên nhẫn cực lớn.
+
+76
+00:11:39.610 --> 00:11:47.290
+Nhưng một khi bạn đã phá vỡ được giới hạn của tư duy cũ, bạn sẽ nắm trong
+tay kỹ năng mang tính toàn cầu, không bị giới hạn bởi bất kỳ biên giới vật
+lý nào.
+
+77
+00:11:48.180 --> 00:11:53.780
+Sự khác biệt lớn nhất giữa một người thợ chạy quảng cáo và một nhà quản lý
+tăng trưởng nằm ở khả năng xử lý số liệu.
+
+78
+00:11:54.000 --> 00:12:02.640
+Trong bài viết tiếp theo, chúng ta sẽ đi sâu vào việc định nghĩa lại một
+khái niệm thường xuyên bị lạm dụng: [UA Insider #21] Tư duy Data-driven
+thật sự là gì?
+
+79
+00:12:02.860 --> 00:12:09.660
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+80
+00:12:10.550 --> 00:12:13.430
+Chúng ta chốt lại bài số 20 với Tóm tắt 3 ý cốt lõi.
+
+81
+00:12:13.650 --> 00:12:26.930
+Ý thứ 1: Chuyển từ Digital bán hàng hoặc sáng tạo nội dung YouTube sang UA
+app, bạn phải coi Install chỉ là điểm khởi đầu (như lượt click) và quản
+trị hiệu quả bằng Retention, LTV và ROAS D7/D30 trên MMP.
+
+82
+00:12:27.150 --> 00:12:37.470
+Ý thứ 2: Không thể áp khung giá nội địa sang Global: ở Tier 1 (như Mỹ),
+CPI 3–5$ vẫn sinh lời tốt nếu LTV từ gói Subscription 40$/năm vượt trội
+chi phí mua người dùng.
+
+83
+00:12:37.690 --> 00:12:51.050
+Ý thứ 3: Trong kỷ nguyên thuật toán tự động, "Creative is the new
+targeting" — thế mạnh nền tảng Video/YouTube giúp UA Marketer nổi bật qua
+cách nghiên cứu văn hóa bản địa, viết brief sắc bén và tổ chức test biến
+thể tốc độ cao bằng AI.
+
+84
+00:12:51.990 --> 00:12:56.070
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+85
+00:12:56.290 --> 00:13:08.690
+Việc 1: Chuyển thói quen đọc hiệu quả từ CTR/CPI ngày đầu sang dashboard
+Cohort trên MMP (AppsFlyer, Adjust): luôn kiểm tra Retention và ROAS
+D7/D30 trước khi quyết định giữ hay tắt campaign.
+
+86
+00:13:08.910 --> 00:13:20.830
+Việc 2: Thiết lập bảng KPI và phân bổ ngân sách riêng theo từng cụm thị
+trường (Tier 1 vs Tier 3) và mô hình kiếm tiền (IAA vs IAP/Subscription),
+không lấy chuẩn giá rẻ Việt Nam áp sang Mỹ/Anh.
+
+87
+00:13:21.050 --> 00:13:32.650
+Việc 3: Tận dụng kinh nghiệm YouTube/Video Editor để viết creative brief
+gắn rõ giả thuyết tệp đối tượng (casting, bối cảnh, 3s hook) làm "audience
+signal" thay vì cố vi chỉnh interest/age thủ công.
+
+88
+00:13:32.870 --> 00:13:43.670
+Việc 4: Xây thư viện prompt AI và ma trận bản địa hóa (ngôn ngữ, tiền tệ,
+nhân vật, góc tiếp cận theo quốc gia) để đội Creative cung cấp nguồn biến
+thể test liên tục cho các campaign đa thị trường.
+
+89
+00:13:44.660 --> 00:14:10.770
+Câu hỏi tự kiểm tra số 1: Tại sao dân chạy quảng cáo bán hàng truyền thống
+thường bị "sốc dữ liệu" khi chuyển sang làm UA cho ứng dụng di động? Đáp
+án A: Vì app di động không cho phép chạy quảng cáo trên Facebook. Đáp án
+B: Vì ứng dụng di động không cần đo tỷ lệ nhấp chuột CTR. Đáp án C: Vì
+lượt tải (Install) chỉ là điểm bắt đầu, không có Telesales chốt đơn và
+phải đo sâu bằng Retention, LTV, ROAS. Đáp án D: Vì báo cáo quảng cáo app
+chỉ gửi về một năm một lần.
+
+90
+00:14:10.990 --> 00:14:12.350
+Bạn có 5 giây suy nghĩ.
+
+91
+00:14:17.570 --> 00:14:35.550
+Đáp án đúng là C: Vì lượt tải (Install) chỉ là điểm bắt đầu, không có
+Telesales chốt đơn và phải đo sâu bằng Retention, LTV, ROAS. Giải thích:
+Trong UA, tải app không phải đích đến. Không có đội Telesales gọi điện
+chốt đơn nên phải theo dõi hành vi dài hạn trong app qua Retention, LTV và
+ROAS.
+
+92
+00:14:36.640 --> 00:15:01.310
+Câu hỏi tự kiểm tra số 2: Trong thị trường toàn cầu, việc trả 3–5$ cho một
+lượt tải ở Mỹ (Tier 1) được đánh giá thế nào so với 1$ ở Việt Nam? Đáp án
+A: Hoàn toàn bình thường nếu người dùng Mỹ có thể mua gói Subscription trị
+giá 40$/năm. Đáp án B: Luôn luôn lỗ vì không bao giờ vượt được ngưỡng
+1$/install. Đáp án C: Chứng tỏ tài khoản quảng cáo đã bị lỗi đấu giá. Đáp
+án D: Chứng tỏ video quảng cáo có CTR bằng 0%.
+
+93
+00:15:01.530 --> 00:15:02.890
+Bạn có 5 giây suy nghĩ.
+
+94
+00:15:08.110 --> 00:15:22.860
+Đáp án đúng là A: Hoàn toàn bình thường nếu người dùng Mỹ có thể mua gói
+Subscription trị giá 40$/năm. Giải thích: Mỗi thị trường có mức định giá
+và sức chi trả khác nhau. Áp tư duy giá rẻ nội địa sang thị trường Tier 1
+sẽ khiến bạn không thể mua được người dùng chất lượng cao.
+
+95
+00:15:23.950 --> 00:15:49.320
+Câu hỏi tự kiểm tra số 3: Khi Google App Campaigns và Meta Advantage+ loại
+bỏ hầu hết tùy chọn nhắm mục tiêu thủ công, triết lý mới trong UA là gì?
+Đáp án A: Quay lại chạy quảng cáo báo giấy và truyền hình. Đáp án B: Cố
+tình lách luật chia nhỏ hàng trăm nhóm quảng cáo thủ công. Đáp án C: Chỉ
+tăng giảm ngân sách mỗi giờ để ép thuật toán. Đáp án D: Creative is the
+new targeting — nội dung và thông điệp video chính là công cụ nhắm mục
+tiêu.
+
+96
+00:15:49.540 --> 00:15:50.900
+Bạn có 5 giây suy nghĩ.
+
+97
+00:15:56.120 --> 00:16:08.680
+Đáp án đúng là D: Creative is the new targeting — nội dung và thông điệp
+video chính là công cụ nhắm mục tiêu. Giải thích: Thuật toán tự phân phối
+rộng, vì vậy thông điệp, hình ảnh và hook trong video quyết định nhóm khán
+giả nào bị thu hút.
+
+98
+00:16:09.770 --> 00:16:30.530
+Câu hỏi tự kiểm tra số 4: Hệ thống nào được nhắc đến như công cụ đo lường
+của bên thứ ba giúp theo dõi hành vi sau khi cài đặt (tỷ lệ quay lại,
+doanh thu D7/D30)? Đáp án A: Google Docs và Microsoft Excel. Đáp án B: MMP
+như AppsFlyer hoặc Adjust. Đáp án C: Chỉ cần nhìn nút Like trên Fanpage.
+Đáp án D: Phần mềm chỉnh sửa ảnh Photoshop.
+
+99
+00:16:30.750 --> 00:16:32.270
+Bạn có 5 giây suy nghĩ.
+
+100
+00:16:37.490 --> 00:16:51.090
+Đáp án đúng là B: MMP như AppsFlyer hoặc Adjust. Giải thích: MMP (Mobile
+Measurement Partner) như AppsFlyer hoặc Adjust giúp ghi nhận hành trình
+người dùng sau cài đặt để tính Retention và ROAS D7/D30.
+
+101
+00:16:52.180 --> 00:17:01.620
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+20: Dân Digital, Facebook Ads chuyển sang UA: Cú sốc văn hóa và cách thích
+nghi.
+
+102
+00:17:01.840 --> 00:17:07.520
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

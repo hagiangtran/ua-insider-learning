@@ -1,0 +1,598 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:06.800
+Chào mừng bạn đến với bài giảng đầy đủ số 2 trong lộ trình UA Insider:
+User Acquisition: Nghề đốt tiền, thật không?.
+
+2
+00:00:07.020 --> 00:00:19.420
+Bài học này thuộc Chặng 1, trọng tâm về Tư duy & Nền tảng ngành UA, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:20.560 --> 00:00:24.720
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:24.940 --> 00:00:33.260
+Làm UA (User Acquisition) không phải chỉ 'bấm chạy quảng cáo cho có lượt
+tải', mà là kéo đúng tệp user có khả năng sử dụng và sinh lời cho app.
+
+5
+00:00:33.480 --> 00:00:41.880
+Giống như làm YouTube không chỉ nhìn click vào thumbnail mà phải giữ được
+watch time và đúng khán giả kênh, bài này giúp bạn nắm bức tranh tổng thể
+về vai trò của UA Marketer.
+
+6
+00:00:42.820 --> 00:01:04.510
+Thuật ngữ số 1: UA (User Acquisition). Hoạt động kéo người dùng mới tải và
+sử dụng ứng dụng/game mobile (chủ yếu qua quảng cáo trả phí như Facebook,
+TikTok, Google, AppLovin...). Đây chính là nghề bạn đang chuyển sang: quản
+lý ngân sách, chọn kênh, đọc chỉ số (CPI, ROAS, LTV) và đặt hàng creative
+để kéo đúng người dùng sinh lời — giống như quản lý toàn bộ phễu tăng
+trưởng của một kênh YouTube lớn.
+
+7
+00:01:04.730 --> 00:01:25.210
+Thuật ngữ số 2: ASO. Tối ưu hóa trang ứng dụng trên App Store / Google
+Play (tên app, từ khóa, icon, screenshot, video preview, đánh giá) để tăng
+thứ hạng tìm kiếm và tỷ lệ tải. Giống SEO tiêu đề + thumbnail trên
+YouTube! UA Marketer cần phối hợp chặt với team ASO để tối ưu trang Store
+đồng bộ với ad creative, qua đó kéo tăng CVR và giảm CPI.
+
+8
+00:01:25.430 --> 00:01:33.510
+Thuật ngữ số 3: Paid Ads. Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài
+học: Paid Ads. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong
+bài giảng.
+
+9
+00:01:34.450 --> 00:01:42.290
+Thuật ngữ số 4: Install. Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài
+học: Install. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong
+bài giảng.
+
+10
+00:01:42.510 --> 00:02:00.350
+Thuật ngữ số 5: Retention. Phần trăm người dùng vẫn quay lại mở app sau 1
+ngày (D1), 7 ngày (D7), hoặc 30 ngày (D30) kể từ lúc cài đặt. Giống chỉ số
+Returning Viewers trên YouTube. Dù bạn chạy ads giỏi đến đâu, nếu sản phẩm
+Retention D1/D7 quá thấp thì không bao giờ scale có lãi bền vững được.
+
+11
+00:02:00.570 --> 00:02:19.620
+Thuật ngữ số 6: CPI. Chi phí trung bình để có được 1 lượt cài đặt app.
+Công thức: Tổng tiền quảng cáo ÷ Số lượt cài đặt. Giống 'giá vốn để có 1
+người đăng ký mới'. Là UA Marketer, bạn không chỉ săn CPI rẻ mà luôn phải
+đối chiếu CPI với chất lượng user (Retention, LTV) để tránh kéo về người
+dùng tải xong xóa.
+
+12
+00:02:19.840 --> 00:02:41.850
+Thuật ngữ số 7: ROAS. Tỷ lệ doanh thu thu về trên mỗi đồng chi cho quảng
+cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) × 100%. Ví dụ ROAS 120%
+nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn quyết định tăng tiền
+(Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS theo mốc ngày (D0, D7,
+D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+13
+00:02:42.070 --> 00:02:58.420
+Thuật ngữ số 8: LTV. Tổng số tiền trung bình một người dùng mang lại cho
+app trong suốt khoảng thời gian họ còn sử dụng app (tính từ lúc cài đến
+khi bỏ app). Trần chi tiêu của bạn! Biết LTV giúp UA Marketer xác định
+được mình được phép trả CPI tối đa bao nhiêu để vẫn có lãi khi scale ngân
+sách.
+
+14
+00:02:59.360 --> 00:03:03.760
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+15
+00:03:04.650 --> 00:03:13.770
+Nhiều người hay đùa mình rằng nghề này "đốt tiền ác nhỉ". Và đúng là tiền
+được đốt thật – mỗi ngày, mỗi giờ, mỗi chiến dịch. Nhưng nếu chỉ nhìn như
+vậy thì sẽ rất dễ hiểu sai bản chất.
+
+16
+00:03:13.990 --> 00:03:21.910
+Làm UA không chỉ là chạy quảng cáo, setup chiến dịch, tối ưu CPI. Đây là
+công việc nằm ở trung tâm của mọi quyết định liên quan đến tăng trưởng
+app.
+
+17
+00:03:22.130 --> 00:03:27.330
+Nó đòi hỏi một sự pha trộn giữa dữ liệu, trực giác, khả năng giao tiếp và
+cả tư duy sản phẩm.
+
+18
+00:03:28.220 --> 00:03:31.980
+Phần tiếp theo: UA là gì? Làm sao để kéo người dùng về app?.
+
+19
+00:03:32.200 --> 00:03:42.840
+UA – viết tắt của User Acquisition – là cách gọi cho việc thu hút người
+dùng mới cho ứng dụng. Nói dễ hiểu thì đây là công việc tìm cách làm sao
+để người ta biết tới app, cài về và bắt đầu sử dụng.
+
+20
+00:03:43.060 --> 00:03:53.860
+Nghe thì đơn giản, nhưng đằng sau là cả một chuỗi công việc: từ chạy quảng
+cáo, tối ưu gian hàng trên store (ASO), tham gia sản xuất creative thu hút
+người dùng, phân tích nhóm người dùng nào đang mang lại hiệu quả.
+
+21
+00:03:54.750 --> 00:04:03.470
+Tóm lại, UA là cách để đưa những người dùng đúng – tức là có khả năng sử
+dụng và mang lại giá trị cho app – vào đúng thời điểm, qua các kênh phù
+hợp với chi phí hợp lý.
+
+22
+00:04:03.690 --> 00:04:04.330
+Bao gồm:
+
+23
+00:04:04.550 --> 00:04:08.150
+• Chạy quảng cáo trả tiền: Facebook, Google, TikTok, Unity...
+
+24
+00:04:09.040 --> 00:04:11.840
+• Tối ưu ASO để tăng install organic
+
+25
+00:04:12.060 --> 00:04:15.580
+• Cross-promotion, chương trình giới thiệu bạn bè, hợp tác KOL...
+
+26
+00:04:15.800 --> 00:04:17.960
+• Retargeting user cũ hoặc chưa convert
+
+27
+00:04:18.850 --> 00:04:26.530
+Góc nhìn UA Marketer số 1: Paid Ads vs ASO giống như 'kéo traffic ngoài'
+và 'tối ưu SEO/mặt tiền kênh'.
+
+28
+00:04:26.750 --> 00:04:33.150
+Install organic là lượt tải tự nhiên từ tìm kiếm/đề xuất trên App
+Store/Google Play mà bạn không trả tiền ads trực tiếp.
+
+29
+00:04:33.370 --> 00:04:39.530
+ASO (tối ưu gian hàng) giống như chăm chút ảnh bìa kênh, tiêu đề SEO và mô
+tả để tăng tỉ lệ chuyển đổi.
+
+30
+00:04:39.750 --> 00:04:51.830
+Khi làm UA Marketer, bạn chủ yếu chi ngân sách lớn ở Paid Ads (Facebook,
+Google, TikTok, Unity...), nhưng vẫn phải phối hợp sát với team ASO vì nếu
+trang store sơ sài, tiền ads kéo khách vào cũng bị rớt lại.
+
+31
+00:04:52.720 --> 00:05:00.240
+Nhưng phổ biến nhất vẫn là paid ads. Và paid ads là nơi tiền được chi –
+rất nhiều tiền – nên UA là vai trò cực kỳ nhạy cảm và sống còn với app.
+
+32
+00:05:01.130 --> 00:05:04.410
+Phần tiếp theo: Mục tiêu thật sự của UA không phải là install.
+
+33
+00:05:04.630 --> 00:05:07.350
+Nghe nghịch lý, nhưng đúng: UA không chỉ để có lượt cài.
+
+34
+00:05:07.570 --> 00:05:11.730
+Bạn có thể mua được install 0.2 USD, nhưng nếu user đó không:
+
+35
+00:05:12.620 --> 00:05:18.300
+Góc nhìn UA Marketer số 2: Mua install rẻ không chất lượng giống như chạy
+view ảo/clickbait trên YouTube.
+
+36
+00:05:18.520 --> 00:05:24.840
+Một thumbnail giật gân có thể đẩy CTR tăng vọt nhưng người xem thoát ngay
+ở giây thứ 4 làm gãy retention curve.
+
+37
+00:05:25.060 --> 00:05:34.100
+Trong UA cũng y hệt: kéo được install 0.2 USD mà user không mở app lần 2,
+không nạp tiền, không xem quảng cáo hay biến mất sau 7 ngày thì chiến dịch
+vẫn lỗ.
+
+38
+00:05:34.320 --> 00:05:38.320
+Tiền ngân sách phải mua được giá trị chứ không phải mua con số lượt cài
+cho đẹp báo cáo.
+
+39
+00:05:39.210 --> 00:05:40.330
+• Mở app lần 2
+
+40
+00:05:40.550 --> 00:05:42.550
+• Đăng ký, nạp tiền, xem quảng cáo
+
+41
+00:05:42.770 --> 00:05:44.050
+• Quay lại trong 7 ngày
+
+42
+00:05:44.940 --> 00:05:45.980
+... thì app vẫn lỗ.
+
+43
+00:05:46.870 --> 00:05:52.630
+Đây là hình minh họa số 2 trong bài viết gốc của tác giả Long Phan cho
+phần Mục tiêu thật sự của UA không phải là install.
+
+44
+00:05:53.520 --> 00:05:57.600
+Làm UA tức là bạn đang mở ra một dòng user. Dòng đó chỉ có giá trị nếu:
+
+45
+00:05:57.820 --> 00:05:59.500
+• Cost per user rẻ hợp lý
+
+46
+00:05:59.720 --> 00:06:01.880
+• User active, có retention
+
+47
+00:06:02.770 --> 00:06:05.650
+• User đem lại revenue hoặc signal tích cực cho app
+
+48
+00:06:06.540 --> 00:06:09.500
+Phần tiếp theo: Chạy theo CPI hay tối ưu ROAS?.
+
+49
+00:06:09.720 --> 00:06:15.160
+Người mới hay hỏi: “CPI bao nhiêu là hợp lý?” Nhưng câu hỏi đúng nên là:
+“User đem về bao nhiêu tiền?”
+
+50
+00:06:16.050 --> 00:06:22.290
+Đây là hình minh họa số 3 trong bài viết gốc của tác giả Long Phan cho
+phần Chạy theo CPI hay tối ưu ROAS?.
+
+51
+00:06:23.180 --> 00:06:23.820
+Ví dụ:
+
+52
+00:06:24.040 --> 00:06:29.000
+• App A: kiếm được 2 USD/user → CPI 1.5 USD vẫn ngon
+
+53
+00:06:29.220 --> 00:06:34.500
+• App B: kiếm 0.3 USD/user → CPI 0.2 USD vẫn lỗ
+
+54
+00:06:35.390 --> 00:06:43.070
+UA không chỉ là tối ưu chi phí, mà là cân bằng giữa chi phí và giá trị. Đó
+là lúc ROAS (Return on Ad Spend) xuất hiện:
+
+55
+00:06:43.290 --> 00:06:48.410
+• Chi 500 USD → thu về 1000 USD → ROAS = 200%
+
+56
+00:06:48.630 --> 00:06:54.630
+• Có team đặt ngưỡng ROAS break-even, có team nhìn ROAS D3, D7, D30, D45 …
+
+57
+00:06:55.520 --> 00:06:59.760
+Góc nhìn UA Marketer số 3: Công thức ROAS nền tảng cho người cầm ngân
+sách.
+
+58
+00:06:59.980 --> 00:07:07.260
+Là UA Marketer, bạn sẽ mở dashboard kiểm tra ROAS mỗi ngày để biết 1 đồng
+ngân sách bỏ ra thu lại được mấy đồng doanh thu.
+
+59
+00:07:07.480 --> 00:07:24.370
+Ví dụ trong bài cho thấy app A kiếm được 2 USD/user thì chấp nhận CPI 1.5
+USD vẫn có lời, hơn hẳn app B chỉ kiếm 0.3 USD/user thì CPI 0.2 USD vẫn
+lỗ. Bài #06 sẽ đi sâu cách đọc chỉ số này theo từng mốc ngày.
+
+60
+00:07:25.260 --> 00:07:30.060
+Công thức trọng tâm: ROAS = (Doanh thu / Chi phí quảng cáo) × 100%.
+
+61
+00:07:30.280 --> 00:07:42.920
+Giải nghĩa: ROAS (Return on Ad Spend): Tỷ suất doanh thu thu về trên chi
+phí quảng cáo. D3, D7, D30, D45 là doanh thu cộng dồn tính đến ngày thứ 3,
+7, 30, 45 kể từ lúc user cài app.
+
+62
+00:07:43.140 --> 00:07:55.140
+Ví dụ tính nhanh: Chi 500 USD chạy ads → thu về 1.000 USD từ nhóm user đó
+→ ROAS = (1.000 / 500) × 100% = 200% (bỏ 1 đồng thu về 2 đồng).
+
+63
+00:07:55.360 --> 00:08:07.200
+Ý nghĩa cao thấp: Mốc 100% là hòa vốn chi phí ads thuần (chưa tính chi phí
+vận hành). Tùy mô hình kiếm tiền của app mà UA Marketer đánh giá điểm hòa
+vốn ở D3, D7, D30 hay D45.
+
+64
+00:08:08.190 --> 00:08:12.750
+Làm UA tốt là hiểu khi nào CPI quan trọng, khi nào ROAS mới là thứ sống
+còn.
+
+65
+00:08:13.640 --> 00:08:16.040
+Phần tiếp theo: UA không chỉ là media buying.
+
+66
+00:08:16.260 --> 00:08:22.180
+Nhiều bạn mới làm UA chăm chăm vào chọn kênh, setup target, test ad. Đúng
+– nhưng chưa đủ.
+
+67
+00:08:23.070 --> 00:08:28.750
+Đây là hình minh họa số 4 trong bài viết gốc của tác giả Long Phan cho
+phần UA không chỉ là media buying.
+
+68
+00:08:29.640 --> 00:08:34.280
+UA là người kết nối giữa marketing – sản phẩm – tech. Một số việc UA phải
+làm:
+
+69
+00:08:34.500 --> 00:08:37.300
+• Gợi ý chỉnh onboarding để user không drop ở bước 1
+
+70
+00:08:37.520 --> 00:08:40.240
+• Test nhiều bộ creative, phối hợp với team thiết kế
+
+71
+00:08:41.130 --> 00:08:44.410
+• Feedback lại cho dev khi phát hiện user out ở một màn cụ thể
+
+72
+00:08:44.630 --> 00:08:47.430
+• Làm việc với MMP để tracking event chuẩn từng channel
+
+73
+00:08:47.650 --> 00:08:51.010
+• Theo dõi retention và phân tích cohort theo từng batch user
+
+74
+00:08:51.900 --> 00:08:57.580
+Góc nhìn UA Marketer số 4: Vai trò mới của bạn: lên kế hoạch test & brief
+thay vì tự tay đi cắt.
+
+75
+00:08:57.800 --> 00:09:08.600
+Trước đây bạn nhận yêu cầu export 3 bản khác hook 3s và thấy tốn công; giờ
+sang ghế UA Marketer, bạn chính là người lên giả thuyết test và viết brief
+rõ ràng cho team thiết kế/editor.
+
+76
+00:09:08.820 --> 00:09:16.980
+Cũng giống như A/B test thumbnail và intro 30s trên YouTube, test creative
+có hệ thống giúp tìm ra góc tiếp cận kéo đúng user chất lượng với chi phí
+tối ưu nhất.
+
+77
+00:09:17.870 --> 00:09:22.030
+Chạy ads là một phần. Tối ưu toàn bộ funnel mới là việc khó và cần kinh
+nghiệm.
+
+78
+00:09:22.920 --> 00:09:25.960
+Phần tiếp theo: Những chỉ số căn bản người làm UA phải hiểu.
+
+79
+00:09:26.180 --> 00:09:28.020
+• CPI (Cost per Install)
+
+80
+00:09:28.240 --> 00:09:30.560
+• ROAS (Return on Ad Spend)
+
+81
+00:09:30.780 --> 00:09:32.620
+• LTV (Lifetime Value)
+
+82
+00:09:33.510 --> 00:09:35.670
+• Retention (D1, D7, D30...)
+
+83
+00:09:36.560 --> 00:09:42.800
+Đây là hình minh họa số 5 trong bài viết gốc của tác giả Long Phan cho
+phần Những chỉ số căn bản người làm UA phải hiểu.
+
+84
+00:09:43.690 --> 00:09:46.730
+Những chỉ số này không chỉ để báo cáo, mà giúp bạn:
+
+85
+00:09:46.950 --> 00:09:48.790
+• Biết khi nào nên scale chiến dịch
+
+86
+00:09:49.010 --> 00:09:50.290
+• Dừng kênh đốt tiền sớm
+
+87
+00:09:51.180 --> 00:09:53.740
+• Đề xuất với product team thay đổi flow, UI
+
+88
+00:09:53.960 --> 00:09:56.440
+• Đàm phán với creative team trên cùng một ngôn ngữ
+
+89
+00:09:57.330 --> 00:09:58.530
+Phần tiếp theo: Kết lại.
+
+90
+00:09:58.750 --> 00:10:09.070
+User Acquisition là nghề ở giữa 3 chữ: data – creative – chiến lược. Không
+đơn thuần là "đốt tiền", mà là người giữ nhịp sống cho app: đưa user phù
+hợp vào đúng thời điểm với chi phí hiệu quả.
+
+91
+00:10:09.290 --> 00:10:17.610
+Ngành này không dễ, nhưng càng làm càng thấy thú vị. Và càng hiểu bản chất
+UA, bạn sẽ càng thấy đây là một trong những vai trò đáng học nhất trong
+ngành mobile.
+
+92
+00:10:17.830 --> 00:10:23.110
+Nếu bạn đang làm UA hoặc mới bước vào nghề, rất mong được nghe thêm góc
+nhìn của bạn dưới bài viết này.
+
+93
+00:10:24.000 --> 00:10:32.080
+Chuỗi #UAInsider sẽ tiếp tục với các bài viết về CPI, ROAS, LTV,
+retention, SKAN và nhiều thứ thực chiến khác nữa.
+
+94
+00:10:32.300 --> 00:10:34.380
+Mọi người cùng đón đọc các bài tiếp theo nhé.
+
+95
+00:10:35.270 --> 00:10:38.070
+Chúng ta chốt lại bài số 2 với Tóm tắt 3 ý cốt lõi.
+
+96
+00:10:38.290 --> 00:10:49.490
+Ý thứ 1: UA (User Acquisition) là thu hút đúng người dùng — có khả năng sử
+dụng và sinh lời cho app — đúng kênh, đúng thời điểm và chi phí hợp lý,
+phổ biến nhất qua Paid Ads kết hợp ASO.
+
+97
+00:10:49.710 --> 00:11:00.670
+Ý thứ 2: Mục tiêu thật sự của UA Marketer không phải mua thật nhiều
+install giá rẻ, mà là cân bằng giữa chi phí đầu vào (CPI) và giá trị user
+tạo ra (ROAS, LTV, retention).
+
+98
+00:11:00.890 --> 00:11:10.810
+Ý thứ 3: UA nằm ở giao điểm của 3 trụ cột: data – creative – chiến lược;
+bạn vừa quản lý media/ngân sách, vừa kết nối Product, Tech và team thiết
+kế/video.
+
+99
+00:11:11.750 --> 00:11:15.750
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+100
+00:11:15.970 --> 00:11:24.690
+Việc 1: Xác định mục tiêu chiến dịch dựa trên cân bằng CPI – Retention –
+ROAS – LTV ngay từ đầu, tránh chạy theo KPI lượt cài giá rẻ đơn thuần.
+
+101
+00:11:24.910 --> 00:11:34.190
+Việc 2: Phối hợp rà soát trang App Store/Google Play (icon, screenshot,
+video preview) cùng team ASO trước khi đổ ngân sách lớn từ Paid Ads để
+giảm rò rỉ chuyển đổi.
+
+102
+00:11:34.410 --> 00:11:44.250
+Việc 3: Thiết kế quy trình A/B test creative có cấu trúc (giữ nguyên body,
+yêu cầu team editor làm 3–4 hook khác nhau) kèm giả thuyết rõ ràng trước
+khi đánh giá kết quả.
+
+103
+00:11:44.470 --> 00:11:54.550
+Việc 4: Làm cầu nối phản hồi ngược dữ liệu user (tỉ lệ giữ chân, điểm rơi
+funnel, feedback thực tế) cho team Product, Tech và Design/Editor để cùng
+nâng hiệu quả tăng trưởng.
+
+104
+00:11:55.540 --> 00:12:17.940
+Câu hỏi tự kiểm tra số 1: Theo bài viết, mục tiêu thật sự của User
+Acquisition (UA) là gì? Đáp án A: Mua được càng nhiều install giá rẻ nhất
+càng tốt. Đáp án B: Đưa đúng người dùng có khả năng sử dụng và mang lại
+giá trị cho app với chi phí hợp lý. Đáp án C: Chỉ làm đẹp trang gian hàng
+ASO trên App Store. Đáp án D: Thay thế hoàn toàn vai trò của team kỹ thuật
+và sản phẩm.
+
+105
+00:12:18.160 --> 00:12:19.680
+Bạn có 5 giây suy nghĩ.
+
+106
+00:12:24.900 --> 00:12:39.220
+Đáp án đúng là B: Đưa đúng người dùng có khả năng sử dụng và mang lại giá
+trị cho app với chi phí hợp lý. Giải thích: UA không chỉ để gom lượt cài,
+mà là mở ra dòng user có chi phí hợp lý, hoạt động tích cực, có retention
+và đem lại doanh thu hoặc tín hiệu tốt cho app.
+
+107
+00:12:40.310 --> 00:13:07.560
+Câu hỏi tự kiểm tra số 2: Giữa App A (kiếm 2 USD/user, CPI = 1.5 USD) và
+App B (kiếm 0.3 USD/user, CPI = 0.2 USD), UA Marketer nên đánh giá thế
+nào? Đáp án A: App B ngon hơn vì CPI rẻ hơn rất nhiều. Đáp án B: Cả hai
+app đều chắc chắn lỗ. Đáp án C: App A vẫn ngon dù CPI cao hơn, còn App B
+tuy CPI thấp nhưng vẫn lỗ. Đáp án D: Không thể so sánh vì khác đơn vị tiền
+tệ.
+
+108
+00:13:07.780 --> 00:13:09.380
+Bạn có 5 giây suy nghĩ.
+
+109
+00:13:14.600 --> 00:13:33.540
+Đáp án đúng là C: App A vẫn ngon dù CPI cao hơn, còn App B tuy CPI thấp
+nhưng vẫn lỗ. Giải thích: UA là bài toán cân bằng chi phí và giá trị. Bài
+gốc nêu rõ: App A kiếm 2 USD/user với CPI 1.5 USD vẫn ngon, còn App B kiếm
+0.3 USD/user dù CPI chỉ 0.2 USD vẫn lỗ.
+
+110
+00:13:34.630 --> 00:13:51.460
+Câu hỏi tự kiểm tra số 3: Nếu một chiến dịch chi 500 USD chạy quảng cáo và
+thu về 1.000 USD từ nhóm user đó, ROAS bằng bao nhiêu? Đáp án A: 50%. Đáp
+án B: 100%. Đáp án C: 150%. Đáp án D: 200%.
+
+111
+00:13:51.680 --> 00:13:53.200
+Bạn có 5 giây suy nghĩ.
+
+112
+00:13:58.420 --> 00:14:09.700
+Đáp án đúng là D: 200%. Giải thích: Theo ví dụ trong bài: chi 500 USD →
+thu về 1.000 USD → ROAS = (1.000 / 500) × 100% = 200%.
+
+113
+00:14:10.790 --> 00:14:28.610
+Câu hỏi tự kiểm tra số 4: Ba yếu tố nào tạo nên bản chất của nghề UA theo
+phần kết bài? Đáp án A: Data – Creative – Chiến lược. Đáp án B: SEO –
+Landing Page – Chatbot. Đáp án C: Coding – Fix bug – Thiết kế icon. Đáp án
+D: Livestream – KOL – Giảm giá.
+
+114
+00:14:28.830 --> 00:14:30.270
+Bạn có 5 giây suy nghĩ.
+
+115
+00:14:35.490 --> 00:14:44.450
+Đáp án đúng là A: Data – Creative – Chiến lược. Giải thích: Bài viết chốt
+lại: User Acquisition là nghề nằm ở giữa 3 chữ: data – creative – chiến
+lược.
+
+116
+00:14:45.540 --> 00:14:52.820
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+2: User Acquisition: Nghề đốt tiền, thật không?.
+
+117
+00:14:53.040 --> 00:15:01.840
+Hẹn gặp bạn ở bài tiếp theo: Digital Marketing vs UA Marketing khác gì
+nhau – Chuyển ngành được không?. Xin ghi công toàn bộ nội dung gốc thuộc
+về tác giả Long Phan.

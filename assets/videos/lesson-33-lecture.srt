@@ -1,0 +1,617 @@
+1
+00:00:00,400 --> 00:00:08,800
+Chào mừng bạn đến với bài giảng đầy đủ số 33 trong lộ trình UA Insider:
+Bản đồ chỉ số đo lường sinh tử: Định vị chính xác hiệu quả từng giai đoạn
+vòng đời user.
+
+2
+00:00:09,020 --> 00:00:21,100
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:22,240 --> 00:00:26,480
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:26,700 --> 00:00:32,300
+Đây là bài tổng kết biến cả 4 giai đoạn vòng đời thành một 'bảng đồng hồ
+xe hơi' dành cho UA Marketer.
+
+5
+00:00:32,520 --> 00:00:43,560
+Thay vì chỉ chăm chăm nhìn mỗi vạch báo xăng (số lượt cài đặt hay CPI),
+bạn sẽ nắm trọn 5 cụm chỉ số sống còn để đánh giá đúng chất lượng từng
+nguồn user từ lúc mới tải app cho tới khi rời đi và quay lại.
+
+6
+00:00:44,500 --> 00:01:01,730
+Thuật ngữ số 1: Paywall View Rate (Tỷ lệ xem màn hình thanh toán). Màn
+hình bên trong app giới thiệu các gói giá (tháng/năm/trial) yêu cầu người
+dùng trả tiền để tiếp tục dùng tính năng nâng cao. Nếu chiến dịch kéo
+nhiều user mà doanh thu thấp, hãy kiểm tra tỷ lệ xem Paywall và chuyển đổi
+Trial Start trước khi đổ lỗi cho quảng cáo.
+
+7
+00:01:01,950 --> 00:01:22,400
+Thuật ngữ số 2: Install-to-Paid Conversion Rate. Tỷ lệ chuyển đổi từ bước
+này sang bước tiếp theo (ví dụ: từ Click sang Install trên Store, hoặc từ
+dùng thử miễn phí sang trả tiền). Nếu CTR cao mà CVR thấp, thường do
+'clickbait' (ad hứa một đằng, Store/app một nẻo) giống thumbnail lừa click
+trên YouTube. Bạn cần đồng bộ lại brief creative với trang ASO/Store.
+
+8
+00:01:22,620 --> 00:01:34,060
+Thuật ngữ số 3: Time-to-Value (Thời gian chạm giá trị). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Time-to-Value (Thời gian chạm giá trị).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+9
+00:01:35,000 --> 00:01:48,200
+Thuật ngữ số 4: Days Since Last Active (Số ngày từ lần cuối truy cập).
+Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: Days Since Last
+Active (Số ngày từ lần cuối truy cập). Theo dõi kỹ phần giải thích và ví
+dụ thực tế ngay bên trong bài giảng.
+
+10
+00:01:48,420 --> 00:02:02,180
+Thuật ngữ số 5: Refund Rate & Net Profit (Tỷ lệ hoàn tiền & Lợi nhuận
+ròng). Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: Refund Rate &
+Net Profit (Tỷ lệ hoàn tiền & Lợi nhuận ròng). Theo dõi kỹ phần giải thích
+và ví dụ thực tế ngay bên trong bài giảng.
+
+11
+00:02:03,120 --> 00:02:09,840
+Trong ngành ứng dụng di động, việc chỉ tập trung vào số lượng lượt cài đặt
+hay chi phí trên mỗi lượt cài đặt là một sai lầm vô cùng phổ biến.
+
+12
+00:02:10,060 --> 00:02:16,540
+Điều này giống như việc bạn điều hành một cỗ máy phức tạp nhưng chỉ nhìn
+vào vạch báo xăng mà bỏ qua toàn bộ các thông số động cơ khác.
+
+13
+00:02:17,430 --> 00:02:26,070
+Ở mỗi chặng của vòng đời người dùng, từ lúc họ mới tải ứng dụng đến khi họ
+trở thành khách hàng trung thành hoặc quyết định rời bỏ, bạn phải đo lường
+bằng một bộ chỉ số hoàn toàn riêng biệt.
+
+14
+00:02:26,290 --> 00:02:34,450
+Việc áp dụng sai chỉ số cho sai giai đoạn sẽ dẫn đến những nhận định sai
+lầm, từ đó đưa ra các chiến lược tiếp thị vòng đời kém hiệu quả và làm
+lãng phí ngân sách.
+
+15
+00:02:34,670 --> 00:02:41,710
+Để chẩn đoán đúng tình trạng sức khỏe của sản phẩm, bạn cần thiết lập một
+bản đồ đo lường chi tiết và tách bạch cho từng tập người dùng cụ thể.
+
+16
+00:02:42,600 --> 00:02:46,760
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+17
+00:02:47,650 --> 00:02:50,850
+Phần tiếp theo: 1.Chỉ số sinh tử cho tập người dùng tiềm năng.
+
+18
+00:02:51,070 --> 00:02:57,950
+Đối với những người dùng mới tải ứng dụng nhưng chưa trả phí, mục tiêu cốt
+lõi là dẫn dắt họ đến khoảnh khắc nhận ra giá trị và thực hiện chuyển đổi.
+
+19
+00:02:58,170 --> 00:03:02,570
+Tại khâu này, số lượt mở ứng dụng không mang nhiều ý nghĩa vì nó chỉ là
+một chỉ số phù phiếm.
+
+20
+00:03:03,460 --> 00:03:13,140
+Chỉ số bắt buộc phải theo dõi đầu tiên là tỷ lệ xem màn hình thanh toán.
+Nếu thông số này quá thấp, điều đó chứng tỏ phễu chuyển đổi của bạn đã đứt
+gãy ngay từ những thao tác đầu tiên.
+
+21
+00:03:13,360 --> 00:03:18,320
+Người dùng đang rơi rụng trước khi họ kịp biết rằng ứng dụng của bạn có
+cung cấp các gói dịch vụ cao cấp.
+
+22
+00:03:19,210 --> 00:03:25,130
+Góc nhìn UA Marketer số 1: Potential #1: Nguồn user UA có đi tới nổi 'cửa
+hàng' bên trong app không?.
+
+23
+00:03:25,350 --> 00:03:33,030
+Giống làm video review bán hàng trên YouTube: được 10.000 view nhưng 9.500
+người thoát trước khi bạn kịp nhắc tên sản phẩm thì phễu đã gãy ngay đầu.
+
+24
+00:03:33,250 --> 00:03:47,560
+Với UA Marketer, nếu chiến dịch kéo CPI rất rẻ nhưng Paywall View Rate
+thấp thảm hại, hãy kiểm tra ngay 2 khả năng cùng team Product: ad creative
+đang kéo sai tệp không có nhu cầu thật (clickbait), hoặc luồng onboarding
+quá dài/lỗi kỹ thuật khiến user rơi rụng sớm.
+
+25
+00:03:48,450 --> 00:03:54,850
+Công thức trọng tâm: Paywall View Rate = (Số user thấy màn hình thanh toán
+/ Tổng số lượt cài đặt) × 100%.
+
+26
+00:03:55,070 --> 00:04:01,390
+Giải nghĩa: Đo xem trong 100 người tải app, có bao nhiêu người thực sự đi
+hết bước khởi đầu và nhìn thấy các gói trả phí.
+
+27
+00:04:01,610 --> 00:04:11,610
+Ví dụ tính nhanh: Có 1.000 lượt cài đặt mới, 650 người đi tới màn hình
+Paywall → Paywall View Rate = (650 / 1.000) × 100% = 65%.
+
+28
+00:04:11,830 --> 00:04:19,510
+Ý nghĩa cao thấp: Tỷ lệ quá thấp báo hiệu đứt gãy ngay đầu phễu
+(onboarding dài dòng, lỗi kỹ thuật hoặc video quảng cáo kéo nhầm tệp không
+đúng nhu cầu).
+
+29
+00:04:20,500 --> 00:04:26,100
+Tiếp theo, bạn cần đo lường tỷ lệ bắt đầu dùng thử và tỷ lệ chuyển đổi từ
+lượt cài đặt sang tài khoản trả phí.
+
+30
+00:04:26,320 --> 00:04:35,040
+Đây là những chỉ số chốt chặn giúp bạn đánh giá xem luồng hướng dẫn người
+dùng mới và các thông điệp tiếp thị ban đầu có đang làm tốt nhiệm vụ
+thuyết phục họ tự nguyện mở ví hay không.
+
+31
+00:04:35,930 --> 00:04:41,610
+Góc nhìn UA Marketer số 2: Potential #2: Chốt chặn chấm điểm chất lượng
+từng chiến dịch UA.
+
+32
+00:04:41,830 --> 00:04:47,990
+Hai con số này trả lời thẳng câu hỏi của UA Marketer: 'Lượt cài đặt rẻ mà
+quảng cáo mang về có ra tiền thật không?'.
+
+33
+00:04:48,210 --> 00:04:59,090
+Ví dụ 2 chiến dịch cùng có CPI 10.000đ, nhưng Campaign A đánh đúng nỗi đau
+nên Install-to-Paid gấp đôi Campaign B — rõ ràng bạn phải dồn ngân sách
+cho Campaign A và tạm dừng Campaign B.
+
+34
+00:04:59,310 --> 00:05:04,190
+Nếu Trial Start cao mà Paid thấp, hãy phối hợp Lifecycle soi lại trải
+nghiệm trong giai đoạn dùng thử.
+
+35
+00:05:05,080 --> 00:05:11,160
+Công thức trọng tâm: Install-to-Paid Rate = (Số user trả phí mới / Tổng số
+lượt cài đặt) × 100%.
+
+36
+00:05:11,380 --> 00:05:21,140
+Giải nghĩa: Cho biết hiệu suất biến lượt cài đặt thành khách hàng thực sự
+trả tiền (đồng thời nên theo dõi song song Trial Start Rate = Số user dùng
+thử / Tổng lượt cài đặt × 100%).
+
+37
+00:05:21,360 --> 00:05:35,600
+Ví dụ tính nhanh: Có 2.000 lượt cài đặt → 240 người dùng thử (Trial Start
+Rate = 12%) → 80 người chuyển sang trả phí thật → Install-to-Paid Rate =
+(80 / 2.000) × 100% = 4%.
+
+38
+00:05:35,820 --> 00:05:46,060
+Ý nghĩa cao thấp: Càng cao càng cho thấy sự ăn khớp từ video quảng cáo →
+onboarding → lời đề nghị gói Pro. Nếu Trial cao mà Paid thấp, cần kiểm tra
+lại trải nghiệm trong thời gian dùng thử.
+
+39
+00:05:47,050 --> 00:05:50,250
+Phần tiếp theo: 2.Chỉ số sinh tử cho tập người dùng hoạt động.
+
+40
+00:05:50,470 --> 00:05:58,310
+Khi người dùng đã đồng ý trả tiền, sai lầm lớn nhất của đội ngũ phát triển
+là ngừng đo lường hành vi chi tiết của họ. Giao dịch thanh toán thành công
+chỉ là vạch xuất phát.
+
+41
+00:05:59,200 --> 00:06:08,480
+Để đánh giá xem người dùng có thực sự nhận được giá trị xứng đáng với số
+tiền họ bỏ ra hay không, bạn phải đo lường thời gian từ lúc nâng cấp đến
+khi thực hiện hành động cốt lõi đầu tiên.
+
+42
+00:06:08,700 --> 00:06:16,940
+Nếu người dùng mua gói trả phí nhưng mất quá nhiều thời gian để sử dụng
+tính năng cao cấp, ứng dụng của bạn đang có vấn đề nghiêm trọng về mặt
+điều hướng giao diện.
+
+43
+00:06:17,830 --> 00:06:22,630
+Góc nhìn UA Marketer số 3: Active: Trả tiền xong mất bao lâu để khách thấy
+'sướng' lần đầu?.
+
+44
+00:06:22,850 --> 00:06:26,370
+Đừng dừng theo dõi báo cáo ngay khi nghe tiếng 'ting ting' thanh toán!
+
+45
+00:06:26,590 --> 00:06:34,430
+Nếu khách mua gói Pro xong phải mò mẫm 30 phút mới tìm thấy tính năng xịn,
+họ sẽ ức chế y hệt mua template dựng phim nhưng không biết kéo thả vào
+timeline.
+
+46
+00:06:34,650 --> 00:06:45,450
+Dù tối ưu TTV thuộc việc chính của Product/Lifecycle, UA Marketer vẫn cần
+theo dõi nó kèm Renewal Rate theo từng cohort để biết doanh thu campaign
+đang bền vững thật hay sắp gặp làn sóng hủy gói.
+
+47
+00:06:46,340 --> 00:06:52,660
+Công thức trọng tâm: Time-to-Value (TTV) = Thời điểm hoàn thành hành động
+cốt lõi đầu tiên − Thời điểm nâng cấp trả phí.
+
+48
+00:06:52,880 --> 00:06:59,440
+Giải nghĩa: Đo tốc độ giao giá trị sau thanh toán; thời gian càng ngắn thì
+khả năng giữ chân và gia hạn (Renewal Rate) càng cao.
+
+49
+00:06:59,660 --> 00:07:12,620
+Ví dụ tính nhanh: Khách nâng cấp Pro lúc 20:00 và xuất thành công video
+nét 4K đầu tiên lúc 20:04 → TTV = 4 phút (rất mượt!). Ngược lại, nếu đến
+tận hôm sau vẫn chưa dùng lần nào → TTV rất chậm, báo động đỏ!
+
+50
+00:07:12,840 --> 00:07:20,040
+Ý nghĩa cao thấp: Mục tiêu lý tưởng là vài phút đầu tiên sau thanh toán.
+TTV càng dài thì nguy cơ hoàn tiền và hủy gia hạn ở kỳ tiếp theo càng lớn.
+
+51
+00:07:21,030 --> 00:07:27,910
+Bên cạnh đó, bạn cần theo dõi sát sao tần suất thực hiện hành động cốt lõi
+để xem biểu đồ sử dụng có khớp với chu kỳ tự nhiên của sản phẩm hay không.
+
+52
+00:07:28,130 --> 00:07:36,770
+Kết hợp với tỷ lệ gia hạn ở các chu kỳ thanh toán tiếp theo, bạn sẽ dự
+phóng được dòng tiền ổn định và định giá được chính xác giá trị vòng đời
+của tập khách hàng này.
+
+53
+00:07:37,660 --> 00:07:40,860
+Phần tiếp theo: 3.Chỉ số sinh tử cho tập người dùng đang chán.
+
+54
+00:07:41,080 --> 00:07:45,880
+Nhóm người dùng đang chán là những người chưa hủy gói đăng ký nhưng đang
+dần mất đi hứng thú tương tác.
+
+55
+00:07:46,100 --> 00:07:52,180
+Để bắt mạch chính xác tình trạng này và can thiệp kịp thời, hệ thống phân
+tích dữ liệu là công cụ phòng vệ duy nhất của bạn.
+
+56
+00:07:53,070 --> 00:08:03,150
+Chỉ số cảnh báo sớm nhất là số ngày kể từ lần cuối truy cập. Nếu khoảng
+cách giữa các phiên truy cập kéo dài bất thường và vượt qua mốc tần suất
+sử dụng tự nhiên, hệ thống cần ngay lập tức phát tín hiệu đỏ.
+
+57
+00:08:03,370 --> 00:08:08,250
+Đồng thời, sự sụt giảm trong việc sử dụng các tính năng trả phí cũng là
+một thước đo mang tính quyết định.
+
+58
+00:08:08,470 --> 00:08:17,110
+Người dùng có thể thi thoảng vẫn mở ứng dụng để lướt xem thụ động, nhưng
+nếu họ ngừng khai thác các giá trị cốt lõi, nguy cơ họ ấn nút hủy gia hạn
+ở chu kỳ tới là gần như chắc chắn.
+
+59
+00:08:18,000 --> 00:08:23,600
+Góc nhìn UA Marketer số 4: Drifting: Nhiệt kế báo sốt để bật chiến dịch
+Retargeting kịp lúc.
+
+60
+00:08:23,820 --> 00:08:30,620
+Đừng đợi khách hủy gói mới biết họ chán — giống trên YouTube bạn nhìn nhịp
+returning viewers mỗi tuần để biết kênh có đang nguội đi không.
+
+61
+00:08:30,840 --> 00:08:45,000
+Khi số ngày vắng mặt (DSLA) vượt nhịp tự nhiên của app VÀ tần suất dùng
+tính năng Pro lao dốc, UA Marketer cần phối hợp Lifecycle đẩy tệp này vào
+luồng retargeting khơi lại thói quen kịp thời thay vì để lọt sang Churned
+rồi mới mua lại đắt gấp bội.
+
+62
+00:08:45,890 --> 00:08:53,090
+Công thức trọng tâm: Mức sụt giảm dùng tính năng Pro = ((Lượt dùng kỳ
+trước − Lượt dùng kỳ này) / Lượt dùng kỳ trước) × 100%.
+
+63
+00:08:53,310 --> 00:09:00,590
+Giải nghĩa: Kết hợp cùng Days Since Last Active (DSLA = Ngày hiện tại −
+Ngày truy cập cuối) để phát hiện sớm người đang bước 1 chân ra ngoài.
+
+64
+00:09:00,810 --> 00:09:16,010
+Ví dụ tính nhanh: Một app tập luyện (nhịp tự nhiên 2 ngày/lần): tuần trước
+khách dùng tính năng Pro 10 lần, tuần này còn 2 lần và đã 9 ngày chưa mở →
+DSLA = 9 ngày (vượt nhịp tự nhiên), mức sụt giảm = ((10 − 2) / 10) × 100%
+= 80%.
+
+65
+00:09:16,230 --> 00:09:23,270
+Ý nghĩa cao thấp: DSLA vượt nhịp tự nhiên kèm sụt giảm dùng tính năng Pro
+mạnh là dấu hiệu chắc chắn nhất báo nguy cơ hủy gói ở kỳ gia hạn tới.
+
+66
+00:09:24,260 --> 00:09:27,540
+Phần tiếp theo: 4.Chỉ số sinh tử cho tập người dùng rời bỏ.
+
+67
+00:09:27,760 --> 00:09:35,680
+Với tập người dùng đã hủy gia hạn hoặc ngừng sử dụng ứng dụng, việc chỉ đo
+lường tỷ lệ chuyển đổi của các chiến dịch lôi kéo quay lại là một góc nhìn
+thiếu chiều sâu.
+
+68
+00:09:35,900 --> 00:09:39,180
+Bạn phải đánh giá chất lượng thực sự của tập người dùng vừa được cứu vãn.
+
+69
+00:09:40,070 --> 00:09:45,910
+Hãy đặc biệt lưu tâm đến tỷ lệ yêu cầu hoàn tiền, nhất là khi bạn lạm dụng
+các chương trình giảm giá sâu để níu kéo họ.
+
+70
+00:09:46,130 --> 00:09:54,690
+Rất nhiều người dùng kém chất lượng chỉ quay lại vì giá rẻ và sẵn sàng đòi
+lại tiền ngay sau đó. Chỉ số cốt lõi mang tính định đoạt ở giai đoạn này
+là lợi nhuận ròng.
+
+71
+00:09:54,910 --> 00:10:00,670
+Bạn cần đối chiếu giá trị vòng đời của tập người dùng cũ được lôi kéo
+thành công với tập người dùng mua mới hoàn toàn.
+
+72
+00:10:00,890 --> 00:10:08,170
+Nếu chi phí để cứu vãn một khách hàng cũ cao hơn lợi nhuận thực tế họ mang
+lại, chiến dịch lôi kéo của bạn đang trực tiếp bào mòn tài chính của toàn
+bộ dự án.
+
+73
+00:10:09,060 --> 00:10:14,260
+Góc nhìn UA Marketer số 5: Churned: Chấm điểm Win-back bằng Lợi nhuận
+ròng, không phải số đơn.
+
+74
+00:10:14,480 --> 00:10:20,720
+Nhiều chiến dịch win-back báo cáo chốt được hàng trăm đơn — nhưng quên trừ
+tiền hoàn (refund), tiền giảm giá và chi phí ads.
+
+75
+00:10:20,940 --> 00:10:26,940
+Kết quả là cứu được khách 'săn sale' rồi vài ngày sau họ đòi lại tiền,
+tính tổng lại còn lỗ nặng hơn mua khách mới.
+
+76
+00:10:27,160 --> 00:10:33,800
+Ở vai trò UA Marketer, chỉ số chốt hạ trước khi mở rộng ngân sách win-back
+luôn phải là Lợi nhuận ròng (Net Profit)!
+
+77
+00:10:34,690 --> 00:10:43,570
+Công thức trọng tâm: Refund Rate = (Số đơn hoàn tiền / Tổng số đơn) × 100%
+| Lợi nhuận ròng Win-back = LTV khách quay lại − Chi phí Win-back (ads +
+giảm giá).
+
+78
+00:10:43,790 --> 00:10:50,110
+Giải nghĩa: Kiểm tra cả chất lượng khách cũ vừa cứu về lẫn hiệu quả tài
+chính thật so với việc chi tiền mua khách hàng mới hoàn toàn.
+
+79
+00:10:50,330 --> 00:11:02,730
+Ví dụ tính nhanh: Chiến dịch win-back tốn 100.000đ/khách (quảng cáo + giảm
+giá), nhưng LTV sau khi trừ hoàn tiền chỉ còn 80.000đ → Lợi nhuận ròng =
+80.000 − 100.000 = −20.000đ (càng kéo càng lỗ!).
+
+80
+00:11:02,950 --> 00:11:09,830
+Ý nghĩa cao thấp: Refund Rate thấp và Lợi nhuận ròng dương cao hơn/bằng
+mua khách mới thì chiến dịch win-back mới đáng mở rộng ngân sách.
+
+81
+00:11:10,820 --> 00:11:12,100
+Phần tiếp theo: Kết luận.
+
+82
+00:11:12,320 --> 00:11:22,000
+Nhìn vào một hệ thống dữ liệu đồ sộ trải dài qua nhiều giai đoạn có thể
+khiến các nhà quản trị choáng ngợp. Lời khuyên tối thượng dành cho bạn là
+đừng cố gắng sửa chữa toàn bộ vòng đời sản phẩm cùng một lúc.
+
+83
+00:11:22,890 --> 00:11:30,970
+Hãy thiết lập đầy đủ bản đồ chỉ số này và đối chiếu với dữ liệu thực tế để
+vẽ lại phễu hành vi người dùng. Từ đó, bạn sẽ tìm ra được điểm rò rỉ
+nghiêm trọng nhất.
+
+84
+00:11:31,190 --> 00:11:38,390
+Khi đã chẩn đoán được điểm yếu dễ khắc phục nhất, hãy tập trung toàn bộ
+nguồn lực tiếp thị để thực hiện các thử nghiệm phân tách nhỏ và tối ưu hóa
+dần dần.
+
+85
+00:11:38,610 --> 00:11:42,930
+Dữ liệu không bao giờ nói dối, chúng chỉ đang chờ bạn đặt đúng câu hỏi ở
+đúng giai đoạn.
+
+86
+00:11:43,820 --> 00:11:51,900
+Nếu có chủ đề nào trong hành trình tối ưu tăng trưởng anh em muốn mình đào
+sâu hơn, cứ bình luận bên dưới. Rất có thể bài tiếp theo sẽ được viết từ
+chính câu hỏi của bạn.
+
+87
+00:11:52,790 --> 00:11:56,310
+Chúng ta chốt lại bài số 33 với Tóm tắt 3 ý cốt lõi.
+
+88
+00:11:56,530 --> 00:12:13,110
+Ý thứ 1: Mỗi giai đoạn vòng đời cần bộ chỉ số riêng như bảng đồng hồ xe
+hơi: Potential (Paywall View, Trial Start, Install-to-Paid), Active (TTV
+sau mua, tần suất hành động cốt lõi, Renewal Rate), Drifting (DSLA, sụt
+giảm dùng tính năng Pro), Churned (Refund Rate, Lợi nhuận ròng Win-back).
+
+89
+00:12:13,330 --> 00:12:22,770
+Ý thứ 2: Áp sai chỉ số cho sai giai đoạn (ví dụ chỉ nhìn CPI hay số lượt
+mở app) sẽ dẫn tới kết luận lệch lạc và đốt ngân sách vào những chỗ không
+ra tiền bền vững.
+
+90
+00:12:22,990 --> 00:12:33,070
+Ý thứ 3: Đừng cố sửa toàn bộ vòng đời cùng lúc: hãy vẽ bản đồ dữ liệu, xác
+định đúng 1 điểm rò rỉ nghiêm trọng và dễ sửa nhất rồi chạy thử nghiệm nhỏ
+(A/B test) tối ưu dần.
+
+91
+00:12:34,010 --> 00:12:37,930
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+92
+00:12:38,150 --> 00:12:54,310
+Việc 1: Đọc báo cáo hiệu quả UA theo trọn bộ 4 cụm chỉ số vòng đời
+(Potential: Paywall View, Trial Start, Install-to-Paid; Active: TTV &
+Renewal; Drifting: DSLA; Churned: Refund & Net Profit) thay vì chỉ nhìn
+CTR, CPM hay CPI.
+
+93
+00:12:54,530 --> 00:13:06,370
+Việc 2: Gắn nhãn phân loại chiến dịch và creative rõ ràng theo giai đoạn
+vòng đời (Acquire / Retarget-Drifting / Win-back) trong tài khoản ads và
+sheet tracking để đối chiếu chất lượng từng nguồn user không bị lẫn số
+liệu.
+
+94
+00:13:06,590 --> 00:13:17,310
+Việc 3: Thiết lập tiêu chí dừng/scale ngân sách UA dựa trên dữ liệu sau
+cài đặt: mạnh dạn giảm bid hoặc tắt các nguồn rẻ nhưng Paywall View,
+Install-to-Paid hoặc Renewal Rate kém và Refund Rate cao.
+
+95
+00:13:17,530 --> 00:13:33,710
+Việc 4: Mỗi tuần chốt đúng 1 điểm rò rỉ lớn nhất trong phễu để phối hợp xử
+lý cùng team liên quan (rò trước Paywall → rà độ khớp giữa creative và
+onboarding; rò sau Paywall → phối hợp Lifecycle tối ưu TTV/trial; rò ở
+Win-back → tính lại lợi nhuận ròng trước khi scale).
+
+96
+00:13:34,700 --> 00:14:00,080
+Câu hỏi tự kiểm tra số 1: Nếu tỷ lệ xem màn hình thanh toán (Paywall View
+Rate) ở giai đoạn Potential quá thấp, điều đó cho thấy vấn đề gì? Đáp án
+A: Quá trình hướng dẫn đầu vào đang đứt gãy, khiến người dùng rơi rụng
+trước khi kịp biết app có gói trả phí.. Đáp án B: Giá gói trả phí quá rẻ
+nên người dùng không tin tưởng chất lượng app.. Đáp án C: Khách hàng đã
+mua hết gói năm nên không cần xem màn hình thanh toán nữa.. Đáp án D: Ứng
+dụng đang có tỷ lệ gia hạn cực kỳ tốt..
+
+97
+00:14:00,300 --> 00:14:01,740
+Bạn có 5 giây suy nghĩ.
+
+98
+00:14:06,960 --> 00:14:19,520
+Đáp án đúng là A: Quá trình hướng dẫn đầu vào đang đứt gãy, khiến người
+dùng rơi rụng trước khi kịp biết app có gói trả phí.. Giải thích: Paywall
+View Rate thấp chứng tỏ người dùng rời bỏ quá sớm ở bước đầu, trước cả khi
+nhìn thấy đề nghị nâng cấp trả phí.
+
+99
+00:14:20,610 --> 00:14:42,450
+Câu hỏi tự kiểm tra số 2: Với nhóm người dùng Active (đã trả phí), chỉ số
+nào giúp phát hiện sớm lỗi điều hướng giao diện sau thanh toán? Đáp án A:
+Tổng số lượt cài đặt trong tháng.. Đáp án B: Chi phí trên mỗi lượt hiển
+thị quảng cáo (CPM).. Đáp án C: Thời gian từ lúc nâng cấp đến khi thực
+hiện hành động cốt lõi đầu tiên (TTV).. Đáp án D: Số lần người dùng bấm
+vào biểu tượng app mà không đăng nhập..
+
+100
+00:14:42,670 --> 00:14:44,110
+Bạn có 5 giây suy nghĩ.
+
+101
+00:14:49,330 --> 00:15:02,720
+Đáp án đúng là C: Thời gian từ lúc nâng cấp đến khi thực hiện hành động
+cốt lõi đầu tiên (TTV).. Giải thích: Nếu user đã trả tiền nhưng mất quá
+lâu để dùng tính năng cao cấp lần đầu, điều đó báo hiệu luồng điều hướng
+sau thanh toán đang có vấn đề nghiêm trọng.
+
+102
+00:15:03,810 --> 00:15:25,130
+Câu hỏi tự kiểm tra số 3: Vì sao người dùng Drifting đôi khi vẫn mở app
+nhưng vẫn sắp hủy gia hạn gần như chắc chắn? Đáp án A: Vì họ đã tắt thông
+báo trên điện thoại từ ngày đầu tiên.. Đáp án B: Vì họ chỉ mở app lướt thụ
+động và đã ngừng khai thác các tính năng trả phí cốt lõi.. Đáp án C: Vì
+ứng dụng cập nhật phiên bản mới vào cuối tuần.. Đáp án D: Vì họ không
+thích màu sắc của nút bấm trên trang chủ..
+
+103
+00:15:25,350 --> 00:15:26,710
+Bạn có 5 giây suy nghĩ.
+
+104
+00:15:31,930 --> 00:15:46,850
+Đáp án đúng là B: Vì họ chỉ mở app lướt thụ động và đã ngừng khai thác các
+tính năng trả phí cốt lõi.. Giải thích: Cần theo dõi song song số ngày
+vắng mặt (DSLA) và sự sụt giảm dùng tính năng trả phí: lướt thụ động mà
+không còn nhận giá trị cốt lõi là dấu hiệu hủy gói rất rõ.
+
+105
+00:15:47,940 --> 00:16:11,460
+Câu hỏi tự kiểm tra số 4: Chỉ số cốt lõi mang tính định đoạt khi đánh giá
+một chiến dịch kéo người dùng Churned quay lại (win-back) là gì? Đáp án A:
+Số lượt người dùng cũ mở thông báo khuyến mãi.. Đáp án B: Phần trăm giảm
+giá càng sâu càng chứng tỏ chiến dịch thành công.. Đáp án C: Tổng số lượt
+bình luận dưới bài quảng cáo kéo khách cũ.. Đáp án D: Lợi nhuận ròng (đối
+chiếu LTV của user quay lại trừ chi phí cứu vãn, có tính đến tỷ lệ hoàn
+tiền)..
+
+106
+00:16:11,680 --> 00:16:13,120
+Bạn có 5 giây suy nghĩ.
+
+107
+00:16:18,340 --> 00:16:32,580
+Đáp án đúng là D: Lợi nhuận ròng (đối chiếu LTV của user quay lại trừ chi
+phí cứu vãn, có tính đến tỷ lệ hoàn tiền).. Giải thích: Nếu chi phí cứu
+khách cũ (quảng cáo + giảm giá + hoàn tiền) cao hơn lợi nhuận họ thực sự
+mang lại thì chiến dịch đang bào mòn tài chính dự án.
+
+108
+00:16:33,670 --> 00:16:42,310
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+33: Bản đồ chỉ số đo lường sinh tử: Định vị chính xác hiệu quả từng giai
+đoạn vòng đời user.
+
+109
+00:16:42,530 --> 00:16:47,730
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

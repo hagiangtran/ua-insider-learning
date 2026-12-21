@@ -1,0 +1,635 @@
+1
+00:00:00,400 --> 00:00:07,040
+Chào mừng bạn đến với bài giảng đầy đủ số 8 trong lộ trình UA Insider:
+User journey: Vì sao app của bạn chưa được tải xuống?.
+
+2
+00:00:07,260 --> 00:00:18,780
+Bài học này thuộc Chặng 2, trọng tâm về Dữ liệu, Tracking & Hạ tầng, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:19,920 --> 00:00:24,080
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:24,300 --> 00:00:31,020
+Bài viết bóc tách toàn bộ hành trình người dùng (User Journey) từ lúc thấy
+quảng cáo cho đến khi tải app, mở dùng và tạo ra doanh thu.
+
+5
+00:00:31,240 --> 00:00:44,520
+Nắm vững “phễu 6 chặng” này là kỹ năng lõi giúp UA Marketer bắt đúng bệnh
+khi campaign tụt số: khi nào cần tối ưu brief creative, khi nào lỗi do
+trang Store/ASO, khi nào do MMP/Dev, và khi nào do onboarding trong app.
+
+6
+00:00:45,460 --> 00:01:04,250
+Thuật ngữ số 1: Impression (Lượt hiển thị). Số lần quảng cáo xuất hiện
+trên màn hình thiết bị của người dùng (một người có thể tạo ra nhiều
+impression nếu thấy quảng cáo nhiều lần). Mẫu số cơ bản để tính ra mọi chỉ
+số phía sau (CPM, CTR, IPM, Hook Rate). Hiểu rõ phân biệt Impression và
+Reach giúp bạn đọc đúng báo cáo trên trình quản lý quảng cáo.
+
+7
+00:01:04,470 --> 00:01:15,430
+Thuật ngữ số 2: Hook (1–2 giây mở đầu giữ chân). Thuật ngữ cốt lõi xuất
+hiện trực tiếp trong bài học: Hook (1–2 giây mở đầu giữ chân). Theo dõi kỹ
+phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+8
+00:01:15,650 --> 00:01:36,280
+Thuật ngữ số 3: CTR (Click-Through Rate – Tỷ lệ nhấp). Tỷ lệ người bấm vào
+quảng cáo sau khi nhìn thấy nó. Công thức: (Số lượt Click ÷ Số lượt hiển
+thị) × 100%. Y hệt CTR thumbnail trên YouTube! Dùng CTR để chẩn đoán sức
+hút phần mở đầu: CTR thấp nghĩa là bạn cần viết brief cho team editor thử
+hook/góc tiếp cận mới thay vì đổ thêm tiền chạy.
+
+9
+00:01:37,220 --> 00:01:51,860
+Thuật ngữ số 4: CTI (Click-to-Install Rate – Tỷ lệ từ nhấp sang cài đặt).
+Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: CTI (Click-to-Install
+Rate – Tỷ lệ từ nhấp sang cài đặt). Theo dõi kỹ phần giải thích và ví dụ
+thực tế ngay bên trong bài giảng.
+
+10
+00:01:52,080 --> 00:02:19,200
+Thuật ngữ số 5: ASO (App Store Optimization – Tối ưu trang cửa hàng). Tối
+ưu hóa trang ứng dụng trên App Store / Google Play (tên app, từ khóa,
+icon, screenshot, video preview, đánh giá) để tăng thứ hạng tìm kiếm và tỷ
+lệ tải. Giống SEO tiêu đề + thumbnail trên YouTube! UA Marketer cần phối
+hợp chặt với team ASO để tối ưu trang Store đồng bộ với ad creative, qua
+đó kéo tăng CVR và giảm CPI.
+
+11
+00:02:19,420 --> 00:02:41,770
+Thuật ngữ số 6: Localize (Bản địa hóa ngôn ngữ/văn hóa). Điều chỉnh ngôn
+ngữ, văn hóa, tiền tệ và ví dụ trên video quảng cáo + trang Store phù hợp
+riêng cho từng quốc gia/thị trường ROI cao. Mẹo scale kinh điển của UA
+Marketer khi camp Global đã tìm ra nước tiềm năng: nhân camp riêng cho
+nước đó và dịch text/voice/storekit sang tiếng bản địa để hạ CPI và đẩy
+ROAS.
+
+12
+00:02:41,990 --> 00:03:03,480
+Thuật ngữ số 7: CPI (Cost Per Install – Chi phí mỗi lượt cài đặt). Chi phí
+trung bình để có được 1 lượt cài đặt app. Công thức: Tổng tiền quảng cáo ÷
+Số lượt cài đặt. Giống 'giá vốn để có 1 người đăng ký mới'. Là UA
+Marketer, bạn không chỉ săn CPI rẻ mà luôn phải đối chiếu CPI với chất
+lượng user (Retention, LTV) để tránh kéo về người dùng tải xong xóa.
+
+13
+00:03:03,700 --> 00:03:16,180
+Thuật ngữ số 8: Time to Value (Thời gian user thấy giá trị thật). Thuật
+ngữ cốt lõi xuất hiện trực tiếp trong bài học: Time to Value (Thời gian
+user thấy giá trị thật). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay
+bên trong bài giảng.
+
+14
+00:03:16,400 --> 00:03:36,360
+Thuật ngữ số 9: Retention D1 (Tỷ lệ quay lại ngày đầu sau cài). Phần trăm
+người dùng vẫn quay lại mở app sau 1 ngày (D1), 7 ngày (D7), hoặc 30 ngày
+(D30) kể từ lúc cài đặt. Giống chỉ số Returning Viewers trên YouTube. Dù
+bạn chạy ads giỏi đến đâu, nếu sản phẩm Retention D1/D7 quá thấp thì không
+bao giờ scale có lãi bền vững được.
+
+15
+00:03:37,300 --> 00:03:41,780
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+16
+00:03:42,670 --> 00:03:55,790
+Nếu campaign đã tiêu tiền – ví dụ tiêu 20$ ở thị trường tier 3 hay 30$ ở
+tier 1 mà không về 1 install nào thì đó không nằm ở chuyện tối ưu nữa mà
+chắc chắn app đang có lỗi ở phần setup nền tảng UA, dev, MMP….
+
+17
+00:03:56,010 --> 00:03:59,210
+Lúc này bạn cần quay lại kiểm tra cùng BA, PO và Dev ngay đi.
+
+18
+00:04:00,100 --> 00:04:09,300
+Câu chuyện đáng bàn hơn là khi tiêu tiền nhưng install về ít, CPI cao,
+ROAS kém. Để xử lý được, bạn phải hiểu được hành trình của user và biết
+chỗ nào cần tối ưu.
+
+19
+00:04:09,520 --> 00:04:16,080
+Với mình, tối ưu UA chính là tối ưu từng bước trong hành trình đó, mỗi
+điểm rơi có vấn đề riêng, và phải có cách giải quyết riêng.
+
+20
+00:04:16,300 --> 00:04:23,420
+Bài này mình sẽ chia sẻ về hành trình cơ bản của một user: từ lúc thấy
+quảng cáo, đến khi click, cài app, và tạo ra doanh thu sau đó.
+
+21
+00:04:24,310 --> 00:04:27,910
+Phần tiếp theo: Hành trình của một user – nhìn từ góc của người làm UA.
+
+22
+00:04:28,130 --> 00:04:31,010
+Trong marketing, ai cũng nói đến “hành trình khách hàng”.
+
+23
+00:04:31,230 --> 00:04:45,420
+Nhưng với người làm app, hành trình này không chỉ là lý thuyết “nhận biết
+→ quan tâm → mua hàng”, mà cụ thể hơn là hành trình:Impression → Click →
+App Store/Play Store → Install → First Open → In-App Action → Value.
+
+24
+00:04:45,640 --> 00:04:51,480
+Ở mỗi bước, đều có thể có “rò rỉ” khiến bạn mất user. Hãy cùng nhìn kỹ
+từng giai đoạn để xem có thể tối ưu gì.
+
+25
+00:04:52,370 --> 00:05:00,450
+Góc nhìn UA Marketer số 1: Bước này quyết định ~70% kết quả UA — đây là
+nơi bạn điều phối concept & hook với team editor.
+
+26
+00:05:00,670 --> 00:05:08,030
+Giống như CTR quyết định số người bấm vào video YouTube ngay trên trang
+chủ, creative ở bước Impression quyết định phần lớn hiệu quả mua user.
+
+27
+00:05:08,250 --> 00:05:18,090
+Khi viết brief cho team editor, hãy yêu cầu đánh thẳng vào vấn đề/kết quả
+cụ thể trong 1–2 giây đầu (VD: “Biến ảnh mờ thành nét trong 1 giây”) thay
+vì slogan chung chung.
+
+28
+00:05:18,310 --> 00:05:26,550
+Với tư cách UA Marketer, hãy cảnh giác nếu CTR cao bất thường nhưng
+install ít: đó là dấu hiệu bạn đang kéo nhầm tệp user bằng mồi câu tò mò.
+
+29
+00:05:27,440 --> 00:05:32,640
+Công thức trọng tâm: CTR = (Số lượt Click / Số lượt Impression) × 100%.
+
+30
+00:05:32,860 --> 00:05:41,340
+Giải nghĩa: CTR (Click-Through Rate): tỷ lệ người bấm vào quảng cáo sau
+khi nhìn thấy. UA dùng CTR để đánh giá sức hút của concept/hook và mức độ
+trúng đối tượng.
+
+31
+00:05:41,560 --> 00:05:51,400
+Ví dụ tính nhanh: Campaign hiển thị 10.000 lần (Impressions) và có 200
+lượt bấm (Clicks) → CTR = (200 / 10.000) × 100% = 2%.
+
+32
+00:05:51,620 --> 00:06:04,180
+Ý nghĩa cao thấp: CTR thấp → kiểm tra lại target hoặc brief hook/angle mới
+cho team editor. CTR cao đột biến nhưng ít install → cảnh báo creative
+“câu nhầm người” hoặc lệch trang store, UA phải khoanh vùng xử lý ngay.
+
+33
+00:06:05,170 --> 00:06:13,730
+Đây là cửa ngõ đầu tiên, và thường quyết định đến 70% kết quả UA.Creative
+ở bước này chính là “cần câu” video, ảnh, text phải nói đúng điều user
+quan tâm nhất.
+
+34
+00:06:13,950 --> 00:06:26,270
+Một app chỉnh ảnh không nên quảng cáo kiểu “App chỉnh sửa chuyên nghiệp”,
+mà nên nói “Biến ảnh mờ thành nét trong 1 giây” rõ ràng, thực tế và có yếu
+tố bất ngờ.Phần mở đầu của video chỉ có 1–2 giây để giữ user ở lại, nên
+hook phải đủ mạnh.
+
+35
+00:06:27,160 --> 00:06:39,800
+Nếu CTR thấp, có thể do creative chưa đủ hấp dẫn hoặc target sai đối
+tượng.Nếu CTR cao bất thường nhưng install ít, thì creative của bạn “câu
+nhầm người” họ click vì tò mò, nhưng vào store lại thấy không liên quan
+nên rời đi ngay.
+
+36
+00:06:40,020 --> 00:06:45,140
+Làm UA giỏi là biết đọc CTR và nhận định được vấn đề chứ không phải chỉ
+nhìn con số đẹp để vui.
+
+37
+00:06:46,030 --> 00:06:52,590
+Góc nhìn UA Marketer số 2: Đồng bộ Creative – Store – Product giống như
+thumbnail phải khớp nội dung video YouTube.
+
+38
+00:06:52,810 --> 00:06:57,930
+Trên YouTube, thumbnail hứa A mà mở video ra là B thì khán giả thoát ngay
+ở giây thứ 5.
+
+39
+00:06:58,150 --> 00:07:07,270
+Trong UA cũng vậy: nếu ads quảng cáo tính năng A nhưng vào Store toàn ảnh
+tính năng B (hoặc lỗi tracking link/deep link), user rời đi lập tức và kéo
+tụt CTI.
+
+40
+00:07:07,490 --> 00:07:14,050
+UA Marketer phải chịu trách nhiệm rà soát sự liền mạch giữa thông điệp
+chạy ads, trang đích Store và link đo lường trước khi tăng ngân sách.
+
+41
+00:07:14,940 --> 00:07:19,900
+Công thức trọng tâm: CTI = (Số lượt Install / Số lượt Click) × 100%.
+
+42
+00:07:20,120 --> 00:07:28,600
+Giải nghĩa: CTI (Click-to-Install Rate): tỷ lệ người thực sự cài app sau
+khi bấm vào quảng cáo. Đây là thước đo độ khớp giữa lời hứa quảng cáo và
+trang Store.
+
+43
+00:07:28,820 --> 00:07:37,700
+Ví dụ tính nhanh: Có 200 lượt bấm (Clicks) nhưng chỉ 40 lượt cài
+(Installs) → CTI = (40 / 200) × 100% = 20%.
+
+44
+00:07:37,920 --> 00:07:49,600
+Ý nghĩa cao thấp: CTR cao nhưng CTI thấp là tín hiệu bắt buộc UA phải kiểm
+tra bộ ba Creative – Store – Product và kỹ thuật redirect/MMP trước khi
+yêu cầu team editor làm thêm bản mới.
+
+45
+00:07:50,590 --> 00:07:53,390
+User click là lúc họ thể hiện sự quan tâm đầu tiên.
+
+46
+00:07:53,610 --> 00:08:08,680
+Nhưng từ click đến install là cả một quãng đường dài.Ở bước này, yếu tố kỹ
+thuật đóng vai trò lớn: tracking link, deep link, redirect phải hoạt động
+mượt.Chỉ cần lỗi nhỏ trong quá trình chuyển hướng, ví dụ link tracking
+không mở được store, hoặc deep link bị lỗi region là bạn mất toàn bộ lượt
+click.
+
+47
+00:08:09,570 --> 00:08:19,330
+Bên cạnh đó, điều user nhìn thấy sau khi click phải trùng khớp với quảng
+cáo.Nếu quảng cáo nói “App chỉnh ảnh AI”, nhưng vào store toàn hình filter
+vintage, camera beauty thì họ sẽ rời đi ngay.
+
+48
+00:08:19,550 --> 00:08:26,270
+CTR cao nhưng Click-to-Install Rate (CTI) thấp thường là tín hiệu cho thấy
+“creative – store – product” chưa ăn khớp với nhau.
+
+49
+00:08:27,160 --> 00:08:35,560
+Góc nhìn UA Marketer số 3: Phối hợp chặt với ASO: 3 screenshot đầu là
+storyboard chốt đơn, localize cứu 30–40% install.
+
+50
+00:08:35,780 --> 00:08:41,460
+Nhiều UA mới chỉ tối ưu trong trình quản lý quảng cáo mà quên rằng Store
+chính là “landing page” chốt chuyển đổi.
+
+51
+00:08:41,680 --> 00:08:51,040
+Khi phối hợp team ASO/design, hãy ưu tiên kể chuyện bằng 3 screenshot đầu:
+(1) Vấn đề user gặp → (2) Cách app giải quyết → (3) Kết quả nhận được.
+
+52
+00:08:51,260 --> 00:09:01,260
+Đặc biệt khi scale đa quốc gia, hãy đề xuất bản địa hóa (localize) cả ads
+lẫn store: chạy Indonesia mà để tiếng Anh có thể làm bốc hơi 30–40% lượt
+cài.
+
+53
+00:09:02,150 --> 00:09:12,150
+Nhiều bạn UA nghĩ rằng “đưa user tới store là xong phần mình”.Sai hoàn
+toàn. App Store/CH Play chính là nơi quyết định có cài hay không, đây là
+bước mất tiền nhiều nhất mà ít người để ý.
+
+54
+00:09:13,040 --> 00:09:20,000
+Đây là hình minh họa số 2 trong bài viết gốc của tác giả Long Phan cho
+phần 3. App Store/CH Play – “Trang bán hàng” quan trọng nhất.
+
+55
+00:09:20,890 --> 00:09:28,890
+Icon, tiêu đề, screenshot, video preview, mô tả ngắn, tất cả đều là “sales
+page” của app.Hãy kể câu chuyện của bạn trong 3 screenshot đầu tiên:
+
+56
+00:09:29,110 --> 00:09:32,870
+1. Vấn đề user đang gặp (ảnh mờ, video xấu, học mãi không thuộc…).
+
+57
+00:09:33,090 --> 00:09:34,370
+2. Cách app giải quyết.
+
+58
+00:09:35,260 --> 00:09:37,260
+3. Kết quả mà user sẽ nhận được.
+
+59
+00:09:37,480 --> 00:09:48,920
+Đừng quên localize nội dung. Nhiều case mất 30–40% install chỉ vì app chạy
+ở Indonesia mà vẫn để mô tả tiếng Anh.Và đặc biệt, dung lượng app ảnh
+hưởng rất lớn ở các thị trường đang phát triển.
+
+60
+00:09:49,140 --> 00:09:54,100
+App nặng 200MB có thể khiến user bỏ giữa chừng, nhất là khi họ dùng mạng
+3G.
+
+61
+00:09:54,990 --> 00:10:01,630
+Đây là hình minh họa số 3 trong bài viết gốc của tác giả Long Phan cho
+phần 3. App Store/CH Play – “Trang bán hàng” quan trọng nhất.
+
+62
+00:10:02,520 --> 00:10:08,600
+Nếu bạn thấy CTR ổn nhưng Install Rate thấp, đừng đổ lỗi cho ads.Hãy xem
+lại store page và app build trước.
+
+63
+00:10:08,820 --> 00:10:16,740
+Phần này thường do bộ phận ASO (App Store Optimization) phụ trách nên UA
+và ASO thường là đôi bạn thân ở các công ty công nghệ.
+
+64
+00:10:17,630 --> 00:10:24,350
+Góc nhìn UA Marketer số 4: Đọc đúng nguyên nhân khi CPI tăng hoặc rớt
+install — đừng đổ lỗi vội cho creative.
+
+65
+00:10:24,570 --> 00:10:33,610
+Ở bước tải về, app nặng 200MB ở thị trường mạng yếu (3G), bị khóa vùng
+(region lock) hoặc không tương thích OS cũng làm rớt install dù ads chạy
+rất tốt.
+
+66
+00:10:33,830 --> 00:10:44,230
+Lợi thế lớn của UA Marketer giỏi là biết khoanh vùng vấn đề: đối chiếu dữ
+liệu theo quốc gia, phiên bản OS, dung lượng build cùng Dev/PO để sửa đúng
+nút thắt thay vì lãng phí nguồn lực team editor.
+
+67
+00:10:45,120 --> 00:10:49,360
+Công thức trọng tâm: CPI = Tổng chi phí quảng cáo / Tổng số lượt Install.
+
+68
+00:10:49,580 --> 00:10:58,780
+Giải nghĩa: CPI (Cost Per Install): chi phí trung bình UA phải trả cho 1
+lượt cài đặt. Thực chất CPI bị chi phối bởi cả CTR và CTI trong phễu.
+
+69
+00:10:59,000 --> 00:11:06,520
+Ví dụ tính nhanh: Campaign tiêu $100 và mang về 200 lượt cài → CPI = $100
+/ 200 = $0.50/install.
+
+70
+00:11:06,740 --> 00:11:14,340
+Ý nghĩa cao thấp: Đừng đánh giá campaign chỉ qua CPI rẻ — CPI thấp nhưng
+user không mở app hoặc không tạo doanh thu chỉ là 'số ảo' gây lỗ ngân
+sách.
+
+71
+00:11:15,330 --> 00:11:23,730
+Ở giai đoạn này, chỉ cần một chi tiết nhỏ cũng có thể khiến user bỏ
+cuộc.App nặng, download chậm, region lock, hoặc lỗi kết nối mạng đều có
+thể làm “rơi” install.
+
+72
+00:11:23,950 --> 00:11:32,030
+Chỉ số quan trọng ở đây là CPI (Cost Per Install) và CTI
+(Click-to-Install). Nếu CPI, CTI thấp, hãy kiểm tra:
+
+73
+00:11:32,250 --> 00:11:34,330
+• Dung lượng file APK/IPA.
+
+74
+00:11:35,220 --> 00:11:38,100
+• Phiên bản OS/Android có tương thích không.
+
+75
+00:11:38,320 --> 00:11:40,720
+• Deep link và store link có lỗi chuyển tiếp không.
+
+76
+00:11:41,610 --> 00:11:49,210
+Góc nhìn UA Marketer số 5: Time to Value trong 30 giây đầu quyết định chất
+lượng cohort bạn mua về (giống 30s đầu retention curve).
+
+77
+00:11:49,430 --> 00:12:00,790
+Tương tự đường cong giữ chân khán giả (retention curve) trên YouTube hay
+rơi mạnh ở 30 giây đầu, nếu user mở app lên bị chặn bởi pop-up xin quyền
+hoặc form đăng ký dài thì Open Rate và Retention D1 sẽ sập ngay.
+
+78
+00:12:01,010 --> 00:12:13,410
+UA Marketer không trực tiếp code app, nhưng cần gửi feedback dữ liệu D0/D1
+về cho PO/Product để tối ưu onboarding, đưa user tới giá trị thật trong 30
+giây đầu trước khi đặt paywall hay ads dày đặc.
+
+79
+00:12:14,300 --> 00:12:21,020
+Nhiều app tưởng “install là xong”, nhưng user không bao giờ mở lại.Đây là
+lúc chỉ số Open Rate và Retention D1 lên tiếng.
+
+80
+00:12:21,240 --> 00:12:29,480
+Lý do phổ biến: app onboarding quá rườm rà hoặc xin quyền quá sớm (camera,
+location…).User vừa mở app đã bị chặn bởi pop-up xin quyền → thoát ngay.
+
+81
+00:12:29,700 --> 00:12:44,130
+Hãy để user thấy giá trị thật trong 30 giây đầu tiên – gọi là Time to
+Value.App chỉnh ảnh → cho họ thử filter ngay.App học tiếng Anh → cho họ
+test 1 câu hội thoại đầu tiên.App AI photo → cho họ thấy ảnh “biến hình”
+trước khi yêu cầu sub.
+
+82
+00:12:45,020 --> 00:12:52,220
+Nếu app có paywall, hãy để user trải nghiệm trước – trả tiền sau.Người
+dùng chỉ sẵn sàng trả tiền khi họ tin rằng app có giá trị.
+
+83
+00:12:53,110 --> 00:12:56,870
+Phần tiếp theo: 6. Value – Khi user thật sự tạo ra doanh thu.
+
+84
+00:12:57,090 --> 00:13:03,650
+Đây mới là “điểm đến cuối cùng” của mọi hoạt động UA.Cài app xong mà user
+không xem quảng cáo, không mua hàng, không sub thì coi như công cốc.
+
+85
+00:13:03,870 --> 00:13:20,950
+Ở giai đoạn này, team UA phải bắt tay cùng Product và Monetization.Với app
+hiển thị quảng cáo, hãy tối ưu vị trí và tần suất để không phá trải
+nghiệm.Với app subscription, hãy nhấn mạnh giá trị, không chỉ khuyến
+mãi.Với app game, hãy phân tích funnel in-app: user chơi bao nhiêu level
+trước khi trả tiền?
+
+86
+00:13:21,840 --> 00:13:28,880
+Nếu CPI ổn mà ROAS vẫn thấp, nghĩa là user không tạo hành vi giá trị, lúc
+này tối ưu UA phải đi cùng tối ưu sản phẩm.
+
+87
+00:13:29,770 --> 00:13:31,130
+Phần tiếp theo: Kết lại.
+
+88
+00:13:31,350 --> 00:13:39,430
+Quảng cáo tốt chỉ là cửa đầu tiên. App có tải hay không, và có tạo ra
+doanh thu hay không, phụ thuộc vào việc bạn đọc đúng hành trình của user
+và tối ưu đúng điểm.
+
+89
+00:13:39,650 --> 00:13:55,870
+Người làm UA giỏi không phải người kéo install rẻ nhất, mà là người hiểu
+rõ: user đang rơi ở đâu, vì sao rơi, và sửa đúng chỗ.CPI đẹp mà không có
+giá trị thì chỉ là số ảo.Còn phễu user mượt, user thấy – hiểu – tin – dùng
+– trả tiền, đó mới là lúc UA thực sự mang lại hiệu quả.
+
+90
+00:13:56,760 --> 00:13:59,880
+Chúng ta chốt lại bài số 8 với Tóm tắt 3 ý cốt lõi.
+
+91
+00:14:00,100 --> 00:14:17,160
+Ý thứ 1: Phễu UA hoàn chỉnh gồm: Impression → Click → App Store/Play Store
+→ Install → First Open → In-App Action → Value; nếu tiêu $20–$30 mà 0
+install thì chắc chắn lỗi setup nền tảng UA/Dev/MMP chứ chưa phải tối ưu
+creative.
+
+92
+00:14:17,380 --> 00:14:30,580
+Ý thứ 2: Bước Impression chiếm ~70% kết quả UA, nhưng UA Marketer phải giữ
+đồng bộ cả Creative – Store – Product (và localize theo từng quốc gia) để
+CTR cao thực sự chuyển thành CTI và install chất lượng.
+
+93
+00:14:30,800 --> 00:14:40,080
+Ý thứ 3: Mục tiêu cuối cùng của UA không phải mua CPI rẻ nhất mà là mua
+đúng user có Time to Value tốt, Retention D1 ổn định và sinh doanh thu
+(ROAS).
+
+94
+00:14:41,020 --> 00:14:44,940
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+95
+00:14:45,160 --> 00:14:58,760
+Việc 1: Áp dụng quy tắc chẩn đoán lỗi kỹ thuật đầu tiên: mọi campaign mới
+nếu chi $20–$30 (tier 3/tier 1) mà 0 install thì dừng ngay và kiểm tra
+setup nền tảng UA, tracking link, MMP và Dev trước khi sửa ads.
+
+96
+00:14:58,980 --> 00:15:18,060
+Việc 2: Đọc phễu kết hợp CTR × CTI × CPI hàng ngày để giao việc đúng
+người: CTR thấp → brief hook/concept mới cho team editor; CTR cao nhưng
+CTI thấp → kiểm tra độ khớp Store/ASO/tracking link; CTI ổn nhưng rớt
+Install → kiểm tra dung lượng app/region/OS cùng Dev.
+
+97
+00:15:18,280 --> 00:15:32,520
+Việc 3: Trước khi duyệt một đợt creative scale sang thị trường mới (như
+Indonesia, Brazil, Nhật...), lập yêu cầu localize đồng bộ từ video ads,
+text cho đến bộ screenshot/video preview trên Store để tránh mất 30–40%
+lượt cài.
+
+98
+00:15:32,740 --> 00:15:44,660
+Việc 4: Theo dõi sát Open Rate, In-App Event và Retention D1 theo từng
+nguồn/concept; chủ động phản hồi PO/Product nếu thấy phễu rớt mạnh ở bước
+First Open do onboarding rườm rà hoặc Time to Value quá chậm.
+
+99
+00:15:45,650 --> 00:16:09,960
+Câu hỏi tự kiểm tra số 1: Nếu một chiến dịch đã tiêu $20 ở thị trường tier
+3 hoặc $30 ở tier 1 nhưng về đúng 0 lượt install, bạn nên làm gì đầu tiên?
+Đáp án A: Brief team editor dựng ngay thêm 10 biến thể hook mới. Đáp án B:
+Đổi sang nhạc nền đang trend trên TikTok. Đáp án C: Kiểm tra lại setup nền
+tảng UA, dev, MMP cùng BA/PO và Dev. Đáp án D: Tăng gấp đôi ngân sách
+quảng cáo để máy học chạy nhanh hơn.
+
+100
+00:16:10,180 --> 00:16:11,700
+Bạn có 5 giây suy nghĩ.
+
+101
+00:16:16,920 --> 00:16:31,420
+Đáp án đúng là C: Kiểm tra lại setup nền tảng UA, dev, MMP cùng BA/PO và
+Dev. Giải thích: Bài viết mở đầu khẳng định: tiêu $20–$30 mà 0 install thì
+chắc chắn có lỗi setup nền tảng UA, dev hoặc MMP chứ không phải vấn đề tối
+ưu creative.
+
+102
+00:16:32,510 --> 00:16:56,150
+Câu hỏi tự kiểm tra số 2: Tình huống CTR cao bất thường nhưng CTI
+(Click-to-Install) lại thấp thường báo hiệu vấn đề gì? Đáp án A: App đang
+kiếm được rất nhiều tiền từ quảng cáo trong app. Đáp án B: Quảng cáo câu
+nhầm người hoặc Creative – Store – Product chưa ăn khớp (hoặc lỗi
+redirect/tracking link). Đáp án C: Video có dung lượng file MP4 quá nhỏ.
+Đáp án D: Time to Value trong app đang quá nhanh.
+
+103
+00:16:56,370 --> 00:16:57,810
+Bạn có 5 giây suy nghĩ.
+
+104
+00:17:03,030 --> 00:17:17,340
+Đáp án đúng là B: Quảng cáo câu nhầm người hoặc Creative – Store – Product
+chưa ăn khớp (hoặc lỗi redirect/tracking link). Giải thích: Khi user bấm
+nhiều nhưng không tải, nghĩa là họ thấy tò mò từ quảng cáo nhưng vào Store
+lại thấy không liên quan (hoặc gặp lỗi chuyển hướng link).
+
+105
+00:17:18,430 --> 00:17:41,420
+Câu hỏi tự kiểm tra số 3: Thứ tự kể chuyện được gợi ý cho 3 screenshot đầu
+tiên trên trang Store là gì? Đáp án A: Giá gói đăng ký → Đội ngũ phát
+triển → Logo công ty. Đáp án B: Chính sách bảo mật → Điều khoản sử dụng →
+Đánh giá 5 sao. Đáp án C: Kết quả đẹp → Giá khuyến mãi → Link mạng xã hội.
+Đáp án D: Vấn đề user đang gặp → Cách app giải quyết → Kết quả user nhận
+được.
+
+106
+00:17:41,640 --> 00:17:43,240
+Bạn có 5 giây suy nghĩ.
+
+107
+00:17:48,460 --> 00:17:59,900
+Đáp án đúng là D: Vấn đề user đang gặp → Cách app giải quyết → Kết quả
+user nhận được. Giải thích: Bài viết hướng dẫn kể câu chuyện trong 3
+screenshot đầu theo mạch: Vấn đề → Giải pháp → Kết quả.
+
+108
+00:18:00,990 --> 00:18:24,360
+Câu hỏi tự kiểm tra số 4: Khái niệm “Time to Value” ở bước First Open &
+Onboarding nói về điều gì? Đáp án A: Cho user thấy giá trị thật của app
+trong 30 giây đầu tiên trước khi xin quyền/yêu cầu trả tiền. Đáp án B:
+Tổng thời gian một user giữ app trong vòng 1 năm. Đáp án C: Thời gian tải
+file APK/IPA từ Google Play về máy. Đáp án D: Thời gian team editor hoàn
+thiện một bản cut mới.
+
+109
+00:18:24,580 --> 00:18:26,180
+Bạn có 5 giây suy nghĩ.
+
+110
+00:18:31,400 --> 00:18:48,610
+Đáp án đúng là A: Cho user thấy giá trị thật của app trong 30 giây đầu
+tiên trước khi xin quyền/yêu cầu trả tiền. Giải thích: Time to Value là
+giúp người dùng trải nghiệm giá trị cốt lõi ngay trong 30 giây đầu (như
+thử filter ngay, test 1 câu hội thoại ngay) thay vì chặn họ bằng pop-up
+xin quyền hay paywall.
+
+111
+00:18:49,700 --> 00:18:56,660
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+8: User journey: Vì sao app của bạn chưa được tải xuống?.
+
+112
+00:18:56,880 --> 00:19:03,760
+Hẹn gặp bạn ở bài tiếp theo: Bí kíp sinh tồn với Google Ads Policy. Xin
+ghi công toàn bộ nội dung gốc thuộc về tác giả Long Phan.

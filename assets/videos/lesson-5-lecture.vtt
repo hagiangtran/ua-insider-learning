@@ -1,0 +1,481 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:08.000
+Chào mừng bạn đến với bài giảng đầy đủ số 5 trong lộ trình UA Insider:
+CPI: Chỉ số đầu tiên bạn biết – nhưng dễ khiến bạn hiểu sai nhất.
+
+2
+00:00:08.220 --> 00:00:20.460
+Bài học này thuộc Chặng 2, trọng tâm về Dữ liệu, Tracking & Hạ tầng, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:21.600 --> 00:00:26.000
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:26.220 --> 00:00:32.300
+CPI là chỉ số UA Marketer kiểm tra hằng ngày — giống như nhìn CTR
+thumbnail khi test video mới trên YouTube.
+
+5
+00:00:32.520 --> 00:00:41.080
+Nhưng bài học quan trọng nhất của người cầm ngân sách là: một campaign hay
+creative đạt CPI siêu rẻ chưa chắc đã thắng nếu người tải về chẳng ở lại
+và chẳng mang lại doanh thu!
+
+6
+00:00:42.020 --> 00:01:01.840
+Thuật ngữ số 1: CPI (Cost Per Install). Chi phí trung bình để có được 1
+lượt cài đặt app. Công thức: Tổng tiền quảng cáo ÷ Số lượt cài đặt. Giống
+'giá vốn để có 1 người đăng ký mới'. Là UA Marketer, bạn không chỉ săn CPI
+rẻ mà luôn phải đối chiếu CPI với chất lượng user (Retention, LTV) để
+tránh kéo về người dùng tải xong xóa.
+
+7
+00:01:02.060 --> 00:01:10.460
+Thuật ngữ số 2: Ad Spend. Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài
+học: Ad Spend. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong
+bài giảng.
+
+8
+00:01:10.680 --> 00:01:19.000
+Thuật ngữ số 3: Install. Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài
+học: Install. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong
+bài giảng.
+
+9
+00:01:19.940 --> 00:01:30.340
+Thuật ngữ số 4: A/B Creative Testing. Thuật ngữ cốt lõi xuất hiện trực
+tiếp trong bài học: A/B Creative Testing. Theo dõi kỹ phần giải thích và
+ví dụ thực tế ngay bên trong bài giảng.
+
+10
+00:01:30.560 --> 00:01:38.960
+Thuật ngữ số 5: User Quality. Thuật ngữ cốt lõi xuất hiện trực tiếp trong
+bài học: User Quality. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay
+bên trong bài giảng.
+
+11
+00:01:39.180 --> 00:02:02.190
+Thuật ngữ số 6: ROAS D7. Tỷ lệ doanh thu thu về trên mỗi đồng chi cho
+quảng cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) × 100%. Ví dụ ROAS
+120% nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn quyết định tăng tiền
+(Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS theo mốc ngày (D0, D7,
+D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+12
+00:02:03.130 --> 00:02:10.010
+Trong số các chỉ số phổ biến của ngành UA, không có cái tên nào được nhắc
+đến nhiều như CPI – Cost Per Install.
+
+13
+00:02:10.230 --> 00:02:15.750
+Đây thường là thứ đầu tiên bạn được giao KPI, thứ đầu tiên bạn bị soi, và
+cũng là thứ dễ bị hiểu nhầm nhất.
+
+14
+00:02:15.970 --> 00:02:24.530
+Mình đã thấy không ít người mới vào nghề (có cả mình hồi xưa) chạy theo
+CPI thấp mà tưởng là đang làm đúng. Nhưng thực tế thì: CPI thấp không có
+nghĩa là hiệu quả.
+
+15
+00:02:25.420 --> 00:02:29.980
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+16
+00:02:30.870 --> 00:02:32.710
+Phần tiếp theo: CPI là gì?.
+
+17
+00:02:32.930 --> 00:02:40.290
+Hiểu đơn giản: CPI (Cost Per Install) là chi phí trung bình bạn phải bỏ ra
+để có được một lượt cài đặt ứng dụng từ các chiến dịch quảng cáo.
+
+18
+00:02:40.510 --> 00:02:41.070
+Ví dụ:
+
+19
+00:02:41.290 --> 00:02:46.650
+• Bạn chi 100 USD để có 200 lượt install → CPI = 0.5 USD
+
+20
+00:02:47.540 --> 00:02:52.180
+Góc nhìn UA Marketer số 1: Cách tính CPI — 'giá vé' đầu vào trên mỗi lượt
+cài.
+
+21
+00:02:52.400 --> 00:02:56.160
+CPI là chi phí trung bình bạn bỏ ra để mua được 1 lượt tải app.
+
+22
+00:02:56.380 --> 00:03:01.900
+Nó rất trực quan để theo dõi tốc độ tiêu tiền và khả năng kéo cài của
+creative/kênh ở đầu phễu.
+
+23
+00:03:02.120 --> 00:03:08.200
+Tuy nhiên, hãy luôn nhớ CPI mới chỉ là giá vé mời khách bước vào cửa hàng
+— không phải thước đo lợi nhuận cuối cùng của chiến dịch.
+
+24
+00:03:09.090 --> 00:03:13.970
+Công thức trọng tâm: CPI = Tổng chi phí quảng cáo / Tổng số lượt cài đặt
+(Installs).
+
+25
+00:03:14.190 --> 00:03:20.030
+Giải nghĩa: CPI (Cost Per Install): Chi phí trung bình để có được 1 lượt
+cài đặt ứng dụng từ chiến dịch quảng cáo.
+
+26
+00:03:20.250 --> 00:03:36.700
+Ví dụ tính nhanh: Chi 100 USD chạy quảng cáo → thu về 200 lượt cài đặt →
+CPI = 100 / 200 = 0.5 USD/install. Nếu cùng ngân sách 100 USD nhưng
+creative khác chỉ kéo được 50 install → CPI = 2 USD/install.
+
+27
+00:03:36.920 --> 00:03:53.190
+Ý nghĩa cao thấp: Không có 1 mốc CPI chuẩn cho mọi app và thị trường. Với
+góc nhìn người cầm ngân sách, ngay cả CPI 0.02 USD vẫn là lỗ nếu user
+không mở app/ROAS âm; ngược lại CPI cao hơn vẫn rất đáng scale nếu LTV và
+ROAS D7/D30 vượt mục tiêu.
+
+28
+00:03:54.180 --> 00:04:01.540
+Nó là chỉ số cơ bản nhất để đo lường hiệu suất mua user. Thường các nền
+tảng như Google Ads, Meta, TikTok đều hiển thị CPI mặc định.
+
+29
+00:04:02.430 --> 00:04:05.310
+Phần tiếp theo: Vì sao CPI thấp chưa chắc đã tốt?.
+
+30
+00:04:05.530 --> 00:04:09.930
+CPI chỉ là bề mặt. Nó không nói gì về chất lượng user mà bạn mang về.
+
+31
+00:04:10.150 --> 00:04:16.390
+Bạn có thể chạy ad ở quốc gia rẻ, nhắm đối tượng dễ click, dùng creative
+giật gân để kéo install – nhưng nếu:
+
+32
+00:04:17.280 --> 00:04:22.160
+Góc nhìn UA Marketer số 2: Đừng tự sập bẫy clickbait khi duyệt creative
+của team.
+
+33
+00:04:22.380 --> 00:04:34.860
+Khi nhận video từ editor, các hook giật gân hoặc phóng đại quá mức rất dễ
+khiến bạn mê vì nhìn số test ban đầu CPI tụt rất đẹp — giống hệt thumbnail
+câu view đẩy CTR lên cao nhưng watch time gãy đứng ở giây thứ 4.
+
+34
+00:04:35.080 --> 00:04:42.120
+Hậu quả là bạn đốt ngân sách cho tệp user tò mò: mở app xong xóa ngay,
+không mua gói, không xem ads, kéo ROAS tụt thê thảm.
+
+35
+00:04:43.010 --> 00:04:44.690
+• User không mở app lần 2
+
+36
+00:04:44.910 --> 00:04:46.670
+• Không mua hàng, không xem quảng cáo
+
+37
+00:04:46.890 --> 00:04:48.650
+• Không để lại bất kỳ giá trị nào
+
+38
+00:04:49.540 --> 00:04:51.300
+... thì CPI thấp cũng vô nghĩa.
+
+39
+00:04:51.520 --> 00:04:59.200
+Một chiến dịch có CPI 0.02 USD mà ROAS âm, retention thấp, LTV gần bằng 0
+– thì đó vẫn là một chiến dịch thất bại.
+
+40
+00:05:00.090 --> 00:05:02.810
+Phần tiếp theo: Vậy khi nào CPI quan trọng?.
+
+41
+00:05:03.030 --> 00:05:07.110
+CPI là chỉ số giúp bạn kiểm soát chi phí ban đầu. Nó quan trọng khi:
+
+42
+00:05:07.330 --> 00:05:08.850
+• Bạn test creative mới
+
+43
+00:05:09.070 --> 00:05:10.750
+• Bạn test kênh traffic mới
+
+44
+00:05:11.640 --> 00:05:14.520
+• Bạn so sánh hiệu suất giữa các quốc gia, nhóm user
+
+45
+00:05:15.410 --> 00:05:20.530
+Góc nhìn UA Marketer số 3: 3 tình huống chuẩn để UA Marketer dùng CPI ra
+quyết định nhanh.
+
+46
+00:05:20.750 --> 00:05:31.710
+CPI không hề vô dụng — nó cực kỳ hữu ích khi bạn sàng lọc nhanh ở vòng
+đầu: test creative mới, thử nghiệm một Ad Network/kênh traffic mới, hoặc
+so sánh mặt bằng chi phí giữa các quốc gia và nhóm user.
+
+47
+00:05:31.930 --> 00:05:41.530
+Cũng giống như so CTR của 2 thumbnail A/B test trên cùng một tập khán giả
+trước, bạn dùng CPI để khoanh vùng ứng viên sáng giá rồi mới chấm tiếp
+bằng retention và ROAS.
+
+48
+00:05:42.420 --> 00:05:48.900
+CPI cũng là chỉ số dễ đọc, dễ chia sẻ, nên thường được dùng làm KPI giao
+cho agency, đối tác UA bên ngoài.
+
+49
+00:05:49.120 --> 00:05:57.280
+Nhưng nếu chỉ tối ưu CPI mà bỏ qua giá trị dài hạn (retention, LTV,
+ROAS...), bạn sẽ rất dễ đưa app vào tình trạng lỗ dài hạn.
+
+50
+00:05:58.170 --> 00:06:01.210
+Phần tiếp theo: Cân bằng CPI và chất lượng user.
+
+51
+00:06:01.430 --> 00:06:04.950
+Người làm UA giỏi không phải người tìm được CPI thấp nhất, mà là người
+hiểu:
+
+52
+00:06:05.170 --> 00:06:07.570
+• CPI bao nhiêu là hợp lý với từng thị trường
+
+53
+00:06:07.790 --> 00:06:10.670
+• Với từng sản phẩm, LTV trung bình là bao nhiêu
+
+54
+00:06:11.560 --> 00:06:14.040
+• Dòng user nào đang mang lại lợi nhuận bền vững
+
+55
+00:06:14.260 --> 00:06:20.980
+Họ sẵn sàng trả CPI cao hơn, miễn là user ở lại lâu hơn, trả nhiều tiền
+hơn, hoặc tăng chỉ số retention cho app.
+
+56
+00:06:21.870 --> 00:06:23.870
+Phần tiếp theo: Câu chuyện từ thực tế.
+
+57
+00:06:24.090 --> 00:06:28.970
+Có giai đoạn mình chạy một app AI Photo ở thị trường Mexico, test A/B
+creative:
+
+58
+00:06:29.190 --> 00:06:36.950
+• Creative A: CPI = 0.05 USD → ROAS D7 = 90%
+
+59
+00:06:37.170 --> 00:06:43.650
+• Creative B: CPI = 0.12 USD → ROAS D7 = 140%
+
+60
+00:06:44.540 --> 00:06:50.380
+Góc nhìn UA Marketer số 4: Case study Mexico: khi nào mạnh dạn giữ bản CPI
+đắt gấp hơn 2 lần?.
+
+61
+00:06:50.600 --> 00:07:00.920
+Trong case study app AI Photo ở Mexico: Creative A có CPI siêu đẹp (0.05
+USD) nhưng ROAS D7 chỉ đạt 90% (lỗ 10%).
+
+62
+00:07:01.140 --> 00:07:09.460
+Creative B có CPI cao hơn gấp 2.4 lần (0.12 USD) nhưng ROAS D7 đạt 140%
+(lãi 40%).
+
+63
+00:07:09.680 --> 00:07:17.360
+Quyết định đúng của UA Marketer là tắt A, dồn ngân sách scale B, và viết
+brief cho team editor nhân bản thêm các biến thể từ góc nội dung của B.
+
+64
+00:07:18.250 --> 00:07:22.570
+Nếu chỉ nhìn CPI, ai cũng chọn A. Nhưng nhìn sâu hơn, B mới là lựa chọn
+đúng.
+
+65
+00:07:22.790 --> 00:07:27.990
+Từ đó mình học được một bài học quan trọng: giá trị user mới là thứ cần
+tối ưu, không phải chi phí.
+
+66
+00:07:28.880 --> 00:07:30.160
+Phần tiếp theo: Kết lại.
+
+67
+00:07:30.380 --> 00:07:35.660
+CPI là thứ bạn cần biết, nhưng không nên bị ám ảnh. Nó là chỉ số đầu vào,
+không phải mục tiêu cuối cùng.
+
+68
+00:07:35.880 --> 00:07:42.520
+Người làm UA không được dừng lại ở việc hỏi: “Install bao nhiêu tiền?” mà
+cần hỏi tiếp: “User đó có mang lại giá trị gì không?”
+
+69
+00:07:42.740 --> 00:07:48.740
+Ở bài tiếp theo trong chuỗi #UAInsider, chúng ta sẽ nói về ROAS – một chỉ
+số giúp bạn đo được điều đó.
+
+70
+00:07:49.630 --> 00:07:50.670
+Đón đọc tiếp nhé!
+
+71
+00:07:51.560 --> 00:07:54.680
+Chúng ta chốt lại bài số 5 với Tóm tắt 3 ý cốt lõi.
+
+72
+00:07:54.900 --> 00:08:02.740
+Ý thứ 1: CPI (Cost Per Install) là chi phí trung bình cho 1 lượt cài đặt
+app, tính bằng Tổng chi phí quảng cáo chia cho Tổng lượt install.
+
+73
+00:08:02.960 --> 00:08:11.440
+Ý thứ 2: CPI thấp không đồng nghĩa hiệu quả vì nó chỉ đo chi phí bề mặt
+đầu vào, không phản ánh chất lượng user (retention, doanh thu, LTV).
+
+74
+00:08:11.660 --> 00:08:22.620
+Ý thứ 3: UA Marketer nên dùng CPI để sàng lọc nhanh khi test creative,
+kênh mới hoặc so sánh thị trường, nhưng quyết định tắt hay scale chiến
+dịch phải đặt CPI cạnh ROAS và retention.
+
+75
+00:08:23.560 --> 00:08:27.560
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+76
+00:08:27.780 --> 00:08:38.500
+Việc 1: Không bao giờ tắt/scale chiến dịch hay chọn 'creative thắng' chỉ
+dựa vào CPI thấp nhất; luôn đối chiếu song song CPI với Retention D1/D7 và
+ROAS D7.
+
+77
+00:08:38.720 --> 00:08:47.840
+Việc 2: Kiểm duyệt kỹ hook 3s đầu trong các bản nháp editor gửi lên: loại
+bỏ yếu tố giật gân sai tính năng để tránh kéo nhầm user rác làm hỏng dữ
+liệu chiến dịch.
+
+78
+00:08:48.060 --> 00:08:56.620
+Việc 3: Khi chạy A/B test so sánh CPI giữa các creative hoặc kênh, đảm bảo
+giữ điều kiện công bằng (cùng quốc gia, cùng nhóm user mục tiêu, cùng mốc
+thời gian).
+
+79
+00:08:56.840 --> 00:09:06.760
+Việc 4: Với các bản creative giống trường hợp B (CPI cao hơn nhưng ROAS
+vượt trội), lập tức ghi nhận insight vì sao nó lọc đúng user chất và brief
+team editor làm biến thể mở rộng.
+
+80
+00:09:07.750 --> 00:09:24.270
+Câu hỏi tự kiểm tra số 1: Một chiến dịch quảng cáo app chi 200 USD và mang
+về 400 lượt cài đặt (install). CPI của chiến dịch là bao nhiêu? Đáp án A:
+0.2 USD. Đáp án B: 2 USD. Đáp án C: 0.5 USD. Đáp án D: 200 USD.
+
+81
+00:09:24.490 --> 00:09:25.930
+Bạn có 5 giây suy nghĩ.
+
+82
+00:09:31.150 --> 00:09:39.630
+Đáp án đúng là C: 0.5 USD. Giải thích: CPI = Tổng chi phí / Tổng lượt
+install = 200 / 400 = 0.5 USD.
+
+83
+00:09:40.720 --> 00:10:05.720
+Câu hỏi tự kiểm tra số 2: Vì sao UA Marketer KHÔNG nên xem CPI thấp là dấu
+hiệu duy nhất của một chiến dịch tốt? Đáp án A: Vì CPI không phản ánh chất
+lượng user (có quay lại, chi tiền, xem ads hay không). Đáp án B: Vì CPI
+thấp nghĩa là video quảng cáo quá mờ. Đáp án C: Vì các nền tảng như Google
+Ads hay TikTok không hiển thị được CPI. Đáp án D: Vì CPI luôn bắt buộc
+phải lớn hơn 1 USD mới có lãi.
+
+84
+00:10:05.940 --> 00:10:07.460
+Bạn có 5 giây suy nghĩ.
+
+85
+00:10:12.680 --> 00:10:29.560
+Đáp án đúng là A: Vì CPI không phản ánh chất lượng user (có quay lại, chi
+tiền, xem ads hay không). Giải thích: CPI chỉ là bề mặt chi phí đầu vào.
+Ví dụ CPI 0.02 USD nhưng user không mở app lần 2, ROAS âm, LTV gần bằng 0
+thì vẫn là chiến dịch thất bại.
+
+86
+00:10:30.650 --> 00:11:07.490
+Câu hỏi tự kiểm tra số 3: Trong case study app AI Photo tại Mexico, vì sao
+UA Marketer chọn scale Creative B (CPI 0.12 USD, ROAS D7 = 140%) thay vì
+Creative A (CPI 0.05 USD, ROAS D7 = 90%)? Đáp án A: Vì Creative B rẻ hơn
+Creative A. Đáp án B: Vì Creative A vi phạm chính sách của Mexico. Đáp án
+C: Vì người chạy ads chỉ thích CPI trên 0.1 USD. Đáp án D: Vì Creative B
+mang về giá trị user và lợi nhuận cao hơn (ROAS D7 đạt 140% trong khi A
+chỉ đạt 90%).
+
+87
+00:11:07.710 --> 00:11:09.230
+Bạn có 5 giây suy nghĩ.
+
+88
+00:11:14.450 --> 00:11:31.070
+Đáp án đúng là D: Vì Creative B mang về giá trị user và lợi nhuận cao hơn
+(ROAS D7 đạt 140% trong khi A chỉ đạt 90%). Giải thích: Bài học cốt lõi
+của UA: giá trị user và lợi nhuận (ROAS) mới là thứ cần tối ưu, không phải
+chỉ chạy theo chi phí mua lượt cài.
+
+89
+00:11:32.160 --> 00:11:55.700
+Câu hỏi tự kiểm tra số 4: Trường hợp nào sau đây CPI là chỉ số hữu ích để
+UA Marketer theo dõi? Đáp án A: Thay thế hoàn toàn ROAS và LTV khi đánh
+giá lợi nhuận dài hạn. Đáp án B: Test creative mới, test kênh traffic mới,
+so sánh hiệu suất giữa các quốc gia hoặc nhóm user. Đáp án C: Đo xem bao
+nhiêu phần trăm user hủy gói Subscription. Đáp án D: Kiểm tra tốc độ tải
+trang web.
+
+90
+00:11:55.920 --> 00:11:57.280
+Bạn có 5 giây suy nghĩ.
+
+91
+00:12:02.500 --> 00:12:17.300
+Đáp án đúng là B: Test creative mới, test kênh traffic mới, so sánh hiệu
+suất giữa các quốc gia hoặc nhóm user. Giải thích: CPI giúp kiểm soát chi
+phí ban đầu và rất tiện khi test creative mới, kênh mới, so sánh thị
+trường hoặc giao KPI đầu vào ban đầu.
+
+92
+00:12:18.390 --> 00:12:26.470
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+5: CPI: Chỉ số đầu tiên bạn biết – nhưng dễ khiến bạn hiểu sai nhất.
+
+93
+00:12:26.690 --> 00:12:33.810
+Hẹn gặp bạn ở bài tiếp theo: ROAS: Đo hiệu quả UA bằng cách nào?. Xin ghi
+công toàn bộ nội dung gốc thuộc về tác giả Long Phan.

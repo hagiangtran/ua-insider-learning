@@ -1,0 +1,542 @@
+1
+00:00:00,400 --> 00:00:08,240
+Chào mừng bạn đến với bài giảng đầy đủ số 30 trong lộ trình UA Insider:
+Biến người dùng miễn phí thành người dùng trả phí: Tối ưu hóa chuyển đổi
+không qua ép buộc.
+
+2
+00:00:08,460 --> 00:00:21,020
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:22,160 --> 00:00:26,320
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:26,540 --> 00:00:31,740
+Bài này tập trung vào giai đoạn đầu tiên và đông người nhất: Potential
+(người đã tải app nhưng chưa trả tiền).
+
+5
+00:00:31,960 --> 00:00:42,520
+Bạn sẽ hiểu vì sao chặn màn hình bắt mua ngay lập tức hay dùng đồng hồ đếm
+ngược giả lại phá hủy chất lượng nguồn user UA, và cách phối hợp với
+Lifecycle dẫn dắt người dùng tự nguyện mở ví qua 3 vai trò đơn giản.
+
+6
+00:00:43,460 --> 00:00:54,420
+Thuật ngữ số 1: Vanity Metric (Chỉ số phù phiếm). Thuật ngữ cốt lõi xuất
+hiện trực tiếp trong bài học: Vanity Metric (Chỉ số phù phiếm). Theo dõi
+kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+7
+00:00:54,640 --> 00:01:13,430
+Thuật ngữ số 2: Activation (Kích hoạt giá trị). Khoảnh khắc đầu tiên người
+dùng thực sự cảm nhận được giá trị của app sau khi tải (ví dụ xuất xong 1
+bức ảnh đẹp, thắng ván game đầu tiên). Sự kiện quan trọng hơn cả Install!
+Nhiều UA Marketer chọn tối ưu chiến dịch thẳng tới sự kiện Activation
+(hoặc Deep Event) thay vì chỉ chạy mỗi lượt tải.
+
+8
+00:01:13,650 --> 00:01:26,290
+Thuật ngữ số 3: Dark Pattern / Fake Urgency (Cấp bách giả tạo). Thuật ngữ
+cốt lõi xuất hiện trực tiếp trong bài học: Dark Pattern / Fake Urgency
+(Cấp bách giả tạo). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên
+trong bài giảng.
+
+9
+00:01:27,230 --> 00:01:39,550
+Thuật ngữ số 4: Trial Start Rate (Tỷ lệ bắt đầu dùng thử). Thuật ngữ cốt
+lõi xuất hiện trực tiếp trong bài học: Trial Start Rate (Tỷ lệ bắt đầu
+dùng thử). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài
+giảng.
+
+10
+00:01:40,490 --> 00:01:57,280
+Những người làm User Acquisition đều đối mặt với một thực tế khắc nghiệt:
+Đổ rất nhiều tiền bạc và công sức để kéo được lượt tải về, theo dõi thấy
+chi phí trên mỗi lượt cài đặt đang ở mức lý tưởng, nhưng người dùng vào
+ứng dụng lướt vài giây rồi thoát ra mà không chịu trả bất kỳ khoản phí
+nào, thậm chí không bấm vào nút bắt đầu dùng thử.
+
+11
+00:01:58,170 --> 00:02:04,890
+Tệp người dùng này được xếp vào nhóm tiềm năng, tức là những người đã tải
+ứng dụng, có hứng thú ban đầu nhưng chưa đóng góp doanh thu vào hệ thống.
+
+12
+00:02:05,110 --> 00:02:15,190
+Dữ liệu thực tế chỉ ra rằng phần lớn các quyết định đăng ký dùng thử và
+chuyển đổi mua hàng đều diễn ra rất sớm, thường nằm ngay trong quá trình
+hướng dẫn ban đầu hoặc trong 1 đến 2 ngày đầu tiên trải nghiệm ứng dụng.
+
+13
+00:02:16,080 --> 00:02:20,560
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+14
+00:02:21,450 --> 00:02:26,010
+Chính vì khung thời gian chuyển đổi quá ngắn ngủi này, nhiều nhà tiếp thị
+sinh ra tâm lý nóng vội.
+
+15
+00:02:26,230 --> 00:02:33,110
+Họ thiết kế ra một luồng trải nghiệm mang tính ép buộc, chặn đứng người
+dùng bằng màn hình thanh toán khi họ còn chưa kịp hiểu ứng dụng này có
+tính năng gì.
+
+16
+00:02:33,330 --> 00:02:39,970
+Việc nhồi nhét mồi nhử hay ép người dùng quẹt thẻ ngay khi vừa mở ứng dụng
+chính là nguyên nhân trực tiếp triệt tiêu giá trị vòng đời khách hàng.
+
+17
+00:02:40,190 --> 00:02:45,630
+Để giải quyết bài toán này một cách bền vững, bạn cần thay đổi tư duy và
+tập trung vào các chiến lược cốt lõi sau.
+
+18
+00:02:46,520 --> 00:02:52,200
+Góc nhìn UA Marketer số 1: Ép mua ngay khi mở app giống hệt bán khóa học ở
+giây thứ 2 của video.
+
+19
+00:02:52,420 --> 00:03:01,460
+Hãy tưởng tượng bạn bấm vào một video 'Hướng dẫn chỉnh màu nhanh', chưa
+kịp thấy tác giả chỉnh được tấm ảnh nào thì đã hiện popup đòi mua khóa học
+2 triệu. Phản xạ tự nhiên là tắt ngay!
+
+20
+00:03:01,680 --> 00:03:12,160
+Trên app cũng y vậy: dù chiến dịch UA kéo được CPI rất rẻ từ Meta hay
+TikTok, nhưng nếu màn hình thanh toán chặn ngay trước khi user hiểu app
+làm được gì, họ sẽ thoát và làm tụt ROAS của bạn.
+
+21
+00:03:12,380 --> 00:03:16,860
+Trước khi kết luận ad kém, UA Marketer cần kiểm tra vị trí paywall cùng
+team Product.
+
+22
+00:03:17,750 --> 00:03:25,910
+Công thức trọng tâm: Conversion Rate (Free → Paid) = (Số user chuyển sang
+trả phí / Tổng số user miễn phí hoặc cài đặt) × 100%.
+
+23
+00:03:26,130 --> 00:03:30,610
+Giải nghĩa: Đo lường khả năng biến người tải app miễn phí thành khách thực
+sự móc ví trả tiền.
+
+24
+00:03:30,830 --> 00:03:39,790
+Ví dụ tính nhanh: Có 2.000 người cài app trong tuần, 60 người đăng ký gói
+trả phí → Conversion Rate = (60 / 2.000) × 100% = 3%.
+
+25
+00:03:40,010 --> 00:03:48,090
+Ý nghĩa cao thấp: Cần nhìn cả ngắn hạn lẫn dài hạn: ép mua sớm có thể đẩy
+con số ngày 1 nhích lên một chút, nhưng lại làm tụt mạnh uy tín và tỷ lệ
+gia hạn về sau.
+
+26
+00:03:49,080 --> 00:03:53,080
+Phần tiếp theo: 1. Phân biệt rạch ròi giữa hướng dẫn sử dụng và kích hoạt
+giá trị.
+
+27
+00:03:53,300 --> 00:04:03,140
+Rất nhiều đội ngũ phát triển sản phẩm đang gộp chung hai khái niệm hướng
+dẫn sử dụng (Onboarding) và kích hoạt giá trị (Activation) làm một. Sự
+nhầm lẫn này khiến tỷ lệ chuyển đổi tụt dốc không phanh.
+
+28
+00:04:04,030 --> 00:04:11,310
+Hướng dẫn sử dụng là quá trình mang tính cơ học nhằm dạy người dùng cách
+thao tác, cách thiết lập tài khoản và đảm bảo họ có một khởi đầu suôn sẻ.
+
+29
+00:04:11,530 --> 00:04:22,490
+Ở bước này, nhiệm vụ quan trọng nhất là thu thập những thông tin cá nhân
+hóa để phục vụ cho các thông điệp tiếp thị vòng đời sau này, đồng thời
+thiết lập kỳ vọng rõ ràng rằng ứng dụng có một phiên bản trả phí cao cấp.
+
+30
+00:04:23,380 --> 00:04:30,820
+Trong khi đó, kích hoạt là khoảnh khắc mang tính tâm lý khi người dùng
+thực sự trải nghiệm và cảm nhận được giá trị cốt lõi của sản phẩm lần đầu
+tiên.
+
+31
+00:04:31,040 --> 00:04:40,720
+Chiến lược của bạn là phải xác định được hành động ý nghĩa đầu tiên có khả
+năng dự báo tỷ lệ giữ chân dài hạn. Rất nhiều người đo lường sai lầm khi
+coi việc mở ứng dụng là một tín hiệu kích hoạt.
+
+32
+00:04:40,940 --> 00:04:47,820
+Việc mở ứng dụng thực chất chỉ là một chỉ số phù phiếm vì người dùng có
+thể lướt xem vài giây rồi đóng lại mà không nhận được bất kỳ giá trị nào.
+
+33
+00:04:48,040 --> 00:04:53,880
+Ví dụ đối với một ứng dụng thiền, hành động kích hoạt không phải là mở ứng
+dụng, mà là việc hoàn thành bài thiền 3 phút đầu tiên.
+
+34
+00:04:54,100 --> 00:05:00,580
+Khi người dùng chưa trải qua khoảnh khắc kích hoạt giá trị này, họ sẽ
+không bao giờ hình thành thói quen sử dụng và chắc chắn sẽ không trả tiền
+
+35
+00:05:01,470 --> 00:05:07,230
+Góc nhìn UA Marketer số 2: Mở app ≠ Activation, giống lướt 1 giây ≠ Xem
+video có giá trị.
+
+36
+00:05:07,450 --> 00:05:18,810
+Coi 'mở app' là thành công chẳng khác nào khoe video YouTube có 100.000
+view nhưng đường Audience Retention rơi thẳng về 0% ở giây thứ 3. Với app
+thiền, thành công phải là hoàn thành bài thiền 3 phút đầu tiên.
+
+37
+00:05:19,030 --> 00:05:27,750
+Ở vai trò UA Marketer, nếu bạn chọn sự kiện tối ưu chiến dịch là Install
+hay App Open, thuật toán ad network sẽ tìm toàn người tò mò bấm tải rồi
+thoát.
+
+38
+00:05:27,970 --> 00:05:34,210
+Hãy phối hợp team kỹ thuật/Data gửi sự kiện Activation thật để tối ưu
+campaign và chấm điểm từng nguồn user.
+
+39
+00:05:35,100 --> 00:05:42,060
+Công thức trọng tâm: Activation Rate = (Số user hoàn thành hành động cốt
+lõi / Tổng số user mới) × 100%.
+
+40
+00:05:42,280 --> 00:05:48,040
+Giải nghĩa: Tách bạch giữa 'chỉ số phù phiếm' (chỉ mở app lướt qua) với
+người thật sự chạm được giá trị cốt lõi.
+
+41
+00:05:48,260 --> 00:06:01,060
+Ví dụ tính nhanh: 1.000 người tải app thiền: 900 người mở app (số đẹp
+nhưng ảo), nhưng chỉ 240 người nghe hết bài thiền 3 phút đầu tiên →
+Activation Rate = (240 / 1.000) × 100% = 24%.
+
+42
+00:06:01,280 --> 00:06:10,400
+Ý nghĩa cao thấp: Activation càng cao thì khả năng user tự nguyện dùng thử
+và trả phí càng lớn — vì họ không mua lời hứa, họ mua cảm giác hiệu quả
+vừa trải nghiệm xong.
+
+43
+00:06:11,390 --> 00:06:14,270
+Phần tiếp theo: 2.Chống lại áp lực thời gian giả tạo.
+
+44
+00:06:14,490 --> 00:06:20,490
+Để ép chỉ số chuyển đổi tăng lên trong những ngày đầu, một thủ thuật độc
+hại thường được sử dụng là tạo ra sự cấp bách giả tạo.
+
+45
+00:06:20,710 --> 00:06:26,390
+Các ứng dụng lạm dụng đồng hồ đếm ngược hoặc các chương trình giảm giá sốc
+ảo để thúc giục người dùng chốt giao dịch ngay lập tức.
+
+46
+00:06:27,280 --> 00:06:32,240
+Góc nhìn UA Marketer số 3: Đồng hồ đếm ngược giả = Clickbait rẻ tiền làm
+mất sạch lòng tin.
+
+47
+00:06:32,460 --> 00:06:38,700
+Thời làm video quảng cáo, bạn từng gặp yêu cầu chèn đồng hồ đếm ngược ảo
+hay chữ 'CHỈ CÒN 3 SUẤT CUỐI' dù ngày nào cũng chạy y hệt.
+
+48
+00:06:38,920 --> 00:06:50,040
+Khi bước sang làm UA Marketing, đừng dùng chiêu này để ép CPA ngày 1 đẹp
+trên báo cáo — nó giống clickbait lừa click: người mua nhận ra bị lừa sẽ
+hủy gói, đánh giá 1 sao và kéo tụt chất lượng nguồn user dài hạn.
+
+49
+00:06:50,260 --> 00:06:56,020
+Hãy viết brief creative thuyết phục bằng bằng chứng thật (before/after,
+demo sản phẩm mượt, review thật).
+
+50
+00:06:56,910 --> 00:07:03,390
+Các mẫu thiết kế đánh lừa này có thể giúp bạn thu về một vài đơn hàng
+nhanh chóng ở giai đoạn đầu, nhưng cái giá phải trả là cực kỳ đắt.
+
+51
+00:07:03,610 --> 00:07:12,970
+Nó phá hủy hoàn toàn uy tín của ứng dụng và gây ra sự sụt giảm nghiêm
+trọng về tỷ lệ chuyển đổi về lâu dài, đồng thời tạo ra tỷ lệ hủy gói khổng
+lồ ở các chu kỳ sau.
+
+52
+00:07:13,860 --> 00:07:22,340
+Thực tế chứng minh những người dùng dành nhiều thời gian để khám phá ứng
+dụng trước khi quyết định nâng cấp lại chính là những người có tỷ lệ giữ
+chân và tỷ lệ gia hạn gói tốt hơn rất nhiều.
+
+53
+00:07:22,560 --> 00:07:30,800
+Đừng ngại cho người dùng thời gian trải nghiệm, miễn là bạn xây dựng được
+một hành trình tiếp thị vòng đời bài bản để liên tục giáo dục và nhắc nhở
+họ về giá trị của ứng dụng.
+
+54
+00:07:31,690 --> 00:07:35,450
+Phần tiếp theo: 3.Vai trò của tiếp thị vòng đời trong giai đoạn chuyển
+đổi.
+
+55
+00:07:35,670 --> 00:07:44,950
+Chuyển đổi không bao giờ xảy ra một cách ngẫu nhiên mà đòi hỏi sự dẫn dắt
+có chủ đích. Nhiệm vụ của đội ngũ tiếp thị vòng đời lúc này không phải là
+gửi tin nhắn rác bắt người dùng nạp tiền.
+
+56
+00:07:45,170 --> 00:07:47,090
+Nhiệm vụ cốt lõi bao gồm ba yếu tố:
+
+57
+00:07:47,980 --> 00:07:53,580
+Góc nhìn UA Marketer số 4: 3 góc brief cho retargeting và luồng chuyển
+đổi: Dạy – Gỡ – Nhắc.
+
+58
+00:07:53,800 --> 00:08:14,170
+Thay vì để chiến dịch retargeting spam 'MUA ĐI, GIẢM GIÁ!', hãy phối hợp
+team Lifecycle phủ 3 góc thông điệp ngắn gọn: (1) Giáo dục từng bước nhỏ —
+mỗi creative chỉ 1 mẹo dễ hiểu để user không bị ngợp; (2) Gỡ rào cản — chỉ
+ra đúng chỗ user hay bị bí và cách xử lý trong vài giây; (3) Neo động lực
+— nhắc lại đúng nỗi đau/lý do khiến họ click quảng cáo acquisition ban
+đầu.
+
+59
+00:08:14,390 --> 00:08:18,550
+Theo dõi Trial Start Rate theo từng angle để biết nhóm nào kéo user chất
+lượng nhất.
+
+60
+00:08:19,440 --> 00:08:26,240
+Công thức trọng tâm: Trial Start Rate = (Số user bấm bắt đầu dùng thử /
+Tổng số user mới cài đặt) × 100%.
+
+61
+00:08:26,460 --> 00:08:33,500
+Giải nghĩa: Kiểm tra xem thông điệp giáo dục và hướng dẫn đầu phễu có đủ
+thuyết phục để người dùng sẵn sàng cho sản phẩm 1 cơ hội dùng thử hay
+không.
+
+62
+00:08:33,720 --> 00:08:43,640
+Ví dụ tính nhanh: Có 1.000 người cài app, 120 người bấm bắt đầu gói dùng
+thử 7 ngày → Trial Start Rate = (120 / 1.000) × 100% = 12%.
+
+63
+00:08:43,860 --> 00:08:51,460
+Ý nghĩa cao thấp: Tỷ lệ dùng thử tăng kèm chất lượng Activation tốt sẽ là
+đòn bẩy lành mạnh nhất cho doanh thu, không cần ép buộc bằng chiêu trò.
+
+64
+00:08:52,450 --> 00:09:01,730
+Thứ nhất là giáo dục người dùng bằng cách gửi đúng thông điệp vào đúng
+thời điểm để hướng dẫn họ thực hiện các hành động tiếp theo, tránh việc
+dội bom toàn bộ tính năng cùng một lúc khiến họ bị quá tải.
+
+65
+00:09:01,950 --> 00:09:10,990
+Thứ hai là giảm thiểu rào cản kỹ thuật và tâm lý. Bạn cần hỗ trợ kịp thời
+thông qua các thông báo trong ứng dụng khi người dùng có dấu hiệu bối rối
+hoặc rớt đài giữa chừng.
+
+66
+00:09:11,880 --> 00:09:21,400
+Thứ ba là neo lại động lực ban đầu. Bạn phải liên tục nhắc nhở người dùng
+lý do tại sao họ tải ứng dụng này ngay từ đầu, kết nối các bước cài đặt cơ
+bản với mục tiêu thực tế mà họ muốn đạt được.
+
+67
+00:09:22,290 --> 00:09:23,810
+Phần tiếp theo: Kết luận.
+
+68
+00:09:24,030 --> 00:09:28,190
+Nhiệm vụ của bạn ở giai đoạn người dùng tiềm năng không phải là cố gắng
+lừa họ nhấn nút thanh toán.
+
+69
+00:09:28,410 --> 00:09:36,010
+Nhiệm vụ của bạn là dọn dẹp các rào cản, thu thập dữ liệu thông minh và
+dẫn họ đến khoảnh khắc nhận ra giá trị cốt lõi nhanh nhất có thể.
+
+70
+00:09:36,230 --> 00:09:44,310
+Mọi lượt tải về mà không đi kèm với việc kích hoạt giá trị sẽ chỉ tạo ra
+sự rò rỉ người dùng, nơi bạn đốt tiền mang khách hàng mới vào và nhìn họ
+lập tức rời đi.
+
+71
+00:09:44,530 --> 00:09:50,530
+Khi người dùng thực sự nhìn thấy giá trị và được giáo dục đầy đủ, việc
+thanh toán sẽ trở thành một hệ quả tự nhiên và tự nguyện.
+
+72
+00:09:51,420 --> 00:09:58,860
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+73
+00:09:59,750 --> 00:10:03,110
+Chúng ta chốt lại bài số 30 với Tóm tắt 3 ý cốt lõi.
+
+74
+00:10:03,330 --> 00:10:13,330
+Ý thứ 1: Phần lớn quyết định dùng thử và trả tiền diễn ra rất sớm (1–2
+ngày đầu), nhưng nóng vội ép user thanh toán ngay khi chưa hiểu giá trị sẽ
+phá hủy uy tín và tỷ lệ giữ chân.
+
+75
+00:10:13,550 --> 00:10:21,230
+Ý thứ 2: Hãy đo đúng khoảnh khắc kích hoạt giá trị (ví dụ: xong bài thiền
+3 phút đầu tiên) thay vì tự mãn với chỉ số phù phiếm như số lượt mở app.
+
+76
+00:10:21,450 --> 00:10:30,250
+Ý thứ 3: Chuyển đổi bền vững đến từ 3 việc: giáo dục đúng lúc không gây
+ngợp, gỡ rào cản khi user bối rối, và liên tục nhắc lại lý do ban đầu
+khiến họ tải app.
+
+77
+00:10:31,190 --> 00:10:35,110
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+78
+00:10:35,330 --> 00:10:47,010
+Việc 1: Phối hợp team Data/kỹ thuật kiểm tra sự kiện tối ưu (in-app event)
+của chiến dịch UA: ưu tiên chuyển dần từ Install/App Open sang sự kiện
+Activation thật để thuật toán tìm đúng user chất lượng.
+
+79
+00:10:47,230 --> 00:10:57,710
+Việc 2: Đối chiếu Trial Start Rate và Conversion Rate (Free → Paid) giữa
+các kênh và ad set — mạnh dạn ngừng scale những nguồn có CPI rẻ nhưng hút
+tệp không chạm tới Activation.
+
+80
+00:10:57,930 --> 00:11:09,130
+Việc 3: Rà soát brief creative giao cho team sản xuất: loại bỏ đồng hồ đếm
+ngược giả hoặc giật tít 'khẩn cấp ảo', thay bằng demo giá trị thật
+(trước/sau khi dùng app) để bảo vệ niềm tin và tỷ lệ gia hạn.
+
+81
+00:11:09,350 --> 00:11:23,110
+Việc 4: Phối hợp team Lifecycle xây chuỗi 3 angle retargeting cho user đã
+tải nhưng chưa dùng thử (Angle 1: Mẹo nhỏ đầu tiên → Angle 2: Gỡ rào cản
+hay gặp → Angle 3: Neo lại lý do tải app ban đầu) thay vì chỉ chạy ad giục
+mua.
+
+82
+00:11:24,100 --> 00:11:49,230
+Câu hỏi tự kiểm tra số 1: Tại sao việc coi 'số lần mở ứng dụng' là tín
+hiệu kích hoạt giá trị (Activation) lại là sai lầm? Đáp án A: Vì người
+dùng có thể chỉ mở app lướt vài giây rồi tắt mà chưa hề nhận được giá trị
+nào.. Đáp án B: Vì các nền tảng đo lường không thể đếm được số lần mở ứng
+dụng.. Đáp án C: Vì chỉ người dùng đã trả tiền mới có thể mở ứng dụng trên
+điện thoại.. Đáp án D: Vì người dùng mở app nhiều lần chắc chắn sẽ tự động
+hủy gói đăng ký..
+
+83
+00:11:49,450 --> 00:11:50,970
+Bạn có 5 giây suy nghĩ.
+
+84
+00:11:56,190 --> 00:12:10,600
+Đáp án đúng là A: Vì người dùng có thể chỉ mở app lướt vài giây rồi tắt mà
+chưa hề nhận được giá trị nào.. Giải thích: Lượt mở app là chỉ số phù
+phiếm (vanity metric); hành động kích hoạt phải gắn với giá trị cốt lõi
+thật, như hoàn thành bài thiền 3 phút đầu tiên.
+
+85
+00:12:11,690 --> 00:12:36,390
+Câu hỏi tự kiểm tra số 2: Tác hại dài hạn của việc lạm dụng 'cấp bách giả
+tạo' (đồng hồ đếm ngược, giảm giá sốc ảo) là gì? Đáp án A: Giúp giữ chân
+khách hàng lâu hơn nhưng làm tăng chi phí dựng video.. Đáp án B: Khiến
+người dùng thích thú quay lại mở app mỗi ngày để xem đếm ngược.. Đáp án C:
+Phá hủy uy tín ứng dụng, làm tụt chuyển đổi dài hạn và gây tỷ lệ hủy gói
+khổng lồ về sau.. Đáp án D: Không có tác hại nào miễn là tỷ lệ mua trong
+ngày đầu tăng cao..
+
+86
+00:12:36,610 --> 00:12:38,130
+Bạn có 5 giây suy nghĩ.
+
+87
+00:12:43,350 --> 00:12:57,770
+Đáp án đúng là C: Phá hủy uy tín ứng dụng, làm tụt chuyển đổi dài hạn và
+gây tỷ lệ hủy gói khổng lồ về sau.. Giải thích: Các mẫu thiết kế đánh lừa
+(dark pattern) có thể tạo vài đơn ngắn hạn nhưng đánh mất niềm tin và đẩy
+mạnh tỷ lệ hủy gói ở các chu kỳ tiếp theo.
+
+88
+00:12:58,860 --> 00:13:26,340
+Câu hỏi tự kiểm tra số 3: Đâu là 3 nhiệm vụ cốt lõi của tiếp thị vòng đời
+khi dẫn dắt nhóm người dùng tiềm năng chuyển đổi? Đáp án A: Chạy quảng cáo
+thật rẻ, ẩn nút đóng màn hình thanh toán, tặng mã giảm giá 90%.. Đáp án B:
+Giáo dục đúng lúc, giảm thiểu rào cản kỹ thuật/tâm lý, và neo lại động lực
+ban đầu.. Đáp án C: Nhồi toàn bộ 20 tính năng vào 1 thông báo, gọi điện
+chốt đơn, tăng giá liên tục.. Đáp án D: Tạm ngừng gửi mọi thông tin cho
+tới khi khách tự tìm nút nâng cấp..
+
+89
+00:13:26,560 --> 00:13:28,000
+Bạn có 5 giây suy nghĩ.
+
+90
+00:13:33,220 --> 00:13:46,900
+Đáp án đúng là B: Giáo dục đúng lúc, giảm thiểu rào cản kỹ thuật/tâm lý,
+và neo lại động lực ban đầu.. Giải thích: Dẫn dắt bền vững là từng bước
+giúp user hiểu sản phẩm mà không quá tải, gỡ vướng kịp thời và nhắc họ nhớ
+mục tiêu ban đầu khi tải app.
+
+91
+00:13:47,990 --> 00:14:10,890
+Câu hỏi tự kiểm tra số 4: Dữ liệu thực tế trong bài cho biết điều gì về
+những người dùng cần nhiều thời gian khám phá trước khi nâng cấp? Đáp án
+A: Họ gần như không bao giờ bấm mở thông báo từ ứng dụng.. Đáp án B: Họ là
+tệp kém chất lượng nhất và luôn đòi hoàn tiền ngay ngày đầu.. Đáp án C: Họ
+chỉ tải app để săn mã giảm giá rồi lập tức xóa ứng dụng.. Đáp án D: Họ lại
+thường là những người có tỷ lệ giữ chân và gia hạn gói tốt hơn rất nhiều..
+
+92
+00:14:11,110 --> 00:14:12,550
+Bạn có 5 giây suy nghĩ.
+
+93
+00:14:17,770 --> 00:14:30,220
+Đáp án đúng là D: Họ lại thường là những người có tỷ lệ giữ chân và gia
+hạn gói tốt hơn rất nhiều.. Giải thích: Khi người dùng đã tự mình khám phá
+và tin vào giá trị thật trước khi trả tiền, quyết định mua của họ chắc
+chắn hơn nên tỷ lệ gia hạn cao hơn hẳn.
+
+94
+00:14:31,310 --> 00:14:40,190
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+30: Biến người dùng miễn phí thành người dùng trả phí: Tối ưu hóa chuyển
+đổi không qua ép buộc.
+
+95
+00:14:40,410 --> 00:14:45,930
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

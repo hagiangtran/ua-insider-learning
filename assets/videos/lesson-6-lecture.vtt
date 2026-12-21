@@ -1,0 +1,474 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:06.560
+Chào mừng bạn đến với bài giảng đầy đủ số 6 trong lộ trình UA Insider:
+ROAS: Đo hiệu quả UA bằng cách nào?.
+
+2
+00:00:06.780 --> 00:00:18.700
+Bài học này thuộc Chặng 2, trọng tâm về Dữ liệu, Tracking & Hạ tầng, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:19.840 --> 00:00:24.240
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:24.460 --> 00:00:34.700
+Nếu CPI trả lời câu hỏi 'chi phí mua 1 lượt tải có rẻ không?', thì ROAS là
+thước đo sinh tử mà sếp và CFO hỏi UA Marketer mỗi tuần: 'chi 10 đồng ngân
+sách thì thu về được mấy đồng?'.
+
+5
+00:00:34.920 --> 00:00:42.760
+Giống như khi làm kênh YouTube chuyên nghiệp bạn nhìn doanh thu ròng thay
+vì chỉ đếm view, nắm vững ROAS giúp bạn tự tin quyết định scale, giữ
+nguyên hay tắt chiến dịch.
+
+6
+00:00:43.700 --> 00:01:08.640
+Thuật ngữ số 1: ROAS (Return on Ad Spend). Tỷ lệ doanh thu thu về trên mỗi
+đồng chi cho quảng cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) × 100%.
+Ví dụ ROAS 120% nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn quyết định
+tăng tiền (Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS theo mốc
+ngày (D0, D7, D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+7
+00:01:08.860 --> 00:01:17.100
+Thuật ngữ số 2: Revenue. Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài
+học: Revenue. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong
+bài giảng.
+
+8
+00:01:17.320 --> 00:01:25.640
+Thuật ngữ số 3: Ad Spend. Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài
+học: Ad Spend. Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong
+bài giảng.
+
+9
+00:01:26.580 --> 00:01:53.490
+Thuật ngữ số 4: ROAS D1 / D3 / D7 / D30 / D60. Tỷ lệ doanh thu thu về trên
+mỗi đồng chi cho quảng cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) ×
+100%. Ví dụ ROAS 120% nghĩa là bỏ 100đ thu về 120đ. Thước đo sống còn
+quyết định tăng tiền (Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS
+theo mốc ngày (D0, D7, D30) để không cắt nhầm chiến dịch có lãi dài hạn.
+
+10
+00:01:53.710 --> 00:02:03.310
+Thuật ngữ số 5: Attribution Window. Thuật ngữ cốt lõi xuất hiện trực tiếp
+trong bài học: Attribution Window. Theo dõi kỹ phần giải thích và ví dụ
+thực tế ngay bên trong bài giảng.
+
+11
+00:02:03.530 --> 00:02:19.820
+Thuật ngữ số 6: Scale. Tăng tiền chi cho các chiến dịch/video quảng cáo
+đang có lãi để kéo về lượng người dùng lớn hơn nhiều lần mà vẫn giữ được
+ROAS. Nghệ thuật cân bằng 'đạp ga và phanh': tăng ngân sách theo ngưỡng an
+toàn, nhân bản có kiểm soát và liên tục nạp thêm creative mới để không vỡ
+KPI.
+
+12
+00:02:20.760 --> 00:02:25.320
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+13
+00:02:26.210 --> 00:02:30.450
+Sau CPI, chỉ số mà người làm UA cần nắm thật rõ – chính là ROAS.
+
+14
+00:02:30.670 --> 00:02:38.030
+Ở công ty mình, anh em hay hỏi nhau câu: Hôm nay tiêu 10 về mấy? nó thành
+thói quen, thành câu cửa miệng của UA với nhau, thực chất là hỏi về ROAS.
+
+15
+00:02:38.920 --> 00:02:47.000
+ROAS (Return on Ad Spend) đơn giản là tỉ lệ doanh thu thu về so với chi
+phí quảng cáo đã bỏ ra. Nhưng trong UA, hiểu đúng ROAS không hề đơn giản.
+
+16
+00:02:47.220 --> 00:02:51.060
+Nhất là khi dòng tiền đến từ user có thể chậm, nhỏ giọt và không đồng đều.
+
+17
+00:02:51.280 --> 00:02:58.800
+Mỗi thị trường lại có hành vi người dùng rất khác nhau, nên ROAS ở từng
+nơi cũng lên xuống rất khác, dù bạn đang chạy cùng một app, cùng một
+creative.
+
+18
+00:02:59.690 --> 00:03:01.530
+Phần tiếp theo: ROAS là gì?.
+
+19
+00:03:01.750 --> 00:03:05.990
+Công thức tính: ROAS = (Revenue / Ad Spend) x 100%
+
+20
+00:03:06.880 --> 00:03:11.200
+Góc nhìn UA Marketer số 1: La bàn cầm ngân sách: 'hôm nay tiêu 10 về
+mấy?'.
+
+21
+00:03:11.420 --> 00:03:15.900
+ROAS là chỉ số trực tiếp trả lời tiền quảng cáo của bạn đang đẻ ra tiền
+hay đang bốc hơi.
+
+22
+00:03:16.120 --> 00:03:30.200
+Khi chi 1.000 USD cho một nhóm user và thu về 1.500 USD trong 7 ngày đầu,
+bạn có ROAS D7 = 150% ('tiêu 10 về 15') — đây là tín hiệu rõ ràng để cân
+nhắc tăng ngân sách và mở rộng các góc creative đang thắng.
+
+23
+00:03:31.090 --> 00:03:35.490
+Công thức trọng tâm: ROAS = (Revenue / Ad Spend) × 100%.
+
+24
+00:03:35.710 --> 00:03:49.630
+Giải nghĩa: Revenue: Doanh thu cộng dồn thu về từ nhóm user đó. Ad Spend:
+Tổng chi phí quảng cáo đã bỏ ra. Các hậu tố D1, D3, D7, D30 chỉ doanh thu
+tính đến ngày thứ 1, 3, 7, 30 kể từ khi user cài app.
+
+25
+00:03:49.850 --> 00:04:03.130
+Ví dụ tính nhanh: Ad Spend = 1.000 USD → trong 7 ngày nhóm user đó tạo
+Revenue = 1.500 USD → ROAS D7 = (1.500 / 1.000) × 100% = 150%.
+
+26
+00:04:03.350 --> 00:04:22.880
+Ý nghĩa cao thấp: Ngưỡng hành động tham khảo từ bài viết: ROAS > 100%
+thường đã hòa vốn chi phí ads hoặc có lãi (tùy chi phí vận hành khác);
+ROAS D1/D3 đạt 50–80% vẫn có thể scale nếu cohort dự kiến hòa vốn ở D30;
+ROAS < 30% sau D7 là lúc UA Marketer nên dừng hoặc tối ưu lại.
+
+27
+00:04:23.870 --> 00:04:24.510
+Ví dụ:
+
+28
+00:04:24.730 --> 00:04:26.810
+• Bạn chạy ads 1.000 USD
+
+29
+00:04:27.030 --> 00:04:30.630
+• App thu về 1.500 USD từ những user đó (trong 7 ngày)
+
+30
+00:04:31.520 --> 00:04:37.200
+• → ROAS D7 = (1.500 / 1.000) x 100% = 150%
+
+31
+00:04:37.420 --> 00:04:47.580
+Chỉ số ROAS thường được đo theo mốc thời gian: D1, D3, D7, D30… tùy app và
+vòng đời user. Với game hoặc app có in-app purchase, đây là chỉ số sống
+còn.
+
+32
+00:04:48.470 --> 00:04:51.510
+Phần tiếp theo: Vì sao ROAS quan trọng hơn CPI?.
+
+33
+00:04:51.730 --> 00:05:00.050
+ROAS phản ánh kết quả thật. CPI chỉ cho biết bạn bỏ bao nhiêu để có một
+lượt install, nhưng ROAS cho biết bạn kiếm lại bao nhiêu từ những install
+đó.
+
+34
+00:05:00.270 --> 00:05:07.150
+Một chiến dịch có CPI cao nhưng ROAS tốt vẫn là chiến dịch nên scale.
+Ngược lại, CPI thấp nhưng ROAS âm thì càng đẩy càng lỗ.
+
+35
+00:05:08.040 --> 00:05:10.360
+Phần tiếp theo: ROAS bao nhiêu là tốt?.
+
+36
+00:05:10.580 --> 00:05:12.580
+Không có con số cố định. Nhưng thường:
+
+37
+00:05:12.800 --> 00:05:19.040
+• ROAS > 100% → bạn đã hoà vốn hoặc có lãi (tùy theo app có chi phí vận
+hành hay không)
+
+38
+00:05:19.260 --> 00:05:25.340
+• ROAS = 50–80% ở D1 hoặc D3 → có thể scale nếu D30 về hoà vốn
+
+39
+00:05:26.230 --> 00:05:30.390
+• ROAS < 30% sau D7 → nên dừng hoặc tối ưu lại
+
+40
+00:05:30.610 --> 00:05:40.130
+Tuy nhiên, điều quan trọng là hiểu rõ vòng đời user của app bạn. Có những
+app ROAS chỉ cần hoà vốn ở D60 là ổn – miễn là user vẫn còn sử dụng và
+phát sinh doanh thu.
+
+41
+00:05:41.020 --> 00:05:46.060
+Góc nhìn UA Marketer số 2: Đừng tắt nhầm campaign ngon chỉ vì ngày 1 chưa
+về 100%.
+
+42
+00:05:46.280 --> 00:05:57.000
+Mỗi sản phẩm có một chu kỳ thu hồi vốn (payback window) khác nhau — cũng
+giống như video YouTube dài dạng evergreen có lượng view và doanh thu tích
+lũy dần theo nhiều tuần thay vì nổ hết trong giờ đầu tiên.
+
+43
+00:05:57.220 --> 00:06:09.940
+Có app thu nhanh ở D1/D3, nhưng app Subscription hay game mid-core có thể
+hòa vốn ở D30–D60 vẫn cực kỳ khỏe. Trước khi set rule tắt camp, hãy thống
+nhất mốc ngày hòa vốn và dòng tiền với Lead/Tài chính.
+
+44
+00:06:10.830 --> 00:06:13.870
+Phần tiếp theo: Những sai lầm hay gặp khi dùng ROAS.
+
+45
+00:06:14.090 --> 00:06:19.370
+1. Chỉ nhìn ROAS ngắn hạn (D1, D3): với app cần retention dài, đây là cái
+bẫy.
+
+46
+00:06:19.590 --> 00:06:25.030
+2. Không phân biệt revenue đến từ đâu: có khi ROAS cao do user cũ quay
+lại, không phải từ ad.
+
+47
+00:06:25.250 --> 00:06:32.370
+Ở bên mình, marketer cần tách rất rõ doanh thu từ gói cũ và gói mới rất rõ
+ràng, từ đó mới có action về UA cho hiệu quả.
+
+48
+00:06:32.590 --> 00:06:40.750
+3. Dùng sai attribution window: đổ tiền vào ad nhưng lại set thời gian ghi
+nhận quá ngắn. Phần này rất hay, mình sẽ dành một phần riêng để nói về chủ
+đề này.
+
+49
+00:06:41.640 --> 00:06:47.000
+Góc nhìn UA Marketer số 3: Kiểm tra 'thời gian ghi nhận công' trước khi
+kết tội một kênh hay creative.
+
+50
+00:06:47.220 --> 00:06:55.060
+Attribution window quy định nếu user xem quảng cáo hôm nay rồi vài ngày
+sau mới cài/mua gói thì có còn ghi nhận doanh thu đó cho chiến dịch hay
+không.
+
+51
+00:06:55.280 --> 00:07:06.080
+Nếu bạn cấu hình cửa sổ quá ngắn trên MMP hoặc Ad Network, những
+kênh/creative tạo nhận thức tốt nhưng user ra quyết định chậm sẽ bị báo
+ROAS thấp oan — dẫn tới cắt nhầm nguồn traffic đang sinh lời.
+
+52
+00:07:06.970 --> 00:07:12.330
+ROAS phải được đọc trong đúng ngữ cảnh và kết hợp với các chỉ số khác như
+retention, LTV.
+
+53
+00:07:13.220 --> 00:07:15.700
+Phần tiếp theo: Làm sao để cải thiện ROAS?.
+
+54
+00:07:15.920 --> 00:07:21.520
+ROAS không chỉ phụ thuộc vào UA, mà còn là sự kết hợp giữa UA – Product –
+Monetization:
+
+55
+00:07:21.740 --> 00:07:24.220
+• UA tốt → chọn đúng người, đúng thời điểm
+
+56
+00:07:24.440 --> 00:07:26.360
+• Product tốt → giữ user ở lại
+
+57
+00:07:27.250 --> 00:07:30.290
+• Monetization tốt → biến user thành doanh thu
+
+58
+00:07:30.510 --> 00:07:39.310
+Chỉ cần một trong ba yếu tố này yếu, ROAS sẽ thấp. Còn nữa, hãy tập trung
+tối ưu creative quảng cáo vì nó ảnh hưởng rất lớn đến cả chất lượng user
+lẫn khả năng kiếm tiền.
+
+59
+00:07:40.200 --> 00:07:46.040
+Góc nhìn UA Marketer số 4: Chẩn đoán ROAS yếu bằng tam giác UA – Product –
+Monetization.
+
+60
+00:07:46.260 --> 00:07:55.460
+ROAS không phải trách nhiệm của riêng thao tác bấm bid trên trình quảng
+cáo: nó cần cả 3 chân kiềng UA (đúng tệp), Product (giữ chân tốt) và
+Monetization (chuyển đổi ra tiền).
+
+61
+00:07:55.680 --> 00:08:07.680
+Khi ROAS tụt, đừng vội đổi target liên tục — hãy kiểm tra xem điểm yếu nằm
+ở khâu nào, đồng thời ưu tiên tối ưu creative qua việc viết brief chất
+lượng cho team editor vì creative tác động thẳng tới chất lượng user ngay
+đầu phễu.
+
+62
+00:08:08.570 --> 00:08:09.930
+Phần tiếp theo: Kết lại.
+
+63
+00:08:10.150 --> 00:08:13.670
+CPI khiến bạn vui, nhưng ROAS mới quyết định bạn sống được không.
+
+64
+00:08:13.890 --> 00:08:23.170
+Để làm UA bền vững, hãy tập trung vào giá trị tạo ra, chứ không chỉ chi
+phí bỏ ra. ROAS không chỉ là con số – nó là chỉ báo sức khỏe cho toàn bộ
+chuỗi tăng trưởng.
+
+65
+00:08:23.390 --> 00:08:34.830
+Ở bài tiếp theo, chúng ta sẽ bàn về Retention & LTV – những chỉ số mình
+thấy các bạn UA hay bỏ qua, nhưng lại là chìa khóa để biết user có đáng
+tiền hay không, quyết định scale ads tiếp như thế nào?
+
+66
+00:08:35.720 --> 00:08:36.760
+Đón đọc tiếp nhé!
+
+67
+00:08:37.650 --> 00:08:40.770
+Chúng ta chốt lại bài số 6 với Tóm tắt 3 ý cốt lõi.
+
+68
+00:08:40.990 --> 00:08:55.070
+Ý thứ 1: ROAS (Return on Ad Spend) đo tỷ lệ doanh thu thu về trên chi phí
+quảng cáo: ROAS = (Revenue / Ad Spend) × 100%, luôn đọc theo mốc cohort
+D1, D3, D7, D30...
+
+69
+00:08:55.290 --> 00:09:05.210
+Ý thứ 2: ROAS quyết định hiệu quả thật tốt hơn CPI: chiến dịch CPI cao
+nhưng ROAS đạt mục tiêu vẫn xứng đáng scale, còn CPI thấp nhưng ROAS âm
+thì càng tăng ngân sách càng lỗ.
+
+70
+00:09:05.430 --> 00:09:19.510
+Ý thứ 3: Tránh 3 sai lầm kinh điển (chỉ nhìn D1/D3 quá ngắn hạn, gộp lẫn
+doanh thu user cũ và user mới, dùng sai attribution window) và nhìn ROAS
+trong tam giác UA – Product – Monetization cùng chất lượng creative.
+
+71
+00:09:20.450 --> 00:09:24.450
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+72
+00:09:24.670 --> 00:09:33.950
+Việc 1: Xác nhận rõ mục tiêu ROAS hòa vốn và payback window của sản phẩm
+(D7, D30 hay D60) trước khi xây bộ rule tắt/giữ/scale ngân sách.
+
+73
+00:09:34.170 --> 00:09:42.970
+Việc 2: Kiểm tra cấu hình attribution window trên MMP và đảm bảo báo cáo
+đã tách bạch cohort user mới từ từng chiến dịch, không bị trộn doanh thu
+user cũ quay lại.
+
+74
+00:09:43.190 --> 00:09:54.150
+Việc 3: Khi phát hiện concept creative đạt ROAS tốt, chủ động lập kế hoạch
+scale ngân sách song song với việc brief team editor sản xuất nhanh biến
+thể (hook, pacing, CTA, text) để tránh mỏi creative.
+
+75
+00:09:54.370 --> 00:10:10.530
+Việc 4: Mỗi khi ROAS xuống dưới ngưỡng kỳ vọng (ví dụ < 30% sau D7), rà
+soát đủ 3 trục: targeting/creative (UA), retention/onboarding (Product) và
+tỷ lệ chuyển đổi/eCPM (Monetization) thay vì chỉ chỉnh bid mù quáng.
+
+76
+00:10:11.520 --> 00:10:27.470
+Câu hỏi tự kiểm tra số 1: Một chiến dịch chi 1.000 USD chạy quảng cáo và
+thu về 1.500 USD trong 7 ngày đầu. ROAS D7 bằng bao nhiêu? Đáp án A: 67%.
+Đáp án B: 100%. Đáp án C: 250%. Đáp án D: 150%.
+
+77
+00:10:27.690 --> 00:10:29.210
+Bạn có 5 giây suy nghĩ.
+
+78
+00:10:34.430 --> 00:10:45.710
+Đáp án đúng là D: 150%. Giải thích: Theo công thức trong bài: ROAS =
+(Revenue / Ad Spend) × 100% = (1.500 / 1.000) × 100% = 150%.
+
+79
+00:10:46.800 --> 00:11:10.250
+Câu hỏi tự kiểm tra số 2: Theo gợi ý tham khảo trong bài, tình huống nào
+UA Marketer thường nên dừng hoặc tối ưu lại chiến dịch? Đáp án A: Khi ROAS
+D7 > 100%. Đáp án B: Khi ROAS < 30% sau D7. Đáp án C: Khi ROAS D1 đạt 70%
+và dự kiến D30 hòa vốn. Đáp án D: Khi CPI cao hơn 0.1 USD dù ROAS đạt
+150%.
+
+80
+00:11:10.470 --> 00:11:11.910
+Bạn có 5 giây suy nghĩ.
+
+81
+00:11:17.130 --> 00:11:32.470
+Đáp án đúng là B: Khi ROAS < 30% sau D7. Giải thích: Bài viết nêu mốc tham
+khảo: ROAS < 30% sau D7 nên dừng hoặc tối ưu lại; còn ROAS 50–80% ở D1/D3
+vẫn có thể scale nếu D30 hòa vốn.
+
+82
+00:11:33.560 --> 00:11:56.590
+Câu hỏi tự kiểm tra số 3: Đâu KHÔNG phải là sai lầm hay gặp khi đọc ROAS
+được liệt kê trong bài viết? Đáp án A: Chỉ nhìn ROAS ngắn hạn (D1, D3) với
+app cần retention dài. Đáp án B: Không phân biệt doanh thu từ user cũ quay
+lại hay từ quảng cáo mới. Đáp án C: Kết hợp đọc ROAS cùng retention và LTV
+trong đúng ngữ cảnh. Đáp án D: Dùng sai attribution window (set thời gian
+ghi nhận quá ngắn).
+
+83
+00:11:56.810 --> 00:11:58.330
+Bạn có 5 giây suy nghĩ.
+
+84
+00:12:03.550 --> 00:12:13.950
+Đáp án đúng là C: Kết hợp đọc ROAS cùng retention và LTV trong đúng ngữ
+cảnh. Giải thích: Đọc ROAS trong đúng ngữ cảnh và kết hợp cùng retention,
+LTV chính là cách làm đúng của UA Marketer.
+
+85
+00:12:15.040 --> 00:12:32.950
+Câu hỏi tự kiểm tra số 4: Ba yếu tố nào cùng quyết định việc cải thiện
+ROAS? Đáp án A: UA – Product – Monetization (cùng việc tối ưu creative
+quảng cáo). Đáp án B: Logo – Font chữ – Nhạc nền. Đáp án C: Server –
+Domain – Email marketing. Đáp án D: Livestream – KOL – Bình luận.
+
+86
+00:12:33.170 --> 00:12:34.530
+Bạn có 5 giây suy nghĩ.
+
+87
+00:12:39.750 --> 00:12:55.450
+Đáp án đúng là A: UA – Product – Monetization (cùng việc tối ưu creative
+quảng cáo). Giải thích: Bài viết khẳng định ROAS là sự kết hợp giữa UA
+tốt, Product tốt và Monetization tốt; đồng thời nhấn mạnh tối ưu creative
+quảng cáo ảnh hưởng lớn đến chất lượng user và doanh thu.
+
+88
+00:12:56.540 --> 00:13:03.020
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+6: ROAS: Đo hiệu quả UA bằng cách nào?.
+
+89
+00:13:03.240 --> 00:13:12.440
+Hẹn gặp bạn ở bài tiếp theo: Từ Unpublished đến Terminated: Những lý do
+khiến app của bạn "bay màu". Xin ghi công toàn bộ nội dung gốc thuộc về
+tác giả Long Phan.

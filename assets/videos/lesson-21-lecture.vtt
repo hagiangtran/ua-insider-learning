@@ -1,0 +1,616 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:08.720
+Chào mừng bạn đến với bài giảng đầy đủ số 21 trong lộ trình UA Insider: Tư
+duy Data-driven thật sự là gì? Bạn nghĩ bạn đang dùng dữ liệu nhưng không
+phải.
+
+2
+00:00:08.940 --> 00:00:22.540
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:23.680 --> 00:00:27.920
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:28.140 --> 00:00:38.140
+Nhìn CPI rẻ rồi tăng tiền, thấy CPI đắt rồi tắt quảng cáo không phải là
+Data-driven — đó chỉ là phản xạ cảm tính, giống làm YouTube mà chỉ nhìn
+CTR cao mà quên đọc biểu đồ giữ chân.
+
+5
+00:00:38.360 --> 00:00:49.800
+Bài này huấn luyện bạn đọc Cohort/ROAS Dn như một UA Marketer thực thụ để
+tránh bẫy vanity metrics, chẩn đoán full phễu tìm đúng "chỗ rò tiền" và ra
+quyết định tối ưu liên phòng ban bằng số liệu.
+
+6
+00:00:50.740 --> 00:01:02.660
+Thuật ngữ số 1: Data-driven (Tư duy dựa trên dữ liệu). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Data-driven (Tư duy dựa trên dữ liệu).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+7
+00:01:02.880 --> 00:01:22.700
+Thuật ngữ số 2: CPI (Cost Per Install). Chi phí trung bình để có được 1
+lượt cài đặt app. Công thức: Tổng tiền quảng cáo ÷ Số lượt cài đặt. Giống
+'giá vốn để có 1 người đăng ký mới'. Là UA Marketer, bạn không chỉ săn CPI
+rẻ mà luôn phải đối chiếu CPI với chất lượng user (Retention, LTV) để
+tránh kéo về người dùng tải xong xóa.
+
+8
+00:01:22.920 --> 00:01:49.110
+Thuật ngữ số 3: ROAS D0 / D7 (Hoàn vốn ngày 0 / ngày 7). Tỷ lệ doanh thu
+thu về trên mỗi đồng chi cho quảng cáo. Công thức: (Doanh thu ÷ Chi phí
+quảng cáo) × 100%. Ví dụ ROAS 120% nghĩa là bỏ 100đ thu về 120đ. Thước đo
+sống còn quyết định tăng tiền (Scale) hay tắt campaign (Kill)! Luôn theo
+dõi ROAS theo mốc ngày (D0, D7, D30) để không cắt nhầm chiến dịch có lãi
+dài hạn.
+
+9
+00:01:50.050 --> 00:02:09.930
+Thuật ngữ số 4: CTR (Click-Through Rate). Tỷ lệ người bấm vào quảng cáo
+sau khi nhìn thấy nó. Công thức: (Số lượt Click ÷ Số lượt hiển thị) ×
+100%. Y hệt CTR thumbnail trên YouTube! Dùng CTR để chẩn đoán sức hút phần
+mở đầu: CTR thấp nghĩa là bạn cần viết brief cho team editor thử hook/góc
+tiếp cận mới thay vì đổ thêm tiền chạy.
+
+10
+00:02:10.150 --> 00:02:22.150
+Thuật ngữ số 5: Clickbait (Nội dung giật tít/lừa dối). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Clickbait (Nội dung giật tít/lừa dối).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+11
+00:02:22.370 --> 00:02:33.170
+Thuật ngữ số 6: Tracking link (Liên kết theo dõi). Thuật ngữ cốt lõi xuất
+hiện trực tiếp trong bài học: Tracking link (Liên kết theo dõi). Theo dõi
+kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+12
+00:02:33.390 --> 00:02:56.030
+Thuật ngữ số 7: 3s Retention / Hook Rate (Giữ chân 3 giây đầu). Tỷ lệ
+người xem dừng lại và xem ít nhất 3 giây đầu của video quảng cáo. Công
+thức: (3-Second Video Views ÷ Impressions) × 100%. Lợi thế vàng của cựu
+YouTuber/Editor! Bạn dùng Hook Rate để đọc đúng bệnh: nếu thấp, đừng vứt
+bỏ cả concept — hãy chỉ brief cho team editor làm thêm 3–5 biến thể hook 3
+giây đầu.
+
+13
+00:02:56.250 --> 00:03:07.450
+Thuật ngữ số 8: Flow/UI (Luồng trải nghiệm trong app). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Flow/UI (Luồng trải nghiệm trong app).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+14
+00:03:08.390 --> 00:03:17.990
+Trong các buổi phỏng vấn vị trí User Acquisition, khi được hỏi về thế mạnh
+bản thân, 90% ứng viên sẽ tự tin khẳng định mình có tư duy dữ liệu
+(Data-driven).
+
+15
+00:03:18.210 --> 00:03:26.050
+Nhưng khi tôi đưa ra một bảng số liệu thực tế và yêu cầu phân tích quyết
+định tiếp theo, hầu hết lại rơi vào trạng thái bối rối hoặc đưa ra những
+nhận định vô cùng bề mặt.
+
+16
+00:03:26.940 --> 00:03:35.820
+Nhiều người lầm tưởng việc mở trình quản lý quảng cáo mỗi sáng, thấy giá
+CPI tăng thì tắt chiến dịch, thấy CPI rẻ thì tăng ngân sách chính là làm
+việc dựa trên dữ liệu.
+
+17
+00:03:36.040 --> 00:03:39.640
+Thực chất, đó chỉ là phản xạ có điều kiện của một thợ chạy quảng cáo.
+
+18
+00:03:39.860 --> 00:03:44.420
+Tư duy Data-driven thực thụ trong ngành Mobile App phức tạp và sâu sắc hơn
+rất nhiều.
+
+19
+00:03:44.640 --> 00:03:50.880
+Bài viết này sẽ bóc trần những cái bẫy số liệu bề nổi và hướng dẫn bạn
+cách đọc dữ liệu như một nhà quản lý tăng trưởng thực thụ.
+
+20
+00:03:51.770 --> 00:03:56.250
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+21
+00:03:57.140 --> 00:03:59.300
+Phần tiếp theo: 1. Những cái bẫy số liệu.
+
+22
+00:03:59.520 --> 00:04:08.000
+Rất nhiều nhà quảng cáo vấp ngã vì bị ám ảnh bởi những con số hiển thị
+ngay trên bảng điều khiển của Facebook, Google hoặc Tiktok. Dưới đây là
+hai sai lầm kinh điển nhất:
+
+23
+00:04:08.220 --> 00:04:19.180
+Ám ảnh mù quáng với CPI Giá trị của người dùng mới là thứ cần tối ưu,
+không phải chi phí. Hãy lấy một ví dụ thực tế khi chạy thử nghiệm nội dung
+cho một ứng dụng chỉnh sửa ảnh AI tại thị trường Mexico.
+
+24
+00:04:19.400 --> 00:04:20.760
+Bạn có hai luồng nội dung:
+
+25
+00:04:20.980 --> 00:04:23.460
+• Nội dung A có CPI 0.05$
+
+26
+00:04:24.350 --> 00:04:26.750
+• Nội dung B có CPI 0.12$
+
+27
+00:04:27.640 --> 00:04:33.000
+Nếu chỉ nhìn số bề nổi, ai cũng sẽ dồn toàn bộ ngân sách vào chiến dịch A
+để tối đa hóa lượt tải.
+
+28
+00:04:33.220 --> 00:04:43.300
+Tuy nhiên, khi đào sâu vào hệ thống đo lường MMP trong 7 ngày tiếp theo,
+dữ liệu trả về cho thấy chiến dịch A chỉ đạt tỷ lệ hoàn vốn (ROAS D7) là
+90%, tức là đang lỗ.
+
+29
+00:04:43.520 --> 00:04:53.520
+Trong khi đó, chiến dịch B với mức giá tải đắt hơn gấp đôi lại mang về
+ROAS D7 lên tới 140%. Người chỉ nhìn số bề mặt sẽ chọn A và đốt sạch ngân
+sách.
+
+30
+00:04:53.740 --> 00:04:58.940
+Người có tư duy Data-driven sẽ chọn B, chấp nhận mua người dùng giá cao
+nhưng mang lại lợi nhuận thực tế.
+
+31
+00:04:59.830 --> 00:05:05.350
+Góc nhìn UA Marketer số 1: Thoát bẫy vanity metrics: CPI rẻ chưa chắc đã
+có lãi.
+
+32
+00:05:05.570 --> 00:05:13.490
+Trên YouTube, một thumbnail giật tít cho CTR rất cao nhưng người xem thoát
+sớm lại tạo RPM thấp hơn một video CTR vừa phải nhưng giữ chân sâu.
+
+33
+00:05:13.710 --> 00:05:31.550
+Trong UA cũng y hệt: ở case app chỉnh ảnh AI tại Mexico, creative A có CPI
+0.05$ nhìn rất mê nhưng ROAS D7 chỉ 90% (lỗ 10%); creative B có CPI 0.12$
+(đắt hơn gấp đôi) nhưng ROAS D7 đạt 140% (lãi 40%).
+
+34
+00:05:31.770 --> 00:05:36.330
+UA Marketer phân bổ tiền vào cohort sinh lời thật chứ không chạy theo CPI
+"đẹp mặt".
+
+35
+00:05:37.220 --> 00:05:43.620
+Công thức trọng tâm: ROAS D7 = (Doanh thu 7 ngày của nhóm user mới / Chi
+phí quảng cáo) × 100%.
+
+36
+00:05:43.840 --> 00:05:51.360
+Giải nghĩa: Kiểm tra xem cùng số tiền bỏ ra chạy video A hay B thì sau 7
+ngày thu về bao nhiêu % vốn (ví dụ: "tiêu 10 về mấy").
+
+37
+00:05:51.580 --> 00:06:09.570
+Ví dụ tính nhanh: Video A (CPI 0.05$): ROAS D7 = 90% → bỏ 100$ chỉ thu về
+90$ (lỗ 10$). Video B (CPI 0.12$): ROAS D7 = 140% → bỏ 100$ thu về 140$
+(lãi 40%).
+
+38
+00:06:09.790 --> 00:06:18.750
+Ý nghĩa cao thấp: Cùng một khoảng thời gian (D7), >100% là đã sinh lời;
+<100% cần xem có tiềm năng hồi vốn dài hạn hay đang đốt tiền.
+
+39
+00:06:19.740 --> 00:06:24.780
+Đây là hình minh họa số 2 trong bài viết gốc của tác giả Long Phan cho
+phần 1. Những cái bẫy số liệu.
+
+40
+00:06:25.670 --> 00:06:33.110
+Bẫy đo lường ROAS ngắn hạn và lẫn lộn doanh thu Chỉ số ROAS được định
+nghĩa là tỷ lệ doanh thu thu về so với chi phí quảng cáo đã bỏ ra.
+
+41
+00:06:33.330 --> 00:06:39.010
+Trong giới UA, mọi người thường hỏi nhau câu cửa miệng “Hôm nay tiêu 10 về
+mấy”, thực chất chính là hỏi về chỉ số này.
+
+42
+00:06:39.900 --> 00:06:47.660
+Tuy nhiên, việc chỉ nhìn vào ROAS ngày đầu tiên (D0) đối với các ứng dụng
+yêu cầu tỷ lệ giữ chân dài hạn (Retention) là một cái bẫy nguy hiểm.
+
+43
+00:06:47.880 --> 00:06:58.360
+Thêm vào đó, việc đọc dữ liệu sai cách, không phân biệt rõ ràng doanh thu
+đến từ tập người dùng mới vừa mua hay đến từ tập người dùng cũ quay lại
+cũng sẽ dẫn đến những quyết định phân bổ ngân sách hoàn toàn sai lệch.
+
+44
+00:06:59.250 --> 00:07:04.210
+Góc nhìn UA Marketer số 2: Bẫy gộp Cohort: Lẫn doanh thu user cũ vào
+campaign mới.
+
+45
+00:07:04.430 --> 00:07:11.790
+Nếu bạn làm YouTube mà lấy doanh thu từ kho video cũ cộng vào hiệu suất
+của video mới đăng thì chắc chắn đánh giá sai nội dung nào đang kéo kênh.
+
+46
+00:07:12.010 --> 00:07:21.610
+Trong UA, sai lầm kinh điển là gộp chung doanh thu người dùng cũ với người
+mới mua — hoặc phán quyết sống chết bằng ROAS ngày đầu (D0) cho những app
+cần nhiều ngày để tích lũy giá trị.
+
+47
+00:07:21.830 --> 00:07:25.430
+Luôn tách cohort chuẩn xác trên MMP trước khi quyết định scale ngân sách.
+
+48
+00:07:26.320 --> 00:07:29.760
+Phần tiếp theo: 2. Bản chất của tư duy data-driven.
+
+49
+00:07:29.980 --> 00:07:37.820
+Tư duy Data-driven trong UA không phải là đọc thuộc lòng các chỉ số độc
+lập, mà là khả năng kết nối chúng lại thành một chuỗi logic dọc theo hành
+trình người dùng.
+
+50
+00:07:38.040 --> 00:07:49.000
+Hành trình chuẩn xác của người dùng đi qua các bước: Hiển thị (Impression)
+-> Nhấp chuột (Click) -> Cửa hàng ứng dụng -> Cài đặt (Install) -> Mở ứng
+dụng lần đầu -> Hành động trong ứng dụng -> Giá trị mang lại.
+
+51
+00:07:49.890 --> 00:07:55.650
+Đây là hình minh họa số 3 trong bài viết gốc của tác giả Long Phan cho
+phần 2. Bản chất của tư duy data-driven.
+
+52
+00:07:56.540 --> 00:08:02.060
+Một người làm UA có tư duy dữ liệu sẽ soi chiếu từng điểm rơi trên phễu
+hành vi này để tìm ra lỗ hổng:
+
+53
+00:08:02.280 --> 00:08:08.440
+• Tại điểm chạm đầu tiên: Nếu tỷ lệ nhấp chuột CTR thấp, vấn đề nằm ở nội
+dung video hoặc thông điệp chưa đánh trúng nhu cầu.
+
+54
+00:08:08.660 --> 00:08:17.140
+Nếu CTR cao bất thường nhưng lượt tải cực thấp, chứng tỏ nội dung đang
+mang tính lừa dối (clickbait), người dùng vào cửa hàng thấy không đúng sự
+thật nên lập tức thoát ra.
+
+55
+00:08:18.030 --> 00:08:26.430
+• Tại khâu cài đặt: Nhấp chuột nhiều nhưng cài đặt ít có thể do liên kết
+theo dõi (tracking link) bị lỗi, kỹ thuật chuyển hướng gặp trục trặc khiến
+cửa hàng không mở lên được.
+
+56
+00:08:26.650 --> 00:08:35.130
+• Tại khâu tạo ra giá trị: Nếu giá mua người dùng rất ổn định nhưng ROAS
+vẫn thấp, điều đó đồng nghĩa với việc người dùng không tạo ra hành vi giá
+trị như xem quảng cáo hay trả phí.
+
+57
+00:08:36.020 --> 00:08:41.380
+Góc nhìn UA Marketer số 3: Chẩn đoán full phễu như soi điểm rơi trên
+YouTube Analytics.
+
+58
+00:08:41.600 --> 00:08:51.600
+Thay vì nhìn lẻ CPI, UA Marketer kết nối trọn phễu: Hiển thị → Click →
+Store → Install → Mở app → Hành động → Doanh thu để bắt đúng điểm đứt:
+
+59
+00:08:51.820 --> 00:08:55.740
+• CTR thấp: Hook/thông điệp chưa chạm nhu cầu (tương đương thumbnail yếu).
+
+60
+00:08:55.960 --> 00:09:00.360
+• CTR cao vọt nhưng Install tụt: Creative clickbait lệch hẳn trang Store.
+
+61
+00:09:00.580 --> 00:09:04.500
+• Click nhiều nhưng Install rớt kỹ thuật: Nghi ngờ lỗi tracking link hoặc
+chuyển hướng.
+
+62
+00:09:04.720 --> 00:09:12.800
+• CPI ổn mà ROAS thấp: User vào app không dùng sâu/xem ads/trả phí — cần
+kiểm tra chất lượng tệp, UX hoặc Monetization.
+
+63
+00:09:13.690 --> 00:09:21.930
+Khi bạn nhìn xuyên suốt được phễu hành vi này, dữ liệu không còn là những
+con số chết. Chúng biến thành câu chuyện kể cho bạn nghe chính xác tiền
+đang bị thất thoát ở khâu nào.
+
+64
+00:09:22.820 --> 00:09:26.180
+Phần tiếp theo: 3. Từ dữ liệu đến hành động liên phòng ban.
+
+65
+00:09:26.400 --> 00:09:33.680
+Sự khác biệt lớn nhất của một UA Lead so với một nhân viên thực thi là khả
+năng sử dụng dữ liệu để giao tiếp và điều phối nguồn lực của toàn bộ dự
+án.
+
+66
+00:09:33.900 --> 00:09:38.060
+Làm quảng cáo chỉ là một phần, tối ưu toàn bộ phễu mới là công việc cốt
+lõi.
+
+67
+00:09:38.280 --> 00:09:42.200
+Khi dữ liệu chỉ ra vấn đề, bạn không tự mình sửa hết được, bạn phải phối
+hợp:
+
+68
+00:09:43.090 --> 00:09:54.690
+Làm việc với đội ngũ Thiết kế: Dùng chỉ số tỷ lệ giữ chân người xem trong
+3 giây đầu tiên để chứng minh thông điệp mở đầu đang thất bại, yêu cầu họ
+thay đổi góc quay hoặc tiêu đề thay vì làm lại một video mới hoàn toàn.
+
+69
+00:09:55.580 --> 00:10:00.700
+Góc nhìn UA Marketer số 4: Dùng số liệu Hook Rate để brief lại đúng chỗ
+thay vì chê cảm tính.
+
+70
+00:10:00.920 --> 00:10:09.320
+Lợi thế từ nghề dựng giúp bạn giao tiếp cực mượt với team Creative: một UA
+Marketer Data-driven không bao giờ nói mơ hồ "video này chưa hay, làm lại
+cái khác".
+
+71
+00:10:09.540 --> 00:10:21.460
+Bạn đọc Hook Rate (giữ chân 3s đầu) để chỉ yêu cầu thay góc quay/tiêu đề
+0–3s và giữ nguyên phần thân hiệu quả; báo điểm rớt màn đăng ký cho
+Product; và đưa số liệu tần suất quảng cáo cho Monetization.
+
+72
+00:10:21.680 --> 00:10:24.240
+Mỗi phòng ban sửa đúng 1 nút thắt dựa trên dữ liệu.
+
+73
+00:10:25.130 --> 00:10:32.410
+Công thức trọng tâm: Tỷ lệ giữ chân 3 giây (Hook Rate) = (Số lượt xem ≥ 3
+giây / Tổng lượt hiển thị) × 100%.
+
+74
+00:10:32.630 --> 00:10:38.150
+Giải nghĩa: Đo xem trong 100 người lướt ngang video thì có bao nhiêu người
+dừng lại xem qua 3 giây đầu tiên.
+
+75
+00:10:38.370 --> 00:10:48.130
+Ví dụ tính nhanh: Video có 10.000 lượt hiển thị và 3.200 lượt xem đạt 3
+giây → Hook Rate = (3.200 / 10.000) × 100% = 32%.
+
+76
+00:10:48.350 --> 00:10:58.750
+Ý nghĩa cao thấp: Tỷ lệ càng thấp chứng tỏ cảnh mở đầu/headline chưa đủ
+dừng ngón tay (scroll-stopper); khi thử nhiều bản hook, bản có Hook Rate
+cao hơn kèm ROAS tốt là hướng nên nhân rộng.
+
+77
+00:10:59.740 --> 00:11:05.660
+Làm việc với đội ngũ Sản phẩm: Dùng dữ liệu đo lường hành vi để chứng minh
+người dùng đang thoát ứng dụng ngay tại màn hình đăng ký.
+
+78
+00:11:05.880 --> 00:11:11.880
+Đề xuất sản phẩm thay đổi luồng trải nghiệm (Flow/UI), cho phép người dùng
+dùng thử trước khi yêu cầu đăng ký.
+
+79
+00:11:12.100 --> 00:11:22.900
+Làm việc với đội ngũ Monetization: Đối với ứng dụng hiển thị quảng cáo,
+dùng dữ liệu LTV để ngồi lại tính toán việc thay đổi vị trí đặt quảng cáo
+và tần suất hiển thị sao cho không phá hỏng trải nghiệm người dùng.
+
+80
+00:11:23.790 --> 00:11:25.070
+Phần tiếp theo: Kết luận.
+
+81
+00:11:25.290 --> 00:11:28.650
+Tư duy Data-driven không phải là công việc của một cái máy tính.
+
+82
+00:11:28.870 --> 00:11:37.990
+Số liệu có thể cho bạn biết cái gì đang xảy ra, nhưng chính sự nhạy bén,
+kinh nghiệm và khả năng phân tích logic của con người mới trả lời được câu
+hỏi tại sao và phải làm gì tiếp theo.
+
+83
+00:11:38.210 --> 00:11:43.970
+Chỉ số báo cáo cuối ngày đẹp mắt nhưng người dùng không ở lại và không tạo
+ra giá trị thì chỉ là những chỉ số ảo.
+
+84
+00:11:44.190 --> 00:11:49.630
+Khi bạn kết nối được dữ liệu quảng cáo với dữ liệu sản phẩm, bạn mới thực
+sự làm chủ được dòng tiền của mình.
+
+85
+00:11:50.520 --> 00:11:59.560
+Việc đọc hiểu được sự sống còn của vòng đời người dùng sẽ đưa chúng ta đến
+một thực tế khắc nghiệt tiếp theo của ngành. Làm UA không phải là những cú
+bơm tiền ăn xổi chớp nhoáng.
+
+86
+00:11:59.780 --> 00:12:08.100
+Chúng ta sẽ cùng thảo luận về triết lý đầu tư này trong bài tiếp theo: [UA
+Insider #22] Sự thật về ngành: Làm UA là chơi game dài hạn, không phải
+đánh quả lẻ.
+
+87
+00:12:08.320 --> 00:12:15.600
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+88
+00:12:16.490 --> 00:12:19.850
+Chúng ta chốt lại bài số 21 với Tóm tắt 3 ý cốt lõi.
+
+89
+00:12:20.070 --> 00:12:33.510
+Ý thứ 1: Tư duy Data-driven trong UA là thoát khỏi bẫy vanity metrics (CPI
+rẻ, CTR cao, ROAS D0 ảo) và đánh giá campaign bằng Cohort ROAS Dn/LTV,
+tách bạch rạch ròi doanh thu của user mới với user cũ.
+
+90
+00:12:33.730 --> 00:12:49.810
+Ý thứ 2: Đọc dữ liệu phải đi xuyên suốt phễu Hiển thị → Click → Store →
+Install → Mở app → Hành động → Doanh thu để chẩn đoán chính xác điểm rò rỉ
+(hook yếu, clickbait lệch Store, lỗi tracking link hay rớt
+UX/Monetization).
+
+91
+00:12:50.030 --> 00:13:01.150
+Ý thứ 3: Con số mạnh nhất khi biến thành hành động liên phòng ban: dùng
+Hook Rate 3s để brief Creative sửa đúng đoạn mở đầu, chỉ rõ bước rơi cho
+Product và tối ưu mật độ/vị trí ads cùng Monetization.
+
+92
+00:13:02.090 --> 00:13:06.090
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+93
+00:13:06.310 --> 00:13:18.470
+Việc 1: Thiết lập quy chuẩn báo cáo đánh giá campaign theo Cohort ROAS
+D7/Dn trên MMP (tách riêng user mới khỏi user cũ), ngưng tăng/giảm tiền
+theo phản xạ cảm tính nhìn CPI rẻ hoặc ROAS D0.
+
+94
+00:13:18.690 --> 00:13:32.130
+Việc 2: Đọc full phễu định kỳ (Impression → Click → Store → Install → Open
+→ Event → Revenue) mỗi khi chỉ số lệch; kiểm tra ngay tracking link và độ
+khớp Store khi thấy CTR cao bất thường mà Install thấp.
+
+95
+00:13:32.350 --> 00:13:44.910
+Việc 3: Viết feedback cho team Creative dựa trên Hook Rate 3s (chỉ đặt sửa
+phần mở đầu 0–3s, giữ nguyên Body hiệu quả) và lưu trữ thư viện "winning
+hooks" kèm kết quả ROAS thực tế, không chỉ CTR/CPI.
+
+96
+00:13:45.130 --> 00:13:56.890
+Việc 4: Điều phối liên phòng ban khi CPI ổn nhưng ROAS kém: tổng hợp điểm
+rơi onboarding gửi Product tối ưu UI/flow và dữ liệu doanh thu/user gửi
+Monetization cân bằng tần suất hiển thị quảng cáo.
+
+97
+00:13:57.880 --> 00:14:32.230
+Câu hỏi tự kiểm tra số 1: Trong ví dụ app chỉnh sửa ảnh AI tại Mexico, tại
+sao người có tư duy Data-driven lại chọn Nội dung B (CPI 0.12$, ROAS D7
+140%) thay vì Nội dung A (CPI 0.05$, ROAS D7 90%)? Đáp án A: Vì B mang lại
+lợi nhuận thực tế (140%), còn A tuy rẻ nhưng đang lỗ 10% (90%). Đáp án B:
+Vì B chắc chắn có nhiều lượt tải hơn A. Đáp án C: Vì CPI càng cao thì
+Facebook càng ưu tiên hiển thị miễn phí. Đáp án D: Vì chỉ số ROAS D7 không
+bao giờ chính xác.
+
+98
+00:14:32.450 --> 00:14:33.890
+Bạn có 5 giây suy nghĩ.
+
+99
+00:14:39.110 --> 00:14:54.570
+Đáp án đúng là A: Vì B mang lại lợi nhuận thực tế (140%), còn A tuy rẻ
+nhưng đang lỗ 10% (90%). Giải thích: Giá trị người dùng quan trọng hơn giá
+tải. Nội dung B có CPI cao hơn nhưng tạo ra lợi nhuận thật sau 7 ngày,
+trong khi A càng chạy càng lỗ.
+
+100
+00:14:55.660 --> 00:15:18.850
+Câu hỏi tự kiểm tra số 2: Nếu một video có tỷ lệ nhấp chuột (CTR) cao bất
+thường nhưng lượt cài đặt thực tế (Install) cực thấp, nguyên nhân khả dĩ
+nhất là gì? Đáp án A: Người dùng ở thị trường đó không biết dùng điện
+thoại. Đáp án B: Ngân sách chiến dịch quá lớn. Đáp án C: Tỷ lệ giữ chân
+người dùng trong app quá cao. Đáp án D: Nội dung mang tính lừa dối
+(clickbait) khiến người dùng vào Store thấy không giống nên thoát, hoặc có
+lỗi tracking link.
+
+101
+00:15:19.070 --> 00:15:20.510
+Bạn có 5 giây suy nghĩ.
+
+102
+00:15:25.730 --> 00:15:42.050
+Đáp án đúng là D: Nội dung mang tính lừa dối (clickbait) khiến người dùng
+vào Store thấy không giống nên thoát, hoặc có lỗi tracking link. Giải
+thích: CTR cao mà Install rớt mạnh thường báo hiệu video phóng
+đại/clickbait làm hụt hẫng khi vào cửa hàng, hoặc lỗi kỹ thuật ở tracking
+link/chuyển hướng.
+
+103
+00:15:43.140 --> 00:16:05.570
+Câu hỏi tự kiểm tra số 3: Khi làm việc với đội ngũ Thiết kế/Video Editor,
+UA Lead nên dựa vào chỉ số nào để yêu cầu sửa góc quay hoặc tiêu đề mở đầu
+thay vì làm lại toàn bộ video? Đáp án A: Tổng số nhân sự của công ty. Đáp
+án B: Tỷ lệ giữ chân người xem trong 3 giây đầu tiên. Đáp án C: Dung lượng
+ổ cứng còn trống của máy dựng. Đáp án D: Tần suất hiển thị quảng cáo trong
+màn hình đăng ký.
+
+104
+00:16:05.790 --> 00:16:07.230
+Bạn có 5 giây suy nghĩ.
+
+105
+00:16:12.450 --> 00:16:24.930
+Đáp án đúng là B: Tỷ lệ giữ chân người xem trong 3 giây đầu tiên. Giải
+thích: Chỉ số giữ chân 3 giây đầu phản ánh trực tiếp sức hút của hook mở
+đầu, giúp đội Thiết kế/Editor sửa đúng điểm yếu mà không lãng phí công sức
+làm lại từ đầu.
+
+106
+00:16:26.020 --> 00:16:46.760
+Câu hỏi tự kiểm tra số 4: Hai sai lầm kinh điển khi đọc chỉ số ROAS được
+cảnh báo trong bài là gì? Đáp án A: Dùng MMP để đo lường và nhìn ROAS theo
+chuỗi phễu. Đáp án B: Tách riêng người dùng mới và người dùng cũ. Đáp án
+C: Chỉ nhìn ROAS ngày đầu (D0) với app dài hạn và lẫn lộn doanh thu giữa
+user mới với user cũ. Đáp án D: Hỏi nhau câu "Hôm nay tiêu 10 về mấy".
+
+107
+00:16:46.980 --> 00:16:48.420
+Bạn có 5 giây suy nghĩ.
+
+108
+00:16:53.640 --> 00:17:07.650
+Đáp án đúng là C: Chỉ nhìn ROAS ngày đầu (D0) với app dài hạn và lẫn lộn
+doanh thu giữa user mới với user cũ. Giải thích: Nhìn quá ngắn hạn (D0)
+hoặc cộng gộp doanh thu user cũ vào chiến dịch mới sẽ làm sai lệch hoàn
+toàn quyết định phân bổ ngân sách.
+
+109
+00:17:08.740 --> 00:17:17.700
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+21: Tư duy Data-driven thật sự là gì? Bạn nghĩ bạn đang dùng dữ liệu nhưng
+không phải.
+
+110
+00:17:17.920 --> 00:17:23.920
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

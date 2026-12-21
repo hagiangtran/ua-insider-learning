@@ -1,0 +1,581 @@
+1
+00:00:00,400 --> 00:00:08,240
+Chào mừng bạn đến với bài giảng đầy đủ số 7 trong lộ trình UA Insider: Từ
+Unpublished đến Terminated: Những lý do khiến app của bạn "bay màu".
+
+2
+00:00:08,460 --> 00:00:20,380
+Bài học này thuộc Chặng 2, trọng tâm về Dữ liệu, Tracking & Hạ tầng, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:21,520 --> 00:00:25,920
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:26,140 --> 00:00:35,180
+Bài viết giải thích 5 mức độ “bị phạt” mà một ứng dụng (app) có thể gặp
+trên Google Play và App Store — từ lỗi nhẹ nhất là tạm ẩn đến nặng nhất là
+khóa vĩnh viễn cả tài khoản.
+
+5
+00:00:35,400 --> 00:00:48,600
+Khi chuyển từ Video Editor/YouTube sang làm UA Marketer, nắm chắc 5 mức
+này giúp bạn quản trị rủi ro Policy cho cả app, tài khoản quảng cáo lẫn
+agency, đồng thời biết cách viết brief và duyệt creative an toàn cho team
+editor.
+
+6
+00:00:49,540 --> 00:00:59,940
+Thuật ngữ số 1: Unpublished (Tạm gỡ xuống). Thuật ngữ cốt lõi xuất hiện
+trực tiếp trong bài học: Unpublished (Tạm gỡ xuống). Theo dõi kỹ phần giải
+thích và ví dụ thực tế ngay bên trong bài giảng.
+
+7
+00:01:00,160 --> 00:01:10,240
+Thuật ngữ số 2: Rejected (Bị từ chối duyệt). Thuật ngữ cốt lõi xuất hiện
+trực tiếp trong bài học: Rejected (Bị từ chối duyệt). Theo dõi kỹ phần
+giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+8
+00:01:10,460 --> 00:01:20,380
+Thuật ngữ số 3: Removed (Gỡ khỏi store). Thuật ngữ cốt lõi xuất hiện trực
+tiếp trong bài học: Removed (Gỡ khỏi store). Theo dõi kỹ phần giải thích
+và ví dụ thực tế ngay bên trong bài giảng.
+
+9
+00:01:21,320 --> 00:01:31,960
+Thuật ngữ số 4: Suspended (Đình chỉ vĩnh viễn). Thuật ngữ cốt lõi xuất
+hiện trực tiếp trong bài học: Suspended (Đình chỉ vĩnh viễn). Theo dõi kỹ
+phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+10
+00:01:32,180 --> 00:01:42,980
+Thuật ngữ số 5: Terminated (Khóa toàn bộ tài khoản). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Terminated (Khóa toàn bộ tài khoản).
+Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+11
+00:01:43,200 --> 00:01:57,120
+Thuật ngữ số 6: Metadata (Tên, icon, screenshot trên store). Thuật ngữ cốt
+lõi xuất hiện trực tiếp trong bài học: Metadata (Tên, icon, screenshot
+trên store). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong
+bài giảng.
+
+12
+00:01:57,340 --> 00:02:09,900
+Thuật ngữ số 7: Trademark / Copyright (Nhãn hiệu / Bản quyền). Thuật ngữ
+cốt lõi xuất hiện trực tiếp trong bài học: Trademark / Copyright (Nhãn
+hiệu / Bản quyền). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên
+trong bài giảng.
+
+13
+00:02:10,120 --> 00:02:31,660
+Thuật ngữ số 8: Misleading content ads (Quảng cáo gây hiểu lầm). Bộ quy
+tắc của Google, Meta (Facebook), Apple, TikTok về nội dung được phép quảng
+cáo (chống lừa đảo, nút giả, nội dung 18+, bản quyền...). Giống gậy bản
+quyền/community strike trên YouTube! UA Marketer phải soát Policy ngay từ
+khâu duyệt kịch bản & video trước khi bấm chạy để bảo vệ tài khoản quảng
+cáo của cả công ty.
+
+14
+00:02:32,600 --> 00:02:37,080
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+15
+00:02:37,970 --> 00:02:45,570
+Nếu anh em làm app, chắc hẳn ít nhiều đã từng trải qua cảm giác “hoa mắt
+chóng mặt” khi nhận email từ Google hay Apple báo rằng app vừa bị gỡ.
+
+16
+00:02:45,790 --> 00:02:56,110
+Lúc mới vào nghề, mình chỉ nghĩ đơn giản: “Làm app xong, submit, duyệt,
+thế là xong.” Nhưng thực tế thì app trên store có thể rơi vào nhiều trạng
+thái khác nhau, và nếu không hiểu rõ thì rất dễ “toang”.
+
+17
+00:02:57,000 --> 00:03:04,520
+Trong bài này, mình sẽ chia sẻ 5 trạng thái phổ biến nhất mà app thường
+gặp trên Google Play và App Store, cùng với nguyên nhân và cách xử lý.
+
+18
+00:03:04,740 --> 00:03:09,380
+Đọc xong, ít nhất anh em sẽ hình dung được: lúc nào còn cứu được, lúc nào
+hết đường cứu.
+
+19
+00:03:10,270 --> 00:03:17,070
+Góc nhìn UA Marketer số 1: Unpublished & Rejected giống như video YouTube
+để Riêng tư hoặc lỗi kiểm duyệt lúc upload.
+
+20
+00:03:17,290 --> 00:03:27,370
+Hai mức đầu (Unpublished và Rejected) đều vẫn “cứu được”. Unpublished
+giống như bạn tự chuyển một video YouTube sang Riêng tư để sửa mô tả hoặc
+thay thumbnail — kênh vẫn an toàn.
+
+21
+00:03:27,590 --> 00:03:33,990
+Rejected giống lúc upload bị nền tảng trả về kèm ghi chú “sai mô tả /
+thiếu thông tin / file lỗi” trước khi công khai.
+
+22
+00:03:34,210 --> 00:03:45,090
+Là UA Marketer, bạn cần phối hợp đội ASO/PO rà soát kỹ metadata,
+screenshot và video preview để không làm trễ lịch launch campaign chỉ vì
+những lỗi kiểm duyệt nhỏ này.
+
+23
+00:03:45,980 --> 00:03:50,060
+Đây là trạng thái “nhẹ nhàng” nhất. App biến mất khỏi store nhưng vẫn còn
+trong tài khoản.
+
+24
+00:03:50,280 --> 00:03:51,480
+Vì sao xảy ra?
+
+25
+00:03:51,700 --> 00:03:55,940
+• Thường là do team/aso tự gỡ: ví dụ muốn tạm ngưng để chỉnh sửa, test.
+
+26
+00:03:56,830 --> 00:04:04,910
+• Store yêu cầu: hay gặp nhất là thiếu privacy policy, screenshot sai
+guideline, metadata không đúng, hoặc app crash nhiều khi review.
+
+27
+00:04:05,130 --> 00:04:11,370
+Có cứu được không?Có. Với unpublished thì chuyện đơn giản, fix xong thì
+publish lại bình thường. Không ảnh hưởng account.
+
+28
+00:04:12,260 --> 00:04:16,020
+Phần tiếp theo: 2. Rejected – Chưa kịp lên store đã bị từ chối.
+
+29
+00:04:16,240 --> 00:04:24,240
+Đây là tình huống hay gặp với App Store (Apple), vì bên này review cực kỳ
+khắt khe. Google Play cũng có rejected khi submit app mới hoặc bản update.
+
+30
+00:04:25,130 --> 00:04:31,690
+Đây là hình minh họa số 2 trong bài viết gốc của tác giả Long Phan cho
+phần 2. Rejected – Chưa kịp lên store đã bị từ chối.
+
+31
+00:04:32,580 --> 00:04:33,540
+Nguyên nhân thường gặp:
+
+32
+00:04:33,760 --> 00:04:36,960
+• App sơ sài, chưa đủ tính năng (webview app, app rác).
+
+33
+00:04:37,180 --> 00:04:41,260
+• Metadata sai: tên app, icon, screenshot không phản ánh đúng chức năng.
+
+34
+00:04:42,150 --> 00:04:43,990
+• Crash ngay khi reviewer test.
+
+35
+00:04:44,210 --> 00:04:46,210
+• Thiếu mô tả quyền (permissions).
+
+36
+00:04:46,430 --> 00:04:53,390
+Có cứu được không?Có. Apple/Google sẽ gửi lý do reject khá rõ. Team chỉ
+cần fix theo feedback và submit lại là được.
+
+37
+00:04:54,280 --> 00:05:00,440
+Góc nhìn UA Marketer số 2: Removed là “thẻ vàng” — UA phải tạm dừng ngân
+sách kịp thời và truy nguồn vi phạm.
+
+38
+00:05:00,660 --> 00:05:14,900
+Khác với Rejected (chưa kịp lên sóng), Removed xảy ra khi app ĐÃ chạy ngon
+lành rồi đột ngột bị rút khỏi store — giống một video YouTube đang kiếm
+view thì bị báo bản quyền (logo, thương hiệu nổi tiếng, nội dung clone)
+hoặc chứa quảng cáo che nút bấm, hiện quá dày.
+
+39
+00:05:15,120 --> 00:05:29,710
+Khi thấy tín hiệu Removed, việc đầu tiên của UA Marketer là tạm dừng/điều
+tiết các chiến dịch trỏ vào app để không đốt tiền vô ích, rồi phối hợp PO,
+Dev và team editor xử lý đúng điểm vi phạm trước khi resubmit (tái phạm
+nhiều lần rất dễ leo lên Suspended).
+
+40
+00:05:30,600 --> 00:05:32,840
+Đây là trạng thái khiến nhiều anh em bối rối:
+
+41
+00:05:33,060 --> 00:05:35,380
+“App đang chạy ngon mà, sao tự dưng bị gỡ?”
+
+42
+00:05:35,600 --> 00:05:36,560
+Nguyên nhân thường gặp:
+
+43
+00:05:37,450 --> 00:05:43,770
+• Bản quyền/trademark: dùng logo, tên, nội dung liên quan thương hiệu khác
+(ví dụ: clone TikTok, YouTube downloader).
+
+44
+00:05:43,990 --> 00:05:48,630
+• Ads vi phạm guideline: ví dụ interstitial ads che mất nút bấm, hoặc hiện
+quá dày.
+
+45
+00:05:48,850 --> 00:05:52,210
+• Nội dung nhạy cảm: chưa đến mức suspended nhưng đủ để bị nhắc nhở.
+
+46
+00:05:53,100 --> 00:06:01,420
+Có cứu được không?Có thể. Removed thường là “thẻ vàng”. Dev có thể chỉnh
+sửa, giải trình, submit lại. Nhưng nếu tái phạm nhiều lần → dễ bị
+suspended.
+
+47
+00:06:02,310 --> 00:06:08,230
+Góc nhìn UA Marketer số 3: Suspended là “thẻ đỏ” xóa sổ toàn bộ công sức
+build app và lịch sử máy học UA.
+
+48
+00:06:08,450 --> 00:06:14,210
+Khi bị Suspended, app biến mất hoàn toàn và gần như không thể khôi phục
+(tỷ lệ kháng nghị thành công rất thấp).
+
+49
+00:06:14,430 --> 00:06:24,830
+Nguyên nhân thường là vi phạm nghiêm trọng: nội dung cấm (cờ bạc, tình
+dục, thuốc, ngôn từ thù ghét), quảng cáo lạm dụng bắt buộc bấm mới dùng
+được, clone app hàng loạt hoặc gian lận traffic/install giả.
+
+50
+00:06:25,050 --> 00:06:34,250
+Với UA Marketer, quản trị rủi ro ngay từ khâu chọn nguồn traffic sạch
+(tránh network bẩn/fraud) và kiểm duyệt nội dung đầu vào quan trọng không
+kém việc tối ưu CPI.
+
+51
+00:06:35,140 --> 00:06:40,820
+Đây mới là trạng thái “thốn” thực sự. App bị suspend thì coi như biến mất
+hoàn toàn khỏi store, không thể đưa trở lại.
+
+52
+00:06:41,710 --> 00:06:48,190
+Đây là hình minh họa số 3 trong bài viết gốc của tác giả Long Phan cho
+phần 4. Suspended – Đình chỉ vĩnh viễn (mất app).
+
+53
+00:06:49,080 --> 00:06:50,040
+Nguyên nhân thường gặp:
+
+54
+00:06:50,260 --> 00:06:53,860
+• Nội dung cấm tuyệt đối: gambling, sex, thuốc, hate speech…
+
+55
+00:06:54,080 --> 00:06:57,760
+• Ads lạm dụng: quảng cáo che nội dung, bắt buộc click mới dùng được app.
+
+56
+00:06:58,650 --> 00:07:01,770
+• Clone app hàng loạt: Google/Apple phát hiện spam.
+
+57
+00:07:01,990 --> 00:07:05,030
+• Fraud: traffic giả, incentive install không đúng chính sách.
+
+58
+00:07:05,250 --> 00:07:11,890
+Có cứu được không?Không. Suspended đồng nghĩa với việc app đó đi luôn. Dev
+có thể kháng nghị, nhưng tỉ lệ thành công cực thấp.
+
+59
+00:07:12,780 --> 00:07:17,740
+Nguy hiểm hơn: Nếu nhiều app trong cùng account bị suspend → nguy cơ
+terminated cả account.
+
+60
+00:07:18,630 --> 00:07:24,390
+Góc nhìn UA Marketer số 4: Một chiến dịch chạy misleading ads có thể kéo
+sập cả “kênh tổng” của công ty.
+
+61
+00:07:24,610 --> 00:07:34,370
+Terminated là mức án nặng nhất: mất toàn bộ tài khoản developer và toàn bộ
+app đi kèm, gần như không cứu được — tương đương bay luôn cả mạng lưới
+kênh YouTube chứ không chỉ mất 1 video.
+
+62
+00:07:34,590 --> 00:07:39,230
+Bài viết nhấn mạnh Google đặc biệt nhạy cảm với content ads misleading
+(quảng cáo gây hiểu lầm).
+
+63
+00:07:39,450 --> 00:07:49,690
+Là người lên brief và duyệt creative, UA Marketer tuyệt đối không vì áp
+lực kéo CTR/CPI ngắn hạn mà đặt đề bài kiểu “hứa lố tính năng không có
+thật” cho team editor.
+
+64
+00:07:50,580 --> 00:07:56,900
+Đây là trạng thái tệ nhất, còn đúng mỗi cái nịt thôi. Store khóa toàn bộ
+developer account, xóa tất cả app đi kèm.
+
+65
+00:07:57,790 --> 00:08:03,870
+Đây là hình minh họa số 4 trong bài viết gốc của tác giả Long Phan cho
+phần 5. Terminated – Mất luôn tài khoản.
+
+66
+00:08:04,760 --> 00:08:05,480
+Nguyên nhân:
+
+67
+00:08:05,700 --> 00:08:07,300
+• Liên tục vi phạm policy.
+
+68
+00:08:07,520 --> 00:08:10,480
+• Nhiều app trong account bị suspended/removed.
+
+69
+00:08:11,370 --> 00:08:16,650
+• Gian lận, bypass billing, chạy content ads midleading (Google đặc biệt
+nhạy cảm với vụ này).
+
+70
+00:08:16,870 --> 00:08:22,070
+Có cứu được không?Rất khó, gần như là không. Một khi bị terminated, team
+phải mở account mới
+
+71
+00:08:22,960 --> 00:08:25,360
+Phần tiếp theo: Làm sao để không “chết oan”?.
+
+72
+00:08:25,580 --> 00:08:34,140
+Trải nghiệm cá nhân trong quá trình làm nghề, mình đã rút ra được một bài
+học xương máu: app bay hay account mất không phải chuyện may rủi, mà
+thường bắt nguồn từ cách mình tiếp cận thị trường.
+
+73
+00:08:34,360 --> 00:08:41,960
+Nhìn rộng ra, việc Google và Apple liên tục siết policy không phải để làm
+khó anh em, mà để bảo vệ người dùng và giữ cho hệ sinh thái app “sạch”
+hơn.
+
+74
+00:08:42,180 --> 00:08:47,460
+Người dùng ngày càng khó tính, họ không chấp nhận app rác, app clone hay
+quảng cáo chen ngang trải nghiệm nữa.
+
+75
+00:08:47,680 --> 00:08:49,840
+Điều này đồng nghĩa với một thực tế rõ ràng:
+
+76
+00:08:50,730 --> 00:08:55,770
+• Những team chạy theo kiểu ăn xổi, spam app, clone tính năng… sẽ dần biến
+mất khỏi cuộc chơi.
+
+77
+00:08:55,990 --> 00:09:04,950
+• Ngược lại, những team nào làm app tử tế, tính năng xịn, hữu ích, mang
+lại giá trị thật cho người dùng thì càng về sau càng có lợi thế, vì thị
+trường sẽ tự thanh lọc bớt đối thủ “rác”.
+
+78
+00:09:05,170 --> 00:09:15,330
+Nói thẳng ra, đây không còn chỉ là câu chuyện một app bị gỡ hay một
+account bị suspend. Nó là xu hướng tất yếu: ai đi nghiêm túc, hiểu luật
+chơi và chấp nhận đầu tư dài hạn thì mới trụ lại được.
+
+79
+00:09:16,220 --> 00:09:19,740
+| Luật chơi ngày càng khó, nhưng cũng công bằng hơn cho những người làm tử
+tế.
+
+80
+00:09:20,630 --> 00:09:21,990
+Phần tiếp theo: Kết luận.
+
+81
+00:09:22,210 --> 00:09:26,850
+Làm app trên store giống như chơi một trò chơi dài hạn. Muốn chơi lâu thì
+phải hiểu “luật chơi”.
+
+82
+00:09:27,070 --> 00:09:39,950
+Biết 5 trạng thái của app: Unpublished – Rejected – Removed – Suspended –
+Terminated, các bạn sẽ bớt hoang mang khi nhận email từ store, và quan
+trọng hơn, biết cách phòng tránh để không “bay màu” cả app lẫn account.
+
+83
+00:09:40,840 --> 00:09:48,600
+Nếu bạn có câu hỏi hay từng gặp tình huống thực tế (bị removed, suspended,
+hay thậm chí terminated), cứ để lại comment hoặc nhắn cho mình.
+
+84
+00:09:48,820 --> 00:09:52,420
+Biết đâu kinh nghiệm của các bạn sẽ giúp người khác tránh được “cú đau”
+tương tự.
+
+85
+00:09:52,640 --> 00:09:59,840
+Ở bài tiếp theo, có thể mình sẽ chia sẻ về Policy Ads của Google – phần mà
+hầu hết các bạn làm UA đều dễ dính lỗi. Hẹn gặp lại!
+
+86
+00:10:00,730 --> 00:10:03,450
+Chúng ta chốt lại bài số 7 với Tóm tắt 3 ý cốt lõi.
+
+87
+00:10:03,670 --> 00:10:21,430
+Ý thứ 1: App trên Google Play và App Store có 5 trạng thái từ nhẹ đến
+nặng: Unpublished (tạm gỡ, nhẹ nhất) → Rejected (chưa live đã bị từ chối)
+→ Removed (từng live, bị rút xuống như thẻ vàng) → Suspended (đình chỉ
+vĩnh viễn app) → Terminated (khóa toàn bộ tài khoản và mọi app).
+
+88
+00:10:21,650 --> 00:10:38,210
+Ý thứ 2: Với UA Marketer, các rủi ro lớn nhất liên quan trực tiếp đến công
+việc hàng ngày gồm: briefing/duyệt creative gây hiểu lầm (misleading ads),
+metadata/screenshot lệch sự thật, vi phạm bản quyền/trademark (logo, tên
+thương hiệu) và traffic bẩn/gian lận install.
+
+89
+00:10:38,430 --> 00:10:50,270
+Ý thứ 3: Google và Apple siết luật để lọc app rác và bảo vệ người dùng;
+một UA Marketer bền vững phải biết bảo vệ tài khoản công ty/agency như bảo
+vệ tài sản cốt lõi chứ không chạy theo thủ thuật ngắn hạn.
+
+90
+00:10:51,210 --> 00:10:55,130
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+91
+00:10:55,350 --> 00:11:07,110
+Việc 1: Xây dựng checklist Policy dùng chung khi viết brief và duyệt
+creative của team editor: cấm logo/thương hiệu chưa xin phép, cấm nội dung
+nhạy cảm và tuyệt đối không phóng đại tính năng app không có (misleading
+ads).
+
+92
+00:11:07,330 --> 00:11:21,170
+Việc 2: Trước mỗi đợt launch campaign mới, kiểm tra chéo với đội ASO/PO để
+đảm bảo metadata, screenshot và video preview trên store đồng nhất với
+tính năng thật, giảm rủi ro Unpublished hoặc Rejected làm trễ lịch chạy
+ads.
+
+93
+00:11:21,390 --> 00:11:35,150
+Việc 3: Lập sẵn quy trình ứng phó khẩn cấp (playbook) cùng PO, Dev và
+AM/agency: khi app bị Removed thì ai tắt/giảm ngân sách UA, ai rà nguyên
+nhân (trademark, ads trong app hay traffic), ai chuẩn bị bản sửa để
+resubmit.
+
+94
+00:11:35,370 --> 00:11:48,650
+Việc 4: Kiểm soát chặt chất lượng nguồn traffic (chọn ad network uy tín,
+theo dõi dấu hiệu fraud/install giả trên MMP) vì gian lận traffic không
+chỉ đốt ngân sách mà còn đẩy app tới mức Suspended hoặc Terminated cả tài
+khoản.
+
+95
+00:11:49,640 --> 00:12:04,830
+Câu hỏi tự kiểm tra số 1: Trạng thái nào trên store cho phép app biến mất
+khỏi cửa hàng nhưng vẫn còn trong tài khoản, sửa xong đăng lại bình thường
+và KHÔNG ảnh hưởng account? Đáp án A: Unpublished. Đáp án B: Removed. Đáp
+án C: Suspended. Đáp án D: Terminated.
+
+96
+00:12:05,050 --> 00:12:06,490
+Bạn có 5 giây suy nghĩ.
+
+97
+00:12:11,710 --> 00:12:25,790
+Đáp án đúng là A: Unpublished. Giải thích: Unpublished là trạng thái nhẹ
+nhất: app tạm gỡ khỏi store (do team tự gỡ hoặc lỗi nhỏ như thiếu privacy
+policy, screenshot sai guideline), sửa xong publish lại bình thường và
+không ảnh hưởng tài khoản.
+
+98
+00:12:26,880 --> 00:12:49,930
+Câu hỏi tự kiểm tra số 2: Điểm khác biệt chính giữa Rejected và Removed là
+gì? Đáp án A: Rejected chỉ xảy ra trên Google Play, Removed chỉ xảy ra
+trên App Store. Đáp án B: Rejected là chưa kịp lên store đã bị từ chối;
+Removed là app từng live rồi bị gỡ xuống. Đáp án C: Rejected mất luôn tài
+khoản, còn Removed chỉ mất một app. Đáp án D: Rejected do bản quyền,
+Removed do app bị crash lúc test.
+
+99
+00:12:50,150 --> 00:12:51,510
+Bạn có 5 giây suy nghĩ.
+
+100
+00:12:56,730 --> 00:13:11,490
+Đáp án đúng là B: Rejected là chưa kịp lên store đã bị từ chối; Removed là
+app từng live rồi bị gỡ xuống. Giải thích: Rejected xảy ra ngay khi submit
+app mới hoặc bản update (chưa live). Removed là app đã từng live trên
+store nhưng bị gỡ xuống như một 'thẻ vàng' cảnh cáo.
+
+101
+00:13:12,580 --> 00:13:36,290
+Câu hỏi tự kiểm tra số 3: Theo bài viết, hành vi nào dễ khiến app bị đẩy
+thẳng lên mức Suspended (đình chỉ vĩnh viễn)? Đáp án A: Thiếu mô tả quyền
+(permissions) khi gửi duyệt lần đầu. Đáp án B: Đội ASO tự tạm gỡ app xuống
+để test giao diện mới. Đáp án C: Nội dung cấm tuyệt đối (gambling,
+sex...), ads lạm dụng, clone spam hoặc fraud traffic giả. Đáp án D: Quên
+cập nhật màu nền screenshot cho đồng bộ với mùa lễ.
+
+102
+00:13:36,510 --> 00:13:38,030
+Bạn có 5 giây suy nghĩ.
+
+103
+00:13:43,250 --> 00:13:59,240
+Đáp án đúng là C: Nội dung cấm tuyệt đối (gambling, sex...), ads lạm dụng,
+clone spam hoặc fraud traffic giả. Giải thích: Suspended xảy ra với các vi
+phạm nghiêm trọng như nội dung cấm tuyệt đối, quảng cáo lạm dụng bắt buộc
+click, clone app hàng loạt hoặc gian lận traffic/install giả.
+
+104
+00:14:00,330 --> 00:14:28,570
+Câu hỏi tự kiểm tra số 4: Tại sao UA Marketer tuyệt đối không nên viết
+brief quảng cáo gây hiểu lầm (misleading content ads) chỉ để kéo CTR/CPI
+ngắn hạn? Đáp án A: Vì Google không cho phép dùng video làm quảng cáo app.
+Đáp án B: Vì video sẽ tự động bị giảm độ phân giải xuống 480p. Đáp án C:
+Vì chỉ làm tăng chi phí render video của team editor. Đáp án D: Vì Google
+đặc biệt nhạy cảm với misleading ads, dễ kéo theo vi phạm nặng và nguy cơ
+Terminated cả tài khoản.
+
+105
+00:14:28,790 --> 00:14:30,390
+Bạn có 5 giây suy nghĩ.
+
+106
+00:14:35,610 --> 00:14:50,830
+Đáp án đúng là D: Vì Google đặc biệt nhạy cảm với misleading ads, dễ kéo
+theo vi phạm nặng và nguy cơ Terminated cả tài khoản. Giải thích: Trong
+mục Terminated, bài viết nêu rõ chạy content ads misleading là một trong
+các nguyên nhân khiến tài khoản có nguy cơ bị khóa vĩnh viễn toàn bộ.
+
+107
+00:14:51,920 --> 00:15:00,080
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+7: Từ Unpublished đến Terminated: Những lý do khiến app của bạn "bay màu".
+
+108
+00:15:00,300 --> 00:15:07,580
+Hẹn gặp bạn ở bài tiếp theo: User journey: Vì sao app của bạn chưa được
+tải xuống?. Xin ghi công toàn bộ nội dung gốc thuộc về tác giả Long Phan.

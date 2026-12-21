@@ -1,0 +1,544 @@
+1
+00:00:00,450 --> 00:00:06,930
+Chào mừng bạn đến với bài giảng đầy đủ số 13 trong lộ trình UA Insider:
+Learning Phase — Hãy để AI làm việc của nó.
+
+2
+00:00:07,170 --> 00:00:20,450
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ nguyên trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm
+phần phân tích góc nhìn UA Marketer dành cho người chuyển ngành từ YouTube
+và Video Editor.
+
+3
+00:00:21,840 --> 00:00:26,080
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:26,320 --> 00:00:32,960
+Khi một chiến dịch mới chạy ngày đầu thấy CPI đắt đỏ và lỗ nặng, phản xạ
+bản năng là tắt camp hoặc hối team Editor sửa video gấp.
+
+5
+00:00:33,200 --> 00:00:46,620
+Thực tế trên Google Ads, đó là giai đoạn học việc bắt buộc, gọi là
+Learning Phase, để AI thử nghiệm tệp người dùng và tổ hợp creative. Hiểu
+đúng điều này giúp UA Marketer giữ cái đầu lạnh, không phá hỏng dữ liệu
+máy học hay bắt team dựng render lại vô ích.
+
+6
+00:00:47,710 --> 00:00:53,310
+Chúng ta điểm qua 5 thuật ngữ quan trọng xuất hiện trong bài. Đầu tiên là
+Learning Phase, hay Giai đoạn máy học.
+
+7
+00:00:53,550 --> 00:01:10,030
+Đây là khoảng thời gian đầu để thuật toán AI tìm hiểu xem nhóm người nào
+hợp với quảng cáo của bạn, thường cần khoảng 50 sự kiện tối ưu trong 7
+ngày trên Meta. Với người chạy ads, kỷ luật thép là đừng táy máy sửa ngân
+sách, bid hoặc tắt bật campaign liên tục khi thuật toán chưa học xong, vì
+nó sẽ reset lại từ đầu.
+
+8
+00:01:10,270 --> 00:01:34,620
+Thứ hai là Target CPA và Target ROAS — hai chiến lược đặt giá thầu mục
+tiêu tự động. Trong đó Target ROAS, hay tROAS, là mức doanh thu trên chi
+phí quảng cáo mục tiêu bạn nhập vào trình quản lý quảng cáo để AI tự chọn
+những người dùng có khả năng mang lại doanh thu đạt ngưỡng đó. Đặt mục
+tiêu càng cao thì AI càng kén khách và camp dễ không tiêu được tiền. Đặt
+vừa phải hoặc hạ nhẹ giúp camp cắn tiền và gom dữ liệu nhanh hơn ở giai
+đoạn test.
+
+9
+00:01:34,860 --> 00:01:54,980
+Thứ ba là CPI, viết tắt của Cost Per Install, tức chi phí trung bình để có
+được 1 lượt cài đặt app, tính bằng tổng tiền quảng cáo chia cho số lượt
+cài đặt. Giống như giá vốn để có 1 người đăng ký mới trên YouTube, UA
+Marketer không chỉ săn CPI rẻ mà luôn phải đối chiếu CPI với chất lượng
+user như Retention và LTV để tránh kéo về người dùng tải xong rồi xóa.
+
+10
+00:01:56,070 --> 00:02:15,410
+Thứ tư là MMP, tức Mobile Measurement Partner — đối tác đo lường bên thứ
+ba độc lập như AppsFlyer, Adjust hay Singular, đứng giữa xác nhận lượt cài
+đặt và doanh thu đến từ kênh quảng cáo nào. Đây là công cụ làm việc hằng
+ngày của UA Marketer để chống đếm trùng và phát hiện gian lận, thay vì chỉ
+nhìn số liệu tự báo của Facebook hay TikTok.
+
+11
+00:02:15,650 --> 00:02:35,190
+Thứ năm là Sự kiện chuyển đổi, hay Conversion Event. Đây là các hành động
+quan trọng của người dùng trong app, ví dụ như cài đặt, dùng thử, mua hàng
+hoặc xem quảng cáo, được đánh dấu là sự kiện chính để gửi tín hiệu về
+Google Ads cho AI tối ưu. Khi kết nối chuẩn giữa app, Firebase hoặc MMP và
+nền tảng quảng cáo, AI mới có dữ liệu thật để học đúng hướng.
+
+12
+00:02:36,380 --> 00:02:40,300
+Bây giờ chúng ta bước vào nguyên văn bài viết gốc của tác giả Long Phan
+trên Substack.
+
+13
+00:02:40,540 --> 00:02:45,900
+Chiến dịch mới vừa khởi chạy, ngân sách bốc hơi, CPI cao gấp ba lần bình
+thường, lợi nhuận âm hoàn toàn.
+
+14
+00:02:46,140 --> 00:02:51,980
+Đây không phải sự cố, đây là Learning Phase. Và cách bạn phản ứng trong
+giai đoạn này sẽ quyết định chiến dịch sống hay chết.
+
+15
+00:02:52,970 --> 00:02:55,530
+Phần mở đầu có tiêu đề: Cái Bẫy Tâm Lý Kinh Điển Nhất.
+
+16
+00:02:55,770 --> 00:03:03,370
+Điều gì kinh khủng nhất vào mỗi buổi sáng? Khi bạn mở báo cáo lên, thấy
+ngân sách tăng rất nhiều, CPI cao gấp ba lần mức bình thường, lợi nhuận
+âm.
+
+17
+00:03:03,610 --> 00:03:08,730
+Bản năng đầu tiên của bạn là gì? Chỉnh sửa giá thầu, hạ ngân sách, hoặc
+tắt chiến dịch để cắt lỗ.
+
+18
+00:03:08,970 --> 00:03:20,330
+Nếu bạn làm vậy, bạn vừa tự tay giết chết chiến dịch của mình. Bởi vì
+những gì bạn đang chứng kiến không phải thất bại, đó là học phí bắt buộc
+phải trả cho AI. Lưu ý quan trọng của tác giả: điều này chỉ áp dụng cho
+kênh Google Ads.
+
+19
+00:03:20,570 --> 00:03:29,050
+Bài viết này sẽ phân tích chi tiết giai đoạn khó khăn nhất của một chiến
+dịch, giúp bạn hiểu hệ thống đang làm gì với tiền của mình và cách vượt
+qua mà không phá hỏng mọi nỗ lực tối ưu.
+
+20
+00:03:30,040 --> 00:03:41,960
+Đây là hình minh họa mở đầu từ bài viết gốc của Long Phan về giai đoạn máy
+học, Learning Phase, trong mảng Mobile Marketing. Ngay sau đây, hãy tạm
+dừng một nhịp để đọc góc nhìn UA Marketer dành cho người chuyển ngành từ
+YouTube và Video Editor.
+
+21
+00:03:42,950 --> 00:03:47,910
+Hộp giải thích đầu tiên từ góc nhìn UA Marketer: Đừng hoảng khi 48 giờ đầu
+số xấu.
+
+22
+00:03:48,150 --> 00:03:58,470
+Hồi làm YouTube, bạn đều biết khi vừa đăng một video mới, thuật toán phải
+thả thử cho nhiều nhóm khán giả ngẫu nhiên trước khi tìm đúng tệp fan, nên
+những giờ đầu CTR và retention thường nhảy loạn xạ.
+
+23
+00:03:58,710 --> 00:04:04,950
+Google Ads cũng y hệt: AI chưa biết ai sẽ cài app của bạn, nên phải test
+rộng và chấp nhận giá đắt để mua dữ liệu.
+
+24
+00:04:05,190 --> 00:04:14,710
+Việc của UA Marketer lúc này là theo dõi tracking ổn định và ghi log chi
+phí, không bấm tắt camp hay nhắn tin bắt Editor cắt lại video chỉ vì số 2
+ngày đầu còn lỗ.
+
+25
+00:04:15,700 --> 00:04:20,500
+Cùng xem công thức đầu tiên của bài: CPI bằng tổng chi phí quảng cáo chia
+cho tổng lượt cài đặt.
+
+26
+00:04:20,740 --> 00:04:24,580
+Giải nghĩa: đây là chi phí trung bình bạn phải trả để có 1 người tải app.
+
+27
+00:04:24,820 --> 00:04:31,300
+Ví dụ tính nhanh: bạn tiêu 100 đô trong ngày đầu, thu được 50 lượt tải,
+vậy CPI bằng 2 đô cho mỗi lượt cài đặt.
+
+28
+00:04:31,540 --> 00:04:41,460
+Về ý nghĩa cao thấp: trong Learning Phase, CPI thường vọt cao gấp 2 đến 3
+lần bình thường rồi mới hạ dần khi AI học xong. Vì vậy bạn chỉ nên đánh
+giá video sau khi đã có đủ dữ liệu.
+
+29
+00:04:42,550 --> 00:04:45,270
+Chúng ta sang mục 1: Bản Chất Của Giai Đoạn Máy Học.
+
+30
+00:04:45,510 --> 00:04:58,590
+Khi bạn chuyển sang các chiến lược đặt giá thầu tự động như Target CPA hay
+Target ROAS, bạn đang giao quyền quyết định cho AI của nền tảng. Nhưng AI
+không phải nhà tiên tri, nó không biết ngay lập tức ai là người dùng sẵn
+sàng nạp tiền vào ứng dụng của bạn.
+
+31
+00:04:58,830 --> 00:05:12,760
+Để tìm ra tệp khách hàng đó, hệ thống bắt buộc phải trải qua Learning
+Phase. Trong giai đoạn này, thuật toán liên tục thử nghiệm hàng ngàn tổ
+hợp biến số: phân phối đến các tệp đối tượng khác nhau, hiển thị ở nhiều
+vị trí đa dạng, kết hợp chéo tiêu đề, mô tả, hình ảnh và video.
+
+32
+00:05:13,650 --> 00:05:18,610
+Hình minh họa số 2 thể hiện trực quan cảnh AI đang xoay và thử nghiệm hàng
+ngàn tổ hợp biến số.
+
+33
+00:05:18,850 --> 00:05:25,410
+Hệ thống sẵn sàng trả giá thầu rất cao cho những lượt nhấp đầu tiên, chỉ
+để thu thập dữ liệu về hành vi người dùng sau khi cài đặt.
+
+34
+00:05:25,650 --> 00:05:34,930
+Đó là lý do bạn thấy chi phí tăng đột biến, lưu lượng biến động mạnh và
+lợi nhuận đi xuống. Tiền của bạn trong giai đoạn này không phải chi phí
+mua người dùng, mà là học phí trả cho AI.
+
+35
+00:05:36,020 --> 00:05:40,580
+Mục 2: Thời Gian Và Điều Kiện Tốt Nghiệp. Một chiến dịch không thể ở mãi
+trạng thái học việc.
+
+36
+00:05:40,820 --> 00:05:50,500
+Theo tiêu chuẩn, Learning Phase thường kéo dài tối đa 7 ngày. Với các
+chiến dịch tối ưu sự kiện sâu như Purchase hay Subscription, thời gian này
+có thể kéo dài đến 14 đến 30 ngày.
+
+37
+00:05:50,740 --> 00:06:00,980
+Quan trọng hơn, hệ thống không đếm thời gian bằng ngày mà bằng dữ liệu
+chuyển đổi. Để vẽ ra được mô hình phân phối chuẩn xác, thuật toán cần thu
+thập khoảng 15 đến 50 sự kiện chuyển đổi trong một khung thời gian ngắn.
+
+38
+00:06:01,220 --> 00:06:10,820
+Nếu bạn đặt mục tiêu quá khó, ngân sách quá thấp hoặc tệp đối tượng quá
+hẹp, hệ thống sẽ không nhận đủ dữ liệu. Chiến dịch bị kẹt vĩnh viễn trong
+trạng thái học và không bao giờ ổn định hiệu suất.
+
+39
+00:06:11,810 --> 00:06:15,890
+Góc nhìn UA Marketer số 2: AI đếm bằng sự kiện, không đếm bằng ngày.
+
+40
+00:06:16,130 --> 00:06:27,090
+Giống như thuật toán YouTube cần đủ lượt click và watch time để định hình
+tệp khán giả cho video, AI quảng cáo cần 15 đến 50 sự kiện chuyển đổi như
+install, trial hay purchase để vẽ xong chân dung người mua.
+
+41
+00:06:27,330 --> 00:06:35,650
+Nếu UA đặt Target ROAS quá gắt ngay từ đầu hoặc ngân sách ngày quá nhỏ
+không mua nổi đủ sự kiện, chiến dịch sẽ kẹt ở Learning Phase mãi mãi.
+
+42
+00:06:35,890 --> 00:06:44,130
+Lợi thế hiểu video của bạn giúp soát sớm xem creative đã nói rõ công dụng
+app chưa, đồng thời kiểm tra MMP để đảm bảo dữ liệu chuyển đổi đổ về đúng.
+
+43
+00:06:45,120 --> 00:06:51,680
+Công thức thứ hai: Target ROAS phần trăm bằng doanh thu từ quảng cáo chia
+cho chi phí quảng cáo, rồi nhân với 100 phần trăm.
+
+44
+00:06:51,920 --> 00:06:55,840
+Giải nghĩa: đây là tỷ lệ doanh thu thu về trên mỗi đồng tiền quảng cáo chi
+ra.
+
+45
+00:06:56,080 --> 00:07:03,040
+Ví dụ tính nhanh: bạn chi 100 đô, người dùng mua gói và xem ads tạo ra 120
+đô, vậy ROAS đạt 120 phần trăm.
+
+46
+00:07:03,280 --> 00:07:12,640
+Ý nghĩa cao thấp: ROAS trên 100 phần trăm là hòa vốn trở lên, chưa trừ chi
+phí vận hành. Đặt mục tiêu ROAS quá cao ngay từ đầu sẽ làm AI bị đói dữ
+liệu và không học nổi.
+
+47
+00:07:13,730 --> 00:07:16,770
+Mục 3: Những Lỗi Thao Tác Khiến Hệ Thống Phải Học Lại Từ Đầu.
+
+48
+00:07:17,010 --> 00:07:24,210
+Sai lầm lớn nhất của người mới làm UA là thiếu kiên nhẫn. Hội chứng kiểm
+tra report và liên tục can thiệp nhỏ sẽ khởi động lại máy học.
+
+49
+00:07:24,450 --> 00:07:30,210
+Như trên hình minh họa gốc số 3, bất kỳ thay đổi lớn nào trong 4 lỗi dưới
+đây cũng ném chiến dịch về vạch xuất phát.
+
+50
+00:07:31,100 --> 00:07:41,740
+Lỗi thứ nhất: Biến động ngân sách đột ngột. Thấy chiến dịch tiêu nhanh quá
+nên cắt 50 phần trăm ngân sách, hoặc thấy chạy tốt nên tăng gấp đôi ngay
+lập tức, cả hai hành động này đều làm vỡ thuật toán phân phối.
+
+51
+00:07:41,980 --> 00:07:51,340
+Lỗi thứ hai: Thay đổi mục tiêu giá thầu quá lớn. Đang chạy ROAS 100 phần
+trăm, đột ngột ép hệ thống lên 180 phần trăm. AI không thể thích ứng kịp
+với sự thay đổi này.
+
+52
+00:07:51,580 --> 00:07:58,060
+Lỗi thứ ba: Thay máu nội dung sáng tạo. Xóa hàng loạt video đang chạy và
+nạp toàn bộ video mới khi chiến dịch chưa đủ 14 ngày.
+
+53
+00:07:58,300 --> 00:08:10,700
+Lỗi thứ tư: Lỗi hệ thống tracking. Đây là lỗi kỹ thuật chí mạng. Nếu cấu
+hình MMP như Adjust hay AppsFlyer bị gián đoạn, hệ thống quảng cáo không
+nhận được tín hiệu chuyển đổi trả về, AI bị mù thông tin và học sai hướng
+hoàn toàn.
+
+54
+00:08:11,690 --> 00:08:16,730
+Góc nhìn UA Marketer số 3: Lỗi xóa video re-upload làm reset toàn bộ dữ
+liệu AI.
+
+55
+00:08:16,970 --> 00:08:24,170
+Trên YouTube, việc xóa một video đang chạy thử rồi re-upload bản sửa nhẹ
+sẽ khiến thuật toán phải quét lại từ đầu và mất sạch lịch sử phân phối.
+
+56
+00:08:24,410 --> 00:08:35,770
+Trên Google Ads cũng vậy: nếu bạn hoảng loạn xóa hết video cũ để thay
+nguyên batch mới khi camp chưa qua 14 ngày, hoặc chỉnh budget hay target
+nhảy vọt liên tục, toàn bộ trí nhớ máy học lập tức quay về 0.
+
+57
+00:08:36,010 --> 00:08:43,290
+Hãy lập lịch cập nhật theo đợt: cần test hướng mới thì tách ad group hoặc
+campaign riêng, hoặc gom toàn bộ thay đổi vào một lần sau khi hết Learning
+Phase.
+
+58
+00:08:44,380 --> 00:08:53,340
+Mục 4: Chiến Thuật Sinh Tồn Và Tăng Tốc. Để vượt qua giai đoạn đốt tiền
+này an toàn và giúp chiến dịch sớm ổn định hiệu suất, cần tuân thủ kỷ luật
+vận hành nghiêm ngặt theo ba nguyên tắc.
+
+59
+00:08:53,580 --> 00:09:04,460
+Nguyên tắc 1: Ngân sách và giá thầu từng bước. Đừng ném 100 phần trăm ngân
+sách dự kiến vào ngay ngày đầu. Hãy bắt đầu bằng mức giá thầu an toàn và
+ngân sách vừa đủ để hệ thống có không gian thu thập dữ liệu.
+
+60
+00:09:04,700 --> 00:09:14,060
+Như minh họa gốc số 4, sau khi Learning Phase kết thúc và hiệu suất ổn
+định, mới điều chỉnh giá thầu theo nhịp tăng dần 10 đến 20 phần trăm mỗi
+lần, chờ vài ngày rồi mới can thiệp tiếp.
+
+61
+00:09:14,950 --> 00:09:27,270
+Nguyên tắc 2: Gom thay đổi, thực hiện một lần. Nếu cần điều chỉnh ngân
+sách, thay nội dung quảng cáo và cập nhật giá thầu, hãy làm tất cả cùng
+lúc thay vì mỗi ngày sửa một thứ. Điều này giúp hệ thống chỉ phải khởi
+động lại máy học một lần duy nhất.
+
+62
+00:09:27,510 --> 00:09:41,060
+Nguyên tắc 3: Cung cấp đa dạng nguyên liệu từ đầu. Ngay khi thiết lập, hãy
+đảm bảo đã có đầy đủ các biến thể nội dung: tiêu đề, mô tả, hình ảnh và
+nhiều định dạng video khác nhau. Nguyên liệu càng phong phú, máy học càng
+nhanh tìm ra tổ hợp tối ưu để hạ CPI.
+
+63
+00:09:42,050 --> 00:09:46,450
+Góc nhìn UA Marketer số 4: Ghi đủ combo tỉ lệ và hook ngay trong brief
+khởi chạy.
+
+64
+00:09:46,690 --> 00:10:02,050
+Thay vì hôm nay xin Editor một bản dọc 9 trên 16 rồi 3 ngày sau lại nhắc
+nộp thêm 16 trên 9, UA Marketer chuyên nghiệp luôn đặt đủ gói tài nguyên
+ngay từ brief đầu tiên: bộ 3 tỉ lệ 9:16, 1:1, 16:9, cùng vài biến thể hook
+và text khác nhau.
+
+65
+00:10:02,290 --> 00:10:13,090
+AI của Google Ads sẽ tự phối các mảnh video, ảnh và tiêu đề để tìm tổ hợp
+thắng ở từng vị trí hiển thị. Đặt đủ ngay từ ngày 1 giúp AI tốt nghiệp
+nhanh hơn và tránh việc chọc ngoáy vào camp đang học.
+
+66
+00:10:14,180 --> 00:10:16,580
+Chúng ta đến phần Kết Luận của tác giả Long Phan.
+
+67
+00:10:16,820 --> 00:10:21,700
+Learning Phase không phải lỗi hệ thống, đó là bước chạy đà bắt buộc để
+chạm đến mức lợi nhuận bền vững.
+
+68
+00:10:21,940 --> 00:10:29,460
+Thành công của một UA Manager nằm ở hai khả năng: biết khi nào cần can
+thiệp để sửa lỗi, và biết khi nào cần ngồi im để AI hoàn thành công việc
+của nó.
+
+69
+00:10:29,700 --> 00:10:45,330
+Khi chiến dịch đã tốt nghiệp Learning Phase và bắt đầu sinh lời, thử thách
+tiếp theo mới thực sự bắt đầu: làm thế nào để bơm thêm hàng ngàn đô vào mà
+không làm sập hiệu suất? Chúng ta sẽ giải quyết bài toán hóc búa này trong
+bài UA Insider số 14: Scale Ads — Khi nào nên đạp ga, khi nào phải phanh
+gấp?
+
+70
+00:10:45,570 --> 00:10:54,050
+Và lời nhắn của tác giả: nếu có chủ đề nào trong UA anh em muốn đào sâu
+hơn, cứ comment bên dưới. Rất có thể bài tiếp theo sẽ được viết từ chính
+câu hỏi của bạn.
+
+71
+00:10:55,140 --> 00:10:58,340
+Bây giờ chúng ta chốt lại bài học với Tóm tắt 3 ý cốt lõi.
+
+72
+00:10:58,580 --> 00:11:11,060
+Ý thứ nhất: Trên Google Ads, CPI cao gấp 2–3 lần và lỗ vài ngày đầu thường
+là Learning Phase (học phí bắt buộc để AI tìm đúng tệp người dùng), không
+phải lý do để tắt camp hay đổ lỗi cho creative ngay lập tức.
+
+73
+00:11:11,300 --> 00:11:24,420
+Ý thứ hai: Thuật toán cần khoảng 7 ngày (hoặc 14–30 ngày với sự kiện sâu
+như Purchase) và 15–50 sự kiện chuyển đổi để ổn định — mọi thao tác thay
+máu video, sửa budget hay target đột ngột đều làm AI học lại từ số 0.
+
+74
+00:11:24,660 --> 00:11:34,900
+Ý thứ ba: UA Marketer giỏi luôn kiểm soát tốt ngân sách/target đủ để nuôi
+dữ liệu, đặt brief đủ đa dạng tỉ lệ & hook ngay từ ngày launch và gom các
+đợt refresh video thành batch rõ ràng.
+
+75
+00:11:35,890 --> 00:11:40,130
+Và đây là 4 hành động cụ thể bạn có thể áp dụng ngay khi làm UA Marketer.
+
+76
+00:11:40,370 --> 00:11:52,530
+Việc 1: Thiết lập checklist 'Không đụng tay 7–14 ngày' cho chiến dịch mới:
+khóa nhắc lịch kiểm tra tracking MMP (Adjust/AppsFlyer) ngày 1 và chỉ đánh
+giá kết luận sau khi đủ 15–50 sự kiện chuyển đổi.
+
+77
+00:11:52,770 --> 00:12:02,850
+Việc 2: Tính ngân sách khởi chạy và đặt Target CPA/tROAS thực tế (đủ rộng
+để AI mua được dữ liệu) thay vì bóp target quá chặt ngay từ ngày đầu khiến
+camp kẹt học việc.
+
+78
+00:12:03,090 --> 00:12:14,530
+Việc 3: Chuẩn hóa template brief ra mắt camp mới luôn yêu cầu đủ bộ 3 tỉ
+lệ (9:16, 1:1, 16:9) cùng ít nhất 2–3 góc hook để AI có đủ nguyên liệu tự
+phối ngay từ đầu.
+
+79
+00:12:14,770 --> 00:12:25,010
+Việc 4: Lên lịch batch refresh creative cố định theo tuần/2 tuần (chỉ bổ
+sung hoặc thay theo đợt lớn) để tránh thói quen ngày nào cũng lẻ tẻ
+nạp/xóa video làm reset Learning Phase.
+
+80
+00:12:26,100 --> 00:12:49,330
+Câu hỏi tự kiểm tra số 1: Trên Google Ads, nếu chiến dịch vừa chạy 2 ngày
+đầu và có CPI cao gấp 3 lần bình thường, UA Marketer nên phản ứng thế nào?
+Đáp án A: Giữ nguyên và theo dõi để AI hoàn thành Learning Phase, không
+sửa vội budget hay target.. Đáp án B: Tắt chiến dịch ngay lập tức để cắt
+lỗ.. Đáp án C: Xóa hết video cũ và thay bằng một lô video mới toanh.. Đáp
+án D: Tăng gấp đôi ngân sách để AI chạy nhanh hơn..
+
+81
+00:12:49,570 --> 00:12:51,090
+Bạn có 5 giây suy nghĩ.
+
+82
+00:12:56,330 --> 00:13:11,230
+Đáp án đúng là A: Giữ nguyên và theo dõi để AI hoàn thành Learning Phase,
+không sửa vội budget hay target.. Giải thích: Chi phí cao trong vài ngày
+đầu là 'học phí cho AI'. Can thiệp vội (tắt camp, thay máu video, đổi
+budget/target mạnh) sẽ khiến thuật toán phải học lại từ đầu.
+
+83
+00:13:12,420 --> 00:13:31,870
+Câu hỏi tự kiểm tra số 2: Thuật toán thực sự dựa vào yếu tố nào để 'tốt
+nghiệp' khỏi Learning Phase? Đáp án A: Số lượng file video được render
+trên máy Editor.. Đáp án B: Chỉ cần chạy đủ đúng 24 giờ là tự động ổn
+định.. Đáp án C: Khoảng 15 đến 50 sự kiện chuyển đổi thu thập đủ trong
+thời gian ngắn.. Đáp án D: Độ phân giải video phải đạt chuẩn 4K..
+
+84
+00:13:32,110 --> 00:13:33,390
+Bạn có 5 giây suy nghĩ.
+
+85
+00:13:38,630 --> 00:13:50,310
+Đáp án đúng là C: Khoảng 15 đến 50 sự kiện chuyển đổi thu thập đủ trong
+thời gian ngắn.. Giải thích: Hệ thống không đếm bằng ngày mà bằng dữ liệu
+chuyển đổi thực tế (15–50 sự kiện) để xây dựng mô hình phân phối chính
+xác.
+
+86
+00:13:51,500 --> 00:14:15,500
+Câu hỏi tự kiểm tra số 3: Thao tác nào của UA Marketer có thể khiến hệ
+thống phải học lại từ vạch xuất phát? Đáp án A: Chuẩn bị sẵn nhiều định
+dạng video ngay trong brief khởi chạy chiến dịch.. Đáp án B: Xóa hàng loạt
+video đang chạy và nạp toàn bộ video mới khi chiến dịch chưa đủ 14 ngày..
+Đáp án C: Gom mọi thay đổi cần thiết và thực hiện trong cùng một lần.. Đáp
+án D: Kiểm tra chắc chắn hệ thống tracking MMP hoạt động bình thường..
+
+87
+00:14:15,740 --> 00:14:17,180
+Bạn có 5 giây suy nghĩ.
+
+88
+00:14:22,420 --> 00:14:35,540
+Đáp án đúng là B: Xóa hàng loạt video đang chạy và nạp toàn bộ video mới
+khi chiến dịch chưa đủ 14 ngày.. Giải thích: Thay máu toàn bộ nội dung
+sáng tạo khi chiến dịch chưa đủ 14 ngày làm AI mất dữ liệu cũ và bị ném về
+đầu giai đoạn máy học.
+
+89
+00:14:36,730 --> 00:15:01,580
+Câu hỏi tự kiểm tra số 4: Theo Nguyên tắc 3 trong bài, UA Marketer nên
+chuẩn bị brief tài nguyên như thế nào để AI nhanh tối ưu hạ CPI? Đáp án A:
+Chỉ đặt 1 video dài 60 giây đẹp nhất để đỡ tốn công sản xuất.. Đáp án B:
+Mỗi ngày nhắc team đổi nhạc nộp thêm 1 phiên bản nhỏ lẻ.. Đáp án C: Chờ
+hết 30 ngày mới đặt bản video dọc 9:16.. Đáp án D: Đặt đủ đa dạng biến thể
+(nhiều định dạng video, tỉ lệ, góc tiếp cận) ngay từ đầu..
+
+90
+00:15:01,820 --> 00:15:03,260
+Bạn có 5 giây suy nghĩ.
+
+91
+00:15:08,500 --> 00:15:20,900
+Đáp án đúng là D: Đặt đủ đa dạng biến thể (nhiều định dạng video, tỉ lệ,
+góc tiếp cận) ngay từ đầu.. Giải thích: Nguyên liệu càng phong phú ngay từ
+lúc khởi chạy, máy học càng có nhiều tổ hợp để thử nghiệm và nhanh tìm ra
+phiên bản tối ưu.
+
+92
+00:15:22,090 --> 00:15:29,050
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+13: Learning Phase — Hãy để AI làm việc của nó.
+
+93
+00:15:29,290 --> 00:15:41,370
+Hẹn gặp bạn ở bài tiếp theo, UA Insider số 14: Scale Ads — Khi nào nên đạp
+ga, khi nào phải phanh gấp? Cảm ơn bạn đã theo dõi, và xin ghi công toàn
+bộ bài viết gốc thuộc về tác giả Long Phan.

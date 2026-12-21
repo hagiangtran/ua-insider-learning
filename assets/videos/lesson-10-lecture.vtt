@@ -1,0 +1,865 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:08.160
+Chào mừng bạn đến với bài giảng đầy đủ số 10 trong lộ trình UA Insider:
+Facebook Ads Policy: Cẩm nang sống còn mà mọi UA Marketer cần nắm rõ.
+
+2
+00:00:08.380 --> 00:00:20.620
+Bài học này thuộc Chặng 3, trọng tâm về Chỉ số, Tài chính & Đọc số, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:21.760 --> 00:00:25.760
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:25.980 --> 00:00:46.220
+Bài viết là cẩm nang toàn diện chạy quảng cáo app trên Meta
+(Facebook/Instagram/Threads), gồm 4 mảng lõi của UA Marketer: xử lý từ
+chối & bảo vệ tài khoản, soát lỗi Policy creative, phối hợp thiết lập đo
+lường (MMP/Events/iOS/Android) và quản trị creative – máy học trong chiến
+dịch tự động Advantage+ App Campaigns (A+AC).
+
+5
+00:00:47.160 --> 00:01:04.310
+Thuật ngữ số 1: Ad Rejection & Manual Review (Từ chối & Xét duyệt thủ công
+tới 48h). Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: Ad
+Rejection & Manual Review (Từ chối & Xét duyệt thủ công tới 48h). Theo dõi
+kỹ phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+6
+00:01:04.530 --> 00:01:17.010
+Thuật ngữ số 2: Adult Content (Nội dung nhạy cảm/người lớn). Thuật ngữ cốt
+lõi xuất hiện trực tiếp trong bài học: Adult Content (Nội dung nhạy
+cảm/người lớn). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên
+trong bài giảng.
+
+7
+00:01:17.230 --> 00:01:38.330
+Thuật ngữ số 3: MMP (Mobile Measurement Partner – Adjust/AppsFlyer). Đối
+tác đo lường bên thứ ba độc lập (như AppsFlyer, Adjust, Singular) đứng
+giữa xác nhận lượt cài đặt và doanh thu đến từ kênh quảng cáo nào. Công cụ
+làm việc hằng ngày của UA Marketer (thay cho việc chỉ nhìn số liệu tự báo
+của Facebook/TikTok) để chống đếm trùng và phát hiện gian lận.
+
+8
+00:01:39.270 --> 00:01:54.920
+Thuật ngữ số 4: AEO / VO (Tối ưu sự kiện trong app / Tối ưu giá trị doanh
+thu). Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: AEO / VO (Tối
+ưu sự kiện trong app / Tối ưu giá trị doanh thu). Theo dõi kỹ phần giải
+thích và ví dụ thực tế ngay bên trong bài giảng.
+
+9
+00:01:55.140 --> 00:02:12.430
+Thuật ngữ số 5: A+AC (Advantage+ App Campaigns – Chiến dịch app tự động
+của Meta). Thuật ngữ cốt lõi xuất hiện trực tiếp trong bài học: A+AC
+(Advantage+ App Campaigns – Chiến dịch app tự động của Meta). Theo dõi kỹ
+phần giải thích và ví dụ thực tế ngay bên trong bài giảng.
+
+10
+00:02:12.650 --> 00:02:32.940
+Thuật ngữ số 6: Learning Phase (Giai đoạn máy học ~50 sự kiện/7 ngày).
+Khoảng thời gian đầu (thường cần ~50 sự kiện tối ưu trong 7 ngày trên
+Meta) để thuật toán AI tìm hiểu xem nhóm người nào hợp với quảng cáo của
+bạn. Kỷ luật thép của người chạy ads: đừng táy máy sửa ngân sách, bid hoặc
+tắt/bật campaign liên tục khi thuật toán chưa học xong, vì nó sẽ reset lại
+từ đầu.
+
+11
+00:02:33.160 --> 00:02:51.310
+Thuật ngữ số 7: Aspect Ratio (4 tỷ lệ: 1:1, 4:5, 9:16, 16:9). Thuật ngữ
+cốt lõi xuất hiện trực tiếp trong bài học: Aspect Ratio (4 tỷ lệ: 1:1,
+4:5, 9:16, 16:9). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên
+trong bài giảng.
+
+12
+00:02:51.530 --> 00:03:05.610
+Thuật ngữ số 8: Refresh Creative (Làm mới creative mỗi 1–2 tuần). Thuật
+ngữ cốt lõi xuất hiện trực tiếp trong bài học: Refresh Creative (Làm mới
+creative mỗi 1–2 tuần). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay
+bên trong bài giảng.
+
+13
+00:03:06.550 --> 00:03:11.190
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+14
+00:03:12.080 --> 00:03:27.490
+Trong bối cảnh chi phí thu hút người dùng (UA) ngày càng tăng và sự cạnh
+tranh gay gắt trên các nền tảng quảng cáo di động, việc chạy quảng cáo
+hiệu quả trên Meta (Facebook/Instagram/Thread) không chỉ đòi hỏi chiến
+lược bidding thông minh mà còn yêu cầu sự tuân thủ nghiêm ngặt các chính
+sách quảng cáo.
+
+15
+00:03:28.380 --> 00:03:39.660
+Chỉ một sơ suất nhỏ trong nội dung creative hoặc thiết lập kỹ thuật có thể
+dẫn đến việc quảng cáo bị từ chối, làm gián đoạn giai đoạn máy học quý
+giá, hoặc thậm chí là đình chỉ tài khoản ngay lập tức mà không cần cảnh
+báo trước.
+
+16
+00:03:39.880 --> 00:03:46.360
+Dưới đây là những điều quan trọng nhất mà mọi UA Marketer cần lưu ý để duy
+trì sự ổn định và hiệu suất của chiến dịch trên Meta.
+
+17
+00:03:46.580 --> 00:03:49.700
+I. Xử Lý Khi Quảng Cáo Bị Từ Chối (Ad Rejection)
+
+18
+00:03:50.590 --> 00:03:58.350
+Khi quảng cáo của bạn bị từ chối trong quá trình xét duyệt của Meta, hành
+động của bạn ngay lập tức là rất quan trọng để tránh bị hệ thống xử lý
+nghiêm khắc hơn.
+
+19
+00:03:59.240 --> 00:04:04.040
+Đây là hình minh họa số 2 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+20
+00:04:04.930 --> 00:04:08.130
+1. Quá trình Xét duyệt và Các Thành phần Bị Kiểm tra
+
+21
+00:04:08.350 --> 00:04:11.550
+Hệ thống xét duyệt của Meta kiểm tra nhiều thành phần của quảng cáo:
+
+22
+00:04:11.770 --> 00:04:13.850
+• Creative: Hình ảnh, video, văn bản.
+
+23
+00:04:14.740 --> 00:04:16.580
+• Targeting: Thông tin nhắm mục tiêu.
+
+24
+00:04:16.800 --> 00:04:19.440
+• Ad Destination: Đích đến của quảng cáo
+
+25
+00:04:19.660 --> 00:04:21.260
+• Các thành phần quan trọng khác
+
+26
+00:04:22.150 --> 00:04:24.230
+2. Hành động Khắc phục và Kháng cáo
+
+27
+00:04:25.120 --> 00:04:30.880
+Góc nhìn UA Marketer số 1: Quản trị tài khoản Meta: tuyệt đối KHÔNG xóa
+rồi up lại ad lỗi y nguyên!.
+
+28
+00:04:31.100 --> 00:04:37.820
+Giống cơ chế ăn gậy (Strikes) trên YouTube, nhiều UA mới thấy ad bị từ
+chối liền xóa đi tạo ad mới đăng lại y nguyên để “cầu may”.
+
+29
+00:04:38.040 --> 00:04:43.880
+Meta xem đây là hành vi lách luật (Strikes), có thể bóp hiệu suất toàn tài
+khoản hoặc khóa ngay không báo trước.
+
+30
+00:04:44.100 --> 00:04:50.100
+Nếu chắc chắn hợp lệ: giữ nguyên và gửi Appeal trong Account Overview (chờ
+xét duyệt thủ công tới 48h).
+
+31
+00:04:50.320 --> 00:04:57.920
+Nếu sai thật: yêu cầu team editor sửa triệt để asset rồi mới lên bản mới
+(vì mọi chỉnh sửa lên Creative đều kích hoạt xét duyệt lại).
+
+32
+00:04:58.810 --> 00:05:04.250
+Không xóa, hãy kháng cáo ngay lập tức. Nếu quảng cáo không thể chỉnh sửa,
+bạn có thể tạo một quảng cáo mới.
+
+33
+00:05:04.470 --> 00:05:12.230
+Bạn có thể gửi yêu cầu xét duyệt lại qua tab “Account overview”. Quá trình
+xét duyệt thủ công (Manual review) có thể mất tới 48 giờ.
+
+34
+00:05:13.120 --> 00:05:17.360
+Đây là hình minh họa số 3 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+35
+00:05:18.250 --> 00:05:25.290
+Cẩn trọng với những thay đổi vì bất kỳ chỉnh sửa nào sau đây cũng sẽ kích
+hoạt quá trình xét duyệt lại cho một quảng cáo đã lên lịch hoặc đang chạy:
+
+36
+00:05:25.510 --> 00:05:27.590
+• Thay đổi nhắm mục tiêu (Targeting)
+
+37
+00:05:27.810 --> 00:05:29.570
+• Nội dung sáng tạo (Creative)
+
+38
+00:05:30.460 --> 00:05:32.700
+• Hình thức tối ưu (Optimisation)
+
+39
+00:05:32.920 --> 00:05:34.840
+• Sự kiện thanh toán (Billing Events)
+
+40
+00:05:35.060 --> 00:05:38.820
+3. Hậu quả của Vi phạm lặp lại (STRIKES)
+
+41
+00:05:39.710 --> 00:05:49.470
+Việc bỏ qua lỗi và cố gắng tạo Adgroup/Campaign mới với cùng nội dung vi
+phạm được coi là vi phạm lặp lại (Strikes). Điều này có thể dẫn đến những
+hình phạt nghiêm trọng như:
+
+42
+00:05:49.690 --> 00:05:52.490
+• Ảnh hưởng đến hiệu suất quảng cáo (Ad performance impact).
+
+43
+00:05:52.710 --> 00:05:54.230
+• Từ chối quảng cáo hoặc tài sản.
+
+44
+00:05:55.120 --> 00:05:56.720
+• Đình chỉ tài khoản có cảnh báo.
+
+45
+00:05:56.940 --> 00:05:59.980
+• Đình chỉ tài khoản ngay lập tức và không cần cảnh báo trước
+
+46
+00:06:00.200 --> 00:06:08.840
+Nói chung là khá khoai, nên hãy đảm bảo bạn đã kháng cáo hoặc chỉnh sửa
+chuẩn chỉ các campaign của mình. Việc xử lý tài khoản quảng cáo policy rất
+mệt mỏi và nhiều hệ luỵ.
+
+47
+00:06:09.730 --> 00:06:14.290
+Đây là hình minh họa số 4 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+48
+00:06:15.180 --> 00:06:18.460
+II. Các Vi phạm Chính sách Creative và Nội dung Phổ biến
+
+49
+00:06:18.680 --> 00:06:25.720
+UA Marketer cần tránh xa các loại nội dung có rủi ro cao bị từ chối hoặc
+bị xếp vào mục “Chất lượng thấp” (low quality).
+
+50
+00:06:25.940 --> 00:06:29.060
+1. Quảng cáo Gây hiểu lầm (Misleading Ad Design)
+
+51
+00:06:29.950 --> 00:06:35.470
+Góc nhìn UA Marketer số 2: Soát kỹ nút bấm giả và mồi câu clickbait trước
+khi nạp creative vào Meta.
+
+52
+00:06:35.690 --> 00:06:49.690
+Tương tự Google, Meta cực ghét nút “Download”/“Install” giả, thông báo hệ
+thống/tin nhắn giả hoặc kiểu text giật tít giấu thông tin để ép người dùng
+bấm vào mới hiểu — rất dễ bị gắn cờ “Low quality” (chất lượng thấp, làm
+đắt CPM) hoặc từ chối nặng.
+
+53
+00:06:49.910 --> 00:06:56.390
+Khi duyệt kịch bản/video từ team editor, hãy giữ nguyên tắc: thể hiện rõ
+giá trị/chức năng thật của app ngay từ đầu.
+
+54
+00:06:57.280 --> 00:07:05.760
+Không sử dụng Misleading Ad Design. Điều này bao gồm việc mô phỏng các
+tính năng không hoạt động như nút “Download” hoặc “Install” trong hình
+thức nút bấm, lừa người dùng bấm vào liên kết.
+
+55
+00:07:05.980 --> 00:07:12.540
+Tránh Clickbait: Nội dung giật gân, che giấu thông tin để dụ dỗ người dùng
+nhấp vào liên kết nhằm hiểu ngữ cảnh đầy đủ của quảng cáo.
+
+56
+00:07:12.760 --> 00:07:20.680
+Không mô phỏng cảnh báo hệ thống hoặc tin nhắn/thông báo giả để đánh lừa
+người dùng. Đây là lỗi mà Meta hay Google rất dễ “bắt” và đánh lỗi khá
+nặng.
+
+57
+00:07:21.570 --> 00:07:24.450
+2. Nội dung Nhạy cảm và Người lớn (Adult Content)
+
+58
+00:07:25.340 --> 00:07:32.620
+Góc nhìn UA Marketer số 3: Lưu ý viết brief casting & chọn stock cho app
+AI/Beauty: cả cử chỉ nhỏ cũng dễ rớt duyệt!.
+
+59
+00:07:32.840 --> 00:07:38.520
+Nếu bạn làm UA cho app chỉnh ảnh AI, filter làm đẹp, video call hoặc
+dating, đây là bẫy rất dễ gặp.
+
+60
+00:07:38.740 --> 00:07:48.580
+Meta không chỉ cấm khỏa thân/hở da thịt nhiều, mà cả đồ ngủ, giường, tư
+thế nằm ngủ hoặc cử chỉ nhỏ như cắn môi, nghịch tóc, bĩu môi cũng có thể
+bị thuật toán xếp vào Adult Content.
+
+61
+00:07:48.800 --> 00:07:56.880
+Hãy đưa thẳng danh sách “không được dùng” này vào brief để team
+editor/production né từ đầu, tránh mất 1–2 ngày sửa lại và trễ lịch test.
+
+62
+00:07:57.770 --> 00:08:00.250
+Quảng cáo bị cấm chứa nội dung liên quan đến người lớn.
+
+63
+00:08:00.470 --> 00:08:09.270
+Các yếu tố dễ vi phạm bao gồm hành động khêu gợi, hình ảnh các bộ phận cơ
+thể nhạy cảm, để lộ da thịt diện rộng, hoặc các yếu tố như đồ ngủ, tư thế
+ngủ, hoặc giường.
+
+64
+00:08:09.490 --> 00:08:13.490
+Các hành động nhạy cảm như cắn môi, nghịch tóc, bĩu môi,… cũng bị coi là
+vi phạm.
+
+65
+00:08:14.380 --> 00:08:19.020
+Đây là hình minh họa số 5 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+66
+00:08:19.910 --> 00:08:22.790
+3. Vi phạm Sở hữu Trí tuệ (IP) và Trademark
+
+67
+00:08:23.010 --> 00:08:30.370
+Meta sẽ gỡ bỏ nội dung sử dụng nhãn hiệu thương mại (Trademark) hoặc bản
+quyền (Copyright) mà không có sự cho phép của chủ sở hữu.
+
+68
+00:08:30.590 --> 00:08:34.270
+Đây là một trong những vi phạm phổ biến mà các nhà quảng cáo đang phải đối
+mặt.
+
+69
+00:08:35.160 --> 00:08:38.280
+III. Yêu cầu Kỹ thuật Bắt buộc cho Chiến dịch UA
+
+70
+00:08:38.500 --> 00:08:48.020
+Để hệ thống máy học của Meta hoạt động hiệu quả và tối ưu hóa các chiến
+dịch chất lượng (như AEO, VO, hoặc A+AC), UA Marketer cần đảm bảo tín hiệu
+dữ liệu được thiết lập chính xác.
+
+71
+00:08:48.240 --> 00:08:50.640
+1. Thiết lập Căn bản và Theo dõi Tín hiệu
+
+72
+00:08:51.530 --> 00:08:58.570
+Tạo App ID và Kết nối: Phải tạo app id trên Facebook developer dashboard
+và kết nối nó với tài khoản quảng cáo (Ad Account).
+
+73
+00:08:58.790 --> 00:09:07.750
+Kiểm tra Events Manager: Truy cập Events Manager để kiểm tra xem các sự
+kiện quan trọng (như App Install, Purchase) đã được truyền tới Meta chính
+xác chưa.
+
+74
+00:09:08.640 --> 00:09:12.880
+Đây là hình minh họa số 6 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+75
+00:09:13.770 --> 00:09:18.490
+Đây là hình minh họa số 7 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+76
+00:09:19.380 --> 00:09:35.700
+Ánh xạ Sự kiện (Map Events): Các sự kiện tùy chỉnh (Custom Events) hoặc sự
+kiện của MMP (Mobile Measurement Partner) cần được link với các Standard
+Events của Meta (ví dụ: fb_mobile_pủchase ) để tối ưu hóa chiến dịch App
+Event Optimization (AEO).
+
+77
+00:09:35.920 --> 00:09:47.520
+Tránh trùng lặp Dữ liệu (Duplicated Events): Nếu các sự kiện đã được
+tracking bằng Facebook SDK, không nên gửi events từ Adjust/MMP qua Meta để
+tránh dữ liệu bị trùng lặp, gây nhiễu loạn cho hệ thống.
+
+78
+00:09:47.740 --> 00:09:50.540
+2. Tối ưu hóa Doanh thu (IAA & IAP)
+
+79
+00:09:51.430 --> 00:09:58.150
+Để chạy Value Optimization (VO) hoặc tối ưu hóa ROAS, bạn phải đảm bảo
+Meta nhận được dữ liệu doanh thu chính xác:
+
+80
+00:09:58.370 --> 00:10:08.290
+• Doanh thu In-app Purchase (IAP): Cần bật in-app revenue forwarding trong
+Adjust (hoặc MMP) và map sự kiện mua hàng với sự kiện chuẩn
+fb_mobile_purchase của Meta.
+
+81
+00:10:09.180 --> 00:10:17.100
+• Doanh thu Quảng cáo (IAA): Đối với ứng dụng IAA hoặc Hybrid, cần chuyển
+tiếp dữ liệu doanh thu từ quảng cáo (ad revenue) sang Meta.
+
+82
+00:10:17.320 --> 00:10:24.120
+Trong Meta Ads Manager, dữ liệu ad revenue sẽ hiển thị dưới event
+fb_mobile_purchase (hoặc AdImpression chon Android)
+
+83
+00:10:24.340 --> 00:10:27.700
+3. Yêu cầu cho iOS 14.5+ và Android
+
+84
+00:10:27.920 --> 00:10:30.240
+iOS (AEM/CPP):
+
+85
+00:10:31.130 --> 00:10:35.690
+Đây là hình minh họa số 8 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+86
+00:10:36.580 --> 00:10:42.500
+• Sử dụng Aggregated Event Measurement (AEM) để đo lường hiệu quả quảng
+cáo từ người dùng iOS 14 trở lên.
+
+87
+00:10:42.720 --> 00:10:47.280
+• Có thể chạy tối đa 18 campaigns cho mỗi ứng dụng iOS 14.5+.
+
+88
+00:10:47.500 --> 00:10:56.380
+• Nên tạo Custom Product Page (CPP) riêng cho các hoạt động quảng cáo trên
+Meta để có thêm nguồn báo cáo thực tế (deterministic) về Download và IAP.
+
+89
+00:10:57.270 --> 00:10:58.790
+Android (MIR):
+
+90
+00:10:59.010 --> 00:11:04.450
+Cần thiết lập Meta Install Referrer (MIR) để giảm lượng cài đặt không phân
+bổ được trên báo cáo.
+
+91
+00:11:04.670 --> 00:11:08.670
+IV. Best Practices Vận hành và Tối ưu hóa Creative
+
+92
+00:11:09.560 --> 00:11:14.840
+Để đạt hiệu suất tối ưu, bạn cần hiểu cơ chế máy học và tuân thủ các chiến
+thuật vận hành được khuyến nghị:
+
+93
+00:11:15.060 --> 00:11:19.380
+1. Tối ưu hóa Creative cho Advantage+ App Campaigns (A+AC)
+
+94
+00:11:20.270 --> 00:11:29.070
+Góc nhìn UA Marketer số 4: Bài toán cung ứng creative của UA: 20–50
+ads/campaign, đủ 4 tỷ lệ, lịch refresh 1–2 tuần.
+
+95
+00:11:29.290 --> 00:11:35.450
+Đây là công thức lên kế hoạch sản xuất (creative roadmap) hàng tuần của UA
+Marketer khi chạy A+AC.
+
+96
+00:11:35.670 --> 00:11:41.590
+Để AI của Meta đủ dữ liệu test và scale, mỗi campaign cần tối thiểu 20 ads
+(tối đa 50 slot).
+
+97
+00:11:41.810 --> 00:11:56.820
+Mỗi concept thắng nên brief team editor xuất đủ 4 tỷ lệ (1:1, 4:5, 9:16,
+16:9) phủ toàn bộ Feed/Reels/Stories, tập trung hook 3 giây đầu và lên
+lịch refresh mỗi 1–2 tuần để chống chai quảng cáo (creative fatigue).
+
+98
+00:11:57.710 --> 00:12:07.550
+Sử dụng A+AC: Advantage+ App Campaigns (A+AC) là loại chiến dịch tự động
+được khuyến nghị sử dụng cho tất cả các hình thức tối ưu vì nó giúp scale
+nhanh.
+
+99
+00:12:07.770 --> 00:12:15.770
+Số lượng Creative: Để A+AC đạt hiệu quả cao nhất, campaign cần có ít nhất
+20 ads. Bạn có thể tận dụng tất cả 50 slot creative.
+
+100
+00:12:15.990 --> 00:12:21.910
+Đa dạng hóa Creative: Sử dụng cả banners, video với nhiều định dạng khác
+nhau (bao gồm cả định dạng dọc).
+
+101
+00:12:22.130 --> 00:12:31.490
+Nên test 4 tỷ lệ khung hình khác nhau (1:1 + 4:5 + 9:16 + 16:9) cho mỗi
+concept độc đáo để tối đa hóa hiệu suất trên mọi nơi hiển thị.
+
+102
+00:12:32.380 --> 00:12:36.460
+Tần suất Refresh: Nên thay đổi ads khoảng 1 lần trong vòng 1-2 tuần.
+
+103
+00:12:36.680 --> 00:12:39.320
+2. Quản lý Giai đoạn Máy học (Learning Phase)
+
+104
+00:12:40.210 --> 00:12:45.810
+Góc nhìn UA Marketer số 5: Tính đúng ngân sách tối thiểu & kỷ luật KHÔNG
+chọc tay sửa ad set giữa chừng.
+
+105
+00:12:46.030 --> 00:12:49.630
+Learning Phase là lúc thuật toán Meta tìm đúng người sẽ cài hoặc mua gói.
+
+106
+00:12:49.850 --> 00:12:58.730
+Cứ thêm ads lẻ, đổi ngân sách, đổi target hay tạm dừng trong 7 ngày là ad
+set bị reset học lại từ đầu (chỉ riêng Bid Multipliers không gây reset).
+
+107
+00:12:58.950 --> 00:13:08.710
+Vì vậy UA Marketer phải tính đủ ngân sách ngay từ đầu, gom trọn bộ
+creative giao đúng đợt để lên 1 mạch và giữ kỷ luật theo dõi đủ chu kỳ
+thay vì chỉnh liên tục mỗi ngày.
+
+108
+00:13:09.600 --> 00:13:15.840
+Công thức trọng tâm: Ngân sách tối thiểu ≈ 50 sự kiện tối ưu × Chi phí mỗi
+sự kiện (trong 7–14 ngày).
+
+109
+00:13:16.060 --> 00:13:27.260
+Giải nghĩa: Để thoát Learning Phase, ad set cần đạt khoảng 50 sự kiện tối
+ưu (Install, Purchase, Subscribe...) trong 7 ngày — quyết định trực tiếp
+cách UA chia ngân sách và chọn event AEO/VO.
+
+110
+00:13:27.480 --> 00:13:43.820
+Ví dụ tính nhanh: Ví dụ trong bài: tối ưu cho lượt mua (Purchase) có giá
+$7/lượt → ngân sách tối thiểu cho ad set trong 14 ngày là $700 ($50/ngày).
+(Hoặc nếu tính mốc 7 ngày cho 50 sự kiện: 50 × $7 = $350/tuần, tương đương
+$50/ngày.)
+
+111
+00:13:44.040 --> 00:13:53.800
+Ý nghĩa cao thấp: Ngân sách quá nhỏ so với giá sự kiện sẽ khiến ad set kẹt
+cứng trong 'Learning Limited', phân phối đắt và không ổn định — thà gộp
+ngân sách hoặc lùi về tối ưu event nông hơn.
+
+112
+00:13:54.790 --> 00:14:00.470
+Giai đoạn máy học (Learning Phase) là lúc hệ thống Meta tìm cách phân phối
+quảng cáo đem lại hiệu quả cao nhất:
+
+113
+00:14:00.690 --> 00:14:06.690
+• Ngưỡng thoát Learning: Adset sẽ ra khỏi quá trình máy học khi tạo được
+khoảng 50 lượt hành động tối ưu trong vòng 7 ngày.
+
+114
+00:14:06.910 --> 00:14:15.390
+• Tránh học lại: Không nên chỉnh sửa ad set khi đang trong giai đoạn máy
+học vì hiệu quả sẽ không ổn định, và chỉnh sửa sẽ làm adset học lại và tốn
+thêm thời gian để ổn định.
+
+115
+00:14:16.280 --> 00:14:25.560
+• Những thay đổi khiến Adset học lại: Ngân sách, hình thức đấu thầu, nơi
+hiển thị, đối tượng mục tiêu, hành động tối ưu, thêm ads mới, và tạm dừng
+adset trong vòng 7 ngày.
+
+116
+00:14:25.780 --> 00:14:30.500
+• Ngân sách tối thiểu: Đặt ngân sách đủ lớn để adset tạo ra ít nhất 50 sự
+kiện tối ưu.
+
+117
+00:14:30.720 --> 00:14:39.680
+Ví dụ: nếu tối ưu cho lượt mua hàng với giá mỗi lượt mua hàng là $7, ngân
+sách tối thiểu cho adset trong 14 ngày sẽ là $700 (tức $50/ngày).
+
+118
+00:14:39.900 --> 00:14:42.060
+3. Cấu trúc Chiến dịch và Targeting
+
+119
+00:14:42.950 --> 00:14:48.310
+Kích thước đối tượng: Kích thước nhóm đối tượng trên bất kỳ adset nào nên
+trên 5 triệu người để hiệu suất ổn định.
+
+120
+00:14:48.530 --> 00:14:59.810
+Gộp theo LTV (Lifetime Value): Nên gộp các quốc gia có LTV tương tự nhau
+dưới một campaign (ví dụ: Tier 1, Tier 2, Tier 3). Cấu trúc đơn giản giúp
+campaign ra khỏi giai đoạn máy học sớm hơn.
+
+121
+00:15:00.700 --> 00:15:11.980
+Tận dụng Bid Multipliers: Đây là công cụ nâng cao cho phép đặt giá thầu
+khác nhau cho từng nhóm đối tượng (ví dụ: theo thiết bị, độ tuổi) trong
+cùng một ad set, giúp tập trung tín hiệu và tránh chia nhỏ đối tượng.
+
+122
+00:15:12.200 --> 00:15:15.240
+Quan trọng là Bid Multipliers không làm cho máy học lại
+
+123
+00:15:16.130 --> 00:15:20.770
+Đây là hình minh họa số 9 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+124
+00:15:21.660 --> 00:15:22.220
+Kết luận
+
+125
+00:15:22.440 --> 00:15:33.640
+Thành công trong chiến dịch Thu hút Người dùng (UA) trên Meta không chỉ là
+một cuộc đua về ngân sách, mà là sự kết hợp nhịp nhàng giữa tuân thủ chính
+sách, tối ưu hóa kỹ thuật, và sáng tạo nội dung.
+
+126
+00:15:33.860 --> 00:15:39.860
+Để duy trì sự tăng trưởng và bảo vệ tài sản quảng cáo của mình, mọi UA
+Marketer cần xem xét ba trụ cột sau:
+
+127
+00:15:40.750 --> 00:15:43.390
+1. Tuân thủ Chính sách Tuyệt đối để đảm bảo sự ổn định:
+
+128
+00:15:43.610 --> 00:15:50.090
+◦ Luôn cảnh giác với các vi phạm chính sách phổ biến như Misleading Ad
+Design, nội dung nhạy cảm, hoặc vi phạm sở hữu trí tuệ.
+
+129
+00:15:50.310 --> 00:16:00.390
+◦ Khi quảng cáo bị từ chối, hãy kháng cáo ngay lập tức (đúng - cãi) và
+khắc phục vi phạm (sai - né) để tránh bị hệ thống phạt nặng hơn, có thể
+dẫn đến đình chỉ tài khoản mà không cần cảnh báo trước.
+
+130
+00:16:01.280 --> 00:16:03.840
+2. Xây dựng Nền tảng Tín hiệu Dữ liệu Chất lượng:
+
+131
+00:16:04.060 --> 00:16:08.620
+◦ Chất lượng và tính nhất quán của tín hiệu là yếu tố Meta ưu tiên hơn cả
+khối lượng sự kiện.
+
+132
+00:16:08.840 --> 00:16:21.560
+◦ UA Marketer phải thiết lập chính xác các sự kiện App Event Optimization
+(AEO) và Value Optimization (VO) thông qua MMP (như Adjust/Appflyer), link
+các sự kiện với Standard Events của Meta.
+
+133
+00:16:22.450 --> 00:16:36.850
+◦ Tận dụng các giải pháp nâng cao tín hiệu như Conversion API (CAPI),
+Aggregated Event Measurement (AEM) cho iOS 14.5+, và Meta Install Referrer
+(MIR) cho Android để cung cấp dữ liệu ổn định cho hệ thống máy học.
+
+134
+00:16:37.070 --> 00:16:44.670
+◦ Đảm bảo ngân sách đủ lớn để Adset tạo ra ít nhất 50 lượt hành động tối
+ưu trong vòng 7 ngày để thoát khỏi giai đoạn máy học (Learning Phase).
+
+135
+00:16:44.890 --> 00:16:47.930
+3. Tối đa hóa Sức mạnh Sáng tạo và Tự động hóa AI:
+
+136
+00:16:48.820 --> 00:16:55.060
+◦ Nền tảng của sự tăng trưởng quy mô nhanh (scale) là việc sử dụng
+Advantage+ App Campaigns (A+AC).
+
+137
+00:16:55.280 --> 00:17:03.760
+◦ Cung cấp ít nhất 20 ads (lý tưởng là lên đến 50 slot creative) cho A+AC
+để thuật toán AI có đủ nguyên liệu thử nghiệm và tối ưu hiệu suất.
+
+138
+00:17:03.980 --> 00:17:09.820
+◦ Tập trung vào việc tạo ra các Hook mạnh trong 3 giây đầu tiên của video
+để giữ chân người xem và tăng tỷ lệ chuyển đổi.
+
+139
+00:17:10.040 --> 00:17:15.480
+Thường xuyên thay đổi (refresh) creative (khoảng 1 lần trong vòng 1-2
+tuần) để tránh bão hòa quảng cáo.
+
+140
+00:17:16.370 --> 00:17:25.490
+Nắm vững các nguyên tắc này sẽ giúp UA Marketer tối ưu hóa được tổng giá
+trị của quảng cáo, vượt qua sự cạnh tranh, và đảm bảo ứng dụng đạt được sự
+tăng trưởng bền vững trên Meta.
+
+141
+00:17:26.380 --> 00:17:29.180
+Chúng ta chốt lại bài số 10 với Tóm tắt 3 ý cốt lõi.
+
+142
+00:17:29.400 --> 00:17:42.200
+Ý thứ 1: Khi Meta từ chối ad, tuyệt đối KHÔNG xóa và đăng lại nội dung lỗi
+(dễ dính Strikes khóa tài khoản ngay): đúng thì Appeal trong Account
+Overview (duyệt thủ công tới 48h), sai thì sửa triệt để creative rồi mới
+đăng.
+
+143
+00:17:42.420 --> 00:17:54.980
+Ý thứ 2: Ba nhóm lỗi creative UA phải chặn từ khâu brief/duyệt gồm:
+Misleading/clickbait/thông báo giả, Adult Content (kể cả đồ ngủ, giường,
+cắn môi, nghịch tóc, bĩu môi) và vi phạm bản quyền/trademark.
+
+144
+00:17:55.200 --> 00:18:16.700
+Ý thứ 3: Vận hành Advantage+ App Campaigns (A+AC) hiệu quả đòi hỏi UA lập
+lịch cung ứng 20–50 slot creative/campaign, đặt đủ 4 tỷ lệ (1:1, 4:5,
+9:16, 16:9), refresh mỗi 1–2 tuần, tính đủ ngân sách thoát Learning Phase
+(~50 sự kiện/7 ngày) và tránh chỉnh sửa vụn vặt làm reset máy học.
+
+145
+00:18:17.640 --> 00:18:21.480
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+146
+00:18:21.700 --> 00:18:39.850
+Việc 1: Thiết lập lịch sản xuất và gom batch creative cùng team editor
+theo chu kỳ 1–2 tuần/đợt để luôn nạp đủ 20–50 slot/campaign (kèm 4 tỷ lệ
+1:1, 4:5, 9:16, 16:9) cho A+AC mà không phải nhỏ giọt thêm lẻ làm reset
+Learning Phase.
+
+147
+00:18:40.070 --> 00:18:53.830
+Việc 2: Cập nhật checklist duyệt creative Meta (đặc biệt với app
+ảnh/AI/làm đẹp/giải trí): loại bỏ nút bấm/thông báo giả, copyright và các
+yếu tố nhạy cảm dễ dính cờ Adult Content (đồ ngủ, giường, cắn môi, nghịch
+tóc, bĩu môi).
+
+148
+00:18:54.050 --> 00:19:08.970
+Việc 3: Trước khi bật campaign, tính toán ngân sách tối thiểu theo công
+thức ~50 sự kiện tối ưu (VD: Purchase $7 → tối thiểu $50/ngày) và xác nhận
+kết nối MMP (Adjust/AppsFlyer) + sự kiện AEO/VO với Dev.
+
+149
+00:19:09.190 --> 00:19:20.710
+Việc 4: Tuân thủ kỷ luật quản trị tài khoản & Learning Phase: không xóa/up
+lại ad bị từ chối (chọn Appeal hoặc sửa sạch), không liên tục sửa ngân
+sách/target/tạm dừng ad set trong 7 ngày đầu đang máy học.
+
+150
+00:19:21.700 --> 00:19:43.930
+Câu hỏi tự kiểm tra số 1: Khi chạy quảng cáo trên Meta, chi tiết nào sau
+đây vẫn có nguy cơ bị xếp vào nhóm vi phạm “Nội dung Nhạy cảm và Người
+lớn”? Đáp án A: Cảnh quay văn phòng làm việc với máy tính. Đáp án B: Video
+có đồ ngủ, giường, hoặc cử chỉ như cắn môi, nghịch tóc, bĩu môi. Đáp án C:
+Video hướng dẫn sử dụng nút filter trong app chỉnh ảnh phong cảnh. Đáp án
+D: Video dùng tỷ lệ khung hình 4:5.
+
+151
+00:19:44.150 --> 00:19:45.670
+Bạn có 5 giây suy nghĩ.
+
+152
+00:19:50.890 --> 00:20:05.120
+Đáp án đúng là B: Video có đồ ngủ, giường, hoặc cử chỉ như cắn môi, nghịch
+tóc, bĩu môi. Giải thích: Bài viết nêu rõ ngoài hở da thịt diện rộng, cả
+yếu tố đồ ngủ, tư thế ngủ, giường và hành động nhạy cảm như cắn môi,
+nghịch tóc, bĩu môi cũng có thể bị Meta coi là vi phạm.
+
+153
+00:20:06.210 --> 00:20:38.590
+Câu hỏi tự kiểm tra số 2: Để chiến dịch tự động Advantage+ App Campaigns
+(A+AC) hoạt động tối ưu, bài viết khuyến nghị điều gì về creative? Đáp án
+A: Chỉ chạy duy nhất 1 video xuất sắc nhất để tập trung tiền. Đáp án B:
+Chỉ dùng tỷ lệ 16:9 và giữ nguyên suốt 6 tháng. Đáp án C: Ít nhất 20 ads
+(tối đa 50 slot), test 4 tỷ lệ (1:1, 4:5, 9:16, 16:9) cho mỗi concept và
+refresh mỗi 1–2 tuần. Đáp án D: Mỗi ngày thêm lẻ 1 ad mới vào đúng ad set
+đang chạy.
+
+154
+00:20:38.810 --> 00:20:40.330
+Bạn có 5 giây suy nghĩ.
+
+155
+00:20:45.550 --> 00:21:09.070
+Đáp án đúng là C: Ít nhất 20 ads (tối đa 50 slot), test 4 tỷ lệ (1:1, 4:5,
+9:16, 16:9) cho mỗi concept và refresh mỗi 1–2 tuần. Giải thích: Mục IV.1
+khuyến nghị tối thiểu 20 ads (dùng tối đa 50 slot), đa dạng cả banner &
+video với 4 tỷ lệ khung hình (1:1 + 4:5 + 9:16 + 16:9) và thay mới mỗi 1–2
+tuần.
+
+156
+00:21:10.160 --> 00:21:35.070
+Câu hỏi tự kiểm tra số 3: Hành động nào sẽ khiến một ad set đang trong
+giai đoạn máy học (Learning Phase) bị RESET học lại? Đáp án A: Sử dụng
+tính năng Bid Multipliers trong cùng ad set. Đáp án B: Đợi đủ 50 sự kiện
+tối ưu trong 7 ngày mà không can thiệp. Đáp án C: Xem báo cáo trong tab
+Events Manager. Đáp án D: Thay đổi ngân sách, đối tượng, thêm ads mới hoặc
+tạm dừng ad set trong vòng 7 ngày.
+
+157
+00:21:35.290 --> 00:21:36.730
+Bạn có 5 giây suy nghĩ.
+
+158
+00:21:41.950 --> 00:21:59.090
+Đáp án đúng là D: Thay đổi ngân sách, đối tượng, thêm ads mới hoặc tạm
+dừng ad set trong vòng 7 ngày. Giải thích: Bài viết chỉ rõ các thay đổi
+làm ad set học lại gồm ngân sách, đấu thầu, vị trí hiển thị, đối tượng,
+hành động tối ưu, thêm ads mới và tạm dừng trong 7 ngày; riêng Bid
+Multipliers KHÔNG làm máy học lại.
+
+159
+00:22:00.180 --> 00:22:21.230
+Câu hỏi tự kiểm tra số 4: Theo ví dụ trong bài, nếu tối ưu cho lượt mua
+hàng có giá $7/lượt, ngân sách tối thiểu cho ad set trong 14 ngày là bao
+nhiêu? Đáp án A: $700 (tức $50/ngày). Đáp án B: $70 (tức $5/ngày). Đáp án
+C: $350 (tức $25/ngày). Đáp án D: $1.400 (tức $100/ngày).
+
+160
+00:22:21.450 --> 00:22:22.810
+Bạn có 5 giây suy nghĩ.
+
+161
+00:22:28.030 --> 00:22:41.690
+Đáp án đúng là A: $700 (tức $50/ngày). Giải thích: Bài viết lấy ví dụ trực
+tiếp: với giá mỗi lượt mua hàng là $7, ngân sách tối thiểu cho ad set
+trong 14 ngày là $700 ($50/ngày) để đủ tạo ra số lượng sự kiện tối ưu.
+
+162
+00:22:42.780 --> 00:22:51.420
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+10: Facebook Ads Policy: Cẩm nang sống còn mà mọi UA Marketer cần nắm rõ.
+
+163
+00:22:51.640 --> 00:22:58.200
+Hẹn gặp bạn ở bài tiếp theo: LTV: "Trùm cuối" định đoạt cuộc chơi. Xin ghi
+công toàn bộ nội dung gốc thuộc về tác giả Long Phan.

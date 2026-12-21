@@ -1,0 +1,647 @@
+1
+00:00:00,400 --> 00:00:08,400
+Chào mừng bạn đến với bài giảng đầy đủ số 29 trong lộ trình UA Insider: 4
+Giai đoạn sinh tử của User: Kéo về đã khó, giữ lại càng khó hơn.
+
+2
+00:00:08,620 --> 00:00:21,660
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:22,800 --> 00:00:26,960
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:27,180 --> 00:00:34,220
+Bài này giúp bạn hiểu vì sao chạy UA kéo thật nhiều lượt tải app (Install)
+vẫn có thể lỗ nếu không biết cách giữ chân và phân loại người dùng.
+
+5
+00:00:34,440 --> 00:00:45,400
+Tác giả chia hành trình người dùng thành 4 giai đoạn rõ ràng — mỗi giai
+đoạn cần một mục tiêu chiến dịch và brief creative khác nhau, giống như
+thời làm YouTube bạn không thể dùng cùng 1 đoạn intro cho cả người lạ lẫn
+fan cứng.
+
+6
+00:00:46,340 --> 00:00:58,020
+Thuật ngữ số 1: Lifecycle Marketing (Tiếp thị vòng đời). Thuật ngữ cốt lõi
+xuất hiện trực tiếp trong bài học: Lifecycle Marketing (Tiếp thị vòng
+đời). Theo dõi kỹ phần giải thích và ví dụ thực tế ngay bên trong bài
+giảng.
+
+7
+00:00:58,240 --> 00:01:07,520
+Thuật ngữ số 2: Potential (Tiềm năng). Thuật ngữ cốt lõi xuất hiện trực
+tiếp trong bài học: Potential (Tiềm năng). Theo dõi kỹ phần giải thích và
+ví dụ thực tế ngay bên trong bài giảng.
+
+8
+00:01:07,740 --> 00:01:16,940
+Thuật ngữ số 3: Active (Hoạt động). Thuật ngữ cốt lõi xuất hiện trực tiếp
+trong bài học: Active (Hoạt động). Theo dõi kỹ phần giải thích và ví dụ
+thực tế ngay bên trong bài giảng.
+
+9
+00:01:17,880 --> 00:01:27,000
+Thuật ngữ số 4: Drifting (Đang chán). Thuật ngữ cốt lõi xuất hiện trực
+tiếp trong bài học: Drifting (Đang chán). Theo dõi kỹ phần giải thích và
+ví dụ thực tế ngay bên trong bài giảng.
+
+10
+00:01:27,220 --> 00:01:36,660
+Thuật ngữ số 5: Churned (Đã rời bỏ). Thuật ngữ cốt lõi xuất hiện trực tiếp
+trong bài học: Churned (Đã rời bỏ). Theo dõi kỹ phần giải thích và ví dụ
+thực tế ngay bên trong bài giảng.
+
+11
+00:01:36,880 --> 00:01:55,250
+Thuật ngữ số 6: Onboarding vs Activation. Khoảnh khắc đầu tiên người dùng
+thực sự cảm nhận được giá trị của app sau khi tải (ví dụ xuất xong 1 bức
+ảnh đẹp, thắng ván game đầu tiên). Sự kiện quan trọng hơn cả Install!
+Nhiều UA Marketer chọn tối ưu chiến dịch thẳng tới sự kiện Activation
+(hoặc Deep Event) thay vì chỉ chạy mỗi lượt tải.
+
+12
+00:01:56,190 --> 00:02:05,150
+Trong giới làm Mobile App và UA, việc kéo người dùng về số lượng lớn là
+việc quan trọng, nhưng việc giữ chân người dùng mới là yếu tố tạo ra doanh
+thu bền vững để duy trì sản phẩm.
+
+13
+00:02:05,370 --> 00:02:10,090
+Đa số những người mới làm UA thường rơi vào sai lầm là quá ám ảnh với các
+chỉ số ở đầu phễu.
+
+14
+00:02:10,310 --> 00:02:21,110
+Nếu bạn liên tục đổ tiền vào chạy quảng cáo nhưng biểu đồ tăng trưởng
+doanh thu vẫn đi ngang, vấn đề nằm ở việc đội ngũ không biết nên xây dựng
+thông điệp gì, vào lúc nào và tại sao trong hành trình vòng đời của người
+dùng.
+
+15
+00:02:22,000 --> 00:02:29,360
+Sự thật là việc gửi cùng một thông điệp tiếp thị cho tất cả mọi người hiếm
+khi mang lại hiệu quả, và đôi khi còn có thể làm tăng tỷ lệ xóa ứng dụng.
+
+16
+00:02:29,580 --> 00:02:34,300
+Để tối ưu hóa ngân sách, bạn phải phân khúc người dùng thành 4 giai đoạn
+sinh tử của vòng đời bao gồm:
+
+17
+00:02:35,190 --> 00:02:40,870
+Góc nhìn UA Marketer số 1: 4 giai đoạn user giống hệt 4 tệp khán giả trên
+kênh YouTube cũ của bạn.
+
+18
+00:02:41,090 --> 00:02:42,930
+Đừng hình dung đây là thuật ngữ khô khan.
+
+19
+00:02:43,150 --> 00:02:58,200
+Hãy ví một chiếc app như kênh YouTube bạn từng làm: Potential là người mới
+bấm vào xem 1 clip nhưng chưa Subscribe; Active là fan cứng (returning
+viewers) xem đều mỗi tập; Drifting là người vẫn Subscribe nhưng 3 tuần rồi
+không bấm vào video mới; Churned là người đã bấm Unsubscribe.
+
+20
+00:02:58,420 --> 00:03:15,150
+Ở vai trò UA Marketer, bạn không bao giờ chạy cùng 1 chiến dịch, 1 mức bid
+hay 1 bộ ad creative cho cả 4 tệp này: Potential cần campaign Acquisition
+nêu rõ giá trị, Active không nên bị đốt ngân sách quảng cáo thừa, Drifting
+cần retargeting đúng lúc, còn Churned cần thông điệp win-back thật sự
+thuyết phục.
+
+21
+00:03:16,040 --> 00:03:22,680
+Người dùng tiềm năng(Potential), Người dùng đang hoảt động (Active), Người
+dùng đang chán (Drifting) và Người dùng đã rời đi (Churned).
+
+22
+00:03:22,900 --> 00:03:28,020
+Mỗi giai đoạn đòi hỏi một chiến lược ứng xử, một bộ chỉ số đo lường và một
+thông điệp hoàn toàn riêng biệt
+
+23
+00:03:28,910 --> 00:03:33,550
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+24
+00:03:34,440 --> 00:03:38,520
+Phần tiếp theo: Giai đoạn 1: POTENTIAL (Người dùng tiềm năng).
+
+25
+00:03:38,740 --> 00:03:47,140
+Bản chất của nhóm Potential Nhóm người dùng tiềm năng bao gồm những người
+đã tải ứng dụng, có thể đã lướt xem vài tính năng, nhưng chưa trả phí hoặc
+chưa đăng ký dùng thử.
+
+26
+00:03:47,360 --> 00:03:49,760
+Đây là nhóm đông đảo nhất nhưng cũng mong manh nhất.
+
+27
+00:03:49,980 --> 00:03:59,020
+Mục tiêu tối thượng ở giai đoạn này không phải là ép họ mua gói cao cấp
+ngay lập tức, mà là hướng dẫn họ thật hiệu quả để đưa họ đến khoảnh khắc
+nhận ra giá trị thực sự của sản phẩm.
+
+28
+00:03:59,910 --> 00:04:07,590
+Chiến lược xử lý và những sai lầm cần tránh Sai lầm phổ biến nhất ở giai
+đoạn này là sự nhầm lẫn giữa việc hướng dẫn sử dụng và kích hoạt giá trị.
+
+29
+00:04:07,810 --> 00:04:15,570
+Hướng dẫn sử dụng là dạy người dùng cách thao tác và thiết lập tài khoản.
+Trong khi đó, kích hoạt là khoảnh khắc người dùng thực sự trải nghiệm giá
+trị cốt lõi lần đầu tiên.
+
+30
+00:04:15,790 --> 00:04:21,790
+Nhiệm vụ của bạn là thu thập thông tin để cá nhân hóa và dẫn dắt họ hoàn
+thành hành động tạo ra giá trị một cách nhanh nhất.
+
+31
+00:04:22,680 --> 00:04:29,480
+Góc nhìn UA Marketer số 2: Onboarding ≠ Activation: Đừng đổ lỗi cho ads
+hay app trước khi soi đúng điểm gãy.
+
+32
+00:04:29,700 --> 00:04:34,340
+Onboarding giống như video hướng dẫn cầm máy quay và chỉnh menu — cần
+thiết nhưng chưa tạo cảm xúc.
+
+33
+00:04:34,560 --> 00:04:41,200
+Activation (kích hoạt giá trị) mới là khoảnh khắc đầu tiên học viên tự
+xuất được 1 clip đẹp và thốt lên 'A, hiểu rồi!'.
+
+34
+00:04:41,420 --> 00:04:50,140
+Với UA Marketer, Activation Rate là thước đo sống còn để kiểm chứng nguồn
+user và ad creative có đang kéo đúng người không hay chỉ tạo click tò mò
+rồi thoát.
+
+35
+00:04:50,360 --> 00:04:57,400
+Hãy phối hợp team Product/Lifecycle đảm bảo lời hứa trong brief creative
+dẫn thẳng user tới khoảnh khắc 'aha!' nhanh nhất có thể.
+
+36
+00:04:58,290 --> 00:05:05,730
+Công thức trọng tâm: Activation Rate = (Số user hoàn thành hành động cốt
+lõi đầu tiên / Tổng số user mới cài đặt) × 100%.
+
+37
+00:05:05,950 --> 00:05:13,150
+Giải nghĩa: Đo xem trong 100 người tải app, có bao nhiêu người thực sự
+chạm tới khoảnh khắc nhận ra giá trị chứ không chỉ mở lên rồi thoát.
+
+38
+00:05:13,370 --> 00:05:24,970
+Ví dụ tính nhanh: Có 1.000 người cài app chỉnh ảnh, 350 người tự chỉnh
+xong và lưu 1 bức ảnh đầu tiên → Activation Rate = (350 / 1.000) × 100% =
+35%.
+
+39
+00:05:25,190 --> 00:05:34,230
+Ý nghĩa cao thấp: Tỷ lệ cao nghĩa là luồng hướng dẫn và kỳ vọng từ quảng
+cáo khớp với trải nghiệm thật. Tỷ lệ thấp thường do quảng cáo 'nổ' quá đà
+hoặc onboarding quá rối.
+
+40
+00:05:35,220 --> 00:05:40,260
+Bên cạnh đó, bạn phải thiết lập kỳ vọng rõ ràng rằng đây là một sản phẩm
+có phiên bản trả phí.
+
+41
+00:05:40,480 --> 00:05:48,720
+Đừng lạm dụng các thủ thuật thúc ép người dùng mua hàng bằng sự cấp bách
+giả tạo vì điều này sẽ phá hủy uy tín của ứng dụng và gây ra tỷ lệ hủy gói
+khổng lồ về sau.
+
+42
+00:05:48,940 --> 00:05:54,700
+Những người dùng cần nhiều thời gian để khám phá ứng dụng trước khi quyết
+định chuyển đổi lại thường là những người có tỷ lệ gia hạn cực kỳ tốt
+
+43
+00:05:55,590 --> 00:05:59,270
+Phần tiếp theo: Giai đoạn 2: ACTIVE (Người dùng hoạt động).
+
+44
+00:05:59,490 --> 00:06:09,730
+Bản chất của nhóm Active Nhóm hoạt động là những người đã trả phí, đang sử
+dụng ứng dụng và nhận được giá trị từ nó. Tuy nhiên, chuyển đổi thanh toán
+không phải là đích đến mà chỉ là vạch xuất phát mới.
+
+45
+00:06:09,950 --> 00:06:18,670
+Rất nhiều đội ngũ dành toàn bộ sức lực để tối ưu phễu trước khi mua, nhưng
+lại bỏ rơi người dùng ngay khi họ vừa thanh toán. Đây chính là khoảng
+trống sau đăng ký vô cùng nguy hiểm.
+
+46
+00:06:19,560 --> 00:06:24,680
+Góc nhìn UA Marketer số 3: Mua gói xong bị bỏ rơi giống hệt xem trailer
+hay mà phim dở.
+
+47
+00:06:24,900 --> 00:06:35,060
+Nhiều team dồn hết ngân sách UA để kéo user quẹt thẻ ở ngày 0, nhưng sau
+khi thanh toán xong thì Product/Lifecycle không có luồng dẫn dắt dùng tính
+năng Pro hay gợi ý bước tiếp theo.
+
+48
+00:06:35,280 --> 00:06:41,840
+Cảm giác đó giống hệt bạn mua vé xem phim vì trailer quá cuốn, nhưng vào
+rạp ngồi 20 phút đầu thấy chán ngắt và muốn về ngay.
+
+49
+00:06:42,060 --> 00:06:52,460
+Khoảng trống này giết chết biểu đồ giữ chân (retention curve) và làm ROAS
+thực tế lao dốc — nên trước khi scale ngân sách UA mạnh, hãy soi cả D7/D30
+Retention theo từng campaign.
+
+50
+00:06:53,350 --> 00:07:02,790
+Công thức trọng tâm: Retention Rate (D7 / D30) = (Số user còn quay lại
+dùng vào ngày thứ N / Tổng số user bắt đầu ở ngày 0) × 100%.
+
+51
+00:07:03,010 --> 00:07:10,930
+Giải nghĩa: Giống biểu đồ Audience Retention trên YouTube: nó cho biết sau
+7 ngày hoặc 30 ngày, còn bao nhiêu phần trăm người dùng gắn bó với app.
+
+52
+00:07:11,150 --> 00:07:22,190
+Ví dụ tính nhanh: Trong 1.000 người trả phí tháng đầu, còn 720 người mở
+lại và dùng tiếp vào ngày thứ 30 → Retention D30 = (720 / 1.000) × 100% =
+72%.
+
+53
+00:07:22,410 --> 00:07:33,450
+Ý nghĩa cao thấp: Retention cao là nền móng doanh thu bền vững (user gia
+hạn đều). Nếu D1–D7 rơi thẳng đứng như đường giữ chân video có intro dở,
+phải xem lại ngay trải nghiệm ngay sau khi mở app hoặc thanh toán.
+
+54
+00:07:34,440 --> 00:07:39,000
+Chiến lược xử lý Người dùng vừa trả tiền không có nghĩa là họ đã hiểu hết
+các tính năng nâng cao.
+
+55
+00:07:39,220 --> 00:07:44,420
+Chiến lược quan trọng nhất ở đây là bạn phải hướng dẫn lại họ vào trải
+nghiệm dành cho người trả phí ngay lập tức.
+
+56
+00:07:44,640 --> 00:07:51,680
+Bạn phải dẫn dắt họ đến trải nghiệm thành công đầu tiên chỉ trong vài phút
+sau khi thanh toán để giảm thiểu cảm giác hối hận sau khi mua hàng.
+
+57
+00:07:52,570 --> 00:08:02,410
+Tiếp theo, bạn cần tập trung vào việc biến hành vi sử dụng ứng dụng thành
+một thói quen. Hãy liên tục làm mới trải nghiệm bằng cách giới thiệu các
+tính năng mới hoặc củng cố danh tính cá nhân của họ.
+
+58
+00:08:02,630 --> 00:08:07,190
+Các ứng dụng có thể dùng hệ thống trò chơi hóa để nhắc nhở người dùng về
+những tiến bộ đã đạt được.
+
+59
+00:08:08,080 --> 00:08:11,760
+Tuy nhiên, nghệ thuật cao nhất của quản trị quan hệ khách hàng chính là sự
+im lặng.
+
+60
+00:08:11,980 --> 00:08:18,620
+Nếu người dùng đang tương tác tích cực theo đúng tần suất tự nhiên của ứng
+dụng và đang hài lòng với sản phẩm, bạn nên ngừng gửi tin nhắn làm phiền
+họ.
+
+61
+00:08:18,840 --> 00:08:23,000
+Việc cố gắng nhồi nhét thông báo sẽ chỉ gây phiền toái và làm tăng nguy cơ
+xóa ứng dụng.
+
+62
+00:08:23,890 --> 00:08:27,730
+Phần tiếp theo: Giai đoạn 3: DRIFTING (Người dùng đang chán).
+
+63
+00:08:27,950 --> 00:08:34,270
+Bản chất của nhóm Drifting Đây là những người từng rất tích cực, vẫn đang
+trả phí, nhưng tần suất sử dụng của họ đang giảm dần,.
+
+64
+00:08:34,490 --> 00:08:39,850
+Đây là tín hiệu cảnh báo khẩn cấp, nhưng tình trạng này hoàn toàn có thể
+cứu vãn được trước khi họ hủy gói gia hạn.
+
+65
+00:08:40,070 --> 00:08:47,510
+Dấu hiệu và chiến lược lôi kéo Dấu hiệu nhận biết là khoảng cách giữa các
+lần mở ứng dụng dài ra, người dùng lướt ứng dụng một cách thụ động hoặc
+phớt lờ mọi thông báo.
+
+66
+00:08:47,730 --> 00:08:52,530
+Nguyên nhân có thể do họ cạn kiệt nội dung, kiệt sức vì chạy theo thành
+tích hoặc lối sống thay đổi.
+
+67
+00:08:53,420 --> 00:08:58,220
+Góc nhìn UA Marketer số 4: Drifting là lúc đường giữ chân tụt xuống trước
+khi mất hẳn Sub.
+
+68
+00:08:58,440 --> 00:09:06,120
+Trên kênh YouTube, khán giả hiếm khi bấm hủy đăng ký ngay lập tức — thường
+họ lười bấm vào xem hơn, returning viewers giảm dần rồi lướt qua thông
+báo.
+
+69
+00:09:06,340 --> 00:09:10,660
+Trong app cũng vậy: từ mở mỗi ngày thành mở mỗi tuần là hồi chuông vàng
+cho đội tăng trưởng.
+
+70
+00:09:10,880 --> 00:09:22,080
+Là UA Marketer, thay vì vội bơm thêm tiền mua user mới bù vào chỗ rò rỉ,
+hãy phối hợp Lifecycle gắn cờ tệp Drifting và viết brief creative
+retargeting nhắc lại đúng mục tiêu ban đầu trước khi họ hủy gói.
+
+71
+00:09:22,970 --> 00:09:28,730
+Chiến lược đúng đắn để kéo họ lại là neo lại động lực ban đầu, nhắc nhở họ
+lý do tại sao họ lại tải ứng dụng này.
+
+72
+00:09:28,950 --> 00:09:36,630
+Hãy linh hoạt giới thiệu các tính năng thay thế phù hợp với hoàn cảnh hiện
+tại của họ và giảm thiểu rào cản thao tác để họ tiếp tục sử dụng ứng dụng
+một cách dễ dàng.
+
+73
+00:09:37,520 --> 00:09:41,840
+Phần tiếp theo: Giai đoạn 4: CHURNED (Người dùng đã rời bỏ).
+
+74
+00:09:42,060 --> 00:09:46,380
+Bản chất của nhóm Churned Đây là nhóm người dùng đã hủy gia hạn hoặc không
+còn sử dụng ứng dụng nữa.
+
+75
+00:09:46,600 --> 00:09:54,040
+Sự thật là việc rời bỏ không phải lúc nào cũng vĩnh viễn, người dùng có
+thể rời đi vì tạm thời hết nhu cầu và hoàn toàn có thể quay lại trong
+tương lai.
+
+76
+00:09:54,260 --> 00:10:00,980
+Chiến lược xử lý Trải nghiệm hủy gói quan trọng hơn bạn nghĩ. Tuyệt đối
+tránh sử dụng các từ ngữ gây cảm giác tội lỗi khi người dùng muốn rời đi.
+
+77
+00:10:01,200 --> 00:10:05,920
+Đừng làm khó dễ vì điều này chỉ tạo ra sự tức giận và khiến họ mang theo
+ác cảm với thương hiệu.
+
+78
+00:10:06,810 --> 00:10:11,770
+Khi thực hiện chiến lược lôi kéo người dùng quay lại, hãy cực kỳ cẩn trọng
+với việc sử dụng mã giảm giá.
+
+79
+00:10:11,990 --> 00:10:19,110
+Việc lạm dụng mã giảm giá chỉ thu hút những tập người dùng kém chất lượng,
+họ sẽ mua vì rẻ và rồi lại tiếp tục rời bỏ ngay khi hết khuyến mãi.
+
+80
+00:10:19,330 --> 00:10:28,210
+Điều này dẫn đến tỷ lệ rời bỏ cực kỳ đắt đỏ và làm nhiễu loạn toàn bộ dữ
+liệu kinh doanh. Thay vào đó, hãy nhắc nhở họ về những tính năng mới đã
+được cập nhật kể từ khi họ rời đi.
+
+81
+00:10:29,100 --> 00:10:34,540
+Góc nhìn UA Marketer số 5: Giảm giá vô tội vạ = kéo 'view săn sale' rồi
+tụt sạch retention.
+
+82
+00:10:34,760 --> 00:10:41,880
+Cũng như làm giveaway tặng quà quá lớn để kéo Subscriber — kênh tăng số
+lượng rất nhanh nhưng video tiếp theo không ai xem và lượng rời đi tăng
+vọt.
+
+83
+00:10:42,100 --> 00:10:51,940
+Khi lên chiến dịch win-back (hoặc cả acquisition), nếu thấy một nguồn user
+rẻ nhưng Churn chu kỳ sau vọt cao chỉ vì mã giảm giá sâu, UA Marketer phải
+mạnh dạn ngừng scale nguồn đó.
+
+84
+00:10:52,160 --> 00:10:58,080
+Khi viết brief creative win-back, ưu tiên angle 'tính năng mới / lỗi cũ đã
+sửa' để kéo đúng người thật sự cần sản phẩm.
+
+85
+00:10:58,970 --> 00:11:06,090
+Công thức trọng tâm: Churn Rate = (Số user trả phí hủy gói trong kỳ / Tổng
+số user trả phí đầu kỳ) × 100%.
+
+86
+00:11:06,310 --> 00:11:12,150
+Giải nghĩa: Cho biết bao nhiêu phần trăm khách trả tiền đã rời bỏ app
+trong một khoảng thời gian (thường tính theo tháng).
+
+87
+00:11:12,370 --> 00:11:22,610
+Ví dụ tính nhanh: Đầu tháng có 500 khách đang trả phí, cuối tháng có 40
+người hủy gia hạn → Churn Rate = (40 / 500) × 100% = 8%/tháng.
+
+88
+00:11:22,830 --> 00:11:30,350
+Ý nghĩa cao thấp: Churn càng thấp càng tốt. Nếu kéo khách bằng giảm giá
+sốc, Churn ở chu kỳ gia hạn tiếp theo thường vọt cao vì họ chỉ mua khi rẻ.
+
+89
+00:11:31,340 --> 00:11:32,540
+Phần tiếp theo: Kết luận.
+
+90
+00:11:32,760 --> 00:11:40,600
+Quản trị vòng đời người dùng là một chặng đường dài. Nếu bạn đang bị
+choáng ngợp bởi 4 giai đoạn này, lời khuyên tối thượng dành cho bạn là
+đừng cố gắng sửa chữa mọi thứ cùng một lúc.
+
+91
+00:11:40,820 --> 00:11:45,620
+Hãy đo lường thành công bằng cách định nghĩa các chỉ số phản ánh tiến bộ
+thực sự ở từng giai đoạn.
+
+92
+00:11:45,840 --> 00:11:54,400
+Hãy đối chiếu dữ liệu, tìm xem bước nào trong phễu sản phẩm đang bị rò rỉ
+lớn nhất, chọn ra những điểm yếu dễ khắc phục nhất để thực hiện thử nghiệm
+và tối ưu hóa dần dần.
+
+93
+00:11:55,290 --> 00:12:02,490
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+94
+00:12:03,380 --> 00:12:07,220
+Chúng ta chốt lại bài số 29 với Tóm tắt 3 ý cốt lõi.
+
+95
+00:12:07,440 --> 00:12:18,000
+Ý thứ 1: Đừng gửi cùng 1 thông điệp cho tất cả người dùng: phải chia rõ 4
+giai đoạn Potential → Active → Drifting → Churned vì mỗi nhóm có tâm lý và
+nhu cầu hoàn toàn khác nhau.
+
+96
+00:12:18,220 --> 00:12:28,060
+Ý thứ 2: Kéo được lượt tải hay thanh toán chưa phải là thắng: quan trọng
+nhất là đưa user qua khoảnh khắc kích hoạt giá trị (Activation) thật nhanh
+và không bỏ rơi họ ngay sau khi trả tiền.
+
+97
+00:12:28,280 --> 00:12:36,760
+Ý thứ 3: Sửa phễu vòng đời bằng dữ liệu: đừng ôm đồm sửa cả 4 giai đoạn
+cùng lúc, hãy soi xem chỗ nào rò rỉ lớn nhất rồi ưu tiên tối ưu và thử
+nghiệm từng bước.
+
+98
+00:12:37,700 --> 00:12:42,020
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+99
+00:12:42,240 --> 00:12:55,120
+Việc 1: Phối hợp team Lifecycle/Product tách rõ cấu trúc chiến dịch và
+brief creative theo 4 giai đoạn: Acquisition (Potential), hạn chế đốt ngân
+sách vào Active đang khỏe, Retargeting (Drifting) và Win-back (Churned).
+
+100
+00:12:55,340 --> 00:13:05,020
+Việc 2: Đối chiếu lời hứa trên các ad creative đang chạy top spend với
+luồng onboarding thật trong app để chặn sớm tình trạng 'clickbait' làm tụt
+Activation và Retention sau cài đặt.
+
+101
+00:13:05,240 --> 00:13:16,680
+Việc 3: Khi đánh giá hiệu quả kênh UA, luôn xem kèm Activation Rate và
+D7/D30 Retention theo từng campaign/nguồn user thay vì chỉ chọn kênh có
+CPI hoặc lượt cài đặt rẻ nhất.
+
+102
+00:13:16,900 --> 00:13:27,300
+Việc 4: Viết brief creative win-back ưu tiên angle 'Có gì mới kể từ lần
+cuối bạn dùng?' (tính năng mới, trải nghiệm mượt hơn) thay vì mặc định yêu
+cầu đội sản xuất chèn chữ SALE 70%.
+
+103
+00:13:28,290 --> 00:13:58,030
+Câu hỏi tự kiểm tra số 1: Sự khác biệt cốt lõi giữa Hướng dẫn sử dụng
+(Onboarding) và Kích hoạt giá trị (Activation) là gì? Đáp án A: Onboarding
+là dạy thao tác và thiết lập tài khoản; Activation là khoảnh khắc user
+thực sự trải nghiệm giá trị cốt lõi lần đầu.. Đáp án B: Onboarding dành
+cho người đã trả tiền; Activation chỉ dành cho người dùng miễn phí.. Đáp
+án C: Onboarding chỉ đo bằng số lần mở app; Activation đo bằng tổng doanh
+thu quảng cáo.. Đáp án D: Hai khái niệm này thực chất giống hệt nhau, chỉ
+khác tên gọi tiếng Anh..
+
+104
+00:13:58,250 --> 00:13:59,610
+Bạn có 5 giây suy nghĩ.
+
+105
+00:14:04,830 --> 00:14:21,030
+Đáp án đúng là A: Onboarding là dạy thao tác và thiết lập tài khoản;
+Activation là khoảnh khắc user thực sự trải nghiệm giá trị cốt lõi lần
+đầu.. Giải thích: Hướng dẫn sử dụng chỉ mang tính thao tác kỹ thuật; còn
+kích hoạt giá trị là khoảnh khắc tâm lý khi user thật sự cảm nhận sản phẩm
+giúp ích được cho mình.
+
+106
+00:14:22,120 --> 00:14:44,590
+Câu hỏi tự kiểm tra số 2: Dấu hiệu nào cho thấy một người dùng đang ở giai
+đoạn DRIFTING (đang chán)? Đáp án A: Vừa tải app lần đầu nhưng chưa bấm
+đăng ký dùng thử.. Đáp án B: Đã hủy gia hạn và xóa ứng dụng từ tháng
+trước.. Đáp án C: Vẫn đang trả phí nhưng khoảng cách giữa các lần mở app
+ngày càng dài ra và phớt lờ thông báo.. Đáp án D: Mở app đều đặn đúng tần
+suất tự nhiên và hoàn thành hành động cốt lõi hàng tuần..
+
+107
+00:14:44,810 --> 00:14:46,410
+Bạn có 5 giây suy nghĩ.
+
+108
+00:14:51,630 --> 00:15:04,620
+Đáp án đúng là C: Vẫn đang trả phí nhưng khoảng cách giữa các lần mở app
+ngày càng dài ra và phớt lờ thông báo.. Giải thích: Drifting là nhóm khách
+trả phí đang giảm dần mức độ tương tác — tín hiệu cảnh báo sớm nhưng vẫn
+còn cơ hội cứu vãn trước khi họ hủy gói.
+
+109
+00:15:05,710 --> 00:15:28,980
+Câu hỏi tự kiểm tra số 3: Nếu một người dùng Active đang tương tác rất đều
+đặn và hài lòng với app, bài viết khuyên nên làm gì? Đáp án A: Gửi thông
+báo nhắc mở app liên tục mỗi ngày để tăng chỉ số tin nhắn đã gửi.. Đáp án
+B: Giữ im lặng đúng lúc, không làm phiền họ bằng thông báo thừa thãi.. Đáp
+án C: Gửi ngay mã giảm giá sâu để thúc giục họ mua thêm gói năm.. Đáp án
+D: Bắt họ xem lại toàn bộ video hướng dẫn người mới từ đầu..
+
+110
+00:15:29,200 --> 00:15:30,640
+Bạn có 5 giây suy nghĩ.
+
+111
+00:15:35,860 --> 00:15:47,780
+Đáp án đúng là B: Giữ im lặng đúng lúc, không làm phiền họ bằng thông báo
+thừa thãi.. Giải thích: Nghệ thuật cao nhất là biết giữ im lặng khi user
+đang hạnh phúc theo đúng nhịp dùng tự nhiên; nhồi thông báo chỉ gây khó
+chịu và tăng nguy cơ xóa app.
+
+112
+00:15:48,870 --> 00:16:12,850
+Câu hỏi tự kiểm tra số 4: Vì sao không nên lạm dụng mã giảm giá khi kéo
+người dùng Churned quay lại? Đáp án A: Vì kho ứng dụng không cho phép chạy
+bất kỳ chương trình khuyến mãi nào.. Đáp án B: Vì người dùng Churned không
+bao giờ có thể quay lại sử dụng app nữa.. Đáp án C: Vì quảng cáo có mã
+giảm giá luôn bị người xem bấm lướt qua trong 1 giây đầu.. Đáp án D: Vì dễ
+hút tệp user chất lượng thấp chỉ mua vì rẻ, hết khuyến mãi lại rời đi và
+làm nhiễu dữ liệu kinh doanh..
+
+113
+00:16:13,070 --> 00:16:14,430
+Bạn có 5 giây suy nghĩ.
+
+114
+00:16:19,650 --> 00:16:34,300
+Đáp án đúng là D: Vì dễ hút tệp user chất lượng thấp chỉ mua vì rẻ, hết
+khuyến mãi lại rời đi và làm nhiễu dữ liệu kinh doanh.. Giải thích: Lạm
+dụng giảm giá khiến bạn tốn tiền kéo lại những người không thấy giá trị
+thật của app, tạo vòng lặp rời bỏ đắt đỏ và sai lệch số liệu dự phóng.
+
+115
+00:16:35,390 --> 00:16:43,950
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+29: 4 Giai đoạn sinh tử của User: Kéo về đã khó, giữ lại càng khó hơn.
+
+116
+00:16:44,170 --> 00:16:49,770
+Hẹn gặp bạn ở bài tiếp theo: Bài học tiếp theo. Xin ghi công toàn bộ nội
+dung gốc thuộc về tác giả Long Phan.

@@ -1,0 +1,581 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:07.520
+Chào mừng bạn đến với bài giảng đầy đủ số 15 trong lộ trình UA Insider:
+Creative Fatigue: Tại Sao Quảng Cáo Tốt Cũng Có Ngày Chết?.
+
+2
+00:00:07.740 --> 00:00:20.300
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:21.440 --> 00:00:25.440
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:25.660 --> 00:00:33.260
+Mọi video quảng cáo từng 'hốt bạc' rồi cũng đến ngày hiệu suất lao dốc dù
+bạn không đụng gì vào chiến dịch — đó là Creative Fatigue (bão hòa nội
+dung).
+
+5
+00:00:33.480 --> 00:00:44.520
+Nhiệm vụ của UA Marketer là phát hiện sớm qua bộ chỉ số Frequency, CPM,
+CTR, CVR/IPM để chủ động đặt hàng đợt video mới theo 3 cấp độ trước khi
+tài khoản chảy máu.
+
+6
+00:00:45.460 --> 00:01:07.620
+Thuật ngữ số 1: Creative Fatigue (Bão hòa nội dung). Hiện tượng một video
+quảng cáo từng chạy rất hiệu quả nhưng sau một thời gian bị giảm CTR, tăng
+CPI/CPA do người dùng đã xem quá nhiều lần. UA Marketer theo dõi
+Frequency, CPM và CTR mỗi ngày để phát hiện sớm dấu hiệu bão hòa và chủ
+động đặt hàng concept/biến thể mới TRƯỚC khi hiệu quả tụt dốc.
+
+7
+00:01:07.840 --> 00:01:27.140
+Thuật ngữ số 2: CTR (Click-Through Rate). Tỷ lệ người bấm vào quảng cáo
+sau khi nhìn thấy nó. Công thức: (Số lượt Click ÷ Số lượt hiển thị) ×
+100%. Y hệt CTR thumbnail trên YouTube! Dùng CTR để chẩn đoán sức hút phần
+mở đầu: CTR thấp nghĩa là bạn cần viết brief cho team editor thử hook/góc
+tiếp cận mới thay vì đổ thêm tiền chạy.
+
+8
+00:01:27.360 --> 00:01:44.750
+Thuật ngữ số 3: CPM (Cost Per Mille). Số tiền nhà quảng cáo phải trả cho
+mỗi 1.000 lần quảng cáo được hiển thị trên màn hình người dùng. Theo dõi
+CPM giúp bạn đọc 'độ cạnh tranh đấu giá' và sức khỏe tài khoản. Nếu CPM
+tăng vọt bất thường, cần kiểm tra ngay target thị trường, tần suất lặp
+(Frequency) hoặc chất lượng creative.
+
+9
+00:01:45.690 --> 00:02:06.450
+Thuật ngữ số 4: CVR (Tỷ lệ chuyển đổi). Tỷ lệ chuyển đổi từ bước này sang
+bước tiếp theo (ví dụ: từ Click sang Install trên Store, hoặc từ dùng thử
+miễn phí sang trả tiền). Nếu CTR cao mà CVR thấp, thường do 'clickbait'
+(ad hứa một đằng, Store/app một nẻo) giống thumbnail lừa click trên
+YouTube. Bạn cần đồng bộ lại brief creative với trang ASO/Store.
+
+10
+00:02:06.670 --> 00:02:24.250
+Thuật ngữ số 5: Reskin & Generative AI. Kỹ thuật thay đổi lớp áo hình
+ảnh/hook/nhạc nền trên concept đã thắng (Reskin) và dùng công cụ AI tạo
+sinh hình ảnh/video để nhân bản biến thể nhanh. Giúp dập Creative Fatigue
+với chi phí sản xuất thấp mà vẫn giữ được cấu trúc nội dung đã được chứng
+minh hiệu quả.
+
+11
+00:02:25.190 --> 00:02:34.630
+Một video ads xuất sắc, CPI rẻ, ROAS vượt kỳ vọng, rồi một buổi sáng, mọi
+chỉ số đồng loạt sụp đổ mà bạn không hề chạm vào bất kỳ cài đặt nào. Đây
+không phải lỗi kỹ thuật.
+
+12
+00:02:34.850 --> 00:02:39.250
+Chiến dịch của bạn đang mắc căn bệnh phổ biến nhất trong ngành UA:
+Creative Fatigue.
+
+13
+00:02:40.140 --> 00:02:42.940
+Phần tiếp theo: Vòng Lặp Tâm Lý Mà Ai Cũng Từng Trải.
+
+14
+00:02:43.160 --> 00:02:51.080
+Bạn làm ra được một video ads xuất sắc. CPI cực rẻ, ROAS vượt kỳ vọng, tự
+tin tăng ngân sách và mọi thứ diễn ra hoàn hảo trong vài ngày đầu.
+
+15
+00:02:51.300 --> 00:03:00.100
+Rồi một buổi sáng: chi phí tăng gấp đôi, lượt nhấp biến mất, bơm thêm tiền
+thì giá thầu chỉ càng đắt hơn. Chiến dịch không gặp lỗi, nó chỉ đang chết
+lâm sàng vì bão hòa nội dung.
+
+16
+00:03:00.320 --> 00:03:06.160
+Bài viết này sẽ giúp bạn bắt mạch chính xác hiện tượng này và xây dựng
+phác đồ điều trị để duy trì nhịp độ tăng trưởng.
+
+17
+00:03:07.050 --> 00:03:12.810
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Vòng Lặp Tâm Lý Mà Ai Cũng Từng Trải.
+
+18
+00:03:13.700 --> 00:03:16.020
+Phần tiếp theo: 1. Bản Chất Của Sự Bão Hòa.
+
+19
+00:03:16.240 --> 00:03:21.120
+Nhiều nhà quảng cáo nhầm tưởng quảng cáo chỉ bão hòa khi một người dùng
+nhìn thấy nó quá nhiều lần.
+
+20
+00:03:21.340 --> 00:03:28.140
+Nhưng trong kỷ nguyên phân phối tự động của Google, Facebook và Tiktok,
+bản chất vấn đề nằm ở thuật toán, không phải tần suất hiển thị.
+
+21
+00:03:29.030 --> 00:03:38.070
+Hệ thống luôn ưu tiên nội dung giữ chân được người dùng. Khi creative của
+bạn đã khai thác cạn kiệt nhóm đối tượng dễ chuyển đổi nhất, nó buộc phải
+tiếp cận những tệp khó tính hơn.
+
+22
+00:03:38.290 --> 00:03:45.730
+Nếu nội dung cũ không đủ sức hấp dẫn tệp mới, CTR lao dốc, thuật toán đánh
+giá hiệu suất kém và phạt bạn bằng cách đẩy CPM lên cao.
+
+23
+00:03:45.950 --> 00:03:50.910
+Tóm lại: nội dung không chết vì hiển thị nhiều, nó chết vì không còn khả
+năng thu hút tệp người dùng mới.
+
+24
+00:03:51.800 --> 00:03:56.200
+Góc nhìn UA Marketer số 1: Đọc Frequency + CPM cùng nhau để bắt đúng bệnh.
+
+25
+00:03:56.420 --> 00:04:07.140
+Trên YouTube, một video bùng nổ ban đầu chỉ phục vụ tệp fan ruột; khi
+thuật toán đẩy rộng ra người lạ mà thumbnail không đủ thuyết phục, tỷ lệ
+click tụt ngay. Quảng cáo cũng vậy: đừng chỉ nhìn mỗi Frequency.
+
+26
+00:04:07.360 --> 00:04:15.360
+Khi quảng cáo ăn hết nhóm khách dễ tính nhất, AI buộc phải mang nó đi mời
+nhóm khó tính hơn — họ lướt qua nhiều hơn nên thuật toán đẩy CPM tăng vọt.
+
+27
+00:04:15.580 --> 00:04:22.140
+Vì thế UA Marketer phải soi chéo Frequency, CPM và xu hướng chi phí theo
+ngày để lên lịch đặt hàng video mới kịp thời.
+
+28
+00:04:23.030 --> 00:04:28.950
+Công thức trọng tâm: Frequency = Tổng lượt hiển thị (Impressions) / Tổng
+số người tiếp cận (Reach).
+
+29
+00:04:29.170 --> 00:04:36.450
+Giải nghĩa: Trung bình mỗi người dùng nhìn thấy quảng cáo bao nhiêu lần.
+Đi kèm là CPM = (Chi phí / Impressions) × 1.000.
+
+30
+00:04:36.670 --> 00:04:42.990
+Ví dụ tính nhanh: 100.000 impressions trên 40.000 reach → Frequency = 2.5
+lần/người.
+
+31
+00:04:43.210 --> 00:04:50.890
+Ý nghĩa cao thấp: Dù Frequency chưa quá cao, nếu video không chinh phục
+được tệp người mới thì CPM vẫn vọt tăng — đó là dấu hiệu bão hòa thực sự.
+
+32
+00:04:51.880 --> 00:04:54.200
+Phần tiếp theo: 2. Dấu Hiệu Nhận Biết Sớm.
+
+33
+00:04:54.420 --> 00:05:01.220
+Đừng đợi đến khi lợi nhuận âm hoàn toàn mới bắt đầu cuống cuồng tìm
+creative mới. Có ba tín hiệu suy thoái bạn cần theo dõi từ sớm:
+
+34
+00:05:01.440 --> 00:05:06.880
+CTR giảm liên tục 3 ngày liền: là tín hiệu đầu tiên cho thấy người dùng đã
+bắt đầu bỏ qua quảng cáo của bạn.
+
+35
+00:05:07.770 --> 00:05:12.330
+Góc nhìn UA Marketer số 2: Cảnh báo sớm: Phát lệnh order đợt mới trước khi
+lỗ.
+
+36
+00:05:12.550 --> 00:05:17.750
+CTR giảm 3 ngày liền chính là lúc biểu đồ retention 3 giây đầu trên
+YouTube Studio bắt đầu đổ dốc.
+
+37
+00:05:17.970 --> 00:05:24.610
+Nếu chờ đến khi ROAS âm mới chạy sang giục Editor làm video mới thì bạn đã
+mất trắng ít nhất vài ngày đốt tiền oan.
+
+38
+00:05:24.830 --> 00:05:32.350
+Quy tắc của UA Marketer nhạy số là xem 'CTR giảm 3 ngày liên tiếp' như đèn
+vàng bật tín hiệu đặt hàng ngay lô Hook thay thế để kịp nối sóng.
+
+39
+00:05:33.240 --> 00:05:38.680
+Công thức trọng tâm: CTR (%) = (Số lượt nhấp / Số lượt hiển thị) × 100%.
+
+40
+00:05:38.900 --> 00:05:42.100
+Giải nghĩa: Tỷ lệ phần trăm người xem thấy quảng cáo và bấm vào nó.
+
+41
+00:05:42.320 --> 00:05:47.840
+Ví dụ tính nhanh: 10.000 lượt hiển thị, có 250 lượt nhấp → CTR = 2.5%.
+
+42
+00:05:48.060 --> 00:05:56.140
+Ý nghĩa cao thấp: CTR giảm liên tục 3 ngày liền (kể cả khi chưa lỗ) là
+cảnh báo sớm nhất của Creative Fatigue — lúc nên chuẩn bị thay hook 3 giây
+đầu.
+
+43
+00:05:57.130 --> 00:06:06.090
+Kháng cự với việc tăng ngân sách: Bạn đang chạy ổn định ở 500$, nhân bản
+chiến dịch hoặc đẩy lên 1000$ thì CPI lập tức tăng vọt và không thể bình
+ổn trở lại.
+
+44
+00:06:06.310 --> 00:06:09.190
+Đây là dấu hiệu tệp đối tượng đã nhờn với nội dung hiện tại.
+
+45
+00:06:10.080 --> 00:06:15.040
+Đây là hình minh họa số 2 trong bài viết gốc của tác giả Long Phan cho
+phần 2. Dấu Hiệu Nhận Biết Sớm.
+
+46
+00:06:15.930 --> 00:06:23.850
+Tỷ lệ chuyển đổi giảm: Người dùng vẫn nhấp, nhưng tỷ lệ cài đặt lại giảm.
+Thông điệp quảng cáo không còn tạo đủ động lực để người dùng đi đến quyết
+định cuối cùng trên store.
+
+47
+00:06:24.740 --> 00:06:30.020
+Góc nhìn UA Marketer số 3: Soi CVR & IPM để phát hiện lệch pha giữa Ads và
+Store.
+
+48
+00:06:30.240 --> 00:06:44.710
+Giống như làm thumbnail cực giật gân khiến khán giả bấm vào nhưng nội dung
+video lại khác hẳn làm họ thoát ra ngay — khi CTR vẫn cao nhưng CVR/IPM
+rớt dần, vấn đề nằm ở lời hứa trong ads chưa khớp với ảnh chụp màn hình/mô
+tả trên App Store hoặc Google Play.
+
+49
+00:06:44.930 --> 00:06:52.450
+Trước khi bắt team dựng đập đi làm lại video, UA Marketer cần kiểm tra lại
+Store Listing (hoặc phối hợp đội ASO) để đồng bộ kỳ vọng.
+
+50
+00:06:53.340 --> 00:07:01.980
+Công thức trọng tâm: CVR (%) = (Số lượt cài đặt / Số lượt nhấp) × 100% |
+IPM = (Cài đặt / Hiển thị) × 1.000.
+
+51
+00:07:02.200 --> 00:07:09.240
+Giải nghĩa: CVR đo khả năng thuyết phục từ lúc bấm vào đến khi tải app;
+IPM gộp cả sức hút của video lẫn độ thuyết phục trên store.
+
+52
+00:07:09.460 --> 00:07:14.420
+Ví dụ tính nhanh: 1.000 lượt nhấp nhưng chỉ 200 người tải → CVR = 20%.
+
+53
+00:07:14.640 --> 00:07:22.160
+Ý nghĩa cao thấp: CVR tụt dần báo hiệu cần đồng bộ lại kỳ vọng giữa nội
+dung video ads với tính năng thực tế / ảnh chụp màn hình trên store.
+
+54
+00:07:23.150 --> 00:07:26.110
+Phần tiếp theo: 3. Phác Đồ Cấp Cứu Theo 3 Cấp Độ.
+
+55
+00:07:26.330 --> 00:07:34.330
+Khi chiến dịch đã chết lâm sàng, tăng giảm giá thầu không còn ý nghĩa.
+Phương thuốc duy nhất là thay máu nội dung. Dưới đây là các cấp độ xử lý
+từ nhẹ đến nặng.
+
+56
+00:07:35.220 --> 00:07:38.580
+Phần tiếp theo: Cấp Độ 1: Tái Chế Và Tối Ưu Tài Nguyên Cũ.
+
+57
+00:07:38.800 --> 00:07:44.160
+Bạn không nhất thiết phải làm lại hoàn toàn. Đôi khi chỉ cần những điều
+chỉnh nhỏ để thuật toán nhận diện đây là nội dung mới:
+
+58
+00:07:44.380 --> 00:07:52.300
+• Thay hook 3 giây đầu: Cắt ghép lại luồng video, đẩy những cảnh giật gân
+hay tính năng ấn tượng nhất lên đầu, đây là phần quyết định người dùng có
+tiếp tục xem hay không.
+
+59
+00:07:53.190 --> 00:07:57.830
+Góc nhìn UA Marketer số 4: Quản lý năng suất team bằng brief Level 1 trước
+khi làm mới.
+
+60
+00:07:58.050 --> 00:08:03.490
+Một sai lầm phổ biến của UA mới là hễ thấy camp tụt là đặt ngay concept
+mới toanh tốn 2–3 ngày sản xuất.
+
+61
+00:08:03.710 --> 00:08:16.510
+Với kinh nghiệm hiểu timeline, bạn biết chỉ cần giữ nguyên phần thân thắng
+và thay 3 giây đầu (giống thay thumbnail & câu mở bài trên YouTube), đổi
+nhạc nền, đổi outro, resize hay dịch ngôn ngữ là đủ tạo ra biến thể mới
+cho thuật toán test lại.
+
+62
+00:08:16.730 --> 00:08:21.210
+Hãy ưu tiên đặt batch Level 1 để tiết kiệm nguồn lực Editor và phản ứng
+nhanh với fatigue.
+
+63
+00:08:22.100 --> 00:08:28.260
+Đây là hình minh họa số 3 trong bài viết gốc của tác giả Long Phan cho
+phần Cấp Độ 1: Tái Chế Và Tối Ưu Tài Nguyên Cũ.
+
+64
+00:08:29.150 --> 00:08:36.670
+• Điều chỉnh định dạng và ngôn ngữ: Resize tỷ lệ khung hình, đổi outro,
+thay nhạc nền, hoặc đổi ngôn ngữ văn bản để thử nghiệm trên các thị trường
+khác.
+
+65
+00:08:36.890 --> 00:08:43.050
+• Reskin nhân vật: Với game, thay đổi ngoại hình nhân vật nhưng giữ nguyên
+chuyển động cũ, tiết kiệm thời gian sản xuất đáng kể.
+
+66
+00:08:43.940 --> 00:08:46.980
+Phần tiếp theo: Cấp Độ 2: Phát Triển Concept Hoàn Toàn Mới.
+
+67
+00:08:47.200 --> 00:08:52.720
+Khi tái chế không còn tác dụng, cần yêu cầu đội thiết kế tạo nội dung mới
+hoàn toàn theo quy trình phân cấp rõ ràng:
+
+68
+00:08:52.940 --> 00:08:56.780
+• Sản xuất video dựa trên cắt ghép tình huống có sẵn kết hợp với gameplay
+thực tế.
+
+69
+00:08:57.000 --> 00:09:00.280
+• Nâng cấp độ phức tạp bằng VFX hoặc motion tracking.
+
+70
+00:09:01.170 --> 00:09:06.930
+• Chủ động xây dựng kịch bản mới, thậm chí mô phỏng các tính năng chưa có
+trong ứng dụng để kiểm tra phản ứng thị trường.
+
+71
+00:09:07.820 --> 00:09:10.860
+Phần tiếp theo: Cấp Độ 3: Dùng AI Làm Đòn Bẩy Quy Mô.
+
+72
+00:09:11.080 --> 00:09:21.720
+Khối lượng nội dung cần thiết cho các chiến dịch tự động như Advantage+
+của Meta là rất lớn. Để theo kịp tốc độ đốt tiền của nền tảng, ứng dụng AI
+không còn là lựa chọn, đó là điều bắt buộc:
+
+73
+00:09:22.610 --> 00:09:27.570
+Góc nhìn UA Marketer số 5: Dùng AI tăng tốc khâu nghiên cứu, kịch bản & mở
+rộng brief.
+
+74
+00:09:27.790 --> 00:09:33.150
+Các nền tảng như Meta Advantage+ và TikTok 'ngốn' video nhanh hơn tốc độ
+sản xuất thủ công rất nhiều.
+
+75
+00:09:33.370 --> 00:09:50.650
+UA Marketer hiện đại cần dùng Generative AI (ChatGPT, Gemini, Veo3,
+Higgsfield...) làm cánh tay phải: sinh nhanh 10 biến thể câu hook, dịch &
+bản địa hóa thông điệp sang nhiều thị trường, dựng mockup hình
+ảnh/storyboard để gửi reference siêu rõ cho team Editor — thay vì mất hàng
+giờ gõ brief bằng chữ suông.
+
+76
+00:09:51.540 --> 00:09:58.100
+Đây là hình minh họa số 4 trong bài viết gốc của tác giả Long Phan cho
+phần Cấp Độ 3: Dùng AI Làm Đòn Bẩy Quy Mô.
+
+77
+00:09:58.990 --> 00:10:03.870
+• Dùng Generative AI để tự động mở rộng bối cảnh ảnh, đa dạng hóa thiết kế
+và tỷ lệ hiển thị.
+
+78
+00:10:04.090 --> 00:10:13.530
+• Dùng ChatGPT, Gemini, Veo3, Higgsfield,… để tạo ý tưởng hình ảnh, làm
+video quảng cáo, hoặc chuyển đổi hình ảnh, video quảng cáo sang nhiều ngôn
+ngữ chỉ trong vài phút.
+
+79
+00:10:14.420 --> 00:10:15.860
+Phần tiếp theo: Kết Luận.
+
+80
+00:10:16.080 --> 00:10:25.040
+Máy học và thuật toán có thể phân phối quảng cáo, nhưng chỉ có nội dung
+sáng tạo mới có khả năng kết nối và thuyết phục con người. Không có video
+hay hình ảnh nào là bất tử.
+
+81
+00:10:25.260 --> 00:10:29.660
+Chấp nhận sự bão hòa và liên tục thử nghiệm là cách duy nhất để sống sót
+trong ngành UA.
+
+82
+00:10:29.880 --> 00:10:38.120
+Sự chuyển dịch này quan trọng đến mức giới UA hiện đại đã bắt đầu hình
+thành một triết lý mới xoay quanh creative. Chúng ta sẽ cùng bàn luận
+trong bài tiếp theo.
+
+83
+00:10:38.340 --> 00:10:43.700
+[UA Insider #16] Tối ưu quảng cáo thủ công đã biến mất. Máy học AI sẽ thế
+chỗ của bạn?
+
+84
+00:10:44.590 --> 00:10:48.030
+Chúng ta chốt lại bài số 15 với Tóm tắt 3 ý cốt lõi.
+
+85
+00:10:48.250 --> 00:10:59.690
+Ý thứ 1: Creative Fatigue không đơn thuần do Frequency cao, mà do video
+không còn thuyết phục được tệp người mới khó tính hơn — biểu hiện bằng
+Frequency/CPM tăng trong khi CTR và IPM suy giảm.
+
+86
+00:10:59.910 --> 00:11:10.710
+Ý thứ 2: UA Marketer phải đặt cảnh báo theo 3 dấu hiệu sớm: CTR tụt 3 ngày
+liền, tăng ngân sách là CPI vọt ngay (kháng cự scale), và CVR/IPM giảm
+(lệch pha Ads–Store).
+
+87
+00:11:10.930 --> 00:11:23.970
+Ý thứ 3: Lên kế hoạch đặt hàng refresh đi từ nhẹ đến nặng: Level 1 tái chế
+tài nguyên cũ (thay hook 3s, nhạc, outro, resize, reskin), Level 2 thử
+concept mới, Level 3 ứng dụng AI để mở rộng sản lượng và tốc độ brief.
+
+88
+00:11:24.910 --> 00:11:28.750
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+89
+00:11:28.970 --> 00:11:39.210
+Việc 1: Thiết lập bảng theo dõi fatigue hằng ngày cho các video top spend
+với 4 cột cảnh báo: Frequency, CPM, CTR (so sánh 3 ngày liên tiếp) và
+IPM/CVR.
+
+90
+00:11:39.430 --> 00:11:51.350
+Việc 2: Gắn ngưỡng hành động rõ ràng: CTR giảm 3 ngày liền → lập tức gửi
+order Level 1 (thay 3–5 Hook 3s đầu, đảo cảnh cao trào, đổi nhạc/ngôn ngữ)
+thay vì chờ đến khi camp lỗ mới chữa cháy.
+
+91
+00:11:51.570 --> 00:12:05.010
+Việc 3: Khi thấy CTR vẫn cao nhưng CVR/IPM tụt dần, rà soát lại độ khớp
+thông điệp giữa video ads và trang App Store/Google Play (icon, screenshot
+đầu, mô tả) trước khi bắt Editor dựng lại.
+
+92
+00:12:05.230 --> 00:12:14.270
+Việc 4: Xây dựng thư viện prompt AI phục vụ khâu lên ý tưởng hook, bản địa
+hóa copy đa thị trường và tạo visual reference nhanh để rút ngắn thời gian
+chuẩn bị brief mỗi tuần.
+
+93
+00:12:15.260 --> 00:12:37.340
+Câu hỏi tự kiểm tra số 1: Theo bài viết, bản chất thực sự của hiện tượng
+Creative Fatigue trong kỷ nguyên phân phối tự động là gì? Đáp án A: Ứng
+dụng bị lỗi server nên không tải được.. Đáp án B: Ngân sách chiến dịch đặt
+quá thấp dưới 10$/ngày.. Đáp án C: Nội dung không còn khả năng thu hút tệp
+người dùng mới khó tính hơn, khiến CTR giảm và CPM tăng.. Đáp án D: Video
+bị giảm chất lượng nén sau 7 ngày..
+
+94
+00:12:37.560 --> 00:12:39.080
+Bạn có 5 giây suy nghĩ.
+
+95
+00:12:44.300 --> 00:12:58.100
+Đáp án đúng là C: Nội dung không còn khả năng thu hút tệp người dùng mới
+khó tính hơn, khiến CTR giảm và CPM tăng.. Giải thích: Quảng cáo không
+chết đơn thuần vì hiển thị nhiều lần cho 1 người, mà vì khi cạn tệp dễ
+chuyển đổi, nó không thuyết phục được tệp người mới.
+
+96
+00:12:59.190 --> 00:13:15.970
+Câu hỏi tự kiểm tra số 2: Tín hiệu suy thoái sớm đầu tiên UA Marketer nên
+bắt để đặt đợt creative mới là gì? Đáp án A: CTR giảm liên tục 3 ngày
+liền.. Đáp án B: File video trên Drive bị xóa.. Đáp án C: Tỷ lệ khung hình
+tự đổi sang 1:1.. Đáp án D: Số lượng comment tăng gấp đôi..
+
+97
+00:13:16.190 --> 00:13:17.630
+Bạn có 5 giây suy nghĩ.
+
+98
+00:13:22.850 --> 00:13:33.410
+Đáp án đúng là A: CTR giảm liên tục 3 ngày liền.. Giải thích: CTR giảm 3
+ngày liên tiếp là đèn đỏ đầu tiên cảnh báo người dùng đang bỏ qua quảng
+cáo — lúc lý tưởng nhất để order biến thể Hook thay thế.
+
+99
+00:13:34.500 --> 00:13:59.690
+Câu hỏi tự kiểm tra số 3: Khi cấp cứu một video bị bão hòa ở Cấp độ 1
+(nhanh và tiết kiệm nhất), UA Marketer nên order team Editor làm gì trước
+tiên? Đáp án A: Quay mới toàn bộ bối cảnh và thuê diễn viên mới.. Đáp án
+B: Thay hook 3 giây đầu, đổi outro, nhạc nền, resize khung hình hoặc đổi
+ngôn ngữ text trên tài nguyên cũ.. Đáp án C: Tăng dung lượng file export
+lên gấp 5 lần.. Đáp án D: Giữ nguyên video cũ và tăng giá thầu lên gấp
+đôi..
+
+100
+00:13:59.910 --> 00:14:01.430
+Bạn có 5 giây suy nghĩ.
+
+101
+00:14:06.650 --> 00:14:22.810
+Đáp án đúng là B: Thay hook 3 giây đầu, đổi outro, nhạc nền, resize khung
+hình hoặc đổi ngôn ngữ text trên tài nguyên cũ.. Giải thích: Cấp độ 1 là
+tái chế thông minh từ tài nguyên sẵn có — thay hook 3s, nhạc, outro, tỉ lệ
+hoặc reskin giúp thuật toán nhận diện như nội dung mới mà vẫn tối ưu công
+sức sản xuất.
+
+102
+00:14:23.900 --> 00:14:44.760
+Câu hỏi tự kiểm tra số 4: Nếu video có CTR tốt (người dùng vẫn nhấp) nhưng
+tỷ lệ cài đặt (CVR) giảm, UA Marketer cần kiểm tra vấn đề gì? Đáp án A:
+Người xem thích bấm nhầm.. Đáp án B: Hệ thống đo lường chắc chắn bị hỏng..
+Đáp án C: Thuật toán đang ngừng phân phối video đó.. Đáp án D: Thông điệp
+quảng cáo chưa đủ động lực hoặc chưa khớp kỳ vọng khi người dùng sang
+trang Store..
+
+103
+00:14:44.980 --> 00:14:46.500
+Bạn có 5 giây suy nghĩ.
+
+104
+00:14:51.720 --> 00:15:05.520
+Đáp án đúng là D: Thông điệp quảng cáo chưa đủ động lực hoặc chưa khớp kỳ
+vọng khi người dùng sang trang Store.. Giải thích: Người dùng vẫn nhấp
+nhưng không tải chứng tỏ lời hứa/thông điệp trong ads đang lệch pha hoặc
+chưa đủ thuyết phục khi khách đáp xuống trang store.
+
+105
+00:15:06.610 --> 00:15:14.370
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+15: Creative Fatigue: Tại Sao Quảng Cáo Tốt Cũng Có Ngày Chết?.
+
+106
+00:15:14.590 --> 00:15:22.750
+Hẹn gặp bạn ở bài tiếp theo: Tối ưu quảng cáo thủ công đã biến mất. Máy
+học AI sẽ thế chỗ của bạn?. Xin ghi công toàn bộ nội dung gốc thuộc về tác
+giả Long Phan.

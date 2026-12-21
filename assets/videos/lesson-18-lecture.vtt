@@ -1,0 +1,894 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:06.640
+Chào mừng bạn đến với bài giảng đầy đủ số 18 trong lộ trình UA Insider: 5
+Định dạng Video Ads hốt bạc cho Mobile App.
+
+2
+00:00:06.860 --> 00:00:19.580
+Bài học này thuộc Chặng 4, trọng tâm về Ads, AI và Creative Strategy, được
+giữ trọn vẹn 100 phần trăm nội dung gốc của tác giả Long Phan kèm phần
+phân tích góc nhìn UA Marketer cho người chuyển ngành từ YouTube và Video
+Editor.
+
+3
+00:00:20.720 --> 00:00:24.880
+Trước khi đi vào nguyên văn bài viết, chúng ta cùng nắm nhanh bối cảnh ở
+phần Trước khi đọc.
+
+4
+00:00:25.100 --> 00:00:43.920
+Đây là cẩm nang vận hành dành cho UA Marketer làm Creative Strategy: nắm
+vững 5 định dạng video ads sinh lời nhất để chọn đúng 'vũ khí' cho từng
+thị trường, hiểu xác suất thành công (Creative Hit Rate ~10%), quản lý đội
+ngũ Editor bằng Form Order chuẩn 6 trường (giới hạn 2 lần sửa) và ứng dụng
+AI ngay từ khâu lên brief & reference.
+
+5
+00:00:44.860 --> 00:01:04.680
+Thuật ngữ số 1: 5 Định dạng Video Ads (Level 1–4). Bậc thang độ phức tạp
+sản xuất creative từ Level 1 (quay màn hình/đơn giản) tới Level 4 (VFX, mô
+phỏng 3D/phóng đại) phù hợp từng giai đoạn scale. UA Marketer cần cân đối
+chi phí sản xuất với ngân sách test: test nhanh ở level thấp, đầu tư level
+cao khi concept đã có tín hiệu thắng.
+
+6
+00:01:04.900 --> 00:01:20.540
+Thuật ngữ số 2: UGC kết hợp tình huống thực tế. Video có người thật
+đóng/chia sẻ trong bối cảnh đời thường (quán cà phê, phòng ngủ, bàn làm
+việc) gắn tự nhiên với nỗi đau sử dụng app. Giảm cảm giác 'bị xem quảng
+cáo', tăng niềm tin và thường kéo Hook Rate/CTR tốt hơn intro thương hiệu
+cứng nhắc.
+
+7
+00:01:20.760 --> 00:01:35.410
+Thuật ngữ số 3: Tracking Motion (VFX). Kỹ thuật bám chuyển động 2D/3D để
+gắn UI app, nhân vật hoặc chữ nổi trực tiếp vào cảnh quay thực tế. Giúp
+biến cảnh quay đơn giản thành điểm nhấn thị giác lạ mắt, rất hợp để nâng
+cấp Hook 3 giây đầu khi scale lớn.
+
+8
+00:01:36.350 --> 00:01:53.600
+Thuật ngữ số 4: Exaggerated Simulation (Mô phỏng phóng đại). Dựng tình
+huống phóng đại kịch tính hoặc hài hước (so với thực tế) để nhấn mạnh công
+dụng hoặc cảm xúc khi dùng app/game. Dễ dừng ngón tay lướt (thumbstop
+cao), nhưng cần kiểm soát để không vi phạm Policy hoặc gây kỳ vọng sai làm
+giảm CVR trên Store.
+
+9
+00:01:53.820 --> 00:02:10.870
+Thuật ngữ số 5: Form Order & Giới hạn 2 lần sửa. Quy trình chuẩn hóa phiếu
+đặt hàng creative (đủ brief, hook, tỉ lệ, reference, deadline) kèm giới
+hạn tối đa 2 vòng chỉnh sửa. Giúp UA Marketer quản lý tốc độ sản xuất của
+team editor mượt mà, tránh sửa lắt nhắt gây trễ lịch test và burnout team.
+
+10
+00:02:11.810 --> 00:02:17.410
+Trong bài viết trước, chúng ta đã mổ xẻ tầm quan trọng của 3 giây đầu tiên
+để tạo ra Hook giữ chân người dùng.
+
+11
+00:02:17.630 --> 00:02:24.270
+Nhưng sau khi họ dừng lại, phần thân video và lời kêu gọi hành động mới là
+thứ quyết định họ có bấm vào nút tải ứng dụng hay không.
+
+12
+00:02:24.490 --> 00:02:31.130
+Sự thật phũ phàng: 90% video quảng cáo sản xuất ra sẽ thất bại. 10% còn
+lại gánh vác toàn bộ doanh thu.
+
+13
+00:02:31.350 --> 00:02:38.470
+Kẻ tạo ra 10% đó không phải kẻ sáng tạo nhất, mà là kẻ biết chọn đúng định
+dạng, đặt hàng đúng cách và vắt kiệt những gì đang hoạt động.
+
+14
+00:02:39.360 --> 00:02:52.970
+Dựa trên dữ liệu từ hàng triệu $ chi tiêu quảng cáo và phân tích từ các
+công cụ tình báo thị trường như AppTweak, SensorTower và SocialPeta, dưới
+đây là 5 định dạng video đang mang lại tỷ lệ chuyển đổi cao nhất hiện nay,
+cùng hướng dẫn đặt hàng chi tiết cho từng loại.
+
+15
+00:02:53.860 --> 00:02:58.660
+Đây là hình minh họa số 1 trong bài viết gốc của tác giả Long Phan cho
+phần Mở đầu bài gốc.
+
+16
+00:02:59.550 --> 00:03:02.830
+Phần tiếp theo: 1. 5 định dạng video quảng cáo tốt nhất.
+
+17
+00:03:03.050 --> 00:03:09.050
+Không có một định dạng nào là hoàn hảo cho mọi loại ứng dụng. Bạn phải thử
+nghiệm liên tục. Dưới đây là kho vũ khí bạn cần trang bị.
+
+18
+00:03:09.940 --> 00:03:15.620
+Góc nhìn UA Marketer số 1: Định dạng 1 (Level 3–4): Quản lý kỳ vọng qua
+Creative Hit Rate.
+
+19
+00:03:15.840 --> 00:03:27.840
+Giống như một kênh YouTube sản xuất 10 video thường chỉ có 1 video viral
+kéo phần lớn subscribe, ngành UA chấp nhận sự thật phũ phàng: khoảng 90%
+creative thất bại và chỉ ~10% gánh toàn bộ doanh thu.
+
+20
+00:03:28.060 --> 00:03:42.010
+Vì vậy khi lập kế hoạch sản lượng, UA Marketer không được 'cược tất tay'
+vào một ý tưởng UGC duy nhất — hãy phân bổ danh mục test (như case Cast TV
+Mexico dùng UGC streamer tạo cảm giác người thật chia sẻ tip) và liên tục
+nhân rộng định dạng đã có tín hiệu thắng.
+
+21
+00:03:42.900 --> 00:03:49.540
+Công thức trọng tâm: Creative Hit Rate (%) = (Số video thắng / Tổng số
+video sản xuất) × 100%.
+
+22
+00:03:49.760 --> 00:04:00.880
+Giải nghĩa: Tỷ lệ video tạo ra doanh thu/đạt KPI trên tổng số video được
+test — bài viết nhắc sự thật phũ phàng: khoảng 90% video thất bại, chỉ
+~10% gánh toàn bộ doanh thu.
+
+23
+00:04:01.100 --> 00:04:07.820
+Ví dụ tính nhanh: Sản xuất 30 video trong tháng, có 3 video chạy ngon và
+scale được → Hit Rate = 10%.
+
+24
+00:04:08.040 --> 00:04:16.840
+Ý nghĩa cao thấp: Vì Hit Rate trung bình thấp, đừng nản khi video bị tắt —
+bí quyết của top Editor là chọn đúng 5 định dạng đã chứng minh hiệu quả và
+tối ưu tốc độ sản xuất biến thể.
+
+25
+00:04:17.830 --> 00:04:26.790
+Đây là định dạng vua trên các nền tảng video ngắn như TikTok, Instagram
+Reels và YouTube Shorts. Người dùng ngày nay cực kỳ dị ứng với những quảng
+cáo bóng bẩy mang tính thương mại.
+
+26
+00:04:27.010 --> 00:04:31.330
+Họ muốn xem một người thật, gặp một vấn đề thật và đang chia sẻ một giải
+pháp chân thật.
+
+27
+00:04:31.550 --> 00:04:35.390
+Bản chất và Tâm lý học: Định dạng này xóa bỏ rào cản phòng vệ của người
+xem.
+
+28
+00:04:35.610 --> 00:04:42.810
+Khi một người Streamer, KOL hoặc diễn viên nhìn thẳng vào camera và nói về
+một nỗi đau, người xem có cảm giác như đang nghe lời khuyên từ một người
+bạn.
+
+29
+00:04:43.700 --> 00:04:53.780
+Cấp độ sản xuất: Định dạng này thường rơi vào nhóm yêu cầu sản xuất cấp độ
+cao App/Game New Level 3 hoặc Level 4, đòi hỏi quay dựng nhân vật thật,
+chèn màn hình xanh và theo dõi chuyển động.
+
+30
+00:04:54.670 --> 00:05:05.870
+Ví dụ thực chiến: Đối với ứng dụng truyền hình ảnh lên tivi Cast TV, thay
+vì chỉ quay cái màn hình, hãy thiết lập tình huống như sau: Một nữ
+Streamer người Mexico mặc trang phục năng động đang cầm điện thoại chơi
+tựa game Fortnite.
+
+31
+00:05:06.090 --> 00:05:15.610
+Điện thoại của cô được kết nối trực tiếp lên màn hình Tivi lớn phía sau.
+Biểu cảm của cô cực kỳ hào hứng khi thao tác trên điện thoại khớp hoàn
+toàn với chuyển động trên Tivi không có độ trễ.
+
+32
+00:05:15.830 --> 00:05:22.150
+Video có chèn phụ đề tiếng Tây Ban Nha mang tính kêu gọi tải ngay ứng dụng
+truyền màn hình này để trải nghiệm chơi game màn hình lớn.
+
+33
+00:05:23.040 --> 00:05:29.520
+Góc nhìn UA Marketer số 2: Định dạng 2 (Level 2): Split-screen — Lựa chọn
+ROI sản xuất cao nhất.
+
+34
+00:05:29.740 --> 00:05:42.620
+Khi bạn cần test nhanh một thị trường mới hoặc gấp rút bổ sung kho
+creative cho camp AAC mà không có nhiều thời gian chờ VFX, Split-screen
+50/50 (nỗi đau cách cũ vs giải pháp app Easy Math) là lựa chọn 'đáng tiền'
+nhất.
+
+35
+00:05:42.840 --> 00:05:51.800
+Trong brief, hãy chỉ định rõ khoảnh khắc đồng bộ giữa 2 màn hình (lúc bên
+trái bế tắc → bên phải bật kết quả) và câu chữ ngắn gọn để Editor giao
+hàng nhanh trong nửa ngày.
+
+36
+00:05:52.690 --> 00:06:00.050
+Bộ não con người được lập trình để chú ý đến sự so sánh và những thay đổi
+đột ngột. Định dạng chia đôi màn hình tận dụng triệt để cơ chế sinh học
+này.
+
+37
+00:06:00.270 --> 00:06:08.830
+Bản chất và Tâm lý học: Video được chia làm hai nửa rõ rệt (trên/dưới hoặc
+trái/phải). Một bên hiển thị vấn đề tồi tệ hoặc cách làm thủ công mất thời
+gian.
+
+38
+00:06:09.050 --> 00:06:16.410
+Bên còn lại hiển thị phép màu do ứng dụng của bạn tạo ra. Sự thỏa mãn thị
+giác khi thấy một vấn đề được giải quyết mượt mà sẽ kích thích hành vi tải
+xuống.
+
+39
+00:06:17.300 --> 00:06:29.380
+Cấp độ sản xuất: Thường thuộc nhóm thiết kế cấp độ 2 (Level 2). Nội dung
+bao gồm 50% là tình huống thực tế giả định và 50% là màn hình trải nghiệm
+tính năng ứng dụng Gameplay/App UI được cắt ghép trực tiếp.
+
+40
+00:06:30.270 --> 00:06:40.590
+Ví dụ thực chiến: Đối với ứng dụng giải toán bằng AI Easy Math. Nửa màn
+hình bên trái: Hình ảnh một học sinh đang cắn bút vò đầu bứt tai trước một
+phương trình lượng giác dài dằng dặc, gạch xóa nham nhở.
+
+41
+00:06:40.810 --> 00:06:51.610
+Nửa màn hình bên phải: Một bàn tay cầm điện thoại mở ứng dụng, quét camera
+qua phương trình đó. Chỉ trong một giây, ứng dụng trả về không chỉ kết quả
+mà còn vẽ luôn đồ thị và hiển thị lời giải từng bước một.
+
+42
+00:06:51.830 --> 00:06:55.430
+Khách hàng mục tiêu (học sinh, phụ huynh) sẽ ngay lập tức bị thuyết phục.
+
+43
+00:06:56.320 --> 00:07:01.760
+Góc nhìn UA Marketer số 3: Định dạng 3 (Level 3): Chỉ đầu tư VFX khi thị
+trường & KPI xứng đáng.
+
+44
+00:07:01.980 --> 00:07:10.860
+Tracking Motion (như case PDF Scanner ném hóa đơn bay rồi tia laser quét
+khóa mục tiêu) tốn nhiều công After Effects nên KHÔNG dùng tràn lan cho
+mọi app/market.
+
+45
+00:07:11.080 --> 00:07:24.460
+Nhờ từng làm Video Editor, bạn hiểu rõ độ khó kỹ thuật — hãy chỉ đặt định
+dạng Level 3 này cho thị trường Tier 1 (Mỹ/Anh, nơi người dùng đã chai mặt
+với ads thường) và luôn đính kèm Reference chuyển động cụ thể trong brief
+để tránh đội ngũ phải sửa đi sửa lại.
+
+46
+00:07:25.350 --> 00:07:35.190
+Khi bạn chạy quảng cáo ở các thị trường phát triển (Tier 1 như Mỹ, Anh),
+nơi người dùng đã quá quen với các loại quảng cáo thông thường, bạn cần
+đến sự đột phá về mặt đồ họa để giành lấy sự chú ý.
+
+47
+00:07:36.080 --> 00:07:40.560
+Bản chất và Tâm lý học: Định dạng này sử dụng kỹ xảo đồ họa máy tính ghép
+vào môi trường thực tế.
+
+48
+00:07:40.780 --> 00:07:47.660
+Giao diện của ứng dụng không nằm gọn trong chiếc điện thoại nữa mà bay lơ
+lửng trong không gian, bám sát theo từng bước đi hoặc cử chỉ tay của nhân
+vật.
+
+49
+00:07:47.880 --> 00:07:51.640
+Nó tạo ra cảm giác của công nghệ đến từ tương lai, đánh mạnh vào sự tò mò.
+
+50
+00:07:52.530 --> 00:08:01.810
+Cấp độ sản xuất: Đây là nhóm kỹ thuật khó nhất, thuộc nhóm Level 3. Yêu
+cầu thiết kế phải xử lý màn hình xanh, thiết lập khung hình theo dõi
+chuyển động của người và vật thể phức tạp.
+
+51
+00:08:02.030 --> 00:08:07.470
+Màn hình xanh không đứng yên mà phải di chuyển khớp với các hoạt động
+nhanh của nhân vật như chạy bộ hoặc vung tay.
+
+52
+00:08:08.360 --> 00:08:17.640
+Ví dụ thực chiến: Đối với ứng dụng quét tài liệu PDF Scanner. Thay vì quay
+cảnh chụp tờ giấy thông thường, video bắt đầu bằng cảnh nhân vật ném một
+mớ hóa đơn nhàu nát lên không trung.
+
+53
+00:08:17.860 --> 00:08:28.260
+Nhân vật giơ điện thoại lên, và kỹ xảo Tracking Motion tạo ra các khung
+lưới màu xanh laser tự động khóa mục tiêu vào từng tờ hóa đơn đang bay,
+biến chúng thành các tệp PDF phẳng phiu xếp gọn gàng trên màn hình.
+
+54
+00:08:29.150 --> 00:08:35.550
+Góc nhìn UA Marketer số 4: Định dạng 4 (Level 4): Chuyển hóa tính năng khô
+khan thành câu chuyện bán được hàng.
+
+55
+00:08:35.770 --> 00:08:49.530
+Với các app tiện ích có giao diện thật nhàm chán (như dọn rác chỉ có thanh
+phần trăm), nhiệm vụ của UA Marketer khi viết concept là 'dịch' tính năng
+kỹ thuật thành hình ảnh phóng đại dễ hiểu trong 2 giây (điện thoại bốc
+khói → bấm nút → gió thổi bay rác sạch bong).
+
+56
+00:08:49.750 --> 00:08:57.510
+Đồng thời bạn phải kiểm soát chặt ranh giới chính sách quảng cáo: phóng
+đại trực quan để minh họa lợi ích cốt lõi, tuyệt đối không hứa hẹn sai sự
+thật gây khóa tài khoản.
+
+57
+00:08:58.400 --> 00:09:07.520
+Có những lúc ứng dụng của bạn rất tốt, nhưng giao diện thực tế lại trông
+quá nhàm chán hoặc phức tạp để đưa lên video quảng cáo vài giây. Đây là
+lúc nghệ thuật mô phỏng tính năng phát huy tác dụng.
+
+58
+00:09:07.740 --> 00:09:19.020
+Bản chất và Tâm lý học: Bạn không lừa dối người dùng về công dụng cốt lõi
+của sản phẩm, nhưng bạn làm quá lên cách tính năng đó hoạt động bằng hình
+ảnh đồ họa trực quan, bóng bẩy và dễ hiểu hơn rất nhiều so với giao diện
+thật.
+
+59
+00:09:19.240 --> 00:09:22.520
+Nó giúp người dùng lập tức hiểu giá trị cốt lõi mà không cần đọc hướng
+dẫn.
+
+60
+00:09:23.410 --> 00:09:25.650
+Cấp độ sản xuất: Thuộc nhóm Level 4.
+
+61
+00:09:25.870 --> 00:09:37.390
+Nhóm thiết kế phải tự tạo lại toàn bộ bối cảnh, lên kịch bản hình ảnh
+(Storyboard), tự vẽ lại các thành phần giao diện (UI) hoặc vẽ lại toàn bộ
+bối cảnh từ đầu vì trong ứng dụng thực tế chưa có màn hình đẹp như vậy.
+
+62
+00:09:38.280 --> 00:09:45.000
+Ví dụ thực chiến: Đối với ứng dụng dọn dẹp bộ nhớ điện thoại Clean Phone.
+Giao diện thật chỉ là những thanh tiến trình chạy phần trăm thô cứng.
+
+63
+00:09:45.220 --> 00:09:55.060
+Video quảng cáo mô phỏng: Điện thoại được vẽ dưới dạng một cỗ máy đang bốc
+khói vì rác (hình ảnh các biểu tượng cảnh báo dung lượng đỏ rực). Bàn tay
+người dùng nhấn vào một nút dọn dẹp khổng lồ giữa màn hình.
+
+64
+00:09:55.280 --> 00:10:05.920
+Lập tức một luồng gió đồ họa thổi bay tất cả rác, điện thoại chuyển sang
+màu xanh dương mát lạnh, pin đầy 100%. Tỷ lệ chuyển đổi của video này luôn
+cao gấp nhiều lần video quay màn hình thật.
+
+65
+00:10:06.810 --> 00:10:09.850
+Phần tiếp theo: Định dạng 5: Tái chế và biến thể tốc độ cao.
+
+66
+00:10:10.070 --> 00:10:19.590
+Cuối cùng, định dạng mang lại dòng tiền ổn định nhất đôi khi không phải là
+định dạng sáng tạo nhất, mà là định dạng được nhân bản nhiều nhất. Khi bạn
+tìm ra một thông điệp hiệu quả, việc của bạn là vắt kiệt nó.
+
+67
+00:10:20.480 --> 00:10:26.320
+Bản chất và Tâm lý học: Hệ thống máy học của Google và Facebook cần số
+lượng nội dung khổng lồ để phân phối.
+
+68
+00:10:26.540 --> 00:10:37.340
+Việc liên tục thay đổi lớp vỏ bọc bên ngoài giúp đánh lừa thuật toán rằng
+đây là nội dung mới, đồng thời tiếp cận được đa dạng các sở thích thị giác
+khác nhau của người dùng mà không bị đánh giá là bão hòa tần suất hiển
+thị.
+
+69
+00:10:38.230 --> 00:10:41.750
+Cấp độ sản xuất: Thuộc nhóm tái chế tốc độ cao (Level 1).
+
+70
+00:10:41.970 --> 00:10:50.130
+Thao tác bao gồm thay đổi đoạn kết, chỉnh sửa kích thước khung hình, đổi
+nhạc nền, và đặc biệt là thay đổi ngôn ngữ văn bản để đánh chiếm các quốc
+gia khác nhau.
+
+71
+00:10:50.350 --> 00:10:54.430
+Đối với game, đây là hành động thay thế ngoại hình nhân vật nhưng giữ
+nguyên luồng chuyển động.
+
+72
+00:10:55.320 --> 00:10:57.800
+Phần tiếp theo: 2. Quy trình đặt hàng creative.
+
+73
+00:10:58.020 --> 00:11:05.060
+Hiểu về định dạng là một chuyện, nhưng làm sao để truyền đạt đúng ý tưởng
+đó cho đội ngũ thiết kế lại là bài toán làm đau đầu mọi leader UA.
+
+74
+00:11:05.280 --> 00:11:11.440
+Sự mâu thuẫn kinh điển luôn diễn ra: UA Marketer phàn nàn rằng thiết kế
+làm không đúng ý và tỷ lệ chuyển đổi kém.
+
+75
+00:11:11.660 --> 00:11:16.540
+Thiết kế lại phàn nàn rằng yêu cầu của UA quá chung chung, vô lý và bắt
+sửa đi sửa lại nhiều lần.
+
+76
+00:11:17.430 --> 00:11:25.830
+Để giải quyết vấn đề này, quy trình từ lúc lên ý tưởng đến lúc nhận sản
+phẩm phải được chuẩn hóa nghiêm ngặt thành văn bản. Không giao việc bằng
+miệng, không giao việc qua tin nhắn rời rạc.
+
+77
+00:11:26.720 --> 00:11:28.960
+Phần tiếp theo: Luồng vận hành tiêu chuẩn.
+
+78
+00:11:29.180 --> 00:11:33.980
+Theo quy trình phối hợp nội bộ chuẩn xác, một vòng đời sản xuất nội dung
+quảng cáo đi qua các bước sau:
+
+79
+00:11:34.200 --> 00:11:42.920
+1. UA Marketer lên Order: Dựa trên số liệu nghiên cứu từ khóa hoặc phân
+tích đối thủ, người làm UA sẽ viết yêu cầu chi tiết vào bảng tính hệ thống
+(Form Order).
+
+80
+00:11:43.140 --> 00:11:54.820
+2. Creative tiếp nhận và báo hạn xử lý (Deadline): Đội ngũ thiết kế kiểm
+tra tính khả thi của yêu cầu. Nếu tài nguyên có sẵn (như tệp thiết kế
+Figma, mã nguồn APK) đầy đủ, họ sẽ cập nhật thời gian trả hàng.
+
+81
+00:11:55.710 --> 00:12:01.230
+3. Hoàn thiện và Nghiệm thu: Thiết kế trả ấn phẩm. UA kiểm tra, đối chiếu
+với yêu cầu ban đầu.
+
+82
+00:12:01.450 --> 00:12:06.890
+4. Vòng lặp chỉnh sửa: Hệ thống chỉ cho phép chỉnh sửa trên cùng một mã
+yêu cầu tối đa 2 lần.
+
+83
+00:12:07.110 --> 00:12:13.990
+Nếu đến lần thứ 3 vẫn phải sửa, yêu cầu đó buộc phải hủy và tạo thành một
+mã đặt hàng hoàn toàn mới để đảm bảo đo lường hiệu suất làm việc.
+
+84
+00:12:14.880 --> 00:12:20.160
+Góc nhìn UA Marketer số 5: Vận hành team bằng Form Order 6 trường & Luật 2
+lần sửa.
+
+85
+00:12:20.380 --> 00:12:30.140
+Làm UA xuất thân từ phòng Dựng, bạn hiểu nỗi ám ảnh lớn nhất của Editor là
+brief miệng kiểu 'làm giúp em video thật cuốn'. Hãy trở thành người quản
+lý brief được đội Creative nể trọng nhất:
+
+86
+00:12:30.360 --> 00:12:40.200
+• Luôn điền đủ 6 trường trong Form Order (Title 3s đầu, Subtitle 7–8 từ,
+Link Figma, Quốc gia mục tiêu, Style bố cục/màu sắc, Reference video mẫu).
+
+87
+00:12:40.420 --> 00:12:47.540
+• Tôn trọng quy đổi năng lực sản xuất (3 L1 = 2 L2/L3 = 1 L4 = 10 lệnh đổi
+outro) khi xếp độ ưu tiên.
+
+88
+00:12:47.760 --> 00:12:54.160
+• Kỷ luật tối đa 2 vòng feedback/1 mã order; đến lần 3 phải mở mã mới để
+đo đúng hiệu suất và tránh sửa vô tận.
+
+89
+00:12:55.050 --> 00:12:57.130
+Phần tiếp theo: Giải phẫu Form đặt hàng.
+
+90
+00:12:57.350 --> 00:13:04.710
+Một lệnh đặt hàng video chuẩn xác không thể chỉ ghi “Làm cho em một video
+app dọn rác thật hay”. Nó bắt buộc phải chứa các trường thông tin sống còn
+sau đây:
+
+91
+00:13:04.930 --> 00:13:14.610
+• Title: Đây chính là yếu tố xuất hiện trong 3 giây đầu tiên. Nó phải cực
+kỳ ngắn gọn, chữ to, đánh thẳng vào nỗi đau. Ví dụ: “Đọc mọi file PDF”
+(Read all PDF files).
+
+92
+00:13:14.830 --> 00:13:19.630
+• Subtitle: Khoảng 7 đến 8 từ, nằm dưới tiêu đề chính để giải thích rõ hơn
+chức năng.
+
+93
+00:13:20.520 --> 00:13:27.240
+• Link Figma: Đường dẫn trực tiếp đến thư viện giao diện người dùng của
+ứng dụng để thiết kế lấy đúng hình ảnh nút bấm, màu sắc thương hiệu.
+
+94
+00:13:27.460 --> 00:13:33.860
+• Quốc gia mục tiêu: Định hướng trực tiếp đến văn hóa thị giác. Nếu chạy ở
+Mỹ, người mẫu phải là người da trắng hoặc đa sắc tộc.
+
+95
+00:13:34.080 --> 00:13:38.320
+Nếu chạy ở Ấn Độ, văn bản cần dịch chuẩn tiếng Hindi và dùng nhạc nền sôi
+động của địa phương.
+
+96
+00:13:39.210 --> 00:13:48.250
+• Style: Đây là cột quan trọng nhất. Bạn phải mô tả rõ ràng bố cục. Ví dụ:
+“Màu đỏ, trắng chủ đạo. Không cần xuất hiện người thật, chỉ dùng màn hình
+điện thoại xoay 3D.
+
+97
+00:13:48.470 --> 00:13:51.670
+Sử dụng các thành phần đồ họa theo chủ đề sự kiện hiện tại”.
+
+98
+00:13:51.890 --> 00:14:01.250
+• Reference: Tuyệt đối không được thiếu phần này. Bạn phải cung cấp đường
+dẫn video hoặc hình ảnh chụp màn hình của đối thủ mà bạn muốn tham khảo
+cách làm. Trăm nghe không bằng một thấy.
+
+99
+00:14:01.470 --> 00:14:06.190
+Nếu yêu cầu làm video cấp độ 3, phải có video mẫu mô tả chính xác kiểu
+chuyển động đó.
+
+100
+00:14:07.080 --> 00:14:09.080
+Phần tiếp theo: Quy tắc ưu tiên nguồn lực.
+
+101
+00:14:09.300 --> 00:14:17.940
+Tài nguyên của đội ngũ thiết kế là hữu hạn, trong khi ngân sách và khao
+khát thử nghiệm của UA là vô hạn. Việc phân bổ nguồn lực phải dựa trên cấp
+độ ưu tiên và sự đánh đổi.
+
+102
+00:14:18.160 --> 00:14:27.120
+Trong một hệ thống vận hành chuyên nghiệp, khối lượng công việc được quy
+đổi để cân bằng. Ví dụ, một nhân sự thiết kế trong một chu kỳ làm việc có
+thể chọn hoàn thành một trong các khối lượng sau:
+
+103
+00:14:28.010 --> 00:14:36.650
+• Về hình ảnh: Thiết kế 3 bộ quảng cáo hoàn toàn mới, hoặc làm 7 lệnh thay
+đổi ngôn ngữ trên ảnh cũ, hay làm 1 bộ ảnh tối ưu cửa hàng ứng dụng
+(Screenshot & Feature Graphic).
+
+104
+00:14:36.870 --> 00:14:49.910
+• Về Video: Dựng 3 video cấp độ 1 (ghép cảnh cơ bản), hoặc làm 2 video cấp
+độ 2/3 (có kỹ xảo), hoặc chỉ làm 1 video cấp độ 4 (sáng tạo mới hoàn toàn
+từ kịch bản), hay thực hiện 10 lệnh chỉ thay đổi đoạn kết cho các video
+đang có sẵn.
+
+105
+00:14:50.800 --> 00:15:00.480
+Khi một chiến dịch đang có đà chi tiêu tốt mang lại lợi nhuận cao, hoặc
+ứng dụng vừa vượt qua đợt quét vi phạm chính sách cần tài nguyên sạch để
+chạy lại, UA có quyền sử dụng mã lệnh ưu tiên (UT).
+
+106
+00:15:00.700 --> 00:15:08.940
+Tuy nhiên, mọi lệnh hỏa tốc này đều cần sự xác nhận phê duyệt từ cấp quản
+lý trực tiếp (Leader/PM) để tránh lạm dụng làm vỡ kế hoạch chung của bộ
+phận nội dung.
+
+107
+00:15:09.830 --> 00:15:13.190
+Phần tiếp theo: 3. Đòn bẩy công nghệ tạo hình ảnh ads bằng AI.
+
+108
+00:15:13.410 --> 00:15:18.690
+Với tốc độ bão hòa nội dung hiện nay, việc trông cờ hoàn toàn vào sức
+người vẽ tay từng bức ảnh là một bước lùi.
+
+109
+00:15:18.910 --> 00:15:28.990
+Sự ra đời của Trí tuệ nhân tạo tạo sinh không cướp đi công việc của nhà
+thiết kế, mà nó biến người làm UA trở thành một giám đốc nghệ thuật có khả
+năng tạo ra hàng chục ý tưởng thô chỉ trong vài phút.
+
+110
+00:15:29.210 --> 00:15:35.130
+Các nền tảng cốt lõi được sử dụng rộng rãi hiện nay là ChatGPT, Gemini,
+DallE và Midjourney.
+
+111
+00:15:36.020 --> 00:15:45.460
+Ưu điểm tuyệt đối của hệ thống AI như ChatGPT4 là nó có cơ sở dữ liệu
+khổng lồ, khả năng suy luận logic ngôn ngữ cực tốt và hiểu được các câu
+lệnh theo định dạng hội thoại tự nhiên.
+
+112
+00:15:46.350 --> 00:15:49.230
+Phần tiếp theo: Kỹ năng viết Prompt tạo hình ảnh quảng cáo.
+
+113
+00:15:49.450 --> 00:15:54.330
+Để AI xuất ra đúng bức ảnh quảng cáo có khả năng chuyển đổi cao, bạn không
+thể yêu cầu sơ sài.
+
+114
+00:15:54.550 --> 00:16:00.310
+Một câu lệnh chuẩn phải bao gồm: Bối cảnh, Chủ thể, Hành động, Phong cách
+nghệ thuật, Màu sắc và Thông điệp văn bản.
+
+115
+00:16:00.530 --> 00:16:03.410
+Phân tích một Prompt mẫu thành công cho ứng dụng Remote TV:
+
+116
+00:16:04.300 --> 00:16:12.620
+“Tạo một hình ảnh quảng cáo cho ứng dụng remoteTV. Chủ thể là một người
+mẫu nữ trẻ đang cầm điện thoại trên tay. Bối cảnh: Người mẫu đứng trước
+một bức tường màu xanh lam.
+
+117
+00:16:12.840 --> 00:16:23.800
+Chi tiết trọng tâm: Điện thoại trên tay phải được hiển thị cực kỳ rõ nét
+với màn hình đang sáng rực rỡ hiển thị giao diện điều khiển. Phong cách
+hình ảnh: Hiện đại, tươi sáng, mang phong cách thiết kế 3D.
+
+118
+00:16:24.020 --> 00:16:31.380
+Màu sắc chủ đạo: Xanh lam và trắng. Chi tiết bổ sung: Hãy thêm văn bản
+typography ‘Control your TV easily’ ở góc trên cùng bên phải.”
+
+119
+00:16:32.270 --> 00:16:36.430
+Khi bạn nạp câu lệnh này vào Dall-E 3, nó sẽ trả về 4 biến thể hình ảnh
+xuất sắc.
+
+120
+00:16:36.650 --> 00:16:47.290
+Bạn có thể chọn bức ảnh đẹp nhất, thả vào các công cụ chỉnh sửa nhanh như
+Canva để thay đổi kích thước, điều chỉnh lại font chữ cho chuẩn xác là đã
+có ngay một tài nguyên cấp độ 1 để tung vào các chiến dịch tự động.
+
+121
+00:16:48.180 --> 00:16:51.460
+Phần tiếp theo: Dùng AI để nghiên cứu từ khóa và phân tách thị trường.
+
+122
+00:16:51.680 --> 00:16:55.920
+Ngoài việc làm hình ảnh, AI là trợ lý đắc lực nhất trong việc đa dạng hóa
+thông điệp.
+
+123
+00:16:56.140 --> 00:17:02.620
+Khi chạy chiến dịch tải ứng dụng trên Google Ads, bạn bắt buộc phải có một
+bộ cấu trúc nội dung bao gồm Tiêu đề, Mô tả và Từ khóa.
+
+124
+00:17:02.840 --> 00:17:08.920
+Thay vì tự dịch tay mệt mỏi, bạn có thể thiết lập cấu trúc và ra lệnh cho
+AI xử lý hàng loạt theo từng thị trường riêng biệt.
+
+125
+00:17:09.810 --> 00:17:18.610
+Ví dụ về cách cấu trúc luồng làm việc: Bạn đưa cho hệ thống một tập hợp
+các tính năng cốt lõi của sản phẩm. Bạn yêu cầu AI đóng vai một chuyên gia
+tiếp thị tại Brazil.
+
+126
+00:17:18.830 --> 00:17:28.590
+Sau đó, ra lệnh cho AI viết ra 5 tiêu đề ngắn (dưới 30 ký tự) và 5 đoạn mô
+tả (dưới 90 ký tự) bằng tiếng Bồ Đào Nha, tập trung vào thói quen tìm kiếm
+của người dùng khu vực Nam Mỹ.
+
+127
+00:17:29.480 --> 00:17:34.840
+Tiếp đến, bạn có thể đối chiếu các từ khóa do AI gợi ý với các công cụ đo
+lường độ khó như AppTweak.
+
+128
+00:17:35.060 --> 00:17:43.220
+Nếu từ khóa có độ tìm kiếm (Volume) cao nhưng mức độ cạnh tranh
+(Difficulty) quá gắt, bạn sẽ loại bỏ và yêu cầu AI tìm các từ khóa ngách
+dài hơn.
+
+129
+00:17:43.440 --> 00:17:46.800
+Toàn bộ quy trình này thu gọn công việc của vài ngày xuống còn vài giờ.
+
+130
+00:17:47.690 --> 00:17:48.890
+Phần tiếp theo: Kết luận.
+
+131
+00:17:49.110 --> 00:17:58.870
+Chiến lược nội dung sáng tạo trong User Acquisition không phải là việc làm
+nghệ thuật thuần túy. Đó là kỹ thuật lắp ghép tâm lý học hành vi, quy
+trình vận hành công nghiệp và sức mạnh của công nghệ máy học.
+
+132
+00:17:59.090 --> 00:18:06.210
+1. Hãy luôn có sẵn cả 5 định dạng video trong tài khoản quảng cáo của bạn
+để thuật toán tự do lựa chọn phân phối cho từng tệp người dùng khác nhau.
+
+133
+00:18:06.430 --> 00:18:12.990
+2. Hãy tuân thủ kỷ luật đặt hàng bằng văn bản chi tiết. Yêu cầu càng sắc
+nét, sản phẩm trả về càng có khả năng kiếm tiền.
+
+134
+00:18:13.880 --> 00:18:20.200
+3. Hãy ôm lấy AI. Đừng dùng nó để thay thế đội ngũ, hãy dùng nó để phá vỡ
+các giới hạn về mặt ý tưởng và số lượng.
+
+135
+00:18:20.420 --> 00:18:31.140
+Khi bạn đã nắm trong tay một bộ nội dung hoàn hảo và hấp dẫn nhất, bước
+tiếp theo là tung nó vào thị trường tỷ dân thông qua hệ thống phân phối
+của Meta. Ở đó có những luật chơi rất khác biệt so với Google.
+
+136
+00:18:31.360 --> 00:18:40.640
+Trong bài viết tiếp theo, chúng ta sẽ bắt đầu chuyển sang kỹ năng thiết
+lập trực tiếp trên nền tảng với [UA Insider #19] Setup Facebook Ads: Cấu
+trúc chiến dịch, Tối ưu hóa và Đấu thầu.
+
+137
+00:18:41.530 --> 00:18:48.570
+Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên
+dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.
+
+138
+00:18:49.460 --> 00:18:52.500
+Chúng ta chốt lại bài số 18 với Tóm tắt 3 ý cốt lõi.
+
+139
+00:18:52.720 --> 00:19:09.200
+Ý thứ 1: Kho vũ khí 5 định dạng video ads sinh lời nhất được xếp theo
+Level để UA Marketer phân bổ nguồn lực hợp lý: L1 tái chế tốc độ cao, L2
+Split-screen, L3 Tracking Motion (và UGC nâng cao), L4 Exaggerated
+Simulation & UGC tình huống thực tế.
+
+140
+00:19:09.420 --> 00:19:21.100
+Ý thứ 2: Chuẩn hóa giao tiếp UA–Creative bằng Form Order đủ 6 trường (bắt
+buộc có Link Figma và Reference), tôn trọng quy đổi định mức sản xuất giữa
+các Level và giới hạn tối đa 2 lần chỉnh sửa trên cùng một mã yêu cầu.
+
+141
+00:19:21.320 --> 00:19:35.540
+Ý thứ 3: Theo dõi Creative Hit Rate (~10% video thắng gánh doanh thu) và
+ứng dụng AI (ChatGPT, Gemini, DALL-E, Midjourney...) để nghiên cứu thông
+điệp, phác thảo visual reference giúp tăng tốc toàn bộ vòng đời từ Brief
+đến Testing.
+
+142
+00:19:36.480 --> 00:19:40.320
+Và đây là 4 hành động thực tế bạn có thể áp dụng ngay khi làm UA Marketer.
+
+143
+00:19:40.540 --> 00:19:52.700
+Việc 1: Phân bổ tỷ trọng brief hàng tuần theo danh mục cân bằng (ví dụ:
+phần lớn L1/L2 để nuôi volume & kéo Hit Rate nhanh, một phần L3/L4 để săn
+'unicorn creative' đột phá tại thị trường Tier 1).
+
+144
+00:19:52.920 --> 00:20:03.400
+Việc 2: Áp dụng template Form Order bắt buộc 6 trường trước khi gửi bất kỳ
+yêu cầu nào cho team Editor — đặc biệt luôn đính kèm Video Reference và
+Link Figma, không bao giờ brief miệng.
+
+145
+00:20:03.620 --> 00:20:12.580
+Việc 3: Gắn tag đo lường cho từng định dạng/Level và tính Creative Hit
+Rate hàng tháng để biết format nào đang thực sự gánh doanh thu thay vì đặt
+hàng theo cảm tính.
+
+146
+00:20:12.800 --> 00:20:24.400
+Việc 4: Thực hiện nghiêm quy tắc 'tối đa 2 vòng feedback/1 order' với góp
+ý bám sát số liệu (Hook Rate, Hold Rate, tính rõ ràng của thông điệp) và
+quy đổi định mức công sức rõ ràng khi cần đẩy lệnh hỏa tốc.
+
+147
+00:20:25.390 --> 00:20:51.040
+Câu hỏi tự kiểm tra số 1: Theo dữ liệu được nêu ở đầu bài, tỷ lệ video
+quảng cáo thất bại và thành công thường phân bổ như thế nào? Đáp án A: 90%
+video sản xuất ra thất bại, 10% còn lại gánh toàn bộ doanh thu.. Đáp án B:
+50% thành công, 50% thất bại.. Đáp án C: 100% video đều sinh lời nếu đầu
+tư kỹ xảo đắt tiền.. Đáp án D: 70% thành công nhờ chạy ở thị trường Mỹ..
+
+148
+00:20:51.260 --> 00:20:52.700
+Bạn có 5 giây suy nghĩ.
+
+149
+00:20:57.920 --> 00:21:14.590
+Đáp án đúng là A: 90% video sản xuất ra thất bại, 10% còn lại gánh toàn bộ
+doanh thu.. Giải thích: Thực tế ngành UA là khoảng 90% video thất bại và
+10% video thắng gánh vác toàn bộ doanh thu — nên UA Marketer cần quản lý
+Hit Rate, chọn đúng định dạng và nhân rộng cái đang thắng.
+
+150
+00:21:15.680 --> 00:21:39.530
+Câu hỏi tự kiểm tra số 2: Với ứng dụng có giao diện thật quá khô khan (như
+app dọn rác chỉ có thanh phần trăm), UA Marketer nên đặt brief định dạng
+nào để người dùng hiểu giá trị tức thì? Đáp án A: Quay màn hình thật từ
+đầu đến cuối không thêm gì.. Đáp án B: Định dạng 4: Mô phỏng tính năng
+phóng đại (Exaggerated Simulation, Level 4).. Đáp án C: Chỉ chạy ảnh chụp
+màn hình tĩnh.. Đáp án D: Chèn logo công ty chiếm nửa màn hình..
+
+151
+00:21:39.750 --> 00:21:41.350
+Bạn có 5 giây suy nghĩ.
+
+152
+00:21:46.570 --> 00:22:00.780
+Đáp án đúng là B: Định dạng 4: Mô phỏng tính năng phóng đại (Exaggerated
+Simulation, Level 4).. Giải thích: Mô phỏng tính năng phóng đại (như điện
+thoại bốc khói rác → thổi bay sạch bong) giúp người xem lập tức hiểu công
+dụng cốt lõi một cách trực quan.
+
+153
+00:22:01.870 --> 00:22:19.660
+Câu hỏi tự kiểm tra số 3: Trong quy trình chuẩn giữa UA và Creative, một
+mã đặt hàng (order) được phép chỉnh sửa tối đa bao nhiêu lần? Đáp án A:
+Không giới hạn cho đến khi UA ưng ý.. Đáp án B: Tối đa 1 lần.. Đáp án C:
+Tối đa 2 lần; nếu đến lần thứ 3 phải hủy và tạo mã đặt hàng mới.. Đáp án
+D: Tối đa 5 lần..
+
+154
+00:22:19.880 --> 00:22:21.320
+Bạn có 5 giây suy nghĩ.
+
+155
+00:22:26.540 --> 00:22:38.300
+Đáp án đúng là C: Tối đa 2 lần; nếu đến lần thứ 3 phải hủy và tạo mã đặt
+hàng mới.. Giải thích: Hệ thống giới hạn tối đa 2 lần sửa trên cùng một mã
+để đảm bảo đo lường hiệu suất công bằng và tránh sửa đi sửa lại vô tận.
+
+156
+00:22:39.390 --> 00:22:59.340
+Câu hỏi tự kiểm tra số 4: Trường thông tin nào trong Form Order được bài
+viết nhấn mạnh 'tuyệt đối không được thiếu' vì 'trăm nghe không bằng một
+thấy'? Đáp án A: Ngày sinh của người làm UA.. Đáp án B: Tên phần mềm
+render mà Editor đang dùng.. Đáp án C: Dự toán ngân sách cả năm của công
+ty.. Đáp án D: Reference (đường dẫn video hoặc ảnh mẫu tham khảo)..
+
+157
+00:22:59.560 --> 00:23:01.000
+Bạn có 5 giây suy nghĩ.
+
+158
+00:23:06.220 --> 00:23:18.460
+Đáp án đúng là D: Reference (đường dẫn video hoặc ảnh mẫu tham khảo)..
+Giải thích: Reference là video/ảnh mẫu minh họa chính xác style, bố cục
+hoặc kiểu chuyển động cần làm — đặc biệt bắt buộc khi đặt video kỹ xảo
+Level 3.
+
+159
+00:23:19.550 --> 00:23:26.830
+Chúc mừng bạn đã hoàn thành trọn vẹn 100 phần trăm bài giảng UA Insider số
+18: 5 Định dạng Video Ads hốt bạc cho Mobile App.
+
+160
+00:23:27.050 --> 00:23:34.810
+Hẹn gặp bạn ở bài tiếp theo: Facebook Ads 3 Tầng: Hiểu đúng, chạy đúng, ra
+tiền đúng. Xin ghi công toàn bộ nội dung gốc thuộc về tác giả Long Phan.
