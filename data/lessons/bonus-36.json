@@ -18,442 +18,381 @@
   "sheets": [
     {
       "name": "Google ads",
-      "cols": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "col_widths": [
-        210,
-        175,
-        420,
-        220
-      ],
       "rows": [
-        {
-          "type": "banner",
-          "cells": [
-            "GOOGLE ADS — QUY TRÌNH TEST & SCALE GAME / APP",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "type": "header",
-          "cells": [
-            "Giai đoạn / Mục",
-            "Hạng mục",
-            "Chi tiết thực hiện",
-            "Lưu ý / Báo cáo"
-          ]
-        },
-        {
-          "type": "section",
-          "cells": [
-            "I. Nhận game mới — Test game + Nghiên cứu thị trường",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "1. Nghiên cứu thị trường (Tìm và test các app đối thủ cùng dòng)",
-            "UA",
-            "• Đối thủ đang chạy kênh nào, chạy creative loại gì (playable ads hay video, fake hay in-game...), chạy concept ads nào\n• Mức độ scale ra sao\n• Đang chạy thị trường nào\n• Xem bộ storekit họ dùng có giống với in-game không",
-            "Lưu lại link creative thắng làm đầu vào brief"
-          ]
-        },
-        {
-          "cells": [
-            "",
-            "Monet",
-            "• Đối thủ đang gắn ads thế nào?\n• Gắn ads những mạng nào?\n• Format ads nào?\n• Đặt ads ra sao?",
-            "So sánh mật độ ads với app mình"
-          ]
-        },
-        {
-          "cells": [
-            "",
-            "In-game",
-            "• So sánh tính năng, feature của app họ so với mình\n• Họ có gì hay hơn mình cần học hỏi",
-            "Ghi chú gap tính năng cho PO/Dev"
-          ]
-        },
-        {
-          "cells": [
-            "2. Test app của mình",
-            "QA sản phẩm & ads",
-            "• Test tính năng: xem có bị giật/lag không, cần bổ sung tính năng gì không\n• Test ads: xem hiện đủ ads chưa, có giống kịch bản quảng cáo đã đưa ra không",
-            "Chưa đạt ads/crash -> báo fix trước khi chạy"
-          ]
-        },
-        {
-          "cells": [
-            "3. Liên kết các tài khoản",
-            "Firebase, GG, AppsFlyer...",
-            "Báo share các tài khoản Firebase, GA4, Google Ads, AppsFlyer...",
-            "Xem chi tiết từng bước tại BS2"
-          ]
-        },
-        {
-          "cells": [
-            "4. Báo cấu hình Monetize",
-            "Ad Networks",
-            "Nhận app xong thì báo cấu hình đầy đủ các mạng quảng cáo (Meta...)",
-            "Đảm bảo đã gắn đủ placement"
-          ]
-        },
-        {
-          "cells": [
-            "5. Chuẩn bị tài nguyên UA",
-            "Creative Video",
-            "Ít nhất 20 link video YouTube để set up 2 campaign test trên GG ads",
-            "Phân rõ nhóm đối thủ nhiều view vs in-game"
-          ]
-        },
-        {
-          "type": "section",
-          "cells": [
-            "II. Set campaign test UA (2 tuần) — Mục tiêu: làm cho camp spend để có data",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "type": "subsection",
-          "cells": [
-            "Week 1 — Budget $150 (Bằng mọi cách phải làm cho camp ROAS spend để có số liệu đánh giá)",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "Camp lấy data",
-            "Set camp CPI, budget $5",
-            "Set campaign để lấy event ad_impression → Khi camp spend, thường xuyên xem trên Firebase đã hiện event chưa → Khi đã hiện rồi thì off camp CPI luôn",
-            "Tối đa 2 ngày phải hiện event → Nếu chưa hiện, báo lại"
-          ]
-        },
-        {
-          "cells": [
-            "Camp test chính",
-            "Set camp ROAS (7 days test)",
-            "• Bắt đầu với 2 camp test, budget mỗi camp $10, set camp Global (3–5 ngày đầu giữ tổng tiêu $20/day để có dữ liệu)\n• Nên set 1 camp đối thủ nhiều view, 1 camp in-game",
-            "Sau 3 ngày không chạy → nhân camp, hạ target ROAS, hạ conversion window"
-          ]
-        },
-        {
-          "cells": [
-            "Đánh giá sơ bộ",
-            "Sau khi camp GG đã spend",
-            "• UA: mốc ROAS nào thích hợp để spend, ROAS thực tế, CPI, CTR → có khả thi không?\n• Monet: Match FAN, Match rate, Show rate, CTR các Ad Units, đã hiện đủ ID ads chưa?\n• In-game: retention, time chơi, session, crash...",
-            "Kiểm tra chéo UA × Monet × In-game"
-          ]
-        },
-        {
-          "cells": [
-            "Chốt Week 1",
-            "Báo cáo tuần 1",
-            "Trả lời 2 câu hỏi:\n1. Có khả thi để tiếp tục chạy test thêm tuần thứ 2 không?\n2. Để chạy test tiếp tuần 2 thì cần update thêm gì (Monet, in-game...)?",
-            "REPORT CHẠY TEST GAME (có thể bỏ week 1)"
-          ]
-        },
-        {
-          "type": "subsection",
-          "cells": [
-            "Week 2 — Budget $150 (Optimize để ROI âm < 30%)",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "UA",
-            "1. Tối ưu camp\n2. Set up camp mới",
-            "• Tăng ngân sách camp hiệu quả, off các camp số tệ → đánh giá dạng creative nào win để tìm concept cho camp mới\n• Test thêm dạng creative mới",
-            "Check: CPI, Conversion rate, Crash, Time chơi, Retention D1, Session/user"
-          ]
-        },
-        {
-          "cells": [
-            "Monet & In-game",
-            "Theo dõi biến động",
-            "• Monet: Check match FAN đã tăng ổn định chưa, có biến động không\n• In-game: So sánh biến động so với Week 1 & check CVR trên Store",
-            "Đối chiếu tab Benchmark"
-          ]
-        },
-        {
-          "cells": [
-            "Chốt Week 2",
-            "Báo cáo tuần 2",
-            "Đưa ra report trả lời câu hỏi:\nGame có khả năng chạy tiếp để lãi không?",
-            "REPORT CHẠY TEST GAME"
-          ]
-        },
-        {
-          "type": "section",
-          "cells": [
-            "III. Scale campaign — Phase 1 (Mục tiêu: camp spend và không lỗ)",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "Ngân sách mục tiêu",
-            "Scale Volume an toàn",
-            "Thông thường scale lên spend $1k/day (không lỗ). Nếu đẩy tốt tới mốc $2k–5k/day lỗ nhẹ vẫn ok (ROI âm < 10%)",
-            "Ưu tiên giữ ROAS quanh mốc hòa vốn"
-          ]
-        },
-        {
-          "cells": [
-            "Hành động scale",
-            "5 đầu việc chính",
-            "1. Tăng budget các camp trả ROAS tốt\n2. Set camp mới để test thêm creative\n3. Nhân bản các camp tốt\n4. Set camp localize (nước ROI cao): theo ngôn ngữ / theo country\n5. Thay creative low performance, set thêm ad group; camp kém -> off hoặc tăng target ROAS nếu còn tiềm năng",
-            "Chú ý test thêm storekit để tăng CVR"
-          ]
-        },
-        {
-          "type": "section",
-          "cells": [
-            "III (tiếp). Scale campaign — Phase 2: Gắn Waterfall (3–7 ngày) — Max Scale & ROI to",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "Cơ hội vàng",
-            "Đỉnh sóng Waterfall",
-            "Monet sẽ gắn waterfall → eCPM có thể tăng ×1,5–2,5 lần → Tận dụng tối đa scale chiếm top thị trường & kéo thêm organic. Thường gắn gần cuối tuần để tận dụng double lợi thế.",
-            "WTF thường đạt đỉnh 2–3 ngày sau khi gắn (eCPM + Match rate đỉnh)"
-          ]
-        },
-        {
-          "cells": [
-            "Thứ 5",
-            "Gắn WF",
-            "Nếu tối T5 thấy match rate WTF kha khá và eCPM WTF cao hơn đáng kể → tăng budget ngay tối T5 hoặc chờ qua 12h đêm để reset budget vào T6",
-            "Theo dõi sát theo giờ/ngày"
-          ]
-        },
-        {
-          "cells": [
-            "Thứ 6 – Thứ 7",
-            "Đạt đỉnh sóng",
-            "Con nào thấy tiền về tốt, eCPM tăng vọt → Cân nhắc apply budget GG suggest hoặc cao hơn nếu số trả về cực tốt",
-            "Cơ hội scale to nhất vòng đời game"
-          ]
-        },
-        {
-          "cells": [
-            "Chủ Nhật",
-            "Hạ nhiệt dần",
-            "Có thể có dấu hiệu giảm dần (eCPM giảm / match rate waterfall giảm) → theo dõi sát để giảm budget kịp thời",
-            "Tránh hụt lãi khi WTF tụt"
-          ]
-        },
-        {
-          "type": "section",
-          "cells": [
-            "IV. Duy trì campaign ổn định & tối ưu ROI (Ưu tiên PROFIT)",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "Mục tiêu lợi nhuận",
-            "Profit ≥ $100/ngày",
-            "• Sau đỉnh WTF, giảm budget về mốc game có thể lãi được (kể cả phải giảm một nửa ngân sách)\n• Camp nào tệ thì off luôn; review camp cũ & test creative mới liên tục\n• Test storekit thường xuyên để CVR tăng => giảm CPI",
-            "Chốt lợi nhuận bền vững"
-          ]
-        }
+        [
+          "",
+          "",
+          "GOOGLE ADS",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "I. Nhận game mới",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Test game + nghiên cứu thị trường",
+          "1. Nghiên cứu thị trường",
+          "Tìm và test các app đối thủ cùng dòng",
+          "UA: \n- Đối thủ đang chạy kênh nào, chạy creative loại gì ( playable ads hay video, fake hay in-game.) chạy concept ads nào \n- Mức độ scale ra sao\n- Đang chạy thị trường nào\n- Xem bộ storekit họ dùng có giống với in-game không",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Monet: Đối thủ đang gắn ads thế nào?\n- Gắn ads những mạng nào?\n- Format ads nào?\n- Đặt ads ra sao",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "In-game:\n- So sánh tính năng, feature của app họ so với mình\n- Họ có gì hay hơn mình cần học hỏi",
+          ""
+        ],
+        [
+          "",
+          "2.Test app của mình",
+          "- Test tính năng: xem có bị giật/lag k, xem cần bổ sung thêm tính năng gì k\n- Test ads: xem hiện đủ ads chưa, có giống kịch bản quảng cáo đã đưa ra k",
+          "",
+          ""
+        ],
+        [
+          "",
+          "3. Liên kết các tài khoản: Firebase, Google, Appsflyer,...",
+          "Báo share các tài khoản",
+          "",
+          ""
+        ],
+        [
+          "",
+          "4. Báo cấu hình Monetize",
+          "Nhận app xong thì báo cấu hình đầy đủ  các mạng quảng cáo ( Meta,...)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "5. Chuẩn bị tài nguyên UA",
+          "Ít nhất 20 link video youtube để set up 2 campaign test trên GG ads",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "II. Set campaign test UA (2 weeks)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mục tiêu: làm cho camp spend để có data)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Week 1 ( Budget 150$)\n-Bằng mọi cách phải làm cho camp ROAS spend trong giai đoạn này để có số liệu đánh giá",
+          "Set camp CPI, budget 5$",
+          "Set campaign để lấy event ad_impression --> Khi camp spend, thường xuyên trên firebase xem đã hiện event chưa --> Khi đã hiện rồi thì off camp CPI luôn ( Tối đa 2 ngày là event đã hiện --> Nếu k hiện, báo lại )",
+          "",
+          "UA chủ động chạy test, check các chỉ số và báo cáo lạit vào cuối tuần 1\n- Match FAN\n- Match rate, Show rate, CTR các Ad Units"
+        ],
+        [
+          "",
+          "Set camp ROAS (7 days test)",
+          "- Bắt đầu set up với 2 camp test, budget mỗi camp 10$, set camp Global \n(3-5 ngày đầu tiên chỉ giữ tổng camp tiêu ở mốc 20$/day để có dữ liệu đánh giá)\n+ Nên set 1 camp đối thủ nhiều view, 1 camp in-game \nLưu ý: sau 3 ngày k chạy, --> nhân camp, hạ target roas, hạ conversion window",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Sau khi camp GG đã spend",
+          "- Đánh giá sơ bộ các chỉ số\n+ UA: mốc roas nào là thích hợp để camp spend, ROAS trả về thực tế bao nhiêu,CPI, CTR thế nào,.....--> có khả thi để chạy không\n+ Monet: các chỉ số thế nào, đã hiện đủ id ads chưa, các ad source gắn vào có vấn đề gì không\n+ In-game: retention, time chơi, session,crash...",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Kết thúc phase test cần đưa ra báo cáo",
+          "- Đưa ra report và trả lời các câu hỏi\n+Có khả thi để tiếp tục chạy test thêm tuần thứ 2 không?\n+Để chạy test tiếp tuần 2 thì cần phải update thêm gì nữa không ? (Monet, in-game,...)",
+          "REPORT CHẠY TEST GAME (có thể bỏ week1)",
+          ""
+        ],
+        [
+          "Week 2 (Budget 150$)\nOptimize để ROI âm <30%",
+          "UA",
+          "1. Tối ưu camp:\n- Tăng ngân sách camp hiệu quả \n- Off các camp số tệ\n---> Đánh giá xem dạng creative nào win để tìm ra concept set cho các camp mới\n\n2.Set up camp mới\n- Test thêm dạng creative mới",
+          "",
+          "-Check in-game\n+ Crash\n+ Time chơi\n+ Retention D1\n+ Session/user\n- UA\n+CPI\n.... \n-Conversion rate"
+        ],
+        [
+          "",
+          "Monet",
+          "Check match fan đã tăng ổn định chưa\nCheck các chỉ số xem có biến động k",
+          "",
+          ""
+        ],
+        [
+          "",
+          "In-game",
+          "Check các chỉ số in-game xem có biến động gì so với week 1 k\nCheck conversion rate trên store",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Kết thúc phase test cần đưa ra báo cáo",
+          "- Đưa ra report để trả lời câu hỏi :\n+ Game có khả năng chạy tiếp để lãi không?",
+          "REPORT CHẠY TEST GAME",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "III. Scale campaign: phase 1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mục tiêu: camp spend và k lỗ",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mục tiêu giai đoạn này phải scale \ncamp lên mức to nhất có thể và không \nlỗ hoặc lỗ nhỏ \nThông thường sẽ scale lên mức\nspend 1k/day (k lỗ). \nNếu cảm thấy có thể đẩy hơn tới mốc \n2k-5k lỗ nhẹ vẫn ok ( ROI âm <10%)",
+          "1. Tăng budget các camp trả roas tốt",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "2. Set camp mới để test thêm creative",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "3. Nhân bản các camp tốt",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "4. Set camp localize ( Chọn các nước ROI cao)",
+          "- Localize theo ngôn ngữ\n- Localize riêng theo từng country",
+          "",
+          ""
+        ],
+        [
+          "",
+          "5. Tối ưu các camp hiện tại",
+          "- Thay creative low performance\n- Set thêm ad group\n- Đối với các camp có ROAS kém nhất --> cân nhắc off camp hoặc tăng target ROAS nếu thấy camp vẫn có tiềm năng ( spend hết ngân sách hàng ngày và ROI chưa âm)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Chú ý test thêm storekit storekit",
+          "",
+          "",
+          ""
+        ],
+        [
+          "III. Scale campaign: phase 2 (3-7 days cho tới khi WTF tụt tuỳ vào từng con)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mục tiêu: max scale và ROI to",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Monet sẽ gắn waterfall --> ecpm có thể \ntăng tới x1,5-2,5 lần trong giai đoạn này\n--> Tận dụng tối đa để scale chiếm top \nthị trường\n--> Khi leo được top sẽ có cơ hội mở \nrộng nguồn user organic\nTóm lại, mục tiêu giai đoạn này phải \nscale volume lớn nhất, có thể nói đây là cơ hội \nđể game có khả năng scale to nhất trong\n cả vòng đời (nếu không có các yếu\n tố bất ngờ nào khác)",
+          "- Thường waterfall sẽ gắn vào gần cuối tuần để tận dụng thời \nđiểm game thường tốt vào cuối tuần --> double lợi thế, \nnên cần chuẩn bị sẵn sàng các camp để scale từ trước đó",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "- WTF thường đạt đỉnh thời điểm 2-3 ngày sau khi gắn ( Lưu ý: \ncái này sẽ phụ thuộc vào từng con và từng thời điểm nên phải\ntheo dõi sát theo giờ/ngày). \n- WTF đạt đỉnh là gì?\n + Ecpm cao đỉnh\n + Match rate WTF đạt đỉnh",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Cụ thể cách scale\n- T5: gắn WF --> Hiện tại có những con match rate wtf rất nhanh nên đến tối t5 đã match được đáng kể \nNếu thấy match wft kha khá, ecpm WTF cao hơn đáng kể thì có thể tăng budget ngay từ tối t5 hoặc chờ qua 12h tăng để reset lại budget vào ngày t6\n- T6,T7: đây thường là giai đoạn đạt đỉnh của các con \n--> Con nào thấy tiền về tốt, ecpm tăng vọt --> Cân nhắc tình hình và có thể apply budget GG suggest/ hoặc cao hơn nếu số trả về cực tốt\n- CN: có thể có dấu hiệu giảm dần (ecpm giảm/ match rate waterfall giảm)--> Theo dõi sát để giảm kịp thời",
+          "",
+          "",
+          ""
+        ],
+        [
+          "IV. Duy trì campaign ở trạng thái ổn định và tối ưu ROI",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mục tiêu ưu tiên là PROFIT",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Sau giai đoạn WTF đạt đỉnh thì thường match \nrate WTF, ecpm sẽ giảm về 1 mốc ổn đinh.\n(Nếu k có yếu tố bất ngờ gì khác)\n-->Các con sau khi gắn wtf cần duy trì tối thiểu \nprofit 100$/ngày",
+          "- Thường ở giai đoạn này sẽ phải giảm budget về mốc game có thể lãi được ( Kể cả phải giảm 1 nửa ngân sách)\n- Camp nào tệ thì off luôn\n- Thường xuyên review lại camp cũ, set camp mới test creative",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Ở giai đoạn này cần để ý test storekit thường xuyên --> \nPhải tìm được 1 bộ storekit user có hứng thú hơn nữa để CVR camp tăng => giảm CPI",
+          "",
+          "",
+          ""
+        ]
       ]
     },
     {
       "name": "Benchmark",
-      "cols": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "col_widths": [
-        150,
-        210,
-        360,
-        230
-      ],
       "rows": [
-        {
-          "type": "banner",
-          "cells": [
-            "BẢNG BENCHMARK THAM CHIẾU (IN-GAME / UA / MONET)",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "type": "header",
-          "cells": [
-            "Nhóm",
-            "Chỉ số",
-            "Ngưỡng Benchmark",
-            "Ý nghĩa nhanh cho UA"
-          ]
-        },
-        {
-          "type": "subsection",
-          "cells": [
-            "4 tiêu chí tổng quát đánh giá game/app ngon: (1) Spend ngon · (2) CPI rẻ · (3) ROAS ổn · (4) Monet tốt (eCPM, imp/AV ổn)",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "In-game",
-            "Retention D1",
-            "> 15%",
-            "Tỷ lệ user quay lại ngày hôm sau"
-          ]
-        },
-        {
-          "cells": [
-            "In-game",
-            "Session / user",
-            "> 1",
-            "Số phiên mở app trung bình mỗi user"
-          ]
-        },
-        {
-          "cells": [
-            "In-game",
-            "Time per user",
-            "> 7 min (tối thiểu)",
-            "Thời lượng chơi/sử dụng đủ sâu để hiện ads"
-          ]
-        },
-        {
-          "cells": [
-            "In-game",
-            "Crash free",
-            "> 99%",
-            "Độ ổn định kỹ thuật — tránh tụt đánh giá"
-          ]
-        },
-        {
-          "type": "section",
-          "cells": [
-            "UA",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "UA",
-            "CPI US (scale < $1k)",
-            "< $0.70",
-            "Mức giá cài đặt tham chiếu tại thị trường Mỹ"
-          ]
-        },
-        {
-          "cells": [
-            "UA",
-            "CVR (Store)",
-            "~3%",
-            "Tỷ lệ bấm tải sau khi xem trang Store"
-          ]
-        },
-        {
-          "type": "section",
-          "cells": [
-            "Monet — Ad Units",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
-          "cells": [
-            "Monet · Match FAN",
-            "native_full",
-            "~25–30%",
-            "Tỷ lệ khớp quảng cáo Meta Audience Network"
-          ]
-        },
-        {
-          "cells": [
-            "Monet · Match FAN",
-            "native_open",
-            "40–50%",
-            "Native ngay lúc mở app"
-          ]
-        },
-        {
-          "cells": [
-            "Monet · Match FAN",
-            "native_collapse",
-            "20%",
-            "Native thu gọn"
-          ]
-        },
-        {
-          "cells": [
-            "Monet · Match FAN",
-            "native_banner (game ngang)",
-            "> 40%",
-            "Dành cho bố cục game ngang"
-          ]
-        },
-        {
-          "cells": [
-            "Monet · imp/AV",
-            "native_open / full / collapse / banner",
-            "open: ~2 · full: ~4 · collapse: ~3 · banner: ~10",
-            "Số lượt hiển thị trên mỗi Active View"
-          ]
-        },
-        {
-          "cells": [
-            "Monet · CTR",
-            "native_open / full / collapse / banner",
-            "open: ~50% · full: ~40% · collapse: ~25% · banner: ~1%",
-            "CTR tham chiếu từng format quảng cáo"
-          ]
-        },
-        {
-          "cells": [
-            "Monet · Showrate",
-            "native_open / full / collapse / banner",
-            "open: ~65% · full: ~45% · collapse: ~40% · banner: ~90%",
-            "native_mrec ít tiền chỉ cần match & show ads"
-          ]
-        },
-        {
-          "cells": [
-            "Monet · eCPM US",
-            "native_inter (tối thiểu)",
-            "≥ $30 (30)",
-            "Sàn doanh thu quảng cáo US để tính bid UA"
-          ]
-        }
+        [
+          "",
+          "",
+          "",
+          "1. Spend ngon"
+        ],
+        [
+          "",
+          "",
+          "",
+          "2. CPI rẻ"
+        ],
+        [
+          "",
+          "",
+          "",
+          "3. Roas ổn"
+        ],
+        [
+          "",
+          "",
+          "",
+          "4. Monet tốt: ecpm, im/AV ổn"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "In-game",
+          "Retention D1 >15%",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Session/user >1.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Time per user > 7 min (tối thiểu)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Crash free >99%",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "UA",
+          "CPI US <0.7 khi scale dưới 1k$",
+          "",
+          ""
+        ],
+        [
+          "",
+          "CVR ~3%",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Monet",
+          "Match fan: native full ~25-30%\n native_open : 40-50%\nnative_collapse: 20%\nnative_banner (game ngang): >40%",
+          "",
+          ""
+        ],
+        [
+          "",
+          "imp/AV\nnative open: ~ 2.\nnative full: ~4.\nnative_collapse: ~3\nnative_banner: ~10\n\nCTR:\nnative open: ~50%\nnative full: ~40%\nnative_collapse: ~25%\nnative_banner: ~1%\n\nShowrate\nnative open: ~65%\nnative full: ~45%\nnative_collapse: ~40%\nnative_banner: ~90%\n\nnative_mrec ít tiền chỉ cần match và show ads",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Ecpm US: tối thiểu native_inter 30",
+          "",
+          ""
+        ]
       ]
     }
   ],
