@@ -14,9 +14,11 @@ __pycache__/
 # Video rendering pipeline scratch/output (large local renders)
 out/
 
-# Unredacted local downloads (NEVER commit raw API keys to public GitHub!)
+# Unredacted local downloads & OAuth secrets (NEVER commit to public GitHub!)
 data/raw/orig_check/
 data/raw/bs6/file.bin
+scripts/client_secret.json
+scripts/yt_token.json
 
 # Full lecture MP4s (2.3+ GiB total; lesson-38 & lesson-39 exceed GitHub's 100 MB file limit)
 # All posters, SRT, VTT, JS subtitle cues, and 28 small BS5 sample MP4s ARE committed!

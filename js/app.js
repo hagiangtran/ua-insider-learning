@@ -2270,6 +2270,7 @@
   function renderLectureVideoHtml(lesson) {
     const lv = LECTURE_VIDEOS[lesson.id];
     if (!lv) return '';
+    const useYt = !!(lv.youtubeId && location.protocol !== 'file:');
     const cues = (window.UA_LECTURE_CUES && window.UA_LECTURE_CUES[lesson.id]) || [];
     const totalSec = Math.max(1, (lv.duration || '0:00').split(':').reduce((a, b) => a * 60 + Number(b || 0), 0));
     const chapHtml = lv.chapters.map((ch, i) => `
@@ -2288,24 +2289,12 @@
         <span class="lv-sub-text">${escapeHtml(c.text)}</span>
       </button>
     `).join('');
-    return `
-      <section class="lecture-video-card ${lesson.is_bonus ? 'is-bonus' : ''}" id="sec-video" aria-label="Video bài giảng đầy đủ">
-        <div class="lv-header">
-          <div class="lv-title-group">
-            <span class="mx-icon-badge mx-icon-badge-sm">${ICONS.video}</span>
-            <div>
-              <div class="lv-title">Video bài giảng đầy đủ <span class="lv-pct-tag">100% nội dung</span></div>
-              <div class="lv-meta">${escapeHtml(lv.duration)} · ${escapeHtml(lv.resolution)} · ${escapeHtml(lv.voice)} · Phụ đề đầy đủ</div>
+    const playerInnerHtml = useYt ? `
+          <div class="lv-player-wrap" id="lvPlayerWrap">
+            <div class="lv-stage lv-stage-yt" id="lvStage">
+              <iframe id="lectureYtEl" class="lv-yt-iframe" src="https://www.youtube-nocookie.com/embed/${escapeHtml(lv.youtubeId)}?rel=0&modestbranding=1&enablejsapi=1&vq=hd1080" title="Video bài giảng ${escapeHtml(lesson.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
             </div>
-          </div>
-          <div class="lv-head-actions">
-            ${cues.length ? `<button type="button" class="lv-action-btn lv-sub-toggle" id="lvSubToggleBtn" aria-expanded="false" aria-controls="lvSubPanel">${ICONS.captions}<span>Mở sub</span></button>` : ''}
-            <a class="lv-action-btn" href="${escapeHtml(lv.src)}" download="UA-Insider-${lesson.id}-lecture.mp4">${ICONS.download}<span>MP4</span></a>
-            <a class="lv-action-btn" href="${escapeHtml(lv.srt)}" download="UA-Insider-${lesson.id}.srt">${ICONS.fileText}<span>SRT</span></a>
-            <button type="button" class="lv-action-btn" id="lvToggleBtn" aria-expanded="true" aria-controls="lvBody">Thu gọn</button>
-          </div>
-        </div>
-        <div class="lv-body" id="lvBody">
+          </div>` : `
           <div class="lv-player-wrap" id="lvPlayerWrap">
             <div class="lv-stage" id="lvStage">
               <video id="lectureVideoEl" preload="metadata" playsinline poster="${escapeHtml(lv.poster)}">
@@ -2356,7 +2345,26 @@
                 </div>
               </div>
             </div>
+          </div>`;
+    return `
+      <section class="lecture-video-card ${lesson.is_bonus ? 'is-bonus' : ''}" id="sec-video" aria-label="Video bài giảng đầy đủ">
+        <div class="lv-header">
+          <div class="lv-title-group">
+            <span class="mx-icon-badge mx-icon-badge-sm">${ICONS.video}</span>
+            <div>
+              <div class="lv-title">Video bài giảng đầy đủ <span class="lv-pct-tag">100% nội dung</span></div>
+              <div class="lv-meta">${escapeHtml(lv.duration)} · ${escapeHtml(lv.resolution)} · ${escapeHtml(lv.voice)}${useYt ? ' · YouTube Unlisted' : ' · Phụ đề đầy đủ'}</div>
+            </div>
           </div>
+          <div class="lv-head-actions">
+            ${cues.length ? `<button type="button" class="lv-action-btn lv-sub-toggle" id="lvSubToggleBtn" aria-expanded="false" aria-controls="lvSubPanel">${ICONS.captions}<span>Mở sub</span></button>` : ''}
+            ${useYt ? `<a class="lv-action-btn" href="https://youtu.be/${escapeHtml(lv.youtubeId)}" target="_blank" rel="noopener">${ICONS.arrowUpRight}<span>YouTube</span></a>` : `<a class="lv-action-btn" href="${escapeHtml(lv.src)}" download="UA-Insider-${lesson.id}-lecture.mp4">${ICONS.download}<span>MP4</span></a>`}
+            <a class="lv-action-btn" href="${escapeHtml(lv.srt)}" download="UA-Insider-${lesson.id}.srt">${ICONS.fileText}<span>SRT</span></a>
+            <button type="button" class="lv-action-btn" id="lvToggleBtn" aria-expanded="true" aria-controls="lvBody">Thu gọn</button>
+          </div>
+        </div>
+        <div class="lv-body" id="lvBody">
+          ${playerInnerHtml}
           <div class="lv-chapters" id="lvChapters" aria-label="Mốc chương video">
             ${chapHtml}
           </div>
@@ -2408,7 +2416,45 @@
     const subCount = document.getElementById('lvSubCount');
     const subRows = Array.from(document.querySelectorAll('#lvSubList .lv-sub-row'));
     const cues = (window.UA_LECTURE_CUES && window.UA_LECTURE_CUES[lesson.id]) || [];
-    if (!video) return;
+    const ytFrame = document.getElementById('lectureYtEl');
+    if (!video && !ytFrame) return;
+
+    const seekYt = (sec) => {
+      if (!ytFrame || !lv.youtubeId) return;
+      try {
+        ytFrame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [sec, true] }), '*');
+        ytFrame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'playVideo', args: [] }), '*');
+      } catch {
+        ytFrame.src = `https://www.youtube-nocookie.com/embed/${lv.youtubeId}?rel=0&modestbranding=1&enablejsapi=1&vq=hd1080&autoplay=1&start=${Math.max(0, Math.floor(sec))}`;
+      }
+    };
+
+    if (!video && ytFrame) {
+      if (toggleBtn && body) {
+        toggleBtn.addEventListener('click', () => {
+          const hidden = body.classList.toggle('collapsed');
+          toggleBtn.textContent = hidden ? 'Mở video' : 'Thu gọn';
+          toggleBtn.setAttribute('aria-expanded', hidden ? 'false' : 'true');
+        });
+      }
+      if (subToggleBtn && subPanel) {
+        subToggleBtn.addEventListener('click', () => {
+          const open = subPanel.hasAttribute('hidden');
+          if (open) { subPanel.removeAttribute('hidden'); subToggleBtn.classList.add('active'); subToggleBtn.setAttribute('aria-expanded', 'true'); subToggleBtn.querySelector('span').textContent = 'Ẩn sub'; }
+          else { subPanel.setAttribute('hidden', ''); subToggleBtn.classList.remove('active'); subToggleBtn.setAttribute('aria-expanded', 'false'); subToggleBtn.querySelector('span').textContent = 'Mở sub'; }
+        });
+      }
+      if (subSearch && subRows.length) {
+        subSearch.addEventListener('input', () => {
+          const q = subSearch.value.trim().toLowerCase(); let shown = 0;
+          subRows.forEach(r => { const hit = !q || r.textContent.toLowerCase().includes(q); r.style.display = hit ? '' : 'none'; if (hit) shown++; });
+          if (subCount) subCount.textContent = q ? `${shown}/${cues.length}` : String(cues.length);
+        });
+      }
+      subRows.forEach(r => r.addEventListener('click', () => { seekYt(Number(r.dataset.subSeek)); subRows.forEach(x => x.classList.toggle('active', x === r)); }));
+      chaps.forEach(b => b.addEventListener('click', () => { seekYt(Number(b.dataset.lvSeek)); chaps.forEach(x => x.classList.toggle('active', x === b)); }));
+      return;
+    }
 
     const showToast = (label) => {
       if (!toast) return;
