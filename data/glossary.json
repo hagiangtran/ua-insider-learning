@@ -1111,5 +1111,102 @@
       20,
       36
     ]
+  },
+  {
+    "term": "IEC",
+    "full": "Interactive End Card",
+    "category": "Creative",
+    "def": "Thẻ kết thúc tương tác xuất hiện ngay sau khi video quảng cáo phát xong — cho phép người dùng chạm, kéo hoặc thử nhanh 1 thao tác gameplay nhỏ trước khi bấm cài đặt app.",
+    "ua": "Trên Unity Ads (BS4), kết hợp Video + IEC/Playable giúp tăng CTR và IPM vượt trội so với Endcard ảnh tĩnh. Khi viết brief cho team editor/dev, hãy ưu tiên cặp Video + IEC để cạnh tranh đấu giá.",
+    "aliases": [
+      "Interactive End Card"
+    ],
+    "lessons": [
+      18,
+      37
+    ]
+  },
+  {
+    "term": "Optimization Window",
+    "full": "Optimization Window (Cửa sổ tối ưu doanh thu)",
+    "category": "Chỉ số",
+    "def": "Khung thời gian sau khi người dùng cài app mà hệ thống đấu giá (như Unity Ads) dùng để dự đoán doanh thu và tối ưu giá thầu — phổ biến gồm D0 (trong ngày cài), D7 (7 ngày đầu) và D28 (28 ngày đầu).",
+    "ua": "Trong BS4, chọn D0 giúp test và quay vòng vốn nhanh (đợi 2–3 ngày rồi mới chỉnh ±15%); chọn D7 giúp mua user chất lượng dài hạn nhưng phải kiên nhẫn đợi 9 ngày data ổn định trước khi đánh giá.",
+    "aliases": [
+      "optimization window"
+    ],
+    "lessons": [
+      11,
+      37
+    ]
+  },
+  {
+    "term": "Depositor",
+    "full": "Depositor (Unique Paid User)",
+    "category": "Vòng đời User",
+    "def": "Người dùng duy nhất đã thực hiện ít nhất một giao dịch nạp tiền / mua gói trong ứng dụng hoặc game (IAP).",
+    "ua": "Trên Unity Ads (BS4), muốn mở khóa camp IAP ROAS truyền thống thường cần tối thiểu 10 depositors/geo từ camp CPI để mô hình AI đủ tín hiệu học chân dung khách chịu chi.",
+    "aliases": [
+      "depositors"
+    ],
+    "lessons": [
+      23,
+      30,
+      37
+    ]
+  },
+  {
+    "term": "Seedance",
+    "full": "Seedance 2.0 (BytePlus ModelArk)",
+    "category": "AI & Công cụ",
+    "def": "Mô hình tạo và chỉnh sửa video bằng AI thế hệ mới trên nền tảng BytePlus ModelArk, hỗ trợ nạp đa phương thức (ảnh, video mẫu, audio) qua cú pháp @image/@video để giữ đúng nhân vật, góc máy và nhịp chuyển động.",
+    "ua": "Công cụ giúp UA Marketer biến 1 ý tưởng thắng (winning hook) thành hàng loạt biến thể nhân vật, bối cảnh, UGC review chỉ với vài nghìn đồng/video 5 giây (BS5) — rút ngắn chu kỳ test creative từ vài ngày xuống vài giờ.",
+    "aliases": [
+      "Seedance 2.0",
+      "BytePlus"
+    ],
+    "lessons": [
+      16,
+      38
+    ]
+  },
+  {
+    "term": "First/Last Frame",
+    "full": "First & Last Frame Generation Mode",
+    "category": "AI & Công cụ",
+    "def": "Chế độ tạo video AI bằng cách cung cấp ảnh khung hình đầu tiên và khung hình cuối cùng để AI nội suy chuyển động mượt mà đúng từ điểm bắt đầu đến điểm kết thúc.",
+    "ua": "Dùng chế độ này (BS5) khi bạn cần kiểm soát tuyệt đối khung mở đầu (3 giây hook) và khung kết thúc (chuyển sang cảnh CTA/Endcard) mà không để AI tự bịa lệch bố cục.",
+    "aliases": [
+      "First & Last frame"
+    ],
+    "lessons": [
+      38
+    ]
+  },
+  {
+    "term": "Motion Ref",
+    "full": "Motion Reference (Tham chiếu chuyển động)",
+    "category": "AI & Công cụ",
+    "def": "Video mẫu được nạp vào AI (qua @video1) để sao chép chính xác cú máy, góc quay, nhịp cắt và động tác của nhân vật gốc sang nhân vật hoặc bối cảnh mới.",
+    "ua": "Bí kíp Remake Trend siêu tốc của team UA (BS5): lấy 1 video viral đang win giữ nguyên nhịp hook & chuyển động qua Motion Ref, chỉ thay nhân vật/outfit/object cho khớp game hoặc app của mình.",
+    "aliases": [
+      "Motion Reference"
+    ],
+    "lessons": [
+      38
+    ]
+  },
+  {
+    "term": "Smart Length",
+    "full": "Smart Length (Tự cắt thời lượng render)",
+    "category": "AI & Công cụ",
+    "def": "Tùy chọn tự động dừng render ngay khi chuyển động hoặc hành động chính kết thúc, giúp video không bị dư cảnh thừa ở cuối và tiết kiệm chi phí token AI.",
+    "ua": "Khi test nhiều hook ở 720p trên Seedance (BS5), bật Smart Length kèm Video Count = 1 là cách giữ ngân sách AI gọn nhẹ nhất trước khi chốt render 1080p bản final.",
+    "aliases": [
+      "smart length"
+    ],
+    "lessons": [
+      38
+    ]
   }
 ]

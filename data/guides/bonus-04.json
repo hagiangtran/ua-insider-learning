@@ -1,0 +1,108 @@
+{
+  "id": 37,
+  "module_id": 8,
+  "difficulty": "Trung bình",
+  "read_minutes": 10,
+  "before_reading": {
+    "overview": "Playbook 24 slide vận hành Unity Ads từ con số 0: tích hợp MMP (AppsFlyer/Adjust), hiểu 4 loại chiến dịch (Install, ROAS, Creative Testing, Retention), chọn Optimization Window (D0/D7/D28), xây ma trận Creative Packs (6–10 pack khởi đầu, tối đa 3 Learning cùng lúc) và quy tắc chỉnh budget/target ±15%.",
+    "key_terms": [
+      "MMP",
+      "AppsFlyer",
+      "ROAS",
+      "CPI",
+      "Playable",
+      "Endcard",
+      "Learning Phase",
+      "Creative Fatigue",
+      "Retention",
+      "A/B Testing"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "200 install/geo",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Cách mở khóa nhanh ROAS trên Unity Ads",
+      "body": "Trên Unity Ads, để chạy được camp ROAS trước đây bắt buộc tích lũy đủ ngưỡng (200 install/geo cho IAA ROAS, 10 depositors/geo cho IAP ROAS, 100 install/geo + D7 > 1% cho Retention). Dù Unity đã cập nhật cho phép chạy ROAS sớm, bạn vẫn cần theo dõi sát dữ liệu hậu cài đặt qua MMP để máy học không bị đói tín hiệu.",
+      "formula": null
+    },
+    {
+      "anchor_text": "Optimization window D7",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Chọn D0, D7 hay D28 — Quyết định tốc độ học vs lợi nhuận",
+      "body": "Optimization Window giống khoảng thời gian bạn chờ xem một video YouTube có kéo được subscriber không: D0 chốt nhanh (2–3 ngày chỉnh 1 lần, quay vòng vốn lẹ), D7 nhìn sâu hơn (cần chờ ~9 ngày dữ liệu chín), D28 dành cho app IAP/Subscription hoàn vốn chậm.",
+      "formula": null
+    },
+    {
+      "anchor_text": "6–10 creative packs",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Công thức nuôi Creative Packs không bị 'chết đói ngân sách'",
+      "body": "Nếu bạn ném 20 video cùng lúc vào 1 campaign ngân sách nhỏ, thuật toán sẽ chia vụn tiền khiến không video nào học nổi. Chuẩn Unity: bắt đầu 6–10 packs (thường 8), thêm 4–6 packs khi nhóm cũ chạm 5–10k starts, tối đa chỉ để 3 packs mới trong Learning phase và nhắm mức ~$50/pack/ngày.",
+      "formula": null
+    },
+    {
+      "anchor_text": "vượt quá 15%",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Kỷ luật chỉnh Bid / Budget ±15% trên Unity",
+      "body": "Chỉnh ngân sách hoặc target ROAS quá mạnh (>15%) sẽ làm lệch luồng traffic và reset phân phối. Hãy giữ nhịp: chỉnh ≤15%, camp D0 đợi 2–3 ngày/lần, camp D7 đợi đủ 9 ngày/lần!",
+      "formula": null
+    }
+  ],
+  "summary_3": [
+    "Unity Ads bắt buộc tích hợp MMP (AppsFlyer/Adjust, set attribution lifetime) để có dữ liệu sau cài đặt chạy 4 loại chiến dịch: Install (CPI), ROAS (D0/D7/D28), Creative Testing và Retention.",
+    "Quy trình chuẩn cho app mới: mở 6–10 creative packs (đa dạng Video + Endcard 9:16/16:9 ≤60s, Video + Playable/IEC, Standalone Playable), giữ tối đa 3 packs trong Learning Phase cùng lúc và phân bổ ~$50/pack/ngày.",
+    "Kỷ luật tối ưu: không chỉnh target/budget quá 15%/lần; camp D0 chờ ổn định 2–3 ngày mới chỉnh, camp D7 chờ 9 ngày mới chỉnh."
+  ],
+  "ua_marketer_actions": [
+    "Gắn MMP chuẩn (AppsFlyer/Adjust, attribution lifetime, bật postback sự kiện) trước khi bật chiến dịch ROAS trên Unity Ads.",
+    "Chạy song song camp IAA ROAS D0 và D7 để so sánh tốc độ hoàn vốn và độ sâu LTV giữa hai cửa sổ tối ưu.",
+    "Viết brief creative cho team editor đủ bộ Unity: video cả 9:16 & 16:9 (≤60s) + Endcard 800×800 hoặc dọc/ngang, và dần bổ sung Playable/IEC để tăng độ phủ.",
+    "Tuân thủ kỷ luật vận hành: xoay creative hằng tuần chống fatigue, dùng camp Creative Testing để A/B test công bằng, và chỉ chỉnh target/budget tối đa 15% mỗi đợt."
+  ],
+  "quiz": [
+    {
+      "question": "Theo khuyến nghị của Unity Ads, một campaign mới nên khởi đầu với bao nhiêu Creative Packs?",
+      "options": [
+        "Chỉ 1 pack duy nhất",
+        "6–10 creative packs (thường bắt đầu với 8 packs)",
+        "Ít nhất 50 packs ngay ngày đầu",
+        "Không cần creative pack"
+      ],
+      "answer_index": 1,
+      "explanation": "Slide 19 ghi rõ nên dùng 6–10 creative packs (thường bắt đầu với 8 packs), thêm dần 4–6 packs khi nhóm cũ reach 5–10k starts."
+    },
+    {
+      "question": "Khi chạy camp ROAS cho app kiếm tiền bằng quảng cáo (IAA), Unity khuyên nên triển khai cặp Optimization Window nào?",
+      "options": [
+        "Chỉ dùng D28",
+        "Start với D0 trước, sau đó chạy song song thêm D7 để so sánh hiệu quả",
+        "Chạy ngẫu nhiên không cần chọn window",
+        "Dùng Install Auto bid mãi mãi"
+      ],
+      "answer_index": 1,
+      "explanation": "Slide 11–12 hướng dẫn IAA ROAS dùng D0 và D7: start D0 trước rồi lên thêm D7 chạy song song để so sánh."
+    },
+    {
+      "question": "Tối đa nên giữ bao nhiêu Creative Packs ở trạng thái 'Learning phase' tại cùng 1 thời điểm?",
+      "options": [
+        "Tối đa 3 creative packs",
+        "10 creative packs",
+        "30 creative packs",
+        "Không giới hạn"
+      ],
+      "answer_index": 0,
+      "explanation": "Slide 21 khuyên giữ tối đa 3 creative packs trong Learning phase cùng lúc để tránh phân tán ngân sách."
+    },
+    {
+      "question": "Với camp target D7, sau khi thay đổi cần đợi khoảng bao lâu cho data ổn định trước khi chỉnh tiếp (và tối đa bao nhiêu %)?",
+      "options": [
+        "Chỉnh 50% mỗi 2 tiếng",
+        "Đợi 9 ngày, mỗi lần chỉnh không quá 15%",
+        "Chỉnh 100% mỗi ngày",
+        "Đợi 6 tháng mới được chỉnh"
+      ],
+      "answer_index": 1,
+      "explanation": "Slide 22 nêu rõ: tránh chỉnh target & budget quá 15%; camp D0 chờ 2–3 ngày, camp D7 chờ 9 ngày cho data ổn định."
+    }
+  ]
+}

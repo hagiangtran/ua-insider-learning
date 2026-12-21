@@ -1,0 +1,401 @@
+{
+  "id": 37,
+  "code": "BS4",
+  "is_bonus": true,
+  "module_id": 8,
+  "title": "[Bổ sung #04] Unity Ads Playbook: Setup MMP, Install/ROAS/Testing/Retention & Creative Packs",
+  "slug": "bo-sung-unity-ads-playbook",
+  "url": "https://docs.google.com/presentation/d/19Go2r172vqmhtFqTEKjX-w2xS3cmjVILXDTkyC-hjIM/edit",
+  "date": "2026-12-21",
+  "subtitle": "Cẩm nang 24 slide chạy Unity Ads (đã ẩn thông tin Secret Key ở Slide 08 để đảm bảo an toàn public): 4 loại camp, setup AppsFlyer/Adjust, Optimization Window D0/D7/D28, chiến lược Creative Packs & quy tắc chỉnh ±15%.",
+  "author": "Google Slides nội bộ (UNITY ADS)",
+  "status": "Bổ sung",
+  "wordcount_substack": 0,
+  "wordcount_extracted": 920,
+  "images": [
+    {
+      "index": 2,
+      "local_path": "assets/images/bonus-04-slide-02.png",
+      "downloaded": true,
+      "caption": "Slide 02: Tạo campaign cho app mới chưa có trên Unity"
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/bonus-04-slide-03.png",
+      "downloaded": true,
+      "caption": "Slide 03: Giao diện khai báo thông tin ứng dụng"
+    },
+    {
+      "index": 4,
+      "local_path": "assets/images/bonus-04-slide-04.png",
+      "downloaded": true,
+      "caption": "Slide 04: Chọn MMP: Adjust hoặc AppsFlyer"
+    },
+    {
+      "index": 5,
+      "local_path": "assets/images/bonus-04-slide-05.png",
+      "downloaded": true,
+      "caption": "Slide 05: Lấy Attribution Link từ AppsFlyer"
+    },
+    {
+      "index": 6,
+      "local_path": "assets/images/bonus-04-slide-06.png",
+      "downloaded": true,
+      "caption": "Slide 06: Cấu hình Attribution trên Unity"
+    },
+    {
+      "index": 7,
+      "local_path": "assets/images/bonus-04-slide-07.png",
+      "downloaded": true,
+      "caption": "Slide 07: Set up trên MMP (AppsFlyer)"
+    },
+    {
+      "index": 9,
+      "local_path": "assets/images/bonus-04-slide-09.png",
+      "downloaded": true,
+      "caption": "Slide 09: Chọn Campaign Type (4 loại chiến dịch chính)"
+    },
+    {
+      "index": 10,
+      "local_path": "assets/images/bonus-04-slide-10.png",
+      "downloaded": true,
+      "caption": "Slide 10: I. Install Campaign (CPI)"
+    },
+    {
+      "index": 11,
+      "local_path": "assets/images/bonus-04-slide-11.png",
+      "downloaded": true,
+      "caption": "Slide 11: II. ROAS Campaign (3 loại & Optimization Window)"
+    },
+    {
+      "index": 12,
+      "local_path": "assets/images/bonus-04-slide-12.png",
+      "downloaded": true,
+      "caption": "Slide 12: IAA ROAS Campaign — Chiến lược D0 & D7"
+    },
+    {
+      "index": 13,
+      "local_path": "assets/images/bonus-04-slide-13.png",
+      "downloaded": true,
+      "caption": "Slide 13: Hoàn tất 3 phần để xong 1 campaign cơ bản"
+    },
+    {
+      "index": 14,
+      "local_path": "assets/images/bonus-04-slide-14.png",
+      "downloaded": true,
+      "caption": "Slide 14: Add Creative Pack (3 loại định dạng)"
+    },
+    {
+      "index": 15,
+      "local_path": "assets/images/bonus-04-slide-15.png",
+      "downloaded": true,
+      "caption": "Slide 15: Add Countries & Bids"
+    },
+    {
+      "index": 16,
+      "local_path": "assets/images/bonus-04-slide-16.png",
+      "downloaded": true,
+      "caption": "Slide 16: Set Budget (Unlimited Total + Daily Budget)"
+    },
+    {
+      "index": 17,
+      "local_path": "assets/images/bonus-04-slide-17.png",
+      "downloaded": true,
+      "caption": "Slide 17: Go Live & Bắt đầu Learning Phase"
+    },
+    {
+      "index": 19,
+      "local_path": "assets/images/bonus-04-slide-19.png",
+      "downloaded": true,
+      "caption": "Slide 19: Optimal Creative Setup (1/3): Số lượng Pack"
+    },
+    {
+      "index": 20,
+      "local_path": "assets/images/bonus-04-slide-20.png",
+      "downloaded": true,
+      "caption": "Slide 20: Optimal Creative Setup (2/3): Đa dạng định dạng (Diversity)"
+    }
+  ],
+  "slides": [
+    {
+      "num": 1,
+      "title": "UNITY ADS — Điều kiện mở khóa Campaign",
+      "text": "Hiện tại để mở được các loại camp khác thì bắt buộc phải chạy camp CPI đầu tiên:\n• Camp IAA ROAS: đủ 200 install/geo từ khi chạy camp CPI thì eligible tạo camp ROAS.\n• Camp IAP ROAS: đủ 10 depositors/geo (unique paid users).\n• Camp D7 Retention: đủ 100 install/geo và D7 retention > 1%.\nUpdate: Đã có thể lên camp ROAS ngay từ đầu!",
+      "img": "",
+      "note": "Unity Ads cực mạnh cho game/app IAA. Nắm rõ điều kiện unlock giúp UA Marketer phân bổ ngân sách test không bị kẹt."
+    },
+    {
+      "num": 2,
+      "title": "Tạo campaign cho app mới chưa có trên Unity",
+      "text": "Thực hiện theo 3 bước đánh dấu (1 → 2 → 3) để khai báo sản phẩm mới vào dashboard Unity Ads.",
+      "img": "assets/images/bonus-04-slide-02.png",
+      "note": "Luôn kiểm tra đúng App Store / Google Play ID trước khi tạo campaign."
+    },
+    {
+      "num": 3,
+      "title": "Giao diện khai báo thông tin ứng dụng",
+      "text": "Màn hình cấu hình thông tin app trên Unity Ads (slide gốc chỉ chứa hình ảnh).",
+      "img": "assets/images/bonus-04-slide-03.png",
+      "note": "Bấm vào ảnh để mở Lightbox phóng to 1:1 xem từng trường điền."
+    },
+    {
+      "num": 4,
+      "title": "Chọn MMP: Adjust hoặc AppsFlyer",
+      "text": "Chọn đối tác đo lường MMP đang tích hợp cho app (Adjust hoặc AppsFlyer).",
+      "img": "assets/images/bonus-04-slide-04.png",
+      "note": "MMP là bắt buộc để chạy được ROAS trên Unity Ads."
+    },
+    {
+      "num": 5,
+      "title": "Lấy Attribution Link từ AppsFlyer",
+      "text": "Vào AppsFlyer → phần config attribution link → paste Click URL, Unity sẽ tự generate link bên dưới.",
+      "img": "assets/images/bonus-04-slide-05.png",
+      "note": "Copy chính xác Click URL để không bị mất lượt ghi nhận cài đặt (attribution)."
+    },
+    {
+      "num": 6,
+      "title": "Cấu hình Attribution trên Unity",
+      "text": "Màn hình hoàn tất gắn tracking link từ MMP vào Unity Ads (slide gốc chỉ chứa hình ảnh).",
+      "img": "assets/images/bonus-04-slide-06.png",
+      "note": "Đảm bảo link không dư khoảng trắng khi dán."
+    },
+    {
+      "num": 7,
+      "title": "Set up trên MMP (AppsFlyer)",
+      "text": "Tối thiểu là set 6 tháng, tối ưu nhất là set: lifetime.\nCó thể chọn “session” nếu không thấy “appOpen”.",
+      "img": "assets/images/bonus-04-slide-07.png",
+      "note": "Set lifetime giúp Unity học được dữ liệu dài hạn của người dùng để tối ưu bid chính xác hơn."
+    },
+    {
+      "num": 8,
+      "title": "Thông tin kết nối API Unity (ĐÃ ẨN BẢO MẬT)",
+      "text": "Slide gốc chứa Organization Core ID, Service Account Key ID và Service Account Secret Key.\n[ĐÃ ẨN TOÀN BỘ GIÁ TRỊ NHẠY CẢM ĐỂ AN TOÀN TRÊN REPO PUBLIC — vui lòng lấy trực tiếp từ trang quản trị Unity Ads nội bộ.]",
+      "img": "",
+      "note": "CẢNH BÁO BẢO MẬT: Không bao giờ dán Secret Key lên file public. Nên xoay (rotate) Secret Key cũ trong Unity Console."
+    },
+    {
+      "num": 9,
+      "title": "Chọn Campaign Type (4 loại chiến dịch chính)",
+      "text": "Unity Ads có 4 loại camp chính nhắm tới mục tiêu khác nhau:\n1. ROAS  ·  2. Install  ·  3. Creative testing  ·  4. Retention.",
+      "img": "assets/images/bonus-04-slide-09.png",
+      "note": "Mỗi mục tiêu chọn đúng campaign type: kéo volume/mở khóa → Install; tối ưu tiền → ROAS; so sánh ad → Creative testing."
+    },
+    {
+      "num": 10,
+      "title": "I. Install Campaign (CPI)",
+      "text": "Install Campaign chia 2 loại:\n• Max bid: thả bid tự động (auto) — dùng nếu muốn nhanh đạt số install yêu cầu để chạy camp ROAS.\n• Manual: tự set bid cho từng country.\nMục tiêu: tạo càng nhiều lượt cài đặt cho ứng dụng càng tốt.",
+      "img": "assets/images/bonus-04-slide-10.png",
+      "note": "Bí kíp thực chiến: dùng Max bid ở giai đoạn cần data gấp, chuyển sang Manual bid khi cần kiểm soát CPI từng nước."
+    },
+    {
+      "num": 11,
+      "title": "II. ROAS Campaign (3 loại & Optimization Window)",
+      "text": "• IAP: Optimization window D7, D28.\n• IAA: Optimization window D0, D7 (phổ biến nhất cho app/game miễn phí kiếm tiền quảng cáo).\n• Hybrid (IAA + IAP): Optimization window D7.\nWindow xác định khung thời gian dự đoán doanh thu sau khi cài app.",
+      "img": "assets/images/bonus-04-slide-11.png",
+      "note": "Window D0 giúp quay vòng vốn & test nhanh (2–3 ngày); Window D7 nuôi người dùng giá trị dài hạn hơn nhưng cần đợi data ổn định (~9 ngày)."
+    },
+    {
+      "num": 12,
+      "title": "IAA ROAS Campaign — Chiến lược D0 & D7",
+      "text": "Nên start với camp D0 trước, sau đó lên thêm camp D7 chạy song song và so sánh hiệu quả.",
+      "img": "assets/images/bonus-04-slide-12.png",
+      "note": "Chạy song song D0 + D7 giúp UA Marketer so sánh tốc độ hoàn vốn vs biên lợi nhuận tổng thể."
+    },
+    {
+      "num": 13,
+      "title": "Hoàn tất 3 phần để xong 1 campaign cơ bản",
+      "text": "Đi lần lượt 3 mục (1 → 2 → 3): Creative Packs, Countries & Bids, và Budget.",
+      "img": "assets/images/bonus-04-slide-13.png",
+      "note": "Quy trình set Unity Ads cực gọn — chỉ cần chắc chắn 3 khối này khớp KPI."
+    },
+    {
+      "num": 14,
+      "title": "Add Creative Pack (3 loại định dạng)",
+      "text": "Có 3 loại: (1) Video & Endcard (dễ làm nhất), (2) Playable, (3) Video & Playable end card.\n• Video: chọn 9:16 hoặc 16:9 (nên up cả 2), tối đa 60s.\n• End card: square (800×800) hoặc portrait & landscape.\n• Bắt buộc chọn ngôn ngữ creative (thường English).",
+      "img": "assets/images/bonus-04-slide-14.png",
+      "note": "Khi brief cho team editor làm Unity Ads: luôn yêu cầu cả 9:16 + 16:9 (≤60s) và Endcard rõ nút CTA."
+    },
+    {
+      "num": 15,
+      "title": "Add Countries & Bids",
+      "text": "Tick chọn country và set mức target ROAS — mỗi quốc gia có thể đặt mức ROAS khác nhau. Set xong bấm Add.",
+      "img": "assets/images/bonus-04-slide-15.png",
+      "note": "Tách target ROAS theo Tier thị trường (US/Tier 1 vs Tier 2/3) thay vì dùng chung 1 con số."
+    },
+    {
+      "num": 16,
+      "title": "Set Budget (Unlimited Total + Daily Budget)",
+      "text": "• Campaign budget nên để Unlimited, kiểm soát bằng Daily budget.\n• Ban đầu set daily budget cho All countries; khi ổn định có data rồi tối ưu theo từng country.\n• Set xong nhớ bấm Save!",
+      "img": "assets/images/bonus-04-slide-16.png",
+      "note": "Daily budget giúp bạn khống chế rủi ro chi tiêu mỗi ngày mà không bị dừng camp giữa chừng."
+    },
+    {
+      "num": 17,
+      "title": "Go Live & Bắt đầu Learning Phase",
+      "text": "Sau khi set xong hết, nút Go live campaign sẽ sáng lên để bắt đầu giai đoạn Learning phase.",
+      "img": "assets/images/bonus-04-slide-17.png",
+      "note": "Không sốt ruột tắt camp ngay sau vài giờ đầu — để hệ thống học đủ dữ liệu phân phối."
+    },
+    {
+      "num": 18,
+      "title": "Tại sao bắt buộc tích hợp MMP để chạy ROAS?",
+      "text": "Để chạy ROAS, Unity cần dữ liệu tương tác sau cài đặt của user. Dữ liệu này nuôi mô hình máy học dự đoán doanh thu & tối ưu chiến dịch → tích hợp MMP (AppsFlyer/Adjust) là bắt buộc.",
+      "img": "",
+      "note": "Không có dữ liệu hậu cài đặt (ad revenue / purchase postback), Unity chỉ tối ưu được lượt tải rác."
+    },
+    {
+      "num": 19,
+      "title": "Optimal Creative Setup (1/3): Số lượng Pack",
+      "text": "• Dùng 6–10 creative packs cho mỗi campaign (thường bắt đầu với 8 packs).\n• Thêm 4–6 packs mới khi các pack trước reach 5–10k starts.\n• Scale từ từ tới tổng 30 creative packs.\n• Recommend budget: $50–100/ngày cho mỗi creative pack (không bắt buộc).",
+      "img": "assets/images/bonus-04-slide-19.png",
+      "note": "Đặt hàng Creative là mạch máu của Unity Ads: không nhồi 1 lúc 30 pack cũng không chạy lẹt đẹt 1–2 pack."
+    },
+    {
+      "num": 20,
+      "title": "Optimal Creative Setup (2/3): Đa dạng định dạng (Diversity)",
+      "text": "Kết hợp đa dạng format và độ dài video để tối ưu lượt reach:\n• Video + static end card\n• Video + playable / IEC (nhiều độ dài, kiểu bấm)\n• Standalone playable (gameplay dài hơn).",
+      "img": "assets/images/bonus-04-slide-20.png",
+      "note": "Playable / IEC (Interactive End Card) thường kéo IPM cực mạnh trên Unity Ads."
+    },
+    {
+      "num": 21,
+      "title": "Optimal Creative Setup (3/3): Rotation & Budget Alignment",
+      "text": "• Rotation: resize/rotate creatives hằng tuần để tránh fatigue; upload creative packs mới hằng tuần.\n• Giữ tối đa 3 creative packs ở trạng thái Learning phase cùng lúc.\n• Budget alignment: set daily budget khớp số pack (recommend: $50/pack).",
+      "img": "",
+      "note": "Quy tắc vàng chống lãng phí: đừng ném 10 pack mới cùng lúc khi ngân sách chỉ đủ nuôi 3 pack học."
+    },
+    {
+      "num": 22,
+      "title": "Optimization Tips (Quy tắc ±15% & Độ trễ D0/D7)",
+      "text": "• Tránh chỉnh target & budget đột ngột vượt quá 15%.\n• Camp target D0: đợi D0/D1 ổn định rồi mới chỉnh (mỗi 2–3 ngày).\n• Camp target D7: đợi data ổn định, chỉnh sau mỗi 9 ngày.\n• Ngoại lệ: giai đoạn mới start có thể chỉnh để đạt target install.",
+      "img": "",
+      "note": "Kỷ luật chỉnh số của UA Senior: chỉnh nhỏ (≤15%), giãn cách đủ xa (2–3 ngày với D0, 9 ngày với D7)."
+    },
+    {
+      "num": 23,
+      "title": "III. Creative Testing Campaign",
+      "text": "Thay vì tập trung vào lượt cài, Creative testing phân phối lượt hiển thị (impressions) ĐỀU nhau cho mọi creative pack. Nhờ đó so sánh công bằng CTR, CVR và Install giữa các bản dựng.",
+      "img": "",
+      "note": "Đây là 'phòng lab A/B test công bằng nhất' — tránh tình trạng thuật toán dồn hết tiền cho 1 video mà bỏ đói các video mới."
+    },
+    {
+      "num": 24,
+      "title": "IV. Retention Campaign",
+      "text": "Chiến dịch giữ chân người dùng nhắm tới những người có khả năng cao tiếp tục sử dụng ứng dụng ít nhất 7 ngày sau khi cài đặt (D7 Retention).",
+      "img": "",
+      "note": "Phù hợp khi game đã ổn định monet và bạn muốn mua tệp người chơi trung thành thật sự."
+    }
+  ],
+  "doc_label": "UNITY ADS · Playbook",
+  "doc_accent": "unity",
+  "body_html": "<h3>Tổng quan: UNITY ADS Playbook (24 slide gốc — đã ẩn Key bảo mật ở Slide 08)</h3>\n<h4>Slide 01: UNITY ADS — Điều kiện mở khóa Campaign</h4><p>Hiện tại để mở được các loại camp khác thì bắt buộc phải chạy camp CPI đầu tiên:<br>• Camp IAA ROAS: đủ 200 install/geo từ khi chạy camp CPI thì eligible tạo camp ROAS.<br>• Camp IAP ROAS: đủ 10 depositors/geo (unique paid users).<br>• Camp D7 Retention: đủ 100 install/geo và D7 retention > 1%.<br>Update: Đã có thể lên camp ROAS ngay từ đầu!</p>\n<h4>Slide 02: Tạo campaign cho app mới chưa có trên Unity</h4><p>Thực hiện theo 3 bước đánh dấu (1 → 2 → 3) để khai báo sản phẩm mới vào dashboard Unity Ads.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-02.png\" alt=\"Slide 02: Tạo campaign cho app mới chưa có trên Unity\" loading=\"lazy\"><figcaption>Slide 02 — Tạo campaign cho app mới chưa có trên Unity</figcaption></figure>\n<h4>Slide 03: Giao diện khai báo thông tin ứng dụng</h4><p>Màn hình cấu hình thông tin app trên Unity Ads (slide gốc chỉ chứa hình ảnh).</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-03.png\" alt=\"Slide 03: Giao diện khai báo thông tin ứng dụng\" loading=\"lazy\"><figcaption>Slide 03 — Giao diện khai báo thông tin ứng dụng</figcaption></figure>\n<h4>Slide 04: Chọn MMP: Adjust hoặc AppsFlyer</h4><p>Chọn đối tác đo lường MMP đang tích hợp cho app (Adjust hoặc AppsFlyer).</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-04.png\" alt=\"Slide 04: Chọn MMP: Adjust hoặc AppsFlyer\" loading=\"lazy\"><figcaption>Slide 04 — Chọn MMP: Adjust hoặc AppsFlyer</figcaption></figure>\n<h4>Slide 05: Lấy Attribution Link từ AppsFlyer</h4><p>Vào AppsFlyer → phần config attribution link → paste Click URL, Unity sẽ tự generate link bên dưới.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-05.png\" alt=\"Slide 05: Lấy Attribution Link từ AppsFlyer\" loading=\"lazy\"><figcaption>Slide 05 — Lấy Attribution Link từ AppsFlyer</figcaption></figure>\n<h4>Slide 06: Cấu hình Attribution trên Unity</h4><p>Màn hình hoàn tất gắn tracking link từ MMP vào Unity Ads (slide gốc chỉ chứa hình ảnh).</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-06.png\" alt=\"Slide 06: Cấu hình Attribution trên Unity\" loading=\"lazy\"><figcaption>Slide 06 — Cấu hình Attribution trên Unity</figcaption></figure>\n<h4>Slide 07: Set up trên MMP (AppsFlyer)</h4><p>Tối thiểu là set 6 tháng, tối ưu nhất là set: lifetime.<br>Có thể chọn “session” nếu không thấy “appOpen”.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-07.png\" alt=\"Slide 07: Set up trên MMP (AppsFlyer)\" loading=\"lazy\"><figcaption>Slide 07 — Set up trên MMP (AppsFlyer)</figcaption></figure>\n<h4>Slide 08: Thông tin kết nối API Unity (ĐÃ ẨN BẢO MẬT)</h4><p>Slide gốc chứa Organization Core ID, Service Account Key ID và Service Account Secret Key.<br>[ĐÃ ẨN TOÀN BỘ GIÁ TRỊ NHẠY CẢM ĐỂ AN TOÀN TRÊN REPO PUBLIC — vui lòng lấy trực tiếp từ trang quản trị Unity Ads nội bộ.]</p>\n<h4>Slide 09: Chọn Campaign Type (4 loại chiến dịch chính)</h4><p>Unity Ads có 4 loại camp chính nhắm tới mục tiêu khác nhau:<br>1. ROAS  ·  2. Install  ·  3. Creative testing  ·  4. Retention.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-09.png\" alt=\"Slide 09: Chọn Campaign Type (4 loại chiến dịch chính)\" loading=\"lazy\"><figcaption>Slide 09 — Chọn Campaign Type (4 loại chiến dịch chính)</figcaption></figure>\n<h4>Slide 10: I. Install Campaign (CPI)</h4><p>Install Campaign chia 2 loại:<br>• Max bid: thả bid tự động (auto) — dùng nếu muốn nhanh đạt số install yêu cầu để chạy camp ROAS.<br>• Manual: tự set bid cho từng country.<br>Mục tiêu: tạo càng nhiều lượt cài đặt cho ứng dụng càng tốt.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-10.png\" alt=\"Slide 10: I. Install Campaign (CPI)\" loading=\"lazy\"><figcaption>Slide 10 — I. Install Campaign (CPI)</figcaption></figure>\n<h4>Slide 11: II. ROAS Campaign (3 loại & Optimization Window)</h4><p>• IAP: Optimization window D7, D28.<br>• IAA: Optimization window D0, D7 (phổ biến nhất cho app/game miễn phí kiếm tiền quảng cáo).<br>• Hybrid (IAA + IAP): Optimization window D7.<br>Window xác định khung thời gian dự đoán doanh thu sau khi cài app.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-11.png\" alt=\"Slide 11: II. ROAS Campaign (3 loại & Optimization Window)\" loading=\"lazy\"><figcaption>Slide 11 — II. ROAS Campaign (3 loại & Optimization Window)</figcaption></figure>\n<h4>Slide 12: IAA ROAS Campaign — Chiến lược D0 & D7</h4><p>Nên start với camp D0 trước, sau đó lên thêm camp D7 chạy song song và so sánh hiệu quả.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-12.png\" alt=\"Slide 12: IAA ROAS Campaign — Chiến lược D0 & D7\" loading=\"lazy\"><figcaption>Slide 12 — IAA ROAS Campaign — Chiến lược D0 & D7</figcaption></figure>\n<h4>Slide 13: Hoàn tất 3 phần để xong 1 campaign cơ bản</h4><p>Đi lần lượt 3 mục (1 → 2 → 3): Creative Packs, Countries & Bids, và Budget.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-13.png\" alt=\"Slide 13: Hoàn tất 3 phần để xong 1 campaign cơ bản\" loading=\"lazy\"><figcaption>Slide 13 — Hoàn tất 3 phần để xong 1 campaign cơ bản</figcaption></figure>\n<h4>Slide 14: Add Creative Pack (3 loại định dạng)</h4><p>Có 3 loại: (1) Video & Endcard (dễ làm nhất), (2) Playable, (3) Video & Playable end card.<br>• Video: chọn 9:16 hoặc 16:9 (nên up cả 2), tối đa 60s.<br>• End card: square (800×800) hoặc portrait & landscape.<br>• Bắt buộc chọn ngôn ngữ creative (thường English).</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-14.png\" alt=\"Slide 14: Add Creative Pack (3 loại định dạng)\" loading=\"lazy\"><figcaption>Slide 14 — Add Creative Pack (3 loại định dạng)</figcaption></figure>\n<h4>Slide 15: Add Countries & Bids</h4><p>Tick chọn country và set mức target ROAS — mỗi quốc gia có thể đặt mức ROAS khác nhau. Set xong bấm Add.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-15.png\" alt=\"Slide 15: Add Countries & Bids\" loading=\"lazy\"><figcaption>Slide 15 — Add Countries & Bids</figcaption></figure>\n<h4>Slide 16: Set Budget (Unlimited Total + Daily Budget)</h4><p>• Campaign budget nên để Unlimited, kiểm soát bằng Daily budget.<br>• Ban đầu set daily budget cho All countries; khi ổn định có data rồi tối ưu theo từng country.<br>• Set xong nhớ bấm Save!</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-16.png\" alt=\"Slide 16: Set Budget (Unlimited Total + Daily Budget)\" loading=\"lazy\"><figcaption>Slide 16 — Set Budget (Unlimited Total + Daily Budget)</figcaption></figure>\n<h4>Slide 17: Go Live & Bắt đầu Learning Phase</h4><p>Sau khi set xong hết, nút Go live campaign sẽ sáng lên để bắt đầu giai đoạn Learning phase.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-17.png\" alt=\"Slide 17: Go Live & Bắt đầu Learning Phase\" loading=\"lazy\"><figcaption>Slide 17 — Go Live & Bắt đầu Learning Phase</figcaption></figure>\n<h4>Slide 18: Tại sao bắt buộc tích hợp MMP để chạy ROAS?</h4><p>Để chạy ROAS, Unity cần dữ liệu tương tác sau cài đặt của user. Dữ liệu này nuôi mô hình máy học dự đoán doanh thu & tối ưu chiến dịch → tích hợp MMP (AppsFlyer/Adjust) là bắt buộc.</p>\n<h4>Slide 19: Optimal Creative Setup (1/3): Số lượng Pack</h4><p>• Dùng 6–10 creative packs cho mỗi campaign (thường bắt đầu với 8 packs).<br>• Thêm 4–6 packs mới khi các pack trước reach 5–10k starts.<br>• Scale từ từ tới tổng 30 creative packs.<br>• Recommend budget: $50–100/ngày cho mỗi creative pack (không bắt buộc).</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-19.png\" alt=\"Slide 19: Optimal Creative Setup (1/3): Số lượng Pack\" loading=\"lazy\"><figcaption>Slide 19 — Optimal Creative Setup (1/3): Số lượng Pack</figcaption></figure>\n<h4>Slide 20: Optimal Creative Setup (2/3): Đa dạng định dạng (Diversity)</h4><p>Kết hợp đa dạng format và độ dài video để tối ưu lượt reach:<br>• Video + static end card<br>• Video + playable / IEC (nhiều độ dài, kiểu bấm)<br>• Standalone playable (gameplay dài hơn).</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-04-slide-20.png\" alt=\"Slide 20: Optimal Creative Setup (2/3): Đa dạng định dạng (Diversity)\" loading=\"lazy\"><figcaption>Slide 20 — Optimal Creative Setup (2/3): Đa dạng định dạng (Diversity)</figcaption></figure>\n<h4>Slide 21: Optimal Creative Setup (3/3): Rotation & Budget Alignment</h4><p>• Rotation: resize/rotate creatives hằng tuần để tránh fatigue; upload creative packs mới hằng tuần.<br>• Giữ tối đa 3 creative packs ở trạng thái Learning phase cùng lúc.<br>• Budget alignment: set daily budget khớp số pack (recommend: $50/pack).</p>\n<h4>Slide 22: Optimization Tips (Quy tắc ±15% & Độ trễ D0/D7)</h4><p>• Tránh chỉnh target & budget đột ngột vượt quá 15%.<br>• Camp target D0: đợi D0/D1 ổn định rồi mới chỉnh (mỗi 2–3 ngày).<br>• Camp target D7: đợi data ổn định, chỉnh sau mỗi 9 ngày.<br>• Ngoại lệ: giai đoạn mới start có thể chỉnh để đạt target install.</p>\n<h4>Slide 23: III. Creative Testing Campaign</h4><p>Thay vì tập trung vào lượt cài, Creative testing phân phối lượt hiển thị (impressions) ĐỀU nhau cho mọi creative pack. Nhờ đó so sánh công bằng CTR, CVR và Install giữa các bản dựng.</p>\n<h4>Slide 24: IV. Retention Campaign</h4><p>Chiến dịch giữ chân người dùng nhắm tới những người có khả năng cao tiếp tục sử dụng ứng dụng ít nhất 7 ngày sau khi cài đặt (D7 Retention).</p>",
+  "plain_text": "UNITY ADS — Điều kiện mở khóa Campaign Hiện tại để mở được các loại camp khác thì bắt buộc phải chạy camp CPI đầu tiên:\n• Camp IAA ROAS: đủ 200 install/geo từ khi chạy camp CPI thì eligible tạo camp ROAS.\n• Camp IAP ROAS: đủ 10 depositors/geo (unique paid users).\n• Camp D7 Retention: đủ 100 install/geo và D7 retention > 1%.\nUpdate: Đã có thể lên camp ROAS ngay từ đầu! Tạo campaign cho app mới chưa có trên Unity Thực hiện theo 3 bước đánh dấu (1 → 2 → 3) để khai báo sản phẩm mới vào dashboard Unity Ads. Giao diện khai báo thông tin ứng dụng Màn hình cấu hình thông tin app trên Unity Ads (slide gốc chỉ chứa hình ảnh). Chọn MMP: Adjust hoặc AppsFlyer Chọn đối tác đo lường MMP đang tích hợp cho app (Adjust hoặc AppsFlyer). Lấy Attribution Link từ AppsFlyer Vào AppsFlyer → phần config attribution link → paste Click URL, Unity sẽ tự generate link bên dưới. Cấu hình Attribution trên Unity Màn hình hoàn tất gắn tracking link từ MMP vào Unity Ads (slide gốc chỉ chứa hình ảnh). Set up trên MMP (AppsFlyer) Tối thiểu là set 6 tháng, tối ưu nhất là set: lifetime.\nCó thể chọn “session” nếu không thấy “appOpen”. Thông tin kết nối API Unity (ĐÃ ẨN BẢO MẬT) Slide gốc chứa Organization Core ID, Service Account Key ID và Service Account Secret Key.\n[ĐÃ ẨN TOÀN BỘ GIÁ TRỊ NHẠY CẢM ĐỂ AN TOÀN TRÊN REPO PUBLIC — vui lòng lấy trực tiếp từ trang quản trị Unity Ads nội bộ.] Chọn Campaign Type (4 loại chiến dịch chính) Unity Ads có 4 loại camp chính nhắm tới mục tiêu khác nhau:\n1. ROAS  ·  2. Install  ·  3. Creative testing  ·  4. Retention. I. Install Campaign (CPI) Install Campaign chia 2 loại:\n• Max bid: thả bid tự động (auto) — dùng nếu muốn nhanh đạt số install yêu cầu để chạy camp ROAS.\n• Manual: tự set bid cho từng country.\nMục tiêu: tạo càng nhiều lượt cài đặt cho ứng dụng càng tốt. II. ROAS Campaign (3 loại & Optimization Window) • IAP: Optimization window D7, D28.\n• IAA: Optimization window D0, D7 (phổ biến nhất cho app/game miễn phí kiếm tiền quảng cáo).\n• Hybrid (IAA + IAP): Optimization window D7.\nWindow xác định khung thời gian dự đoán doanh thu sau khi cài app. IAA ROAS Campaign — Chiến lược D0 & D7 Nên start với camp D0 trước, sau đó lên thêm camp D7 chạy song song và so sánh hiệu quả. Hoàn tất 3 phần để xong 1 campaign cơ bản Đi lần lượt 3 mục (1 → 2 → 3): Creative Packs, Countries & Bids, và Budget. Add Creative Pack (3 loại định dạng) Có 3 loại: (1) Video & Endcard (dễ làm nhất), (2) Playable, (3) Video & Playable end card.\n• Video: chọn 9:16 hoặc 16:9 (nên up cả 2), tối đa 60s.\n• End card: square (800×800) hoặc portrait & landscape.\n• Bắt buộc chọn ngôn ngữ creative (thường English). Add Countries & Bids Tick chọn country và set mức target ROAS — mỗi quốc gia có thể đặt mức ROAS khác nhau. Set xong bấm Add. Set Budget (Unlimited Total + Daily Budget) • Campaign budget nên để Unlimited, kiểm soát bằng Daily budget.\n• Ban đầu set daily budget cho All countries; khi ổn định có data rồi tối ưu theo từng country.\n• Set xong nhớ bấm Save! Go Live & Bắt đầu Learning Phase Sau khi set xong hết, nút Go live campaign sẽ sáng lên để bắt đầu giai đoạn Learning phase. Tại sao bắt buộc tích hợp MMP để chạy ROAS? Để chạy ROAS, Unity cần dữ liệu tương tác sau cài đặt của user. Dữ liệu này nuôi mô hình máy học dự đoán doanh thu & tối ưu chiến dịch → tích hợp MMP (AppsFlyer/Adjust) là bắt buộc. Optimal Creative Setup (1/3): Số lượng Pack • Dùng 6–10 creative packs cho mỗi campaign (thường bắt đầu với 8 packs).\n• Thêm 4–6 packs mới khi các pack trước reach 5–10k starts.\n• Scale từ từ tới tổng 30 creative packs.\n• Recommend budget: $50–100/ngày cho mỗi creative pack (không bắt buộc). Optimal Creative Setup (2/3): Đa dạng định dạng (Diversity) Kết hợp đa dạng format và độ dài video để tối ưu lượt reach:\n• Video + static end card\n• Video + playable / IEC (nhiều độ dài, kiểu bấm)\n• Standalone playable (gameplay dài hơn). Optimal Creative Setup (3/3): Rotation & Budget Alignment • Rotation: resize/rotate creatives hằng tuần để tránh fatigue; upload creative packs mới hằng tuần.\n• Giữ tối đa 3 creative packs ở trạng thái Learning phase cùng lúc.\n• Budget alignment: set daily budget khớp số pack (recommend: $50/pack). Optimization Tips (Quy tắc ±15% & Độ trễ D0/D7) • Tránh chỉnh target & budget đột ngột vượt quá 15%.\n• Camp target D0: đợi D0/D1 ổn định rồi mới chỉnh (mỗi 2–3 ngày).\n• Camp target D7: đợi data ổn định, chỉnh sau mỗi 9 ngày.\n• Ngoại lệ: giai đoạn mới start có thể chỉnh để đạt target install. III. Creative Testing Campaign Thay vì tập trung vào lượt cài, Creative testing phân phối lượt hiển thị (impressions) ĐỀU nhau cho mọi creative pack. Nhờ đó so sánh công bằng CTR, CVR và Install giữa các bản dựng. IV. Retention Campaign Chiến dịch giữ chân người dùng nhắm tới những người có khả năng cao tiếp tục sử dụng ứng dụng ít nhất 7 ngày sau khi cài đặt (D7 Retention).",
+  "guide": {
+    "id": 37,
+    "module_id": 8,
+    "difficulty": "Trung bình",
+    "read_minutes": 10,
+    "before_reading": {
+      "overview": "Playbook 24 slide vận hành Unity Ads từ con số 0: tích hợp MMP (AppsFlyer/Adjust), hiểu 4 loại chiến dịch (Install, ROAS, Creative Testing, Retention), chọn Optimization Window (D0/D7/D28), xây ma trận Creative Packs (6–10 pack khởi đầu, tối đa 3 Learning cùng lúc) và quy tắc chỉnh budget/target ±15%.",
+      "key_terms": [
+        "MMP",
+        "AppsFlyer",
+        "ROAS",
+        "CPI",
+        "Playable",
+        "Endcard",
+        "Learning Phase",
+        "Creative Fatigue",
+        "Retention",
+        "A/B Testing"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "200 install/geo",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Cách mở khóa nhanh ROAS trên Unity Ads",
+        "body": "Trên Unity Ads, để chạy được camp ROAS trước đây bắt buộc tích lũy đủ ngưỡng (200 install/geo cho IAA ROAS, 10 depositors/geo cho IAP ROAS, 100 install/geo + D7 > 1% cho Retention). Dù Unity đã cập nhật cho phép chạy ROAS sớm, bạn vẫn cần theo dõi sát dữ liệu hậu cài đặt qua MMP để máy học không bị đói tín hiệu.",
+        "formula": null
+      },
+      {
+        "anchor_text": "Optimization window D7",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Chọn D0, D7 hay D28 — Quyết định tốc độ học vs lợi nhuận",
+        "body": "Optimization Window giống khoảng thời gian bạn chờ xem một video YouTube có kéo được subscriber không: D0 chốt nhanh (2–3 ngày chỉnh 1 lần, quay vòng vốn lẹ), D7 nhìn sâu hơn (cần chờ ~9 ngày dữ liệu chín), D28 dành cho app IAP/Subscription hoàn vốn chậm.",
+        "formula": null
+      },
+      {
+        "anchor_text": "6–10 creative packs",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Công thức nuôi Creative Packs không bị 'chết đói ngân sách'",
+        "body": "Nếu bạn ném 20 video cùng lúc vào 1 campaign ngân sách nhỏ, thuật toán sẽ chia vụn tiền khiến không video nào học nổi. Chuẩn Unity: bắt đầu 6–10 packs (thường 8), thêm 4–6 packs khi nhóm cũ chạm 5–10k starts, tối đa chỉ để 3 packs mới trong Learning phase và nhắm mức ~$50/pack/ngày.",
+        "formula": null
+      },
+      {
+        "anchor_text": "vượt quá 15%",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Kỷ luật chỉnh Bid / Budget ±15% trên Unity",
+        "body": "Chỉnh ngân sách hoặc target ROAS quá mạnh (>15%) sẽ làm lệch luồng traffic và reset phân phối. Hãy giữ nhịp: chỉnh ≤15%, camp D0 đợi 2–3 ngày/lần, camp D7 đợi đủ 9 ngày/lần!",
+        "formula": null
+      }
+    ],
+    "summary_3": [
+      "Unity Ads bắt buộc tích hợp MMP (AppsFlyer/Adjust, set attribution lifetime) để có dữ liệu sau cài đặt chạy 4 loại chiến dịch: Install (CPI), ROAS (D0/D7/D28), Creative Testing và Retention.",
+      "Quy trình chuẩn cho app mới: mở 6–10 creative packs (đa dạng Video + Endcard 9:16/16:9 ≤60s, Video + Playable/IEC, Standalone Playable), giữ tối đa 3 packs trong Learning Phase cùng lúc và phân bổ ~$50/pack/ngày.",
+      "Kỷ luật tối ưu: không chỉnh target/budget quá 15%/lần; camp D0 chờ ổn định 2–3 ngày mới chỉnh, camp D7 chờ 9 ngày mới chỉnh."
+    ],
+    "ua_marketer_actions": [
+      "Gắn MMP chuẩn (AppsFlyer/Adjust, attribution lifetime, bật postback sự kiện) trước khi bật chiến dịch ROAS trên Unity Ads.",
+      "Chạy song song camp IAA ROAS D0 và D7 để so sánh tốc độ hoàn vốn và độ sâu LTV giữa hai cửa sổ tối ưu.",
+      "Viết brief creative cho team editor đủ bộ Unity: video cả 9:16 & 16:9 (≤60s) + Endcard 800×800 hoặc dọc/ngang, và dần bổ sung Playable/IEC để tăng độ phủ.",
+      "Tuân thủ kỷ luật vận hành: xoay creative hằng tuần chống fatigue, dùng camp Creative Testing để A/B test công bằng, và chỉ chỉnh target/budget tối đa 15% mỗi đợt."
+    ],
+    "quiz": [
+      {
+        "question": "Theo khuyến nghị của Unity Ads, một campaign mới nên khởi đầu với bao nhiêu Creative Packs?",
+        "options": [
+          "Chỉ 1 pack duy nhất",
+          "6–10 creative packs (thường bắt đầu với 8 packs)",
+          "Ít nhất 50 packs ngay ngày đầu",
+          "Không cần creative pack"
+        ],
+        "answer_index": 1,
+        "explanation": "Slide 19 ghi rõ nên dùng 6–10 creative packs (thường bắt đầu với 8 packs), thêm dần 4–6 packs khi nhóm cũ reach 5–10k starts."
+      },
+      {
+        "question": "Khi chạy camp ROAS cho app kiếm tiền bằng quảng cáo (IAA), Unity khuyên nên triển khai cặp Optimization Window nào?",
+        "options": [
+          "Chỉ dùng D28",
+          "Start với D0 trước, sau đó chạy song song thêm D7 để so sánh hiệu quả",
+          "Chạy ngẫu nhiên không cần chọn window",
+          "Dùng Install Auto bid mãi mãi"
+        ],
+        "answer_index": 1,
+        "explanation": "Slide 11–12 hướng dẫn IAA ROAS dùng D0 và D7: start D0 trước rồi lên thêm D7 chạy song song để so sánh."
+      },
+      {
+        "question": "Tối đa nên giữ bao nhiêu Creative Packs ở trạng thái 'Learning phase' tại cùng 1 thời điểm?",
+        "options": [
+          "Tối đa 3 creative packs",
+          "10 creative packs",
+          "30 creative packs",
+          "Không giới hạn"
+        ],
+        "answer_index": 0,
+        "explanation": "Slide 21 khuyên giữ tối đa 3 creative packs trong Learning phase cùng lúc để tránh phân tán ngân sách."
+      },
+      {
+        "question": "Với camp target D7, sau khi thay đổi cần đợi khoảng bao lâu cho data ổn định trước khi chỉnh tiếp (và tối đa bao nhiêu %)?",
+        "options": [
+          "Chỉnh 50% mỗi 2 tiếng",
+          "Đợi 9 ngày, mỗi lần chỉnh không quá 15%",
+          "Chỉnh 100% mỗi ngày",
+          "Đợi 6 tháng mới được chỉnh"
+        ],
+        "answer_index": 1,
+        "explanation": "Slide 22 nêu rõ: tránh chỉnh target & budget quá 15%; camp D0 chờ 2–3 ngày, camp D7 chờ 9 ngày cho data ổn định."
+      }
+    ]
+  }
+}

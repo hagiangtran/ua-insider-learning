@@ -1,0 +1,102 @@
+{
+  "id": 38,
+  "module_id": 8,
+  "difficulty": "Trung bình",
+  "read_minutes": 11,
+  "before_reading": {
+    "overview": "Cẩm nang sản xuất video quảng cáo bằng AI (Seedance 2.0) cực thực chiến: cách dự toán ngân sách token (test 720p ~9kđ trước khi render 1080p ~20,5kđ), đặt brief chuẩn với khung Prompt & Storyboard, và 5 kỹ thuật nhân bản video viral / tạo UGC / nối cảnh hook để cung cấp đạn creative tốc độ cao cho team UA test.",
+    "key_terms": ["Seedance", "UGC", "Hook 3 giây", "A/B Testing", "Creative Fatigue", "Policy", "Storyboard", "Motion Ref"]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Video Tokens = (Width × Height × Frame Rate × Duration × Video Count) / 1024",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Quản lý ngân sách sản xuất Creative AI như quản lý ngân sách Ads",
+      "body": "Là UA Marketer, bạn không chỉ đếm chi phí CPI/CPM chạy ads mà còn quản lý chi phí sản xuất creative (Production Cost). Quy tắc 'Test 720p, Video Count = 1, bật Smart Length' giúp giảm hơn 55% tiền đốt token khi thử concept mới — chỉ render 1080p cho các bản đã được duyệt đi test thật!",
+      "formula": {
+        "expression": "Tokens = (W × H × FPS × Duration × Count) ÷ 1024  |  Giá = (Tokens ÷ 1.000) × $0.0033",
+        "meaning": "W/H là độ phân giải pixel (720×1280 hoặc 1080×1920), FPS thường 24, Duration là số giây, Count là số biến thể xuất.",
+        "example": "Video 5s dọc 720p (24 fps, Count=1): (720×1280×24×5) ÷ 1024 = 108.000 tokens → ~$0.36 (~9.000 VNĐ). Lên 1080p tăng gấp 2.25 lần → ~$0.80 (~20.500 VNĐ).",
+        "benchmark": "Test nháp bắt buộc ở 480p/720p với Count=1. Đạt ~9.000đ cho 1 shot 5s giúp team UA thử hàng chục hook trend cực rẻ!"
+      }
+    },
+    {
+      "anchor_text": "sản xuất hàng loạt biến thể test UA cực nhanh",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Vũ khí tối thượng chống Creative Fatigue & bắt trend TikTok/Reels",
+      "body": "Thay vì tốn 3 ngày quay dựng lại 1 trend viral mới, UA Marketer có thể giao brief cho team VEAI giữ nguyên cấu trúc Hook & nhịp máy của video viral gốc (@Video1), chỉ thay nhân vật, outfit hoặc bối cảnh cho hợp sản phẩm — kịp tung đợt test trước khi trend nguội và tiết kiệm mạnh chi phí sản xuất.",
+      "formula": null
+    },
+    {
+      "anchor_text": "Dạng UGC Review chơi game/app",
+      "label": "Góc nhìn UA Marketer",
+      "title": "UGC AI — Lưu ý vàng về Policy & độ chân thực UI",
+      "body": "Dạng video người thật cầm máy chơi gameplay thật (@Video1) cực dễ tạo niềm tin và đẩy CTR/IPM. Tuy nhiên với vai trò UA Marketer, khi duyệt video AI bạn bắt buộc soi kỹ: UI app/game có bị méo không, bàn tay có thừa ngón không, và có dính Policy deepfake / lừa đảo gây khóa tài khoản quảng cáo hay không!",
+      "formula": null
+    },
+    {
+      "anchor_text": "Backward Extension",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Mẹo tạo hàng loạt Hook 3s mới từ 1 thân video đang thắng",
+      "body": "Khi 1 video có Hold Rate tốt nhưng Hook Rate bắt đầu bão hòa (Creative Fatigue), bạn không cần vứt bỏ cả video! Dùng Backward Extension để yêu cầu team nối thêm 3–5 cảnh mở đầu/problem hook khác nhau vào trước @Video1 — nhân bản nhanh nhiều biến thể A/B test rẻ tiền mà hiệu quả.",
+      "formula": null
+    }
+  ],
+  "summary_3": [
+    "Nắm công thức Token Seedance 2.0: luôn test ý tưởng ở 720p/480p với Video Count = 1 (~9.000đ/5s), bật Smart Length, tải video về trước 24 giờ kẻo mất link và chỉ render 1080p (~20.500đ/5s) cho bản final.",
+    "Khai báo prompt chuẩn All-in-One (Subject + Motion + Environment + Camera + Aesthetic + Audio) và luôn gán rõ vai trò từng file tham chiếu (@image1, @video1) để tránh AI đoán mò.",
+    "5 đòn bẩy sản xuất đạn creative cho UA: Remake Trend (Case 1), Copy Motion/VFX/Camera (Case 2), Storyboard/Image Ref (Case 3), UGC Review gameplay (Case 4) và Forward/Backward Extension để nối hook/CTA (Case 5)."
+  ],
+  "ua_marketer_actions": [
+    "Khi order video AI cho team VEAI, ghi rõ chế độ (First/Last frame vs Reference), chuẩn bị sẵn file ref đặt tên không dấu (image1, video1) và tách rõ phần chữ/subtitle để chèn lại bằng CapCut.",
+    "Kiểm soát ngân sách sản xuất: bắt buộc test ở 720p (Count=1) và lưu ý quy tắc tải về trong vòng 24h tránh render lại lãng phí token.",
+    "Dùng Case 1 (Remake Trend) & Case 5 (Backward Extension) để xử lý nhanh khi creative đang win bị fatigue — thay hook/nhân vật/outfit thay vì làm lại từ số 0.",
+    "Duyệt kỹ chất lượng & Policy trước khi bấm chạy ads: soi UI game có bị biến dạng, ngón tay/khuôn mặt có drift hay nhạy cảm Real Human Face không."
+  ],
+  "quiz": [
+    {
+      "question": "Tại sao quy tắc vàng khi test video trên Seedance 2.0 là luôn chạy ở 720p thay vì 1080p?",
+      "options": [
+        "Vì 1080p không có âm thanh",
+        "Vì 1080p tốn hơn gấp đôi số token (~20.500đ vs ~9.000đ cho video 5s 9:16)",
+        "Vì 720p không bao giờ hết hạn URL",
+        "Vì TikTok cấm đăng video 1080p"
+      ],
+      "answer_index": 1,
+      "explanation": "Với cùng video 5s dọc 24 fps, 720p tốn 108.000 tokens (~$0.36) còn 1080p tốn 243.000 tokens (~$0.80 — gấp 2.25 lần)."
+    },
+    {
+      "question": "URL video xuất ra trên Seedance 2.0 sẽ hết hạn sau bao lâu?",
+      "options": [
+        "24 giờ",
+        "30 ngày",
+        "1 năm",
+        "Không bao giờ hết hạn"
+      ],
+      "answer_index": 0,
+      "explanation": "URL video của Seedance hết hạn sau 24 giờ, nếu không tải về kịp sẽ phải generate lại và tốn thêm token."
+    },
+    {
+      "question": "Khi gặp lỗi 'dính người thật' (Real Human Face) lúc upload ảnh/video tham chiếu, cách khắc phục chuẩn là gì?",
+      "options": [
+        "Đổi đuôi file sang .txt",
+        "Upload qua My Asset → Virtual Portrait → Manage Asset → New Asset Group",
+        "Tăng độ phân giải lên 4K",
+        "Bỏ hết prompt tiếng Anh"
+      ],
+      "answer_index": 1,
+      "explanation": "Tài liệu hướng dẫn xử lý bằng cách đưa ảnh/video có khuôn mặt thật vào Virtual Portrait trong My Asset rồi mới tham chiếu."
+    },
+    {
+      "question": "Để thêm một cảnh mở đầu (problem hook) mới vào PHÍA TRƯỚC một thân video đang thắng, nên dùng kỹ thuật nào trong Case 5?",
+      "options": [
+        "Forward Extension (Generate the content after Video 1)",
+        "Backward Extension (Extend the opening segment of Video 1)",
+        "Chỉ thay background bằng ảnh tĩnh",
+        "Xóa bỏ file gameplay gốc"
+      ],
+      "answer_index": 1,
+      "explanation": "Backward Extension dùng để mở rộng thêm intro, context hoặc problem hook vào phía trước Video 1; Forward Extension thêm CTA/ending vào phía sau."
+    }
+  ]
+}

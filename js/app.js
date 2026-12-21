@@ -93,7 +93,7 @@
     'gu'
   );
   // Avoid matching very short lowercase common words
-  const STRICT_CASE_TERMS = new Set(['UA', 'CV', 'Sub', 'CPI', 'CPM', 'CTR', 'CVR', 'IPM', 'ROAS', 'LTV', 'CAC', 'ARPU', 'ARPDAU', 'IAA', 'IAP', 'MMP', 'SKAN', 'ASO', 'DAU', 'CTIT', 'UGC', 'eCPM', 'Broad', 'Scale', 'Churn', 'MCC', 'GA4', 'FAN', 'WTF', 'ROI']);
+  const STRICT_CASE_TERMS = new Set(['UA', 'CV', 'Sub', 'CPI', 'CPM', 'CTR', 'CVR', 'IPM', 'ROAS', 'LTV', 'CAC', 'ARPU', 'ARPDAU', 'IAA', 'IAP', 'MMP', 'SKAN', 'ASO', 'DAU', 'CTIT', 'UGC', 'eCPM', 'Broad', 'Scale', 'Churn', 'MCC', 'GA4', 'FAN', 'WTF', 'ROI', 'IEC']);
 
   // DOM refs
   const els = {
@@ -490,7 +490,7 @@
           <div class="bento-sky-band" data-open-lesson="${mod.lesson_ids[0]}">
             <div class="sky-head">
               <div>
-                <div class="sky-kicker">TÀI LIỆU BỔ SUNG · GOOGLE ADS THỰC CHIẾN</div>
+                <div class="sky-kicker">TÀI LIỆU BỔ SUNG · ADS &amp; AI CREATIVE</div>
                 <div class="sky-title">${escapeHtml(mod.title)}</div>
                 <div class="sky-desc">${escapeHtml(mod.description)}</div>
               </div>
@@ -583,10 +583,6 @@
     `;
 
     els.mainContent.innerHTML = html;
-
-    // Bind native-like Slides Viewer (BS2) or Sheets Workbook (BS3)
-    if (lesson.slides) bindSlidesViewer(lesson, `<article class="orig-content">${enrichedBody}</article>`);
-    if (lesson.sheets) bindSheetsViewer(lesson);
 
     document.getElementById('heroStartBtn').addEventListener('click', () => navigate(`lesson-${nextLesson.id}`));
     document.getElementById('continueBtn').addEventListener('click', () => navigate(`lesson-${nextLesson.id}`));
@@ -811,24 +807,41 @@
   // ==========================================================================
   function renderSlidesViewerHtml(lesson) {
     const slides = lesson.slides || [];
-    const thumbs = slides.map((s, i) => `
+    const docLabel = lesson.doc_label || shortTitle(lesson.title);
+    const isUnity = lesson.doc_accent === 'unity';
+    const shortCover = isUnity ? 'Unity Ads' : 'GG ads';
+    const iconSvg = isUnity
+      ? `<svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#1e293b"/><path d="M12 7.2 16.5 9.8v4.4L12 16.8l-4.5-2.6V9.8L12 7.2Z" stroke="#00f7a9" stroke-width="1.7" stroke-linejoin="round"/></svg>`
+      : `<svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#f4b400"/><rect x="6.5" y="8" width="11" height="8" rx="1" fill="#fff"/></svg>`;
+    const thumbs = slides.map((s, i) => {
+      const isRedacted = /ĐÃ ẨN/i.test(s.title) || /\[ĐÃ ẨN/i.test(s.text || '');
+      let thumbBody;
+      if (s.img && s.num > 1) {
+        thumbBody = `<img src="${escapeHtml(s.img)}" alt="Slide ${s.num}" loading="lazy">`;
+      } else if (s.num === 1) {
+        thumbBody = `<div class="sv-thumb-cover ${isUnity ? 'sv-thumb-unity' : ''}">${escapeHtml(shortCover)}</div>`;
+      } else if (isRedacted) {
+        thumbBody = `<div class="sv-thumb-cover sv-thumb-redacted">Ẩn</div>`;
+      } else {
+        thumbBody = `<div class="sv-thumb-cover sv-thumb-blank">Text</div>`;
+      }
+      return `
       <button type="button" class="sv-thumb ${i === 0 ? 'active' : ''}" data-slide-idx="${i}" title="Slide ${s.num}: ${escapeHtml(s.title)}">
         <span class="sv-thumb-num">${String(s.num).padStart(2, '0')}</span>
-        ${s.img && s.num > 1
-          ? `<img src="${escapeHtml(s.img)}" alt="Slide ${s.num}" loading="lazy">`
-          : `<div class="sv-thumb-cover">GG ads</div>`}
+        ${thumbBody}
       </button>
-    `).join('');
+    `;
+    }).join('');
 
     return `
-      <div class="slides-viewer" id="slidesViewer">
+      <div class="slides-viewer ${isUnity ? 'sv-unity' : ''}" id="slidesViewer">
         <div class="sv-topbar">
           <div class="sv-brand">
             <span class="sv-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#f4b400"/><rect x="6.5" y="8" width="11" height="8" rx="1" fill="#fff"/></svg>
+              ${iconSvg}
             </span>
             <div>
-              <div class="sv-doc-title">Set up chạy Google Ads</div>
+              <div class="sv-doc-title">${escapeHtml(docLabel)}</div>
               <div class="sv-doc-sub">${slides.length} slide · Dùng phím ← / → để chuyển trang · Bấm ảnh để phóng to 1:1</div>
             </div>
           </div>
@@ -848,7 +861,7 @@
 
         <div class="sv-notes-bar" id="svNotesBar"></div>
 
-        <div class="sv-filmstrip" id="svFilmstrip" role="tablist" aria-label="Danh sách 16 slide">
+        <div class="sv-filmstrip" id="svFilmstrip" role="tablist" aria-label="Danh sách ${slides.length} slide">
           ${thumbs}
         </div>
       </div>
@@ -860,6 +873,8 @@
     const slides = lesson.slides || [];
     const viewer = document.getElementById('slidesViewer');
     if (!viewer || !slides.length) return;
+    const docLabel = lesson.doc_label || shortTitle(lesson.title);
+    const isUnity = lesson.doc_accent === 'unity';
     const canvas = document.getElementById('svCanvas');
     const counter = document.getElementById('svCounter');
     const notesBar = document.getElementById('svNotesBar');
@@ -876,17 +891,41 @@
     function showSlide(newIdx) {
       idx = Math.max(0, Math.min(slides.length - 1, newIdx));
       const s = slides[idx];
+      const isRedacted = /ĐÃ ẨN/i.test(s.title) || /\[ĐÃ ẨN/i.test(s.text || '');
       counter.textContent = `${String(s.num).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
       prevBtn.disabled = idx === 0;
       nextBtn.disabled = idx === slides.length - 1;
 
       if (s.num === 1) {
         canvas.innerHTML = `
-          <div class="sv-cover-slide">
-            <div class="sv-cover-kicker">GOOGLE ADS · SETUP PLAYBOOK</div>
-            <div class="sv-cover-title">Set up chạy Google Ads</div>
-            <div class="sv-cover-sub">${escapeHtml(s.text)}</div>
-            <div class="sv-cover-pill">16 slide hướng dẫn từng bước →</div>
+          <div class="sv-cover-slide ${isUnity ? 'sv-cover-unity' : ''}">
+            <div class="sv-cover-kicker">${escapeHtml(docLabel.toUpperCase())}</div>
+            <div class="sv-cover-title">${escapeHtml(s.title || docLabel)}</div>
+            <div class="sv-cover-sub">${highlightTermsHtml(escapeHtml(s.text).replace(/\n/g, '<br>'))}</div>
+            <div class="sv-cover-pill">${slides.length} slide hướng dẫn từng bước →</div>
+          </div>
+        `;
+      } else if (isRedacted) {
+        canvas.innerHTML = `
+          <div class="sv-content-slide sv-slide-text-only">
+            <div class="sv-slide-head">
+              <span class="sv-slide-num-tag sv-tag-redacted">SLIDE ${String(s.num).padStart(2, '0')} · ĐÃ ẨN BẢO MẬT</span>
+              <div class="sv-slide-title">${escapeHtml(s.title)}</div>
+            </div>
+            <div class="sv-slide-redacted">
+              <div class="sv-redacted-icon">${ICONS.shield}</div>
+              <div class="sv-redacted-body">${escapeHtml(s.text).replace(/\n/g, '<br>')}</div>
+            </div>
+          </div>
+        `;
+      } else if (!s.img) {
+        canvas.innerHTML = `
+          <div class="sv-content-slide sv-slide-text-only">
+            <div class="sv-slide-head">
+              <span class="sv-slide-num-tag">SLIDE ${String(s.num).padStart(2, '0')}</span>
+              <div class="sv-slide-title">${highlightTermsHtml(escapeHtml(s.title))}</div>
+            </div>
+            <div class="sv-slide-text-card">${highlightTermsHtml(escapeHtml(s.text).replace(/\n/g, '<br>'))}</div>
           </div>
         `;
       } else {
@@ -1193,7 +1232,7 @@
 
       <div class="orig-layer-wrap">
         <div class="layer-divider">
-          <span class="layer-pill-orig">${ICONS.fileText}<span>${lesson.slides ? 'Trình chiếu Google Slides gốc (16 slide tương tác)' : (lesson.sheets ? 'Bảng tính Google Sheets gốc (2 sheet tương tác)' : (lesson.is_bonus ? 'Nội dung tài liệu bổ sung (nguyên văn)' : 'Nội dung gốc — Long Phan | UA Insider'))}</span></span>
+          <span class="layer-pill-orig">${ICONS.fileText}<span>${lesson.slides ? `Trình chiếu Google Slides gốc (${lesson.slides.length} slide tương tác)` : (lesson.sheets ? `Bảng tính Google Sheets gốc (${lesson.sheets.length} sheet tương tác)` : (lesson.is_bonus ? 'Nội dung tài liệu bổ sung (nguyên văn)' : 'Nội dung gốc — Long Phan | UA Insider'))}</span></span>
         </div>
         ${lesson.slides
           ? renderSlidesViewerHtml(lesson)
