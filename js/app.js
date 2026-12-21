@@ -340,7 +340,8 @@
     els.tocPanel.classList.toggle('visible', currentView === 'lesson');
     applyPreferences();
     renderSidebar();
-    window.scrollTo({ top: 0, behavior: 'auto' });
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    updateReadProgress();
   }
 
   // ==========================================================================
@@ -348,10 +349,14 @@
   // ==========================================================================
   function renderDashboard() {
     const doneCount = CORE_LESSONS.filter(l => isDone(l.id)).length;
+    const doneBonus = BONUS_LESSONS.filter(l => isDone(l.id)).length;
     const savedCount = state.bookmarks.length;
     const notesCount = Object.values(state.notes).filter(v => v && v.trim()).length;
     const pct = Math.round((doneCount / CORE_LESSONS.length) * 100);
     const totalWords = CORE_LESSONS.reduce((s, l) => s + (l.wordcount_extracted || 0), 0);
+
+    const ringC = 2 * Math.PI * 46;
+    const ringOffset = ringC - (ringC * pct) / 100;
 
     let nextLesson = null;
     if (state.lastLessonId && LESSON_MAP.has(state.lastLessonId) && !isDone(state.lastLessonId)) {
@@ -366,118 +371,203 @@
     const isResuming = !!(state.lastLessonId && !isDone(nextLesson.id) && doneCount < CORE_LESSONS.length);
 
     let html = `
-      <section class="hero-card">
-        <div class="hero-watermark" aria-hidden="true">UA&gt;</div>
-        <div class="hero-kicker"><span class="live-dot"></span><span>Lộ trình chuyển ngành YouTube / Video Editor → UA Marketing</span></div>
-        <h1 class="hero-title">Chuyển ngành sang <span class="mx-serif-accent">UA Marketing</span><br>tận dụng lợi thế người làm video<span class="hero-dot">.</span></h1>
-        <p class="hero-desc">
-          Toàn bộ <strong>33 bài viết UA Insider #1 → #33</strong> của tác giả <strong>Long Phan</strong>
-          được giữ nguyên 100% nội dung gốc (kèm ${MANIFEST.images_downloaded_local} ảnh offline).
-          Lớp giải thích dùng <strong>ẩn dụ quen thuộc từ YouTube / dựng video</strong> (CTR, thumbnail, retention curve, A/B test...) nhưng hướng dẫn thực hành hoàn toàn ở vai trò <strong>UA Marketer</strong>: đọc số (CPI, IPM, ROAS, LTV, eCPM), scale campaign, viết brief &amp; đánh giá creative, làm việc với MMP/SKAN/Policy/Fraud.
-        </p>
-        <div class="hero-actions">
-          <button type="button" class="btn btn-mint" id="heroStartBtn">
-            ${ICONS.play}<span>${isResuming ? 'Học tiếp bài #' + String(nextLesson.id).padStart(2, '0') : 'Bắt đầu bài #' + String(nextLesson.id).padStart(2, '0')}</span>${ICONS.arrowRight}
-          </button>
-          <button type="button" class="btn btn-glass" id="heroVeTrackBtn">${ICONS.target}<span>Chặng lõi Ads &amp; Creative (#13–#18)</span></button>
-          <button type="button" class="btn btn-glass" id="heroGlossaryBtn">${ICONS.book}<span>Từ điển UA (${GLOSSARY.length})</span></button>
+      <section class="hero-bento">
+        <div class="hero-bento-left">
+          <div class="hero-watermark" aria-hidden="true">UA&gt;</div>
+          <div class="hero-kicker"><span class="live-dot"></span><span>YouTube / Video Editor → UA Marketing</span></div>
+          <h1 class="hero-title">Chuyển ngành sang<br><span class="mx-serif-accent">UA Marketing</span><span class="hero-dot">.</span></h1>
+          <p class="hero-desc">
+            Trọn bộ <strong>33 bài gốc của Long Phan</strong> kèm <strong>3 tài liệu Google Ads thực chiến</strong>,
+            diễn giải bằng ẩn dụ YouTube/Video quen thuộc nhưng tập trung vào kỹ năng của một <strong>UA Marketer</strong>:
+            đọc số (CPI, IPM, ROAS, LTV, eCPM), scale campaign &amp; brief creative.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-mint" id="heroStartBtn">
+              ${ICONS.play}<span>${isResuming ? 'Học tiếp ' + lessonCode(nextLesson) : 'Bắt đầu ' + lessonCode(nextLesson)}</span>${ICONS.arrowRight}
+            </button>
+            <button type="button" class="btn btn-glass" id="heroVeTrackBtn">${ICONS.target}<span>Chặng lõi #13–#18</span></button>
+            <button type="button" class="btn btn-glass" id="heroGlossaryBtn">${ICONS.book}<span>Từ điển (${GLOSSARY.length})</span></button>
+          </div>
         </div>
-        <div class="hero-roadmap-strip" aria-label="Tóm tắt lộ trình chuyển ngành">
-          <span class="hero-rm-step"><span class="hero-rm-dot rm-sky"></span>Chặng 1–3: Nền tảng, CPI/ROAS &amp; LTV/eCPM</span>
-          <span aria-hidden="true">›</span>
-          <span class="hero-rm-step"><span class="hero-rm-dot rm-red"></span>Chặng 4–5: Ads, AI, Creative &amp; SKAN</span>
-          <span aria-hidden="true">›</span>
-          <span class="hero-rm-step"><span class="hero-rm-dot"></span>Chặng 6–7 + BS1–BS3: Bách khoa &amp; Google Ads thực chiến</span>
+
+        <div class="hero-bento-right">
+          <div class="hero-radar-card">
+            <div class="radar-ring-wrap">
+              <svg class="radar-ring" viewBox="0 0 112 112" aria-hidden="true">
+                <circle cx="56" cy="56" r="46" stroke="rgba(242,247,245,0.12)" stroke-width="8" fill="none"/>
+                <circle cx="56" cy="56" r="46" stroke="#00f7a9" stroke-width="8" fill="none"
+                  stroke-linecap="round"
+                  stroke-dasharray="${ringC.toFixed(1)}"
+                  stroke-dashoffset="${ringOffset.toFixed(1)}"
+                  transform="rotate(-90 56 56)"/>
+              </svg>
+              <div class="radar-center">
+                <div class="radar-pct">${pct}%</div>
+                <div class="radar-sub">${doneCount}/${CORE_LESSONS.length} gốc</div>
+              </div>
+            </div>
+            <div class="radar-meta">
+              <div class="radar-row"><span>Bài bổ sung</span><strong>${doneBonus}/${BONUS_LESSONS.length}</strong></div>
+              <div class="radar-row"><span>Đã lưu</span><strong>${savedCount}</strong></div>
+              <div class="radar-row"><span>Ghi chú</span><strong>${notesCount}</strong></div>
+            </div>
+          </div>
+
+          <button type="button" class="hero-next-card" id="continueBtn">
+            <div class="hnc-top">
+              <span class="cb-label"><span class="live-dot"></span><span>${isResuming && nextLesson.id === state.lastLessonId ? 'Đang học dở' : 'Bài tiếp theo'}</span></span>
+              <span class="hnc-code">${lessonCode(nextLesson)}</span>
+            </div>
+            <div class="hnc-title">${escapeHtml(shortTitle(nextLesson.title))}</div>
+            <div class="hnc-foot">
+              <span>${escapeHtml(nextLesson.guide.difficulty)} · ~${nextLesson.guide.read_minutes} phút</span>
+              <span class="hnc-go">Mở ngay ${ICONS.arrowRight}</span>
+            </div>
+          </button>
         </div>
       </section>
 
-      <div class="stats-grid">
-        <div class="stat-card">
-          <div class="stat-label">${ICONS.checkCircle}<span>Tiến độ hoàn thành</span></div>
-          <div class="stat-value">${doneCount} / ${CORE_LESSONS.length}</div>
-          <div class="stat-sub">${pct}% lộ trình gốc${BONUS_LESSONS.length ? ` (+${BONUS_LESSONS.length} bổ sung)` : ''}</div>
+      <div class="ledger-strip" aria-label="Thống kê kho học liệu">
+        <div class="ledger-item">
+          <div class="ledger-num">${CORE_LESSONS.length}<span class="ledger-plus">+${BONUS_LESSONS.length}</span></div>
+          <div class="ledger-lbl">Bài gốc &amp; thực chiến</div>
         </div>
-        <div class="stat-card">
-          <div class="stat-label">${ICONS.bookmark}<span>Bài đã lưu</span></div>
-          <div class="stat-value">${savedCount}</div>
-          <div class="stat-sub">Xem lại nhanh ở bộ lọc</div>
+        <div class="ledger-item">
+          <div class="ledger-num">${totalWords.toLocaleString('vi-VN')}</div>
+          <div class="ledger-lbl">Từ nội dung gốc</div>
         </div>
-        <div class="stat-card">
-          <div class="stat-label">${ICONS.note}<span>Ghi chú ý tưởng</span></div>
-          <div class="stat-value">${notesCount}</div>
-          <div class="stat-sub">Lưu tự động trên máy</div>
+        <div class="ledger-item">
+          <div class="ledger-num">160</div>
+          <div class="ledger-lbl">Callout góc nhìn UA</div>
         </div>
-        <div class="stat-card">
-          <div class="stat-label">${ICONS.database}<span>Kho nội dung gốc</span></div>
-          <div class="stat-value">${totalWords.toLocaleString('vi-VN')}</div>
-          <div class="stat-sub">từ · ${MANIFEST.images_local || MANIFEST.images_downloaded_local}/${MANIFEST.images_total} ảnh offline</div>
+        <div class="ledger-item">
+          <div class="ledger-num">148</div>
+          <div class="ledger-lbl">Câu hỏi tự kiểm tra</div>
         </div>
-      </div>
-
-      <div class="continue-banner">
-        <div>
-          <div class="cb-label"><span class="live-dot"></span><span>${isResuming && nextLesson.id === state.lastLessonId ? 'Đang học dở' : (state.completed.length ? 'Bài tiếp theo đề xuất' : 'Đề xuất bắt đầu')}</span></div>
-          <div class="cb-title">[#${String(nextLesson.id).padStart(2, '0')}] ${escapeHtml(shortTitle(nextLesson.title))}</div>
-          <div class="cb-sub">Mức độ: ${escapeHtml(nextLesson.guide.difficulty)} · ~${nextLesson.guide.read_minutes} phút đọc · ${escapeHtml(nextLesson.guide.before_reading.overview.slice(0, 95))}...</div>
-        </div>
-        <button type="button" class="btn btn-primary" id="continueBtn"><span>Mở bài học</span>${ICONS.arrowRight}</button>
-      </div>
-
-      <div class="how-to-card">
-        <div class="how-to-head">
-          <span class="mx-icon-badge">${ICONS.bulb}</span>
-          <h3>Cách học hiệu quả để chuyển ngành sang <span class="mx-serif-accent">UA Marketing</span></h3>
-        </div>
-        <p style="margin:0;font-size:13.8px;color:var(--text-2);">
-          Mọi bài viết đều tách bạch rõ <strong>phần gốc của Long Phan</strong> (thẻ trắng/obsidian) và <strong>góc nhìn UA Marketer</strong> (khung viền mint/xanh) để bạn không bao giờ nhầm lẫn.
-        </p>
-        <div class="how-to-grid">
-          <div class="how-to-step">
-            <div class="how-to-step-num">BƯỚC 01</div>
-            <strong>Đọc "Trước khi đọc" trước</strong>
-            Nắm nhanh mục tiêu bài học &amp; thuật ngữ mới (30 giây). Bật nút <em>Tooltip</em> trên thanh đầu để bấm xem nghĩa thuật ngữ ngay trong bài.
-          </div>
-          <div class="how-to-step">
-            <div class="how-to-step-num">BƯỚC 02</div>
-            <strong>Dùng chế độ "Song song"</strong>
-            Vừa đọc lời tác giả gốc vừa xem hộp <em>Góc nhìn UA Marketer</em> (ẩn dụ YouTube/Video + cách đọc số &amp; ra quyết định campaign).
-          </div>
-          <div class="how-to-step">
-            <div class="how-to-step-num">BƯỚC 03</div>
-            <strong>Chốt bằng Quiz &amp; ghi chú</strong>
-            Làm nhanh quiz kiểm tra tư duy UA rồi ghi lại câu hỏi phỏng vấn / checklist vận hành ads vào hộp ghi chú cá nhân.
-          </div>
+        <div class="ledger-item">
+          <div class="ledger-num">${MANIFEST.images_downloaded_local + 15}</div>
+          <div class="ledger-lbl">Ảnh HD offline</div>
         </div>
       </div>
 
       <div class="section-heading">
-        <span>Lộ trình 7 chặng <span class="mx-serif-accent">#1 → #33</span></span>
-        <button type="button" class="icon-btn" id="dashManifestBtn" style="font-size:12px;">${ICONS.database}<span>Báo cáo dữ liệu gốc</span></button>
+        <div>
+          <div class="section-kicker">ROADMAP · 7 CHẶNG + BỔ SUNG</div>
+          <span>Lộ trình học <span class="mx-serif-accent">từ nền tảng tới thực chiến</span></span>
+        </div>
+        <button type="button" class="icon-btn" id="dashManifestBtn" style="font-size:12px;">${ICONS.database}<span>Kiểm tra 33 bài gốc</span></button>
       </div>
-      <div class="modules-grid">
+      <div class="bento-roadmap">
     `;
 
     MODULES.forEach(mod => {
       const doneInMod = mod.lesson_ids.filter(id => isDone(id)).length;
-      const range = mod.is_bonus
-        ? `BỔ SUNG · ${mod.lesson_ids.map(id => lessonCode(LESSON_MAP.get(id))).join(', ')}`
-        : `#${String(mod.lesson_ids[0]).padStart(2, '0')} → #${String(mod.lesson_ids[mod.lesson_ids.length - 1]).padStart(2, '0')}`;
-      html += `
-        <div class="module-card ${mod.ve_focus ? 've-highlight' : ''}" data-open-lesson="${mod.lesson_ids[0]}">
-          <div class="mc-top">
-            <span class="mc-range">${mod.ve_focus ? `${ICONS.flame} CHẶNG VÀNG · ` : ''}${range}</span>
-            <span class="mc-progress">${doneInMod} / ${mod.lesson_ids.length} xong</span>
+      const modPct = Math.round((doneInMod / mod.lesson_ids.length) * 100);
+      const chips = mod.lesson_ids.map(id => {
+        const ls = LESSON_MAP.get(id);
+        if (!ls) return '';
+        const dCls = isDone(id) ? 'chip-done' : '';
+        return `<button type="button" class="rm-chip ${dCls}" data-jump-chip="${id}" title="${escapeHtml(shortTitle(ls.title))}">${lessonCode(ls)}</button>`;
+      }).join('');
+
+      if (mod.is_bonus) {
+        // Signature MagentX Sky-Blue Studio Showcase Band for BS1-BS3!
+        const bonusCards = mod.lesson_ids.map(id => {
+          const ls = LESSON_MAP.get(id);
+          if (!ls) return '';
+          return `
+            <button type="button" class="sky-subcard" data-jump-chip="${id}">
+              <div class="ssc-top">
+                <span class="ssc-code">${lessonCode(ls)}</span>
+                <span class="ssc-diff">${escapeHtml(ls.guide.difficulty)}</span>
+              </div>
+              <div class="ssc-title">${escapeHtml(shortTitle(ls.title))}</div>
+              <div class="ssc-foot"><span>~${ls.guide.read_minutes} phút</span><span>Mở bài ${ICONS.arrowRight}</span></div>
+            </button>
+          `;
+        }).join('');
+        html += `
+          <div class="bento-sky-band" data-open-lesson="${mod.lesson_ids[0]}">
+            <div class="sky-head">
+              <div>
+                <div class="sky-kicker">TÀI LIỆU BỔ SUNG · GOOGLE ADS THỰC CHIẾN</div>
+                <div class="sky-title">${escapeHtml(mod.title)}</div>
+                <div class="sky-desc">${escapeHtml(mod.description)}</div>
+              </div>
+              <span class="sky-progress">${doneInMod}/${mod.lesson_ids.length} xong</span>
+            </div>
+            <div class="sky-grid">${bonusCards}</div>
           </div>
-          <div class="mc-title">${escapeHtml(mod.title)}</div>
-          <div class="mc-desc">${escapeHtml(mod.description)}</div>
-          <div class="progress-track" style="height:5px;margin-top:4px;">
-            <div class="progress-fill" style="width:${Math.round((doneInMod / mod.lesson_ids.length) * 100)}%"></div>
+        `;
+      } else if (mod.ve_focus) {
+        // Signature Dark Obsidian Featured Banner for Chặng 4!
+        html += `
+          <div class="module-card bento-featured ve-highlight" data-open-lesson="${mod.lesson_ids[0]}">
+            <div class="bf-left">
+              <div class="mc-top">
+                <span class="mc-range">${ICONS.flame} CHẶNG TRỌNG TÂM · #13 → #18</span>
+                <span class="mc-progress">${doneInMod} / ${mod.lesson_ids.length} xong</span>
+              </div>
+              <div class="mc-title bf-title">${escapeHtml(mod.title)}</div>
+              <div class="mc-desc">${escapeHtml(mod.description)}</div>
+              <div class="rm-chips">${chips}</div>
+            </div>
+            <div class="bf-right">
+              <div class="bf-big-num">04</div>
+              <div class="progress-track" style="height:6px;width:100%;">
+                <div class="progress-fill" style="width:${modPct}%"></div>
+              </div>
+              <span class="bf-cta">Vào chặng lõi ${ICONS.arrowRight}</span>
+            </div>
           </div>
-        </div>
-      `;
+        `;
+      } else {
+        const range = `#${String(mod.lesson_ids[0]).padStart(2, '0')} → #${String(mod.lesson_ids[mod.lesson_ids.length - 1]).padStart(2, '0')}`;
+        html += `
+          <div class="module-card bento-std" data-open-lesson="${mod.lesson_ids[0]}">
+            <div class="mc-top">
+              <span class="mc-range">${range}</span>
+              <span class="mc-stage-num">0${mod.id}</span>
+            </div>
+            <div class="mc-title">${escapeHtml(mod.title)}</div>
+            <div class="mc-desc">${escapeHtml(mod.description)}</div>
+            <div class="rm-chips">${chips}</div>
+            <div class="mc-foot">
+              <div class="progress-track" style="height:5px;flex:1;">
+                <div class="progress-fill" style="width:${modPct}%"></div>
+              </div>
+              <span class="mc-progress">${doneInMod}/${mod.lesson_ids.length}</span>
+            </div>
+          </div>
+        `;
+      }
     });
 
-    html += `</div>`;
+    html += `</div>
+
+      <div class="how-to-card">
+        <div class="how-to-head">
+          <span class="mx-icon-badge">${ICONS.bulb}</span>
+          <h3>Quy trình 3 bước học hiệu quả cho <span class="mx-serif-accent">người chuyển ngành</span></h3>
+        </div>
+        <div class="how-to-grid">
+          <div class="how-to-step">
+            <div class="how-to-step-num">01 · KHỞI ĐỘNG</div>
+            <strong>Đọc "Trước khi đọc" (30 giây)</strong>
+            Nắm mục tiêu bài &amp; thuật ngữ mới. Bật nút <em>Tooltip</em> trên thanh đầu để bấm xem nghĩa ngay trong bài.
+          </div>
+          <div class="how-to-step">
+            <div class="how-to-step-num">02 · HIỂU SÂU</div>
+            <strong>Bật chế độ "Song song"</strong>
+            Vừa đọc bài gốc của Long Phan vừa đối chiếu hộp <em>Góc nhìn UA Marketer</em> &amp; công thức tính số.
+          </div>
+          <div class="how-to-step">
+            <div class="how-to-step-num">03 · CHỐT KIẾN THỨC</div>
+            <strong>Làm Quiz &amp; ghi checklist UA</strong>
+            Kiểm tra lại tư duy đọc số/scale campaign trước khi tick hoàn thành.
+          </div>
+        </div>
+      </div>`;
 
     // Extra announcement post note
     const extra = MANIFEST.extra_non_numbered_posts || [];
@@ -499,6 +589,12 @@
     document.getElementById('heroVeTrackBtn').addEventListener('click', () => navigate('lesson-13'));
     document.getElementById('heroGlossaryBtn').addEventListener('click', () => navigate('glossary'));
     document.getElementById('dashManifestBtn').addEventListener('click', () => navigate('manifest'));
+    els.mainContent.querySelectorAll('[data-jump-chip]').forEach(chip => {
+      chip.addEventListener('click', e => {
+        e.stopPropagation();
+        navigate(`lesson-${chip.dataset.jumpChip}`);
+      });
+    });
     els.mainContent.querySelectorAll('[data-open-lesson]').forEach(card => {
       card.addEventListener('click', () => navigate(`lesson-${card.dataset.openLesson}`));
     });
@@ -1429,6 +1525,19 @@
   });
 
   window.addEventListener('hashchange', handleRoute);
+
+  // Reading progress bar along sticky topbar bottom edge
+  const readBar = document.getElementById('readProgressBar');
+  function updateReadProgress() {
+    if (!readBar) return;
+    if (currentView !== 'lesson') { readBar.style.width = '0%'; return; }
+    const docEl = document.documentElement;
+    const max = Math.max(1, docEl.scrollHeight - docEl.clientHeight);
+    const pct = Math.min(100, Math.max(0, (window.scrollY / max) * 100));
+    readBar.style.width = pct.toFixed(1) + '%';
+  }
+  window.addEventListener('scroll', updateReadProgress, { passive: true });
+  window.addEventListener('hashchange', () => setTimeout(updateReadProgress, 50));
 
   // Boot!
   handleRoute();
