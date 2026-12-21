@@ -2267,9 +2267,16 @@
 
     renderGrid();
   }
+  const GH_RELEASE_BASE = 'https://github.com/hagiangtran/ua-insider-learning/releases/download/v1.0-videos';
+  function getLectureVideoSrc(lessonId, lv) {
+    if (location.protocol === 'file:') return lv.src;
+    return `${GH_RELEASE_BASE}/lesson-${lessonId}-lecture.mp4`;
+  }
+
   function renderLectureVideoHtml(lesson) {
     const lv = LECTURE_VIDEOS[lesson.id];
     if (!lv) return '';
+    const videoSrc = getLectureVideoSrc(lesson.id, lv);
     const useYt = !!(lv.youtubeId && location.protocol !== 'file:');
     const cues = (window.UA_LECTURE_CUES && window.UA_LECTURE_CUES[lesson.id]) || [];
     const totalSec = Math.max(1, (lv.duration || '0:00').split(':').reduce((a, b) => a * 60 + Number(b || 0), 0));
@@ -2298,7 +2305,7 @@
           <div class="lv-player-wrap" id="lvPlayerWrap">
             <div class="lv-stage" id="lvStage">
               <video id="lectureVideoEl" preload="metadata" playsinline poster="${escapeHtml(lv.poster)}">
-                <source src="${escapeHtml(lv.src)}" type="video/mp4">
+                <source src="${escapeHtml(videoSrc)}" type="video/mp4">
                 <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="${escapeHtml(lv.vtt)}">
                 Trình duyệt không hỗ trợ phát video HTML5.
               </video>
@@ -2358,7 +2365,7 @@
           </div>
           <div class="lv-head-actions">
             ${cues.length ? `<button type="button" class="lv-action-btn lv-sub-toggle" id="lvSubToggleBtn" aria-expanded="false" aria-controls="lvSubPanel">${ICONS.captions}<span>Mở sub</span></button>` : ''}
-            ${useYt ? `<a class="lv-action-btn" href="https://youtu.be/${escapeHtml(lv.youtubeId)}" target="_blank" rel="noopener">${ICONS.arrowUpRight}<span>YouTube</span></a>` : `<a class="lv-action-btn" href="${escapeHtml(lv.src)}" download="UA-Insider-${lesson.id}-lecture.mp4">${ICONS.download}<span>MP4</span></a>`}
+            ${useYt ? `<a class="lv-action-btn" href="https://youtu.be/${escapeHtml(lv.youtubeId)}" target="_blank" rel="noopener">${ICONS.arrowUpRight}<span>YouTube</span></a>` : `<a class="lv-action-btn" href="${escapeHtml(videoSrc)}" download="UA-Insider-${lesson.id}-lecture.mp4">${ICONS.download}<span>MP4</span></a>`}
             <a class="lv-action-btn" href="${escapeHtml(lv.srt)}" download="UA-Insider-${lesson.id}.srt">${ICONS.fileText}<span>SRT</span></a>
             <button type="button" class="lv-action-btn" id="lvToggleBtn" aria-expanded="true" aria-controls="lvBody">Thu gọn</button>
           </div>
