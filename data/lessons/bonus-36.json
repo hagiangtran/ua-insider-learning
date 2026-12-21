@@ -15,6 +15,448 @@
   "images": [],
   "body_html": "<p><em>Nguồn: <a href=\"https://docs.google.com/spreadsheets/d/1XDF4ULm2UbLMRSqI4ZaXHZN5F1UGuGdrGLC34jH9HGM/edit?gid=0#gid=0\" target=\"_blank\" rel=\"noopener\">Google Sheets: Quy trình test game/app</a> (giữ nguyên đầy đủ 2 tab: <strong>Google ads</strong> và <strong>Benchmark</strong>).</em></p>\n\n<h3>TAB 1: GOOGLE ADS — QUY TRÌNH TEST &amp; SCALE GAME/APP</h3>\n\n<h4>I. Nhận game mới — Test game + Nghiên cứu thị trường</h4>\n<table>\n  <thead><tr><th>Hạng mục</th><th>Nội dung công việc</th><th>Chi tiết &amp; Lưu ý</th></tr></thead>\n  <tbody>\n    <tr>\n      <td><strong>1. Nghiên cứu thị trường</strong><br>(Tìm và test các app đối thủ cùng dòng)</td>\n      <td><strong>UA</strong></td>\n      <td>• Đối thủ đang chạy kênh nào, chạy creative loại gì (playable ads hay video, fake hay in-game...), chạy concept ads nào<br>• Mức độ scale ra sao<br>• Đang chạy thị trường nào<br>• Xem bộ storekit họ dùng có giống với in-game không</td>\n    </tr>\n    <tr>\n      <td></td>\n      <td><strong>Monet</strong></td>\n      <td>Đối thủ đang gắn ads thế nào? Gắn ads những mạng nào? Format ads nào? Đặt ads ra sao?</td>\n    </tr>\n    <tr>\n      <td></td>\n      <td><strong>In-game</strong></td>\n      <td>So sánh tính năng, feature của app họ so với mình. Họ có gì hay hơn mình cần học hỏi.</td>\n    </tr>\n    <tr>\n      <td><strong>2. Test app của mình</strong></td>\n      <td>QA tính năng &amp; ads</td>\n      <td>• Test tính năng: xem có bị giật/lag không, xem cần bổ sung thêm tính năng gì không<br>• Test ads: xem hiện đủ ads chưa, có giống kịch bản quảng cáo đã đưa ra không</td>\n    </tr>\n    <tr>\n      <td><strong>3. Liên kết các tài khoản</strong></td>\n      <td>Firebase, Google, AppsFlyer...</td>\n      <td>Báo share các tài khoản</td>\n    </tr>\n    <tr>\n      <td><strong>4. Báo cấu hình Monetize</strong></td>\n      <td>Cấu hình mạng quảng cáo</td>\n      <td>Nhận app xong thì báo cấu hình đầy đủ các mạng quảng cáo (Meta...)</td>\n    </tr>\n    <tr>\n      <td><strong>5. Chuẩn bị tài nguyên UA</strong></td>\n      <td>Video YouTube</td>\n      <td>Ít nhất <strong>20 link video YouTube</strong> để set up 2 campaign test trên GG ads</td>\n    </tr>\n  </tbody>\n</table>\n\n<h4>II. Set campaign test UA (2 tuần — Mục tiêu: làm cho camp spend để có data)</h4>\n<table>\n  <thead><tr><th>Giai đoạn</th><th>Bước thực hiện</th><th>Chi tiết &amp; Báo cáo</th></tr></thead>\n  <tbody>\n    <tr>\n      <td><strong>Week 1</strong><br>(Budget <strong>$150</strong>)<br><em>Bằng mọi cách phải làm cho camp ROAS spend trong giai đoạn này để có số liệu đánh giá</em></td>\n      <td><strong>Set camp CPI, budget $5</strong></td>\n      <td>Set campaign để lấy event <code>ad_impression</code> → Khi camp spend, thường xuyên trên Firebase xem đã hiện event chưa → Khi đã hiện rồi thì off camp CPI luôn (<em>Tối đa 2 ngày là event đã hiện → Nếu không hiện, báo lại</em>).</td>\n    </tr>\n    <tr>\n      <td></td>\n      <td><strong>Set camp ROAS (7 days test)</strong></td>\n      <td>• Bắt đầu set up với <strong>2 camp test</strong>, budget mỗi camp <strong>$10</strong>, set camp Global (3–5 ngày đầu chỉ giữ tổng camp tiêu ở mốc <strong>$20/day</strong> để có dữ liệu đánh giá)<br>• Nên set <strong>1 camp đối thủ nhiều view</strong>, <strong>1 camp in-game</strong><br>• <em>Lưu ý: sau 3 ngày không chạy → nhân camp, hạ target ROAS, hạ conversion window</em></td>\n    </tr>\n    <tr>\n      <td></td>\n      <td><strong>Sau khi camp GG đã spend</strong></td>\n      <td>Đánh giá sơ bộ các chỉ số:<br>• <strong>UA:</strong> mốc ROAS nào thích hợp để camp spend, ROAS trả về thực tế bao nhiêu, CPI, CTR thế nào → có khả thi để chạy không<br>• <strong>Monet:</strong> các chỉ số thế nào (Match FAN, Match rate, Show rate, CTR các Ad Units), đã hiện đủ ID ads chưa, các ad source gắn vào có vấn đề gì không<br>• <strong>In-game:</strong> retention, time chơi, session, crash...</td>\n    </tr>\n    <tr>\n      <td></td>\n      <td><strong>Kết thúc Week 1</strong></td>\n      <td>Báo cáo <strong>REPORT CHẠY TEST GAME</strong> trả lời: (1) Có khả thi để tiếp tục chạy test tuần 2 không? (2) Cần update thêm gì nữa không (Monet, in-game...)?</td>\n    </tr>\n    <tr>\n      <td><strong>Week 2</strong><br>(Budget <strong>$150</strong>)<br><em>Optimize để ROI âm &lt;30%</em></td>\n      <td><strong>UA</strong></td>\n      <td>1. Tối ưu camp: tăng ngân sách camp hiệu quả, off camp số tệ → đánh giá dạng creative nào win để tìm concept set cho camp mới.<br>2. Set up camp mới: test thêm dạng creative mới.<br>• Check in-game (Crash, Time chơi, Retention D1, Session/user) &amp; UA (CPI, Conversion rate).</td>\n    </tr>\n    <tr>\n      <td></td>\n      <td><strong>Monet &amp; In-game</strong></td>\n      <td>• Monet: Check match FAN đã tăng ổn định chưa, có biến động chỉ số không.<br>• In-game: So sánh biến động so với Week 1 &amp; check Conversion rate trên Store.</td>\n    </tr>\n    <tr>\n      <td></td>\n      <td><strong>Kết thúc Week 2</strong></td>\n      <td>Báo cáo <strong>REPORT CHẠY TEST GAME</strong> trả lời: <em>Game có khả năng chạy tiếp để lãi không?</em></td>\n    </tr>\n  </tbody>\n</table>\n\n<h4>III. Scale campaign — Phase 1 (Mục tiêu: camp spend và không lỗ)</h4>\n<p>Mục tiêu giai đoạn này phải scale camp lên mức to nhất có thể và không lỗ hoặc lỗ nhỏ. Thông thường scale lên mức spend <strong>$1k/day (không lỗ)</strong>. Nếu cảm thấy có thể đẩy hơn tới mốc <strong>$2k–5k/day</strong> lỗ nhẹ vẫn ok (<strong>ROI âm &lt;10%</strong>).</p>\n<ol>\n  <li>Tăng budget các camp trả ROAS tốt.</li>\n  <li>Set camp mới để test thêm creative.</li>\n  <li>Nhân bản các camp tốt.</li>\n  <li>Set camp localize (chọn các nước ROI cao): localize theo ngôn ngữ hoặc riêng theo từng country.</li>\n  <li>Tối ưu các camp hiện tại: thay creative low performance, set thêm ad group. Với các camp ROAS kém nhất → cân nhắc off camp hoặc tăng target ROAS nếu thấy camp vẫn có tiềm năng (spend hết ngân sách hằng ngày và ROI chưa âm).</li>\n  <li>Chú ý test thêm <strong>storekit</strong>.</li>\n</ol>\n\n<h4>III (tiếp). Scale campaign — Phase 2: Gắn Waterfall (3–7 ngày cho tới khi WTF tụt)</h4>\n<p><strong>Mục tiêu: Max scale và ROI to.</strong> Monet sẽ gắn waterfall → eCPM có thể tăng tới <strong>×1,5–2,5 lần</strong> trong giai đoạn này → tận dụng tối đa để scale chiếm top thị trường, mở rộng nguồn user organic. Có thể nói đây là cơ hội để game scale to nhất trong cả vòng đời.</p>\n<ul>\n  <li>Thường waterfall gắn vào gần cuối tuần để tận dụng thời điểm game thường tốt vào cuối tuần (double lợi thế) → cần chuẩn bị sẵn camp scale từ trước đó.</li>\n  <li>WTF thường đạt đỉnh <strong>2–3 ngày sau khi gắn</strong> (theo dõi sát theo giờ/ngày): <em>eCPM cao đỉnh + Match rate WTF đạt đỉnh</em>.</li>\n  <li><strong>Cụ thể cách scale theo ngày:</strong>\n    <ul>\n      <li><strong>Thứ 5:</strong> gắn WF. Nếu tối T5 thấy match rate WTF kha khá và eCPM cao hơn đáng kể → tăng budget ngay tối T5 hoặc chờ qua 12h đêm để reset budget vào ngày T6.</li>\n      <li><strong>Thứ 6 – Thứ 7:</strong> thường là giai đoạn đạt đỉnh. Con nào tiền về tốt, eCPM tăng vọt → apply budget Google suggest hoặc cao hơn nếu số trả về cực tốt.</li>\n      <li><strong>Chủ Nhật:</strong> có thể có dấu hiệu giảm dần (eCPM giảm / match rate waterfall giảm) → theo dõi sát để giảm kịp thời.</li>\n    </ul>\n  </li>\n</ul>\n\n<h4>IV. Duy trì campaign ổn định &amp; tối ưu ROI (Ưu tiên PROFIT)</h4>\n<p>Sau giai đoạn WTF đạt đỉnh thì thường match rate WTF, eCPM sẽ giảm về 1 mốc ổn định. Các con sau khi gắn WTF cần duy trì tối thiểu <strong>profit $100/ngày</strong>.</p>\n<ul>\n  <li>Thường ở giai đoạn này phải giảm budget về mốc game có thể lãi được (kể cả phải giảm 1 nửa ngân sách).</li>\n  <li>Camp nào tệ thì off luôn; thường xuyên review camp cũ và set camp mới test creative.</li>\n  <li>Để ý test <strong>storekit</strong> thường xuyên để CVR camp tăng → giảm CPI.</li>\n</ul>\n\n<hr>\n<h3>TAB 2: BENCHMARK THAM CHIẾU</h3>\n<p><strong>4 tiêu chí tổng quát đánh giá một sản phẩm ngon:</strong> (1) Spend ngon · (2) CPI rẻ · (3) ROAS ổn · (4) Monet tốt (eCPM, imp/AV ổn).</p>\n<table>\n  <thead><tr><th>Nhóm</th><th>Chỉ số / Hạng mục</th><th>Ngưỡng Benchmark tham chiếu</th></tr></thead>\n  <tbody>\n    <tr><td><strong>In-game</strong></td><td>Retention D1</td><td><strong>&gt; 15%</strong></td></tr>\n    <tr><td></td><td>Session / user</td><td><strong>&gt; 1</strong></td></tr>\n    <tr><td></td><td>Time per user</td><td><strong>&gt; 7 phút</strong> (tối thiểu)</td></tr>\n    <tr><td></td><td>Crash free</td><td><strong>&gt; 99%</strong></td></tr>\n    <tr><td><strong>UA</strong></td><td>CPI US (scale dưới $1k)</td><td><strong>&lt; $0.70</strong></td></tr>\n    <tr><td></td><td>CVR (Store)</td><td><strong>~3%</strong></td></tr>\n    <tr><td><strong>Monet — Match FAN</strong></td><td>Native Full / Open / Collapse / Banner</td><td><code>native_full</code>: <strong>~25–30%</strong> · <code>native_open</code>: <strong>40–50%</strong> · <code>native_collapse</code>: <strong>20%</strong> · <code>native_banner</code> (game ngang): <strong>&gt;40%</strong></td></tr>\n    <tr><td><strong>Monet — imp/AV</strong></td><td>Số lần hiển thị / Active View</td><td><code>native_open</code>: <strong>~2</strong> · <code>native_full</code>: <strong>~4</strong> · <code>native_collapse</code>: <strong>~3</strong> · <code>native_banner</code>: <strong>~10</strong></td></tr>\n    <tr><td><strong>Monet — CTR</strong></td><td>Tỷ lệ click theo Ad Unit</td><td><code>native_open</code>: <strong>~50%</strong> · <code>native_full</code>: <strong>~40%</strong> · <code>native_collapse</code>: <strong>~25%</strong> · <code>native_banner</code>: <strong>~1%</strong></td></tr>\n    <tr><td><strong>Monet — Showrate</strong></td><td>Tỷ lệ hiển thị thành công</td><td><code>native_open</code>: <strong>~65%</strong> · <code>native_full</code>: <strong>~45%</strong> · <code>native_collapse</code>: <strong>~40%</strong> · <code>native_banner</code>: <strong>~90%</strong> · <em>native_mrec ít tiền chỉ cần match và show ads</em></td></tr>\n    <tr><td><strong>Monet — eCPM US</strong></td><td>Mức tối thiểu tham chiếu</td><td><code>native_inter</code>: tối thiểu <strong>30 ($30)</strong></td></tr>\n  </tbody>\n</table>",
   "plain_text": "Quy trình test game/app Google Ads và Benchmark. I. Nhận game mới: nghiên cứu đối thủ (UA, Monet, In-game), test app, liên kết tài khoản, báo cấu hình Monetize, chuẩn bị ít nhất 20 link video YouTube. II. Set campaign test UA 2 tuần: Week 1 budget $150 (camp CPI $5 lấy ad_impression tối đa 2 ngày rồi tắt, set 2 camp ROAS Global $10/camp: 1 camp đối thủ nhiều view + 1 camp in-game). Week 2 budget $150 tối ưu ROI âm <30%. III. Scale Phase 1: spend $1k/day không lỗ, $2k-5k lỗ nhẹ ROI âm <10%. III Phase 2: gắn Waterfall (eCPM tăng x1,5-2,5), T5 gắn WF, T6-T7 đạt đỉnh, CN giảm dần. IV. Duy trì profit tối thiểu $100/ngày, test storekit thường xuyên. Benchmark: Retention D1 >15%, Session/user >1, Time per user >7 phút, Crash free >99%, CPI US <$0.7 khi scale dưới $1k, CVR ~3%, Match FAN native_full 25-30%, native_open 40-50%, native_collapse 20%, native_banner >40%, eCPM US native_inter tối thiểu 30.",
+  "sheets": [
+    {
+      "name": "Google ads",
+      "cols": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "col_widths": [
+        210,
+        175,
+        420,
+        220
+      ],
+      "rows": [
+        {
+          "type": "banner",
+          "cells": [
+            "GOOGLE ADS — QUY TRÌNH TEST & SCALE GAME / APP",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": "header",
+          "cells": [
+            "Giai đoạn / Mục",
+            "Hạng mục",
+            "Chi tiết thực hiện",
+            "Lưu ý / Báo cáo"
+          ]
+        },
+        {
+          "type": "section",
+          "cells": [
+            "I. Nhận game mới — Test game + Nghiên cứu thị trường",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "1. Nghiên cứu thị trường (Tìm và test các app đối thủ cùng dòng)",
+            "UA",
+            "• Đối thủ đang chạy kênh nào, chạy creative loại gì (playable ads hay video, fake hay in-game...), chạy concept ads nào\n• Mức độ scale ra sao\n• Đang chạy thị trường nào\n• Xem bộ storekit họ dùng có giống với in-game không",
+            "Lưu lại link creative thắng làm đầu vào brief"
+          ]
+        },
+        {
+          "cells": [
+            "",
+            "Monet",
+            "• Đối thủ đang gắn ads thế nào?\n• Gắn ads những mạng nào?\n• Format ads nào?\n• Đặt ads ra sao?",
+            "So sánh mật độ ads với app mình"
+          ]
+        },
+        {
+          "cells": [
+            "",
+            "In-game",
+            "• So sánh tính năng, feature của app họ so với mình\n• Họ có gì hay hơn mình cần học hỏi",
+            "Ghi chú gap tính năng cho PO/Dev"
+          ]
+        },
+        {
+          "cells": [
+            "2. Test app của mình",
+            "QA sản phẩm & ads",
+            "• Test tính năng: xem có bị giật/lag không, cần bổ sung tính năng gì không\n• Test ads: xem hiện đủ ads chưa, có giống kịch bản quảng cáo đã đưa ra không",
+            "Chưa đạt ads/crash -> báo fix trước khi chạy"
+          ]
+        },
+        {
+          "cells": [
+            "3. Liên kết các tài khoản",
+            "Firebase, GG, AppsFlyer...",
+            "Báo share các tài khoản Firebase, GA4, Google Ads, AppsFlyer...",
+            "Xem chi tiết từng bước tại BS2"
+          ]
+        },
+        {
+          "cells": [
+            "4. Báo cấu hình Monetize",
+            "Ad Networks",
+            "Nhận app xong thì báo cấu hình đầy đủ các mạng quảng cáo (Meta...)",
+            "Đảm bảo đã gắn đủ placement"
+          ]
+        },
+        {
+          "cells": [
+            "5. Chuẩn bị tài nguyên UA",
+            "Creative Video",
+            "Ít nhất 20 link video YouTube để set up 2 campaign test trên GG ads",
+            "Phân rõ nhóm đối thủ nhiều view vs in-game"
+          ]
+        },
+        {
+          "type": "section",
+          "cells": [
+            "II. Set campaign test UA (2 tuần) — Mục tiêu: làm cho camp spend để có data",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": "subsection",
+          "cells": [
+            "Week 1 — Budget $150 (Bằng mọi cách phải làm cho camp ROAS spend để có số liệu đánh giá)",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "Camp lấy data",
+            "Set camp CPI, budget $5",
+            "Set campaign để lấy event ad_impression → Khi camp spend, thường xuyên xem trên Firebase đã hiện event chưa → Khi đã hiện rồi thì off camp CPI luôn",
+            "Tối đa 2 ngày phải hiện event → Nếu chưa hiện, báo lại"
+          ]
+        },
+        {
+          "cells": [
+            "Camp test chính",
+            "Set camp ROAS (7 days test)",
+            "• Bắt đầu với 2 camp test, budget mỗi camp $10, set camp Global (3–5 ngày đầu giữ tổng tiêu $20/day để có dữ liệu)\n• Nên set 1 camp đối thủ nhiều view, 1 camp in-game",
+            "Sau 3 ngày không chạy → nhân camp, hạ target ROAS, hạ conversion window"
+          ]
+        },
+        {
+          "cells": [
+            "Đánh giá sơ bộ",
+            "Sau khi camp GG đã spend",
+            "• UA: mốc ROAS nào thích hợp để spend, ROAS thực tế, CPI, CTR → có khả thi không?\n• Monet: Match FAN, Match rate, Show rate, CTR các Ad Units, đã hiện đủ ID ads chưa?\n• In-game: retention, time chơi, session, crash...",
+            "Kiểm tra chéo UA × Monet × In-game"
+          ]
+        },
+        {
+          "cells": [
+            "Chốt Week 1",
+            "Báo cáo tuần 1",
+            "Trả lời 2 câu hỏi:\n1. Có khả thi để tiếp tục chạy test thêm tuần thứ 2 không?\n2. Để chạy test tiếp tuần 2 thì cần update thêm gì (Monet, in-game...)?",
+            "REPORT CHẠY TEST GAME (có thể bỏ week 1)"
+          ]
+        },
+        {
+          "type": "subsection",
+          "cells": [
+            "Week 2 — Budget $150 (Optimize để ROI âm < 30%)",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "UA",
+            "1. Tối ưu camp\n2. Set up camp mới",
+            "• Tăng ngân sách camp hiệu quả, off các camp số tệ → đánh giá dạng creative nào win để tìm concept cho camp mới\n• Test thêm dạng creative mới",
+            "Check: CPI, Conversion rate, Crash, Time chơi, Retention D1, Session/user"
+          ]
+        },
+        {
+          "cells": [
+            "Monet & In-game",
+            "Theo dõi biến động",
+            "• Monet: Check match FAN đã tăng ổn định chưa, có biến động không\n• In-game: So sánh biến động so với Week 1 & check CVR trên Store",
+            "Đối chiếu tab Benchmark"
+          ]
+        },
+        {
+          "cells": [
+            "Chốt Week 2",
+            "Báo cáo tuần 2",
+            "Đưa ra report trả lời câu hỏi:\nGame có khả năng chạy tiếp để lãi không?",
+            "REPORT CHẠY TEST GAME"
+          ]
+        },
+        {
+          "type": "section",
+          "cells": [
+            "III. Scale campaign — Phase 1 (Mục tiêu: camp spend và không lỗ)",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "Ngân sách mục tiêu",
+            "Scale Volume an toàn",
+            "Thông thường scale lên spend $1k/day (không lỗ). Nếu đẩy tốt tới mốc $2k–5k/day lỗ nhẹ vẫn ok (ROI âm < 10%)",
+            "Ưu tiên giữ ROAS quanh mốc hòa vốn"
+          ]
+        },
+        {
+          "cells": [
+            "Hành động scale",
+            "5 đầu việc chính",
+            "1. Tăng budget các camp trả ROAS tốt\n2. Set camp mới để test thêm creative\n3. Nhân bản các camp tốt\n4. Set camp localize (nước ROI cao): theo ngôn ngữ / theo country\n5. Thay creative low performance, set thêm ad group; camp kém -> off hoặc tăng target ROAS nếu còn tiềm năng",
+            "Chú ý test thêm storekit để tăng CVR"
+          ]
+        },
+        {
+          "type": "section",
+          "cells": [
+            "III (tiếp). Scale campaign — Phase 2: Gắn Waterfall (3–7 ngày) — Max Scale & ROI to",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "Cơ hội vàng",
+            "Đỉnh sóng Waterfall",
+            "Monet sẽ gắn waterfall → eCPM có thể tăng ×1,5–2,5 lần → Tận dụng tối đa scale chiếm top thị trường & kéo thêm organic. Thường gắn gần cuối tuần để tận dụng double lợi thế.",
+            "WTF thường đạt đỉnh 2–3 ngày sau khi gắn (eCPM + Match rate đỉnh)"
+          ]
+        },
+        {
+          "cells": [
+            "Thứ 5",
+            "Gắn WF",
+            "Nếu tối T5 thấy match rate WTF kha khá và eCPM WTF cao hơn đáng kể → tăng budget ngay tối T5 hoặc chờ qua 12h đêm để reset budget vào T6",
+            "Theo dõi sát theo giờ/ngày"
+          ]
+        },
+        {
+          "cells": [
+            "Thứ 6 – Thứ 7",
+            "Đạt đỉnh sóng",
+            "Con nào thấy tiền về tốt, eCPM tăng vọt → Cân nhắc apply budget GG suggest hoặc cao hơn nếu số trả về cực tốt",
+            "Cơ hội scale to nhất vòng đời game"
+          ]
+        },
+        {
+          "cells": [
+            "Chủ Nhật",
+            "Hạ nhiệt dần",
+            "Có thể có dấu hiệu giảm dần (eCPM giảm / match rate waterfall giảm) → theo dõi sát để giảm budget kịp thời",
+            "Tránh hụt lãi khi WTF tụt"
+          ]
+        },
+        {
+          "type": "section",
+          "cells": [
+            "IV. Duy trì campaign ổn định & tối ưu ROI (Ưu tiên PROFIT)",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "Mục tiêu lợi nhuận",
+            "Profit ≥ $100/ngày",
+            "• Sau đỉnh WTF, giảm budget về mốc game có thể lãi được (kể cả phải giảm một nửa ngân sách)\n• Camp nào tệ thì off luôn; review camp cũ & test creative mới liên tục\n• Test storekit thường xuyên để CVR tăng => giảm CPI",
+            "Chốt lợi nhuận bền vững"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Benchmark",
+      "cols": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "col_widths": [
+        150,
+        210,
+        360,
+        230
+      ],
+      "rows": [
+        {
+          "type": "banner",
+          "cells": [
+            "BẢNG BENCHMARK THAM CHIẾU (IN-GAME / UA / MONET)",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "type": "header",
+          "cells": [
+            "Nhóm",
+            "Chỉ số",
+            "Ngưỡng Benchmark",
+            "Ý nghĩa nhanh cho UA"
+          ]
+        },
+        {
+          "type": "subsection",
+          "cells": [
+            "4 tiêu chí tổng quát đánh giá game/app ngon: (1) Spend ngon · (2) CPI rẻ · (3) ROAS ổn · (4) Monet tốt (eCPM, imp/AV ổn)",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "In-game",
+            "Retention D1",
+            "> 15%",
+            "Tỷ lệ user quay lại ngày hôm sau"
+          ]
+        },
+        {
+          "cells": [
+            "In-game",
+            "Session / user",
+            "> 1",
+            "Số phiên mở app trung bình mỗi user"
+          ]
+        },
+        {
+          "cells": [
+            "In-game",
+            "Time per user",
+            "> 7 min (tối thiểu)",
+            "Thời lượng chơi/sử dụng đủ sâu để hiện ads"
+          ]
+        },
+        {
+          "cells": [
+            "In-game",
+            "Crash free",
+            "> 99%",
+            "Độ ổn định kỹ thuật — tránh tụt đánh giá"
+          ]
+        },
+        {
+          "type": "section",
+          "cells": [
+            "UA",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "UA",
+            "CPI US (scale < $1k)",
+            "< $0.70",
+            "Mức giá cài đặt tham chiếu tại thị trường Mỹ"
+          ]
+        },
+        {
+          "cells": [
+            "UA",
+            "CVR (Store)",
+            "~3%",
+            "Tỷ lệ bấm tải sau khi xem trang Store"
+          ]
+        },
+        {
+          "type": "section",
+          "cells": [
+            "Monet — Ad Units",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "cells": [
+            "Monet · Match FAN",
+            "native_full",
+            "~25–30%",
+            "Tỷ lệ khớp quảng cáo Meta Audience Network"
+          ]
+        },
+        {
+          "cells": [
+            "Monet · Match FAN",
+            "native_open",
+            "40–50%",
+            "Native ngay lúc mở app"
+          ]
+        },
+        {
+          "cells": [
+            "Monet · Match FAN",
+            "native_collapse",
+            "20%",
+            "Native thu gọn"
+          ]
+        },
+        {
+          "cells": [
+            "Monet · Match FAN",
+            "native_banner (game ngang)",
+            "> 40%",
+            "Dành cho bố cục game ngang"
+          ]
+        },
+        {
+          "cells": [
+            "Monet · imp/AV",
+            "native_open / full / collapse / banner",
+            "open: ~2 · full: ~4 · collapse: ~3 · banner: ~10",
+            "Số lượt hiển thị trên mỗi Active View"
+          ]
+        },
+        {
+          "cells": [
+            "Monet · CTR",
+            "native_open / full / collapse / banner",
+            "open: ~50% · full: ~40% · collapse: ~25% · banner: ~1%",
+            "CTR tham chiếu từng format quảng cáo"
+          ]
+        },
+        {
+          "cells": [
+            "Monet · Showrate",
+            "native_open / full / collapse / banner",
+            "open: ~65% · full: ~45% · collapse: ~40% · banner: ~90%",
+            "native_mrec ít tiền chỉ cần match & show ads"
+          ]
+        },
+        {
+          "cells": [
+            "Monet · eCPM US",
+            "native_inter (tối thiểu)",
+            "≥ $30 (30)",
+            "Sàn doanh thu quảng cáo US để tính bid UA"
+          ]
+        }
+      ]
+    }
+  ],
   "guide": {
     "id": 36,
     "module_id": 8,

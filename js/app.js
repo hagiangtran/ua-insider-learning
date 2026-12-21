@@ -336,7 +336,7 @@
       renderDashboard();
     }
 
-    els.mainContent.classList.toggle('wide', currentView !== 'lesson');
+    els.mainContent.classList.toggle('wide', currentView !== 'lesson' || (currentLessonId && LESSON_MAP.get(currentLessonId) && (LESSON_MAP.get(currentLessonId).slides || LESSON_MAP.get(currentLessonId).sheets)));
     els.tocPanel.classList.toggle('visible', currentView === 'lesson');
     applyPreferences();
     renderSidebar();
@@ -584,6 +584,10 @@
 
     els.mainContent.innerHTML = html;
 
+    // Bind native-like Slides Viewer (BS2) or Sheets Workbook (BS3)
+    if (lesson.slides) bindSlidesViewer(lesson, `<article class="orig-content">${enrichedBody}</article>`);
+    if (lesson.sheets) bindSheetsViewer(lesson);
+
     document.getElementById('heroStartBtn').addEventListener('click', () => navigate(`lesson-${nextLesson.id}`));
     document.getElementById('continueBtn').addEventListener('click', () => navigate(`lesson-${nextLesson.id}`));
     document.getElementById('heroVeTrackBtn').addEventListener('click', () => navigate('lesson-13'));
@@ -735,8 +739,283 @@
   }
 
   // ==========================================================================
-  // LESSON VIEW
+  // NATIVE-LIKE SLIDES VIEWER (BS2) & SHEETS WORKBOOK (BS3)
   // ==========================================================================
+  function renderSlidesViewerHtml(lesson) {
+    const slides = lesson.slides || [];
+    const thumbs = slides.map((s, i) => `
+      <button type="button" class="sv-thumb ${i === 0 ? 'active' : ''}" data-slide-idx="${i}" title="Slide ${s.num}: ${escapeHtml(s.title)}">
+        <span class="sv-thumb-num">${String(s.num).padStart(2, '0')}</span>
+        ${s.img && s.num > 1
+          ? `<img src="${escapeHtml(s.img)}" alt="Slide ${s.num}" loading="lazy">`
+          : `<div class="sv-thumb-cover">GG ads</div>`}
+      </button>
+    `).join('');
+
+    return `
+      <div class="slides-viewer" id="slidesViewer">
+        <div class="sv-topbar">
+          <div class="sv-brand">
+            <span class="sv-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#f4b400"/><rect x="6.5" y="8" width="11" height="8" rx="1" fill="#fff"/></svg>
+            </span>
+            <div>
+              <div class="sv-doc-title">Set up chạy Google Ads</div>
+              <div class="sv-doc-sub">${slides.length} slide · Dùng phím ← / → để chuyển trang · Bấm ảnh để phóng to 1:1</div>
+            </div>
+          </div>
+          <div class="sv-actions">
+            <span class="sv-counter" id="svCounter">01 / ${String(slides.length).padStart(2, '0')}</span>
+            <button type="button" class="sv-btn" id="svToggleScroll">Cuộn dọc</button>
+            <button type="button" class="sv-btn" id="svFullscreen">Toàn màn hình</button>
+            ${lesson.url ? `<a class="sv-btn sv-btn-accent" href="${escapeHtml(lesson.url)}" target="_blank" rel="noopener">Slides gốc ↗</a>` : ''}
+          </div>
+        </div>
+
+        <div class="sv-stage-wrap" id="svStageWrap">
+          <button type="button" class="sv-nav sv-prev" id="svPrev" aria-label="Slide trước">‹</button>
+          <div class="sv-slide-canvas" id="svCanvas"></div>
+          <button type="button" class="sv-nav sv-next" id="svNext" aria-label="Slide tiếp theo">›</button>
+        </div>
+
+        <div class="sv-notes-bar" id="svNotesBar"></div>
+
+        <div class="sv-filmstrip" id="svFilmstrip" role="tablist" aria-label="Danh sách 16 slide">
+          ${thumbs}
+        </div>
+      </div>
+      <div id="svScrollFallback" style="display:none;"></div>
+    `;
+  }
+
+  function bindSlidesViewer(lesson, fallbackHtml) {
+    const slides = lesson.slides || [];
+    const viewer = document.getElementById('slidesViewer');
+    if (!viewer || !slides.length) return;
+    const canvas = document.getElementById('svCanvas');
+    const counter = document.getElementById('svCounter');
+    const notesBar = document.getElementById('svNotesBar');
+    const filmstrip = document.getElementById('svFilmstrip');
+    const prevBtn = document.getElementById('svPrev');
+    const nextBtn = document.getElementById('svNext');
+    const scrollFallback = document.getElementById('svScrollFallback');
+    const toggleScrollBtn = document.getElementById('svToggleScroll');
+    const fsBtn = document.getElementById('svFullscreen');
+
+    let idx = 0;
+    let isScrollMode = false;
+
+    function showSlide(newIdx) {
+      idx = Math.max(0, Math.min(slides.length - 1, newIdx));
+      const s = slides[idx];
+      counter.textContent = `${String(s.num).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+      prevBtn.disabled = idx === 0;
+      nextBtn.disabled = idx === slides.length - 1;
+
+      if (s.num === 1) {
+        canvas.innerHTML = `
+          <div class="sv-cover-slide">
+            <div class="sv-cover-kicker">GOOGLE ADS · SETUP PLAYBOOK</div>
+            <div class="sv-cover-title">Set up chạy Google Ads</div>
+            <div class="sv-cover-sub">${escapeHtml(s.text)}</div>
+            <div class="sv-cover-pill">16 slide hướng dẫn từng bước →</div>
+          </div>
+        `;
+      } else {
+        canvas.innerHTML = `
+          <div class="sv-content-slide">
+            <div class="sv-slide-head">
+              <span class="sv-slide-num-tag">SLIDE ${String(s.num).padStart(2, '0')}</span>
+              <div class="sv-slide-title">${escapeHtml(s.title)}</div>
+              <div class="sv-slide-text">${escapeHtml(s.text).replace(/\n/g, '<br>')}</div>
+            </div>
+            <div class="sv-slide-img-wrap">
+              <img src="${escapeHtml(s.img)}" alt="Slide ${s.num}: ${escapeHtml(s.title)}" id="svActiveImg" title="Bấm để phóng to 1:1">
+            </div>
+          </div>
+        `;
+        const activeImg = document.getElementById('svActiveImg');
+        if (activeImg) activeImg.addEventListener('click', () => openLightbox(s.img, `Slide ${s.num}: ${s.title}`));
+      }
+
+      notesBar.innerHTML = `
+        <span class="sv-note-tag">GÓC NHÌN UA MARKETER</span>
+        <span class="sv-note-text">${escapeHtml(s.note)}</span>
+      `;
+
+      filmstrip.querySelectorAll('.sv-thumb').forEach((t, ti) => {
+        const active = ti === idx;
+        t.classList.toggle('active', active);
+        if (active) t.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      });
+    }
+
+    prevBtn.addEventListener('click', () => showSlide(idx - 1));
+    nextBtn.addEventListener('click', () => showSlide(idx + 1));
+    filmstrip.querySelectorAll('.sv-thumb').forEach(btn => {
+      btn.addEventListener('click', () => showSlide(Number(btn.dataset.slideIdx)));
+    });
+
+    toggleScrollBtn.addEventListener('click', () => {
+      isScrollMode = !isScrollMode;
+      if (isScrollMode) {
+        scrollFallback.innerHTML = fallbackHtml;
+        scrollFallback.style.display = 'block';
+        document.getElementById('svStageWrap').style.display = 'none';
+        notesBar.style.display = 'none';
+        filmstrip.style.display = 'none';
+        toggleScrollBtn.textContent = 'Xem dạng Slide';
+        scrollFallback.querySelectorAll('.orig-figure img').forEach(img => {
+          img.addEventListener('click', () => openLightbox(img.src, img.alt));
+        });
+      } else {
+        scrollFallback.style.display = 'none';
+        document.getElementById('svStageWrap').style.display = '';
+        notesBar.style.display = '';
+        filmstrip.style.display = '';
+        toggleScrollBtn.textContent = 'Cuộn dọc';
+      }
+    });
+
+    fsBtn.addEventListener('click', () => {
+      if (document.fullscreenElement) document.exitFullscreen();
+      else viewer.requestFullscreen?.();
+    });
+
+    // Keyboard arrow navigation when on BS2 slide mode
+    if (window.__bs2KeyHandler) document.removeEventListener('keydown', window.__bs2KeyHandler);
+    window.__bs2KeyHandler = e => {
+      if (currentLessonId !== lesson.id || isScrollMode) return;
+      if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return;
+      if (els.lightbox.classList.contains('open')) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); showSlide(idx + 1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); showSlide(idx - 1); }
+    };
+    document.addEventListener('keydown', window.__bs2KeyHandler);
+
+    showSlide(0);
+  }
+
+  function renderSheetsViewerHtml(lesson) {
+    const sheets = lesson.sheets || [];
+    const tabs = sheets.map((sh, i) => `
+      <button type="button" class="sh-tab ${i === 0 ? 'active' : ''}" data-sheet-idx="${i}">
+        <span class="sh-tab-dot"></span>${escapeHtml(sh.name)}
+      </button>
+    `).join('');
+
+    return `
+      <div class="sheets-viewer" id="sheetsViewer">
+        <div class="sh-topbar">
+          <div class="sh-brand">
+            <span class="sh-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="3" width="18" height="18" rx="2.5" fill="#0f9d58"/><path d="M7 9h10M7 13h10M7 17h10M11 6v12" stroke="#fff" stroke-width="1.5"/></svg>
+            </span>
+            <div>
+              <div class="sh-doc-title">Quy trình test game/app</div>
+              <div class="sh-doc-sub">${sheets.length} sheet · Bấm bất kỳ ô nào để xem nội dung đầy đủ trên thanh fx</div>
+            </div>
+          </div>
+          <div class="sh-actions">
+            <input type="text" class="sh-search" id="shSearch" placeholder="Lọc dòng trong sheet...">
+            ${lesson.url ? `<a class="sv-btn sh-btn-accent" href="${escapeHtml(lesson.url)}" target="_blank" rel="noopener">Sheets gốc ↗</a>` : ''}
+          </div>
+        </div>
+
+        <div class="sh-fx-bar">
+          <span class="sh-cell-ref" id="shCellRef">A1</span>
+          <span class="sh-fx-label">fx</span>
+          <div class="sh-fx-value" id="shFxValue">Bấm vào một ô bất kỳ để xem nội dung chi tiết tại đây.</div>
+        </div>
+
+        <div class="sh-grid-scroll" id="shGridScroll" tabindex="0" role="region" aria-label="Bảng tính Google Sheets"></div>
+
+        <div class="sh-tabs-bar" role="tablist" aria-label="Các trang tính">
+          <span class="sh-tabs-plus" aria-hidden="true">≡</span>
+          ${tabs}
+        </div>
+      </div>
+    `;
+  }
+
+  function bindSheetsViewer(lesson) {
+    const sheets = lesson.sheets || [];
+    const viewer = document.getElementById('sheetsViewer');
+    if (!viewer || !sheets.length) return;
+    const gridScroll = document.getElementById('shGridScroll');
+    const cellRef = document.getElementById('shCellRef');
+    const fxVal = document.getElementById('shFxValue');
+    const searchEl = document.getElementById('shSearch');
+
+    let activeSheetIdx = 0;
+    let query = '';
+
+    function renderGrid() {
+      const sh = sheets[activeSheetIdx];
+      const q = query.trim().toLowerCase();
+      const colHeads = sh.cols.map((c, ci) =>
+        `<th class="sh-col-hdr" style="min-width:${sh.col_widths[ci] || 180}px;">${c}</th>`
+      ).join('');
+
+      let bodyRows = '';
+      sh.rows.forEach((r, ri) => {
+        const joined = r.cells.join(' ').toLowerCase();
+        if (q && r.type !== 'banner' && r.type !== 'header' && !joined.includes(q)) return;
+        const rowNum = ri + 1;
+        if (r.type === 'banner' || r.type === 'section' || r.type === 'subsection') {
+          const cls = `sh-row-${r.type}`;
+          bodyRows += `<tr class="${cls}">
+            <th class="sh-row-hdr">${rowNum}</th>
+            <td colspan="${sh.cols.length}" class="sh-merged-cell" data-ref="A${rowNum}">${escapeHtml(r.cells[0])}</td>
+          </tr>`;
+        } else {
+          const rCls = r.type === 'header' ? 'sh-row-header' : '';
+          const tds = r.cells.map((val, ci) => {
+            const ref = `${sh.cols[ci]}${rowNum}`;
+            return `<td data-ref="${ref}" class="sh-cell">${escapeHtml(val).replace(/\n/g, '<br>')}</td>`;
+          }).join('');
+          bodyRows += `<tr class="${rCls}"><th class="sh-row-hdr">${rowNum}</th>${tds}</tr>`;
+        }
+      });
+
+      gridScroll.innerHTML = `
+        <table class="sh-table">
+          <thead><tr><th class="sh-corner"></th>${colHeads}</tr></thead>
+          <tbody>${bodyRows}</tbody>
+        </table>
+      `;
+
+      gridScroll.querySelectorAll('td[data-ref]').forEach(td => {
+        td.addEventListener('click', () => {
+          gridScroll.querySelectorAll('.sh-selected').forEach(x => x.classList.remove('sh-selected'));
+          td.classList.add('sh-selected');
+          cellRef.textContent = td.dataset.ref;
+          fxVal.textContent = td.innerText.trim() || '(ô trống)';
+        });
+      });
+
+      const firstCell = gridScroll.querySelector('td[data-ref]');
+      if (firstCell) {
+        cellRef.textContent = firstCell.dataset.ref;
+        fxVal.textContent = firstCell.innerText.trim();
+      }
+    }
+
+    viewer.querySelectorAll('.sh-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeSheetIdx = Number(btn.dataset.sheetIdx);
+        viewer.querySelectorAll('.sh-tab').forEach(b => b.classList.toggle('active', b === btn));
+        renderGrid();
+      });
+    });
+
+    searchEl.addEventListener('input', e => {
+      query = e.target.value;
+      renderGrid();
+    });
+
+    renderGrid();
+  }
   function renderLesson(lesson) {
     const mod = MODULES.find(m => m.id === lesson.module_id);
     const g = lesson.guide;
@@ -821,14 +1100,16 @@
 
       <div class="orig-layer-wrap">
         <div class="layer-divider">
-          <span class="layer-pill-orig">${ICONS.fileText}<span>${lesson.is_bonus ? 'Nội dung tài liệu bổ sung (nguyên văn)' : 'Nội dung gốc — Long Phan | UA Insider'}</span></span>
+          <span class="layer-pill-orig">${ICONS.fileText}<span>${lesson.slides ? 'Trình chiếu Google Slides gốc (16 slide tương tác)' : (lesson.sheets ? 'Bảng tính Google Sheets gốc (2 sheet tương tác)' : (lesson.is_bonus ? 'Nội dung tài liệu bổ sung (nguyên văn)' : 'Nội dung gốc — Long Phan | UA Insider'))}</span></span>
         </div>
-        <article class="orig-content" id="origArticle">
-          ${enrichedBody}
-        </article>
+        ${lesson.slides
+          ? renderSlidesViewerHtml(lesson)
+          : (lesson.sheets
+            ? renderSheetsViewerHtml(lesson)
+            : `<article class="orig-content" id="origArticle">${enrichedBody}</article>`)}
         <div class="source-note">
           <span>Nguồn: <strong>${escapeHtml(lesson.title)}</strong> — ${escapeHtml(lesson.author)} (${escapeHtml(lesson.date)})</span>
-          ${lesson.url ? `<a href="${escapeHtml(lesson.url)}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:3px;">Mở bài gốc trên Substack ${ICONS.arrowUpRight}</a>` : `<span>Tài liệu ngoài series #1–#33</span>`}
+          ${lesson.url ? `<a href="${escapeHtml(lesson.url)}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:3px;">Mở tài liệu gốc ${ICONS.arrowUpRight}</a>` : `<span>Tài liệu ngoài series #1–#33</span>`}
         </div>
       </div>
 
@@ -917,6 +1198,10 @@
     `;
 
     els.mainContent.innerHTML = html;
+
+    // Bind native-like Slides Viewer (BS2) or Sheets Workbook (BS3)
+    if (lesson.slides) bindSlidesViewer(lesson, `<article class="orig-content">${enrichedBody}</article>`);
+    if (lesson.sheets) bindSheetsViewer(lesson);
 
     // Build Table of Contents
     const fullToc = [
