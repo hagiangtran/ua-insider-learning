@@ -5,8 +5,17 @@
     "category": "Nền tảng",
     "def": "Hoạt động kéo người dùng mới tải và sử dụng ứng dụng/game mobile (chủ yếu qua quảng cáo trả phí như Facebook, TikTok, Google, AppLovin...).",
     "ua": "Đây chính là nghề bạn đang chuyển sang: quản lý ngân sách, chọn kênh, đọc chỉ số (CPI, ROAS, LTV) và đặt hàng creative để kéo đúng người dùng sinh lời — giống như quản lý toàn bộ phễu tăng trưởng của một kênh YouTube lớn.",
-    "aliases": ["User Acquisition"],
-    "lessons": [1, 2, 3, 20, 22, 28]
+    "aliases": [
+      "User Acquisition"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      20,
+      22,
+      28
+    ]
   },
   {
     "term": "CPI",
@@ -14,8 +23,18 @@
     "category": "Chỉ số",
     "def": "Chi phí trung bình để có được 1 lượt cài đặt app. Công thức: Tổng tiền quảng cáo ÷ Số lượt cài đặt.",
     "ua": "Giống 'giá vốn để có 1 người đăng ký mới'. Là UA Marketer, bạn không chỉ săn CPI rẻ mà luôn phải đối chiếu CPI với chất lượng user (Retention, LTV) để tránh kéo về người dùng tải xong xóa.",
-    "aliases": ["Cost Per Install"],
-    "lessons": [2, 3, 5, 6, 12, 22, 33]
+    "aliases": [
+      "Cost Per Install"
+    ],
+    "lessons": [
+      2,
+      3,
+      5,
+      6,
+      12,
+      22,
+      33
+    ]
   },
   {
     "term": "CPM",
@@ -23,8 +42,15 @@
     "category": "Chỉ số",
     "def": "Số tiền nhà quảng cáo phải trả cho mỗi 1.000 lần quảng cáo được hiển thị trên màn hình người dùng.",
     "ua": "Theo dõi CPM giúp bạn đọc 'độ cạnh tranh đấu giá' và sức khỏe tài khoản. Nếu CPM tăng vọt bất thường, cần kiểm tra ngay target thị trường, tần suất lặp (Frequency) hoặc chất lượng creative.",
-    "aliases": ["Cost Per Mille"],
-    "lessons": [8, 12, 19, 27]
+    "aliases": [
+      "Cost Per Mille"
+    ],
+    "lessons": [
+      8,
+      12,
+      19,
+      27
+    ]
   },
   {
     "term": "CTR",
@@ -32,8 +58,17 @@
     "category": "Chỉ số",
     "def": "Tỷ lệ người bấm vào quảng cáo sau khi nhìn thấy nó. Công thức: (Số lượt Click ÷ Số lượt hiển thị) × 100%.",
     "ua": "Y hệt CTR thumbnail trên YouTube! Dùng CTR để chẩn đoán sức hút phần mở đầu: CTR thấp nghĩa là bạn cần viết brief cho team editor thử hook/góc tiếp cận mới thay vì đổ thêm tiền chạy.",
-    "aliases": ["Click-Through Rate"],
-    "lessons": [8, 15, 17, 18, 21, 33]
+    "aliases": [
+      "Click-Through Rate"
+    ],
+    "lessons": [
+      8,
+      15,
+      17,
+      18,
+      21,
+      33
+    ]
   },
   {
     "term": "CVR",
@@ -41,8 +76,16 @@
     "category": "Chỉ số",
     "def": "Tỷ lệ chuyển đổi từ bước này sang bước tiếp theo (ví dụ: từ Click sang Install trên Store, hoặc từ dùng thử miễn phí sang trả tiền).",
     "ua": "Nếu CTR cao mà CVR thấp, thường do 'clickbait' (ad hứa một đằng, Store/app một nẻo) giống thumbnail lừa click trên YouTube. Bạn cần đồng bộ lại brief creative với trang ASO/Store.",
-    "aliases": ["Conversion Rate"],
-    "lessons": [8, 26, 27, 30, 33]
+    "aliases": [
+      "Conversion Rate"
+    ],
+    "lessons": [
+      8,
+      26,
+      27,
+      30,
+      33
+    ]
   },
   {
     "term": "IPM",
@@ -50,8 +93,16 @@
     "category": "Chỉ số",
     "def": "Số lượt cài đặt app thu được trên mỗi 1.000 lần quảng cáo hiển thị. Công thức: (Số Install ÷ Số Impression) × 1.000 (hoặc CTR × CVR × 1.000).",
     "ua": "Chỉ số quyền lực nhất để UA Marketer chấm điểm hiệu quả creative! IPM cao giúp bạn thắng phiên đấu giá quảng cáo ngay cả khi ngân sách nhỏ hơn đối thủ.",
-    "aliases": ["Installs Per Mille"],
-    "lessons": [12, 16, 18, 21, 23]
+    "aliases": [
+      "Installs Per Mille"
+    ],
+    "lessons": [
+      12,
+      16,
+      18,
+      21,
+      23
+    ]
   },
   {
     "term": "ROAS",
@@ -59,8 +110,18 @@
     "category": "Chỉ số",
     "def": "Tỷ lệ doanh thu thu về trên mỗi đồng chi cho quảng cáo. Công thức: (Doanh thu ÷ Chi phí quảng cáo) × 100%. Ví dụ ROAS 120% nghĩa là bỏ 100đ thu về 120đ.",
     "ua": "Thước đo sống còn quyết định tăng tiền (Scale) hay tắt campaign (Kill)! Luôn theo dõi ROAS theo mốc ngày (D0, D7, D30) để không cắt nhầm chiến dịch có lãi dài hạn.",
-    "aliases": ["Return On Ad Spend"],
-    "lessons": [2, 6, 11, 14, 19, 25, 33]
+    "aliases": [
+      "Return On Ad Spend"
+    ],
+    "lessons": [
+      2,
+      6,
+      11,
+      14,
+      19,
+      25,
+      33
+    ]
   },
   {
     "term": "LTV",
@@ -68,8 +129,19 @@
     "category": "Chỉ số",
     "def": "Tổng số tiền trung bình một người dùng mang lại cho app trong suốt khoảng thời gian họ còn sử dụng app (tính từ lúc cài đến khi bỏ app).",
     "ua": "Trần chi tiêu của bạn! Biết LTV giúp UA Marketer xác định được mình được phép trả CPI tối đa bao nhiêu để vẫn có lãi khi scale ngân sách.",
-    "aliases": ["Lifetime Value", "CLV"],
-    "lessons": [6, 11, 12, 22, 23, 27, 33]
+    "aliases": [
+      "Lifetime Value",
+      "CLV"
+    ],
+    "lessons": [
+      6,
+      11,
+      12,
+      22,
+      23,
+      27,
+      33
+    ]
   },
   {
     "term": "CAC",
@@ -77,8 +149,14 @@
     "category": "Chỉ số",
     "def": "Tổng chi phí bỏ ra để có được một khách hàng/người dùng thực sự (bao gồm tiền quảng cáo và các chi phí thu hút liên quan). Điều kiện sống sót: LTV > CAC.",
     "ua": "Dùng để báo cáo hiệu quả kinh doanh với Lead/Founder. Nếu LTV thấp hơn CAC, bạn phải tối ưu lại creative, kênh hoặc phối hợp team Product/Monetization trước khi scale.",
-    "aliases": ["Customer Acquisition Cost"],
-    "lessons": [22, 28, 33]
+    "aliases": [
+      "Customer Acquisition Cost"
+    ],
+    "lessons": [
+      22,
+      28,
+      33
+    ]
   },
   {
     "term": "ARPU",
@@ -86,8 +164,14 @@
     "category": "Chỉ số",
     "def": "Doanh thu trung bình trên mỗi người dùng trong một khoảng thời gian nhất định. Công thức: Tổng doanh thu ÷ Tổng số người dùng.",
     "ua": "Giúp bạn ước lượng nhanh doanh thu trên đầu người để so sánh hiệu quả giữa các quốc gia (Geo) hoặc giữa các chiến dịch UA khác nhau.",
-    "aliases": ["Average Revenue Per User"],
-    "lessons": [11, 27, 33]
+    "aliases": [
+      "Average Revenue Per User"
+    ],
+    "lessons": [
+      11,
+      27,
+      33
+    ]
   },
   {
     "term": "ARPDAU",
@@ -96,7 +180,11 @@
     "def": "Doanh thu trung bình mà mỗi người dùng hoạt động hằng ngày (DAU) mang lại trong 1 ngày. Công thức: Doanh thu trong ngày ÷ Số DAU.",
     "ua": "Tương tự RPM mỗi ngày của kênh YouTube. Khi team Monetization tối ưu tăng ARPDAU, trần bid của UA Marketer lập tức được nâng lên để mua thêm user.",
     "aliases": [],
-    "lessons": [11, 12, 27]
+    "lessons": [
+      11,
+      12,
+      27
+    ]
   },
   {
     "term": "eCPM",
@@ -104,8 +192,13 @@
     "category": "Chỉ số",
     "def": "Doanh thu quảng cáo thực tế mà nhà phát hành app thu được trên mỗi 1.000 lượt hiển thị quảng cáo trong app (quy đổi mọi mô hình tính tiền về cùng 1 thước đo).",
     "ua": "Nắm chắc eCPM theo từng quốc gia giúp bạn phân bổ ngân sách đúng thị trường có giá trị cao (Tier 1) và báo động sớm cho team Monetization nếu app bị Ad Limit/tụt eCPM.",
-    "aliases": ["Effective Cost Per Mille"],
-    "lessons": [12, 27]
+    "aliases": [
+      "Effective Cost Per Mille"
+    ],
+    "lessons": [
+      12,
+      27
+    ]
   },
   {
     "term": "IAA",
@@ -113,8 +206,15 @@
     "category": "Kiếm tiền",
     "def": "Mô hình kiếm tiền bằng cách hiển thị quảng cáo bên trong app/game (banner, interstitial, rewarded video) cho người dùng miễn phí.",
     "ua": "Với sản phẩm IAA, bạn cần chọn chiến dịch tối ưu số lượng user chịu xem quảng cáo (Ad Revenue / tROAS) thay vì chỉ chạy mỗi lượt cài giá rẻ.",
-    "aliases": ["In-App Ads", "In-App Advertising"],
-    "lessons": [4, 12, 27]
+    "aliases": [
+      "In-App Ads",
+      "In-App Advertising"
+    ],
+    "lessons": [
+      4,
+      12,
+      27
+    ]
   },
   {
     "term": "IAP",
@@ -122,8 +222,15 @@
     "category": "Kiếm tiền",
     "def": "Mô hình bán vật phẩm, tiền ảo, tính năng nâng cấp hoặc gói VIP ngay bên trong ứng dụng/game.",
     "ua": "Bạn cần tối ưu sự kiện mua hàng (Purchase/Value Optimization) trên Meta/Google và brief creative nhắm đúng nhóm người dùng có khả năng chi trả thay vì tệp ham miễn phí.",
-    "aliases": ["In-App Purchase"],
-    "lessons": [4, 23, 27, 30]
+    "aliases": [
+      "In-App Purchase"
+    ],
+    "lessons": [
+      4,
+      23,
+      27,
+      30
+    ]
   },
   {
     "term": "Subscription",
@@ -131,8 +238,16 @@
     "category": "Kiếm tiền",
     "def": "Người dùng trả phí định kỳ (tuần/tháng/năm) để mở khóa tính năng app (thường kèm gói dùng thử miễn phí 3–7 ngày).",
     "ua": "UA Marketer phải đo sâu tới Trial Start, Conversion sang trả phí và tỷ lệ gia hạn (Renewal), chứ không dừng lại ở CPI hay lượt tải.",
-    "aliases": ["Sub"],
-    "lessons": [4, 8, 27, 30, 31]
+    "aliases": [
+      "Sub"
+    ],
+    "lessons": [
+      4,
+      8,
+      27,
+      30,
+      31
+    ]
   },
   {
     "term": "Freemium",
@@ -141,7 +256,11 @@
     "def": "Cho tải và dùng miễn phí các tính năng cơ bản, nhưng thu tiền nếu muốn mở khóa tính năng cao cấp hoặc bỏ quảng cáo.",
     "ua": "Khi lập kế hoạch test creative, cần chia nhóm góc độ nhấn mạnh lợi ích miễn phí (kéo lượng) và góc độ nhấn mạnh giá trị bản Pro (kéo chất lượng trả tiền).",
     "aliases": [],
-    "lessons": [4, 27, 30]
+    "lessons": [
+      4,
+      27,
+      30
+    ]
   },
   {
     "term": "Paywall",
@@ -149,8 +268,15 @@
     "category": "Kiếm tiền",
     "def": "Màn hình bên trong app giới thiệu các gói giá (tháng/năm/trial) yêu cầu người dùng trả tiền để tiếp tục dùng tính năng nâng cao.",
     "ua": "Nếu chiến dịch kéo nhiều user mà doanh thu thấp, hãy kiểm tra tỷ lệ xem Paywall và chuyển đổi Trial Start trước khi đổ lỗi cho quảng cáo.",
-    "aliases": ["tường phí"],
-    "lessons": [8, 27, 30, 31]
+    "aliases": [
+      "tường phí"
+    ],
+    "lessons": [
+      8,
+      27,
+      30,
+      31
+    ]
   },
   {
     "term": "Hybrid Monetization",
@@ -158,8 +284,13 @@
     "category": "Kiếm tiền",
     "def": "Kết hợp cả quảng cáo trong app (IAA) lẫn bán gói/vật phẩm (IAP hoặc Subscription) để tối đa hóa doanh thu từ cả người chơi miễn phí lẫn người chịu chi.",
     "ua": "Khi đánh giá ROAS của app Hybrid, bạn bắt buộc phải gộp cả Ad Revenue + IAP Revenue trong dashboard/MMP để không đánh giá sai hiệu quả campaign.",
-    "aliases": ["Hybrid"],
-    "lessons": [4, 27]
+    "aliases": [
+      "Hybrid"
+    ],
+    "lessons": [
+      4,
+      27
+    ]
   },
   {
     "term": "Hook Rate",
@@ -167,8 +298,16 @@
     "category": "Creative Video",
     "def": "Tỷ lệ người xem dừng lại và xem ít nhất 3 giây đầu của video quảng cáo. Công thức: (3-Second Video Views ÷ Impressions) × 100%.",
     "ua": "Lợi thế vàng của cựu YouTuber/Editor! Bạn dùng Hook Rate để đọc đúng bệnh: nếu thấp, đừng vứt bỏ cả concept — hãy chỉ brief cho team editor làm thêm 3–5 biến thể hook 3 giây đầu.",
-    "aliases": ["Thumbstop", "3s View Rate"],
-    "lessons": [15, 17, 18, 21]
+    "aliases": [
+      "Thumbstop",
+      "3s View Rate"
+    ],
+    "lessons": [
+      15,
+      17,
+      18,
+      21
+    ]
   },
   {
     "term": "Hold Rate",
@@ -176,8 +315,15 @@
     "category": "Creative Video",
     "def": "Tỷ lệ người đã xem qua 3 giây đầu và tiếp tục xem tới mốc sâu hơn (ví dụ 15 giây hoặc ThruPlay). Công thức: (ThruPlays ÷ 3-Second Views) × 100%.",
     "ua": "Y hệt biểu đồ audience retention trên YouTube Studio! Hook cao mà Hold thấp nghĩa là phần thân mất nhịp hoặc lặp ý — bạn sẽ feedback chính xác từng giây cần cắt gọn cho team editor.",
-    "aliases": ["ThruPlay Rate"],
-    "lessons": [15, 17, 18, 21]
+    "aliases": [
+      "ThruPlay Rate"
+    ],
+    "lessons": [
+      15,
+      17,
+      18,
+      21
+    ]
   },
   {
     "term": "Creative Fatigue",
@@ -185,8 +331,15 @@
     "category": "Creative Video",
     "def": "Hiện tượng một video quảng cáo từng chạy rất hiệu quả nhưng sau một thời gian bị giảm CTR, tăng CPI/CPA do người dùng đã xem quá nhiều lần.",
     "ua": "UA Marketer theo dõi Frequency, CPM và CTR mỗi ngày để phát hiện sớm dấu hiệu bão hòa và chủ động đặt hàng concept/biến thể mới TRƯỚC khi hiệu quả tụt dốc.",
-    "aliases": ["Ad Fatigue", "bão hòa"],
-    "lessons": [15, 16, 18]
+    "aliases": [
+      "Ad Fatigue",
+      "bão hòa"
+    ],
+    "lessons": [
+      15,
+      16,
+      18
+    ]
   },
   {
     "term": "Playable",
@@ -194,8 +347,15 @@
     "category": "Creative Video",
     "def": "Định dạng quảng cáo tương tác ngắn (thường 15–30s) cho phép người dùng bấm chơi thử mini-game ngay trên quảng cáo trước khi tải app.",
     "ua": "Định dạng bắt buộc phải test trên các Ad Network như AppLovin/Unity/ironSource vì thường kéo về IPM và chất lượng user cao vượt trội.",
-    "aliases": ["Playable Ad", "Playable Ads"],
-    "lessons": [12, 18, 27]
+    "aliases": [
+      "Playable Ad",
+      "Playable Ads"
+    ],
+    "lessons": [
+      12,
+      18,
+      27
+    ]
   },
   {
     "term": "Endcard",
@@ -203,8 +363,14 @@
     "category": "Creative Video",
     "def": "Khung hình cuối cùng của video quảng cáo hiển thị logo app, nút kêu gọi hành động (Install/Play Now), sao đánh giá hoặc minigame nhỏ.",
     "ua": "Một hạng mục A/B test rẻ nhưng lợi hại: giữ nguyên thân video đang thắng, chỉ đặt team làm thêm Endcard mới để tối ưu thêm CVR phút chót.",
-    "aliases": ["End Card", "CTA Endcard"],
-    "lessons": [17, 18]
+    "aliases": [
+      "End Card",
+      "CTA Endcard"
+    ],
+    "lessons": [
+      17,
+      18
+    ]
   },
   {
     "term": "UGC",
@@ -212,8 +378,13 @@
     "category": "Creative Video",
     "def": "Nội dung quảng cáo theo phong cách người dùng thật tự quay bằng điện thoại (review, trải nghiệm, phản ứng chân thực), trông không giống quảng cáo studio.",
     "ua": "Khi brief UGC cho creator hoặc team editor, phải ghi rõ yêu cầu sự tự nhiên kiểu TikTok/YouTube Shorts — tránh để team làm quá bóng bẩy kiểu TVC dễ bị người dùng lướt qua.",
-    "aliases": ["User-Generated Content"],
-    "lessons": [17, 18]
+    "aliases": [
+      "User-Generated Content"
+    ],
+    "lessons": [
+      17,
+      18
+    ]
   },
   {
     "term": "A/B Testing",
@@ -221,8 +392,17 @@
     "category": "Vận hành & Data",
     "def": "So sánh 2 phiên bản (A và B) chỉ khác nhau ĐÚNG 1 yếu tố để đo xem bản nào hiệu quả hơn bằng dữ liệu.",
     "ua": "Y hệt tính năng A/B test thumbnail/tiêu đề trên YouTube! Quy tắc sống còn của UA: test có kiểm soát (chỉ đổi 1 biến), đủ ngân sách/mẫu thống kê rồi mới chốt winner.",
-    "aliases": ["A/B Test", "Split Test"],
-    "lessons": [14, 15, 21, 26, 27]
+    "aliases": [
+      "A/B Test",
+      "Split Test"
+    ],
+    "lessons": [
+      14,
+      15,
+      21,
+      26,
+      27
+    ]
   },
   {
     "term": "Learning Phase",
@@ -230,8 +410,16 @@
     "category": "Vận hành & Data",
     "def": "Khoảng thời gian đầu (thường cần ~50 sự kiện tối ưu trong 7 ngày trên Meta) để thuật toán AI tìm hiểu xem nhóm người nào hợp với quảng cáo của bạn.",
     "ua": "Kỷ luật thép của người chạy ads: đừng táy máy sửa ngân sách, bid hoặc tắt/bật campaign liên tục khi thuật toán chưa học xong, vì nó sẽ reset lại từ đầu.",
-    "aliases": ["máy học", "Giai đoạn máy học"],
-    "lessons": [13, 14, 16, 19]
+    "aliases": [
+      "máy học",
+      "Giai đoạn máy học"
+    ],
+    "lessons": [
+      13,
+      14,
+      16,
+      19
+    ]
   },
   {
     "term": "Scale",
@@ -239,8 +427,15 @@
     "category": "Vận hành & Data",
     "def": "Tăng tiền chi cho các chiến dịch/video quảng cáo đang có lãi để kéo về lượng người dùng lớn hơn nhiều lần mà vẫn giữ được ROAS.",
     "ua": "Nghệ thuật cân bằng 'đạp ga và phanh': tăng ngân sách theo ngưỡng an toàn, nhân bản có kiểm soát và liên tục nạp thêm creative mới để không vỡ KPI.",
-    "aliases": ["Scale Ads"],
-    "lessons": [14, 15, 19, 28]
+    "aliases": [
+      "Scale Ads"
+    ],
+    "lessons": [
+      14,
+      15,
+      19,
+      28
+    ]
   },
   {
     "term": "Frequency",
@@ -248,8 +443,12 @@
     "category": "Chỉ số",
     "def": "Số lần trung bình một người dùng nhìn thấy cùng một mẫu quảng cáo. Công thức: Tổng Impressions ÷ Reach.",
     "ua": "Đèn báo hiệu sớm nhất của Creative Fatigue! Khi Frequency vượt 3–5+ kèm CTR tụt, UA Marketer cần chuẩn bị kế hoạch thay mới creative ngay.",
-    "aliases": ["Tần suất"],
-    "lessons": [15]
+    "aliases": [
+      "Tần suất"
+    ],
+    "lessons": [
+      15
+    ]
   },
   {
     "term": "Retention",
@@ -257,8 +456,20 @@
     "category": "Vòng đời User",
     "def": "Phần trăm người dùng vẫn quay lại mở app sau 1 ngày (D1), 7 ngày (D7), hoặc 30 ngày (D30) kể từ lúc cài đặt.",
     "ua": "Giống chỉ số Returning Viewers trên YouTube. Dù bạn chạy ads giỏi đến đâu, nếu sản phẩm Retention D1/D7 quá thấp thì không bao giờ scale có lãi bền vững được.",
-    "aliases": ["D1", "D7", "D30", "Retention Rate"],
-    "lessons": [5, 11, 22, 29, 32, 33]
+    "aliases": [
+      "D1",
+      "D7",
+      "D30",
+      "Retention Rate"
+    ],
+    "lessons": [
+      5,
+      11,
+      22,
+      29,
+      32,
+      33
+    ]
   },
   {
     "term": "Churn",
@@ -266,8 +477,15 @@
     "category": "Vòng đời User",
     "def": "Phần trăm người dùng ngừng sử dụng, hủy gói đăng ký hoặc xóa app sau một khoảng thời gian nhất định.",
     "ua": "Giúp bạn kiểm tra chất lượng nguồn user từng kênh/creative: kênh nào CPI rẻ nhưng Churn ngày đầu quá cao thường do lệch tệp hoặc quảng cáo gây hiểu nhầm kỳ vọng.",
-    "aliases": ["Churn Rate", "tỷ lệ rời bỏ"],
-    "lessons": [29, 32, 33]
+    "aliases": [
+      "Churn Rate",
+      "tỷ lệ rời bỏ"
+    ],
+    "lessons": [
+      29,
+      32,
+      33
+    ]
   },
   {
     "term": "Cohort",
@@ -275,8 +493,15 @@
     "category": "Vòng đời User",
     "def": "Tập hợp những người dùng cài app trong cùng một ngày/tuần/tháng (hoặc cùng 1 chiến dịch/creative) để theo dõi hành vi theo thời gian.",
     "ua": "Kỹ năng phân tích bắt buộc của UA Marketer! Không nhìn doanh thu cộng dồn theo ngày mà phải đọc theo Cohort (D1/D7/D30) để biết chính xác chiến dịch nào đang hòa vốn.",
-    "aliases": ["Cohort Analysis"],
-    "lessons": [11, 20, 21, 33]
+    "aliases": [
+      "Cohort Analysis"
+    ],
+    "lessons": [
+      11,
+      20,
+      21,
+      33
+    ]
   },
   {
     "term": "MMP",
@@ -284,8 +509,17 @@
     "category": "Đo lường & Hệ thống",
     "def": "Đối tác đo lường bên thứ ba độc lập (như AppsFlyer, Adjust, Singular) đứng giữa xác nhận lượt cài đặt và doanh thu đến từ kênh quảng cáo nào.",
     "ua": "Công cụ làm việc hằng ngày của UA Marketer (thay cho việc chỉ nhìn số liệu tự báo của Facebook/TikTok) để chống đếm trùng và phát hiện gian lận.",
-    "aliases": ["AppsFlyer", "Adjust", "Singular"],
-    "lessons": [3, 20, 24, 25]
+    "aliases": [
+      "AppsFlyer",
+      "Adjust",
+      "Singular"
+    ],
+    "lessons": [
+      3,
+      20,
+      24,
+      25
+    ]
   },
   {
     "term": "SKAN",
@@ -293,8 +527,14 @@
     "category": "Đo lường & Hệ thống",
     "def": "Hệ thống đo lường quảng cáo ẩn danh của Apple trên iOS (sau chính sách ATT), làm dữ liệu bị trễ, gộp nhóm và ít chi tiết hơn Android.",
     "ua": "Kỹ năng phân biệt rõ UA Senior và Junior: biết thiết kế Conversion Value, đọc báo cáo trễ theo cửa sổ thời gian và đánh giá campaign iOS khi dữ liệu bị mờ.",
-    "aliases": ["SKAdNetwork"],
-    "lessons": [3, 20, 24]
+    "aliases": [
+      "SKAdNetwork"
+    ],
+    "lessons": [
+      3,
+      20,
+      24
+    ]
   },
   {
     "term": "ASO",
@@ -302,8 +542,14 @@
     "category": "Store & Tăng trưởng",
     "def": "Tối ưu hóa trang ứng dụng trên App Store / Google Play (tên app, từ khóa, icon, screenshot, video preview, đánh giá) để tăng thứ hạng tìm kiếm và tỷ lệ tải.",
     "ua": "Giống SEO tiêu đề + thumbnail trên YouTube! UA Marketer cần phối hợp chặt với team ASO để tối ưu trang Store đồng bộ với ad creative, qua đó kéo tăng CVR và giảm CPI.",
-    "aliases": ["App Store Optimization"],
-    "lessons": [8, 26, 28]
+    "aliases": [
+      "App Store Optimization"
+    ],
+    "lessons": [
+      8,
+      26,
+      28
+    ]
   },
   {
     "term": "Whale",
@@ -311,8 +557,13 @@
     "category": "Vòng đời User",
     "def": "Nhóm nhỏ người dùng (thường 1%–2% tổng số user) nhưng lại đóng góp phần lớn (50%–98%) tổng doanh thu trong các game/app IAP.",
     "ua": "Cần chuyển tư duy từ 'mua thật nhiều lượt tải giá rẻ' sang Value-Based Bidding và đặt hàng creative nhắm đúng tâm lý nhóm người chịu chi.",
-    "aliases": ["Whales", "Cá voi"],
-    "lessons": [23]
+    "aliases": [
+      "Whales",
+      "Cá voi"
+    ],
+    "lessons": [
+      23
+    ]
   },
   {
     "term": "Mobile Fraud",
@@ -320,8 +571,14 @@
     "category": "Bảo vệ ngân sách",
     "def": "Các thủ đoạn gian lận (bot cài ảo, click spam, click injection...) nhằm cướp tiền quảng cáo mà không mang lại người dùng thật.",
     "ua": "Giống nạn buff view ảo trên YouTube. Nhiệm vụ của UA Marketer là kiểm tra bất thường qua MMP, chặn các sub-publisher gian lận và đòi hoàn tiền (clawback) để cứu ROAS.",
-    "aliases": ["Ad Fraud", "Click Injection", "Click Spam"],
-    "lessons": [25]
+    "aliases": [
+      "Ad Fraud",
+      "Click Injection",
+      "Click Spam"
+    ],
+    "lessons": [
+      25
+    ]
   },
   {
     "term": "CTIT",
@@ -329,8 +586,12 @@
     "category": "Bảo vệ ngân sách",
     "def": "Khoảng thời gian tính từ lúc người dùng bấm vào quảng cáo đến khi cài xong và mở app lần đầu.",
     "ua": "Vũ khí soi Fraud cơ bản nhất của UA Marketer: nếu phân phối CTIT bất thường (dồn cục ở 0–5 giây hoặc trải đều cả chục tiếng), cần nghi ngờ Click Injection / Click Spam.",
-    "aliases": ["Click-to-Install Time"],
-    "lessons": [25]
+    "aliases": [
+      "Click-to-Install Time"
+    ],
+    "lessons": [
+      25
+    ]
   },
   {
     "term": "Policy",
@@ -338,8 +599,15 @@
     "category": "Bảo vệ ngân sách",
     "def": "Bộ quy tắc của Google, Meta (Facebook), Apple, TikTok về nội dung được phép quảng cáo (chống lừa đảo, nút giả, nội dung 18+, bản quyền...).",
     "ua": "Giống gậy bản quyền/community strike trên YouTube! UA Marketer phải soát Policy ngay từ khâu duyệt kịch bản & video trước khi bấm chạy để bảo vệ tài khoản quảng cáo của cả công ty.",
-    "aliases": ["Ads Policy", "Misleading"],
-    "lessons": [7, 9, 10]
+    "aliases": [
+      "Ads Policy",
+      "Misleading"
+    ],
+    "lessons": [
+      7,
+      9,
+      10
+    ]
   },
   {
     "term": "Mediation",
@@ -347,8 +615,13 @@
     "category": "Kiếm tiền",
     "def": "Hệ thống tự động tổ chức 'đấu giá' giữa nhiều mạng quảng cáo (AdMob, AppLovin, Unity Ads...) để chọn quảng cáo trả giá cao nhất (eCPM cao nhất) hiển thị trong app.",
     "ua": "Hiểu cơ chế Mediation giúp UA Marketer giao tiếp ăn ý với team Monetization khi cần đối chiếu doanh thu quảng cáo và tối ưu ROAS.",
-    "aliases": ["Ad Mediation"],
-    "lessons": [12, 27]
+    "aliases": [
+      "Ad Mediation"
+    ],
+    "lessons": [
+      12,
+      27
+    ]
   },
   {
     "term": "Rewarded Video",
@@ -356,8 +629,15 @@
     "category": "Kiếm tiền",
     "def": "Định dạng quảng cáo trong game/app mà người dùng TỰ NGUYỆN xem hết 15–30s để đổi lấy phần thưởng (mạng chơi, vàng, mở khóa tính năng).",
     "ua": "Thường mang về eCPM cao và giữ chân user tốt hơn Interstitial — khi chạy trên Ad Network, bạn cần hiểu user ở vị trí này có tâm thế sẵn sàng xem trọn vẹn thông điệp.",
-    "aliases": ["Rewarded Ads", "Rewarded"],
-    "lessons": [4, 12, 27]
+    "aliases": [
+      "Rewarded Ads",
+      "Rewarded"
+    ],
+    "lessons": [
+      4,
+      12,
+      27
+    ]
   },
   {
     "term": "Interstitial",
@@ -365,8 +645,13 @@
     "category": "Kiếm tiền",
     "def": "Quảng cáo toàn màn hình bật ra ở điểm chuyển cảnh (ví dụ vừa qua màn chơi). Nếu đặt quá dày sẽ khiến người chơi bực bội và xóa app.",
     "ua": "Cần phối hợp team Monetization cân đối tần suất Interstitial: đẩy quá tay tăng doanh thu ngắn hạn nhưng làm tụt Retention và giết chết LTV dài hạn.",
-    "aliases": ["Interstitial Ads"],
-    "lessons": [12, 27]
+    "aliases": [
+      "Interstitial Ads"
+    ],
+    "lessons": [
+      12,
+      27
+    ]
   },
   {
     "term": "DAU",
@@ -374,8 +659,15 @@
     "category": "Chỉ số",
     "def": "Số lượng người dùng duy nhất (không tính trùng) có mở và tương tác với app trong vòng 1 ngày.",
     "ua": "Giống lượng khán giả hoạt động hằng ngày trên kênh. Theo dõi xu hướng DAU giúp UA Marketer biết ngân sách mới đang cộng thêm người dùng thật hay chỉ bù đắp lượng rời bỏ.",
-    "aliases": ["Daily Active User"],
-    "lessons": [11, 27, 29, 33]
+    "aliases": [
+      "Daily Active User"
+    ],
+    "lessons": [
+      11,
+      27,
+      29,
+      33
+    ]
   },
   {
     "term": "Activation",
@@ -383,8 +675,15 @@
     "category": "Vòng đời User",
     "def": "Khoảnh khắc đầu tiên người dùng thực sự cảm nhận được giá trị của app sau khi tải (ví dụ xuất xong 1 bức ảnh đẹp, thắng ván game đầu tiên).",
     "ua": "Sự kiện quan trọng hơn cả Install! Nhiều UA Marketer chọn tối ưu chiến dịch thẳng tới sự kiện Activation (hoặc Deep Event) thay vì chỉ chạy mỗi lượt tải.",
-    "aliases": ["Aha Moment", "Activation Rate"],
-    "lessons": [29, 30, 33]
+    "aliases": [
+      "Aha Moment",
+      "Activation Rate"
+    ],
+    "lessons": [
+      29,
+      30,
+      33
+    ]
   },
   {
     "term": "Onboarding",
@@ -393,7 +692,12 @@
     "def": "Những màn hình đầu tiên chào đón và hướng dẫn người dùng khi họ vừa mở app lần đầu tiên.",
     "ua": "Là điểm rơi của traffic quảng cáo. UA Marketer phải kiểm tra xem thông điệp trong creative có khớp với trải nghiệm Onboarding hay không để chặn đứt gãy phễu.",
     "aliases": [],
-    "lessons": [8, 29, 30, 31]
+    "lessons": [
+      8,
+      29,
+      30,
+      31
+    ]
   },
   {
     "term": "Impression",
@@ -401,8 +705,15 @@
     "category": "Chỉ số",
     "def": "Số lần quảng cáo xuất hiện trên màn hình thiết bị của người dùng (một người có thể tạo ra nhiều impression nếu thấy quảng cáo nhiều lần).",
     "ua": "Mẫu số cơ bản để tính ra mọi chỉ số phía sau (CPM, CTR, IPM, Hook Rate). Hiểu rõ phân biệt Impression và Reach giúp bạn đọc đúng báo cáo trên trình quản lý quảng cáo.",
-    "aliases": ["Impressions"],
-    "lessons": [8, 12, 15, 25]
+    "aliases": [
+      "Impressions"
+    ],
+    "lessons": [
+      8,
+      12,
+      15,
+      25
+    ]
   },
   {
     "term": "Conversion Value",
@@ -410,8 +721,13 @@
     "category": "Đo lường & Hệ thống",
     "def": "Con số mã hóa (từ 0–63 trong SKAN 3) dùng để gửi tín hiệu ẩn danh về cho Apple biết người dùng này có thực hiện hành động giá trị (mua hàng, xem ad, qua màn...) hay không.",
     "ua": "UA Marketer chạy iOS phải phối hợp Product/Data thiết lập schema ánh xạ Conversion Value sao cho phản ánh sát nhất doanh thu D0–D1 để thuật toán Meta/Google tối ưu chuẩn.",
-    "aliases": ["CV", "SKAN Conversion Value"],
-    "lessons": [24]
+    "aliases": [
+      "CV",
+      "SKAN Conversion Value"
+    ],
+    "lessons": [
+      24
+    ]
   },
   {
     "term": "Broad Targeting",
@@ -419,8 +735,16 @@
     "category": "Vận hành & Data",
     "def": "Chiến lược chạy quảng cáo không giới hạn sở thích hay hành vi thủ công, để AI tự tìm người phù hợp dựa trên chính nội dung quảng cáo (Creative).",
     "ua": "Tư duy hiện đại nhất của UA Marketer: bớt mất thời gian chỉnh sở thích thủ công, dồn sức xây dựng ma trận đa dạng góc tiếp cận (Creative Testing) để nuôi thuật toán AI.",
-    "aliases": ["Broad", "Creative is the new targeting"],
-    "lessons": [16, 19, 20, 23]
+    "aliases": [
+      "Broad",
+      "Creative is the new targeting"
+    ],
+    "lessons": [
+      16,
+      19,
+      20,
+      23
+    ]
   },
   {
     "term": "LTV:CAC",
@@ -429,7 +753,10 @@
     "def": "Thước đo sức khỏe tài chính dài hạn của sản phẩm. Ví dụ LTV:CAC = 3:1 nghĩa là bỏ 1 đồng kéo khách, thu về tổng cộng 3 đồng trong vòng đời của họ.",
     "ua": "Kim chỉ nam khi bạn ra quyết định xin tăng ngân sách (Scale) hay đề xuất dừng dự án: LTV:CAC khỏe mạnh (> 3:1 tùy mô hình) là đèn xanh mở rộng.",
     "aliases": [],
-    "lessons": [22, 33]
+    "lessons": [
+      22,
+      33
+    ]
   },
   {
     "term": "Win-back",
@@ -437,7 +764,352 @@
     "category": "Vòng đời User",
     "def": "Các hoạt động thông báo, ưu đãi hoặc quảng cáo hướng tới người dùng cũ đã bỏ app để kéo họ quay trở lại.",
     "ua": "Một mảng chiến dịch riêng (Retargeting/Re-engagement) — bạn cần so sánh chi phí kéo lại user cũ với chi phí kéo user mới (CPI) để xem bên nào sinh lời tốt hơn.",
-    "aliases": ["Retargeting"],
-    "lessons": [29, 32, 33]
+    "aliases": [
+      "Retargeting"
+    ],
+    "lessons": [
+      29,
+      32,
+      33
+    ]
+  },
+  {
+    "term": "MCC",
+    "full": "My Client Center (Google Ads Manager Account)",
+    "category": "Đo lường & Hệ thống",
+    "def": "Tài khoản quản lý tổng của Google Ads cho phép quản lý nhiều tài khoản quảng cáo con của nhiều app/game cùng một nơi.",
+    "ua": "Giống việc 1 tài khoản YouTube Studio Manager quản lý cả chục kênh khác nhau. Trong BS2, bạn phải vào đúng MCC Monetize thì mới nhìn thấy quyền liên kết app.",
+    "aliases": [
+      "MCC Monetize"
+    ],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "Firebase",
+    "full": "Google Firebase",
+    "category": "Đo lường & Hệ thống",
+    "def": "Nền tảng của Google gắn trong app/game để theo dõi hành vi người dùng (tỷ lệ quay lại Retention, thời gian chơi, phiên mở, lỗi crash) và gửi sự kiện chuyển đổi.",
+    "ua": "Y hệt Google Analytics / YouTube Analytics nhưng dành riêng cho mobile app! Trong BS2/BS3, UA Marketer dựa vào Firebase để biết app có bị crash hay user chơi có lâu không trước khi đổ tiền scale.",
+    "aliases": [],
+    "lessons": [
+      34,
+      35,
+      36
+    ]
+  },
+  {
+    "term": "GA4",
+    "full": "Google Analytics 4",
+    "category": "Đo lường & Hệ thống",
+    "def": "Phiên bản thống kê dữ liệu mới của Google nối liền với Firebase để thu thập các sự kiện (event) trong app và chuyển sang Google Ads tối ưu.",
+    "ua": "Hiểu đơn giản: Firebase ghi sự kiện trong app, còn GA4 là 'ống dẫn' đưa các sự kiện đó sang Google Ads.",
+    "aliases": [
+      "Google Analytics",
+      "Google Analytics (GA4)"
+    ],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "Link ID",
+    "full": "Google Ads Third-Party Link ID",
+    "category": "Đo lường & Hệ thống",
+    "def": "Dãy mã định danh do Google Ads tạo ra trong mục Third-party app analytics để kết nối chính thức với MMP (AppsFlyer hoặc Adjust).",
+    "ua": "Giống 'chìa khóa xác thực API' — quên copy mã này sang AppsFlyer là Google Ads và AppsFlyer không nói chuyện được với nhau, số liệu cài đặt sẽ lệch hoàn toàn.",
+    "aliases": [
+      "create link ID"
+    ],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "Postback",
+    "full": "In-app Event Postback",
+    "category": "Đo lường & Hệ thống",
+    "def": "Cơ chế tự động gửi tín hiệu hành vi trong app (cài app, mở app, xem quảng cáo, mua hàng...) từ MMP ngược về mạng quảng cáo (Google, Meta, TikTok).",
+    "ua": "Không bật postback = AI quảng cáo bị 'bịt mắt', không biết ai là người dùng xịn để đi tìm thêm người giống họ.",
+    "aliases": [
+      "in-app event postbacks",
+      "postbacks"
+    ],
+    "lessons": [
+      25,
+      27,
+      35
+    ]
+  },
+  {
+    "term": "Link cost",
+    "full": "Cost Data Integration (AppsFlyer)",
+    "category": "Đo lường & Hệ thống",
+    "def": "Tính năng đồng bộ tự động số tiền đã chi từ tài khoản Google Ads/Meta sang dashboard của MMP (AppsFlyer).",
+    "ua": "Tiết kiệm hàng giờ cộng tay bằng Excel! Bật Link cost giúp bạn đọc thẳng CPI, ROAS và lợi nhuận trên cùng 1 màn hình AppsFlyer.",
+    "aliases": [
+      "Link Cost"
+    ],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "Key Event",
+    "full": "Sự kiện chuyển đổi chính (trước gọi là Conversion)",
+    "category": "Đo lường & Hệ thống",
+    "def": "Nhãn đánh dấu trên Firebase/GA4 cho biết một hành động trong app là quan trọng (như ad_impression, mua hàng) để có thể import sang Google Ads tối ưu.",
+    "ua": "Trong BS2, chỉ khi bấm 'Mark as key event' cho ad_impression thì bạn mới kéo được sự kiện đó sang Google Ads để chạy camp ROAS.",
+    "aliases": [
+      "Mark as key event",
+      "key event"
+    ],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "first_open",
+    "full": "Firebase Event: first_open",
+    "category": "Đo lường & Hệ thống",
+    "def": "Sự kiện được Firebase tự ghi nhận khi người dùng mở ứng dụng LẦN ĐẦU TIÊN sau khi tải về máy (xem như lượt cài thực).",
+    "ua": "Tương đương lượt 'tải và mở app thật'. Dùng để chạy camp CPI cơ bản trong ngày đầu lấy data.",
+    "aliases": [],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "session_start",
+    "full": "Firebase Event: session_start",
+    "category": "Đo lường & Hệ thống",
+    "def": "Sự kiện Firebase ghi nhận mỗi khi người dùng bắt đầu một phiên mở app mới (thường sau khi thoát ra đủ lâu rồi quay lại).",
+    "ua": "Giúp đo số phiên/người dùng (Session/user) — chỉ số cho biết app có gây nghiện/hữu ích để user mở lại nhiều lần không.",
+    "aliases": [],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "ad_impression",
+    "full": "Firebase/AdMob Event: ad_impression",
+    "category": "Kiếm tiền",
+    "def": "Sự kiện được ghi nhận mỗi khi một quảng cáo (AdMob) thực sự hiển thị trước mắt người dùng bên trong app/game, kèm giá trị doanh thu ước tính.",
+    "ua": "Tín hiệu SỐNG CÒN của app/game kiếm tiền bằng quảng cáo (IAA). Có ad_impression mới chạy được camp tối ưu doanh thu (tROAS) trên Google Ads!",
+    "aliases": [],
+    "lessons": [
+      35,
+      36
+    ]
+  },
+  {
+    "term": "Auto bid",
+    "full": "Automated Bidding (Đặt giá thầu tự động)",
+    "category": "Vận hành & Data",
+    "def": "Chế độ để Google Ads tự động điều chỉnh giá mỗi lượt cài (CPI) nhằm tiêu hết ngân sách nhanh nhất và kéo lượng data ban đầu về sớm nhất.",
+    "ua": "Chỉ nên dùng khi mới set camp CPI lấy data nhanh (1–2 ngày để bật ad_impression). Khi sang giai đoạn tối ưu/scale, UA Marketer sẽ tự đặt Target CPI/ROAS để kiểm soát lãi lỗ.",
+    "aliases": [
+      "auto bid"
+    ],
+    "lessons": [
+      35
+    ]
+  },
+  {
+    "term": "Conversion Window",
+    "full": "Cửa sổ ghi nhận chuyển đổi",
+    "category": "Vận hành & Data",
+    "def": "Khoảng thời gian sau khi user bấm quảng cáo/cài app (ví dụ 7 ngày, 14 ngày, 30 ngày) mà Google Ads còn tính doanh thu/sự kiện đó cho chiến dịch.",
+    "ua": "Trong BS3, nếu sau 3 ngày camp ROAS không chịu cắn tiền, một mẹo kỹ thuật là hạ Conversion Window xuống ngắn hơn (hoặc hạ Target ROAS) để thuật toán dễ đạt mục tiêu hơn.",
+    "aliases": [
+      "conversion window"
+    ],
+    "lessons": [
+      36
+    ]
+  },
+  {
+    "term": "tROAS",
+    "full": "Target Return On Ad Spend",
+    "category": "Chỉ số",
+    "def": "Mức ROAS mục tiêu bạn nhập vào trình quản lý quảng cáo (Google/Meta) để AI tự chọn những người dùng có khả năng mang lại doanh thu đạt ngưỡng đó.",
+    "ua": "Đặt tROAS càng cao thì AI càng kén khách (camp dễ không tiêu được tiền). Đặt vừa phải/hạ nhẹ giúp camp cắn tiền và gom dữ liệu nhanh hơn ở giai đoạn test.",
+    "aliases": [
+      "Target ROAS",
+      "target roas"
+    ],
+    "lessons": [
+      13,
+      27,
+      35,
+      36
+    ]
+  },
+  {
+    "term": "Storekit",
+    "full": "Bộ tài nguyên trang cửa hàng ứng dụng",
+    "category": "Store & Tăng trưởng",
+    "def": "Trọn bộ hình ảnh hiển thị trên App Store / Google Play gồm: Icon, dãy ảnh chụp màn hình (Screenshot), video giới thiệu (App Preview) và mô tả ngắn.",
+    "ua": "Y hệt Thumbnail + Title trên YouTube! Đổi bộ Storekit hấp dẫn giúp tăng tỷ lệ người bấm tải (CVR) ngay cả khi không đổi video quảng cáo — từ đó kéo CPI giảm mạnh.",
+    "aliases": [
+      "storekit",
+      "store listing"
+    ],
+    "lessons": [
+      26,
+      34,
+      36
+    ]
+  },
+  {
+    "term": "Monet",
+    "full": "Monetization (Tối ưu doanh thu app)",
+    "category": "Kiếm tiền",
+    "def": "Bộ phận hoặc hoạt động kiếm tiền từ người dùng đã tải app (gắn các mạng quảng cáo AdMob/Meta/AppLovin, sắp xếp vị trí quảng cáo, tối ưu Paywall/IAP).",
+    "ua": "Đồng đội sát sườn nhất của UA Marketer! UA kéo người vào, Monet biến người đó thành tiền. Monet kiếm càng tốt (eCPM cao) thì UA càng có trần bid cao để scale.",
+    "aliases": [
+      "Monetize",
+      "Monetization"
+    ],
+    "lessons": [
+      4,
+      12,
+      27,
+      36
+    ]
+  },
+  {
+    "term": "FAN",
+    "full": "Meta Audience Network (Facebook Audience Network)",
+    "category": "Kiếm tiền",
+    "def": "Mạng lưới quảng cáo của Meta dùng để hiển thị quảng cáo bên trong app/game mobile của nhà phát hành khác — thường trả eCPM rất cao cho các vị trí Native.",
+    "ua": "Trong bảng BS3, 'Match FAN' cao nghĩa là app đang kiếm được nguồn tiền quảng cáo ngon từ Meta — đèn xanh để UA tự tin scale ngân sách.",
+    "aliases": [
+      "Match FAN",
+      "match fan"
+    ],
+    "lessons": [
+      36
+    ]
+  },
+  {
+    "term": "Match rate",
+    "full": "Tỷ lệ khớp yêu cầu quảng cáo",
+    "category": "Kiếm tiền",
+    "def": "Phần trăm số lần app gửi yêu cầu xin quảng cáo (ad request) và được mạng quảng cáo trả về một quảng cáo có thể hiển thị. Công thức: (Matched Requests ÷ Total Requests) × 100%.",
+    "ua": "Nếu Match rate tụt (ví dụ khi Waterfall hạ nhiệt vào Chủ Nhật), doanh thu eCPM sẽ sụt theo — UA Marketer phải phát hiện kịp để giảm budget, tránh lỗ.",
+    "aliases": [
+      "match rate"
+    ],
+    "lessons": [
+      28,
+      36
+    ]
+  },
+  {
+    "term": "Show rate",
+    "full": "Tỷ lệ hiển thị thành công quảng cáo",
+    "category": "Kiếm tiền",
+    "def": "Phần trăm số quảng cáo đã tải sẵn (matched) và thực sự xuất hiện trước mắt người dùng (impressions). Công thức: (Impressions ÷ Matched Requests) × 100%.",
+    "ua": "Show rate thấp nghĩa là app xin quảng cáo xong nhưng user thoát/đổi màn trước khi kịp xem -> lãng phí cơ hội kiếm tiền (giảm eCPM & ROAS).",
+    "aliases": [
+      "Showrate",
+      "show rate"
+    ],
+    "lessons": [
+      28,
+      36
+    ]
+  },
+  {
+    "term": "imp/AV",
+    "full": "Impressions per Active View / User",
+    "category": "Kiếm tiền",
+    "def": "Số lần quảng cáo trung bình mà mỗi người dùng hoạt động thực sự nhìn thấy trong một phiên/ngày.",
+    "ua": "Giống số lượt mid-roll ads mà 1 khán giả YouTube xem trong 1 video dài. Kết hợp imp/AV với eCPM để ước lượng xem mỗi user mang lại bao nhiêu tiền.",
+    "aliases": [
+      "im/AV"
+    ],
+    "lessons": [
+      36
+    ]
+  },
+  {
+    "term": "Waterfall",
+    "full": "Ad Mediation Waterfall (Thác nước đấu giá quảng cáo)",
+    "category": "Kiếm tiền",
+    "def": "Cơ chế xếp các tầng giá quảng cáo (floor price) từ cao xuống thấp: mạng nào chấp nhận trả giá cao nhất sẽ được quyền hiển thị trước, nếu không có mới rơi xuống tầng thấp hơn.",
+    "ua": "Trong BS3, khi team Monet gắn Waterfall (thường chiều Thứ 5), eCPM có thể tăng ×1,5–2,5 lần và đạt đỉnh Thứ 6–Thứ 7 — cơ hội vàng để UA bung ngân sách chiếm top!",
+    "aliases": [
+      "WTF",
+      "waterfall"
+    ],
+    "lessons": [
+      12,
+      27,
+      36
+    ]
+  },
+  {
+    "term": "native_open",
+    "full": "Định dạng quảng cáo Native Open / Full / Collapse / Banner",
+    "category": "Kiếm tiền",
+    "def": "Các vị trí quảng cáo gốc (Native Ads) trong app/game: native_open (lúc vừa mở app), native_full (tràn màn hình), native_collapse (thu gọn được), native_banner (thanh nhỏ), native_mrec (ô chữ nhật vừa), native_inter (xen kẽ).",
+    "ua": "Mỗi loại có Benchmark khác nhau trong BS3 (ví dụ native_open CTR ~50%, native_banner CTR ~1% nhưng imp/AV cao tới ~10). Hiểu để đọc báo cáo Monet không bị nhầm.",
+    "aliases": [
+      "native_full",
+      "native_collapse",
+      "native_banner",
+      "native_mrec",
+      "native_inter"
+    ],
+    "lessons": [
+      36
+    ]
+  },
+  {
+    "term": "Crash free",
+    "full": "Crash-Free Users Rate",
+    "category": "Vòng đời User",
+    "def": "Phần trăm người dùng mở và sử dụng app hoàn toàn mượt mà, không gặp lỗi bị văng/đóng đột ngột (crash).",
+    "ua": "Chuẩn bắt buộc trong bảng BS3 là > 99%. Nếu dưới mức này, user tải từ ads về sẽ bị văng app, chửi 1 sao và xóa luôn — đổ bao nhiêu tiền UA cũng thành đổ sông đổ biển.",
+    "aliases": [
+      "crash free"
+    ],
+    "lessons": [
+      36
+    ]
+  },
+  {
+    "term": "ROI",
+    "full": "Return On Investment (Tỷ suất lợi nhuận ròng)",
+    "category": "Chỉ số",
+    "def": "Tỷ lệ lãi/lỗ ròng so với vốn bỏ ra: [(Doanh thu − Chi phí) ÷ Chi phí] × 100%. Khác ROAS: ROAS 70% = ROI −30% (đang lỗ 30%); ROAS 100% = ROI 0% (hòa vốn).",
+    "ua": "Cực hay xuất hiện trong báo cáo sếp! Trong BS3: Test Week 2 mục tiêu ROI âm < 30% (tức ROAS > 70%); Scale lớn giữ ROI âm < 10% hoặc có lãi.",
+    "aliases": [
+      "ROI âm"
+    ],
+    "lessons": [
+      6,
+      36
+    ]
+  },
+  {
+    "term": "Localize",
+    "full": "Localization (Bản địa hóa)",
+    "category": "Vận hành & Data",
+    "def": "Điều chỉnh ngôn ngữ, văn hóa, tiền tệ và ví dụ trên video quảng cáo + trang Store phù hợp riêng cho từng quốc gia/thị trường ROI cao.",
+    "ua": "Mẹo scale kinh điển của UA Marketer khi camp Global đã tìm ra nước tiềm năng: nhân camp riêng cho nước đó và dịch text/voice/storekit sang tiếng bản địa để hạ CPI và đẩy ROAS.",
+    "aliases": [
+      "localize",
+      "bản địa hóa"
+    ],
+    "lessons": [
+      14,
+      18,
+      20,
+      36
+    ]
   }
 ]

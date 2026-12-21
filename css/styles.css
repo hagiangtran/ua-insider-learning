@@ -3091,6 +3091,40 @@ body {
   overflow-y: auto;
 }
 
+.sh-fs-btn {
+  color: var(--text);
+  border-color: var(--border-strong);
+  background: var(--bg-soft);
+}
+.sh-fs-btn:hover { border-color: #0f9d58; color: #0f9d58; }
+[data-theme="dark"] .sh-fs-btn:hover { border-color: var(--mint); color: var(--mint); }
+.sheets-viewer:fullscreen {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  border-radius: 0;
+  border: none;
+  background: var(--bg-elev);
+}
+.sheets-viewer:fullscreen .sh-grid-scroll {
+  flex: 1;
+  max-height: none;
+  min-height: 0;
+}
+.sheets-viewer:fullscreen .sh-table {
+  font-size: 13.8px;
+}
+.sheets-viewer .gl-term,
+.sv-content-slide .gl-term,
+.sv-notes-bar .gl-term {
+  cursor: pointer;
+}
+.sv-notes-bar .gl-term {
+  background: rgba(0, 247, 169, 0.16);
+  border-bottom: 1.5px solid var(--mint);
+  color: #e9fff7;
+}
 .sh-grid-scroll {
   overflow: auto;
   max-height: 600px;

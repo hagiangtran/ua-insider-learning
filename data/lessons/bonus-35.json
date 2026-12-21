@@ -228,13 +228,18 @@
     "before_reading": {
       "overview": "Hướng dẫn kỹ thuật thực chiến từng cú click để kết nối đủ bộ 3 sống còn trước khi tiêu tiền Google Ads: Google Ads ↔ Firebase/GA4 ↔ MMP (AppsFlyer/Adjust), bật postback chi phí và import event chuẩn (first_open, session_start, ad_impression) để chạy camp CPI/ROAS.",
       "key_terms": [
+        "MCC",
+        "Firebase",
+        "GA4",
         "MMP",
-        "AppsFlyer",
-        "CPI",
-        "ROAS",
-        "AdMob",
+        "Link ID",
         "Postback",
-        "Event"
+        "Link cost",
+        "Key Event",
+        "ad_impression",
+        "first_open",
+        "session_start",
+        "Auto bid"
       ]
     },
     "inline_callouts": [

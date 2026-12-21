@@ -92,8 +92,8 @@
     '(?<![\\p{L}\\p{N}_])(' + glossaryPatterns.map(escapeRegex).join('|') + ')(?![\\p{L}\\p{N}_])',
     'gu'
   );
-  // Case-sensitive guard for short uppercase acronyms (e.g., "CV", "UA", "Sub")
-  const STRICT_CASE_TERMS = new Set(['UA', 'CV', 'Sub', 'CPI', 'CPM', 'CTR', 'CVR', 'IPM', 'ROAS', 'LTV', 'CAC', 'ARPU', 'ARPDAU', 'IAA', 'IAP', 'MMP', 'SKAN', 'ASO', 'DAU', 'CTIT', 'UGC', 'eCPM', 'Broad', 'Scale', 'Churn']);
+  // Avoid matching very short lowercase common words
+  const STRICT_CASE_TERMS = new Set(['UA', 'CV', 'Sub', 'CPI', 'CPM', 'CTR', 'CVR', 'IPM', 'ROAS', 'LTV', 'CAC', 'ARPU', 'ARPDAU', 'IAA', 'IAP', 'MMP', 'SKAN', 'ASO', 'DAU', 'CTIT', 'UGC', 'eCPM', 'Broad', 'Scale', 'Churn', 'MCC', 'GA4', 'FAN', 'WTF', 'ROI']);
 
   // DOM refs
   const els = {
@@ -738,6 +738,74 @@
     return { html: root.innerHTML, tocItems };
   }
 
+  // Safe HTML text-node glossary highlighter (reusable inside Slides & Sheets!)
+  function highlightTermsHtml(rawHtml) {
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(`<div id="__hl">${rawHtml}</div>`, 'text/html');
+    const root = doc.getElementById('__hl');
+    const termCount = new Map();
+    const skipTags = new Set(['A', 'SCRIPT', 'STYLE', 'CODE', 'PRE', 'BUTTON']);
+    function walk(node) {
+      if (node.nodeType === Node.ELEMENT_NODE) {
+        if (skipTags.has(node.tagName)) return;
+        if (node.classList && node.classList.contains('gl-term')) return;
+        Array.from(node.childNodes).forEach(walk);
+      } else if (node.nodeType === Node.TEXT_NODE) {
+        const val = node.nodeValue;
+        if (!val || !val.trim()) return;
+        GLOSSARY_REGEX.lastIndex = 0;
+        let match, lastIdx = 0, replaced = false;
+        const frag = doc.createDocumentFragment();
+        while ((match = GLOSSARY_REGEX.exec(val)) !== null) {
+          const matchedText = match[0];
+          const key = matchedText.toLowerCase();
+          const entry = glossaryLookup.get(key);
+          if (!entry) continue;
+          if (STRICT_CASE_TERMS.has(entry.term) && matchedText !== entry.term && matchedText !== entry.term.toUpperCase()) {
+            const isExactAlias = (entry.aliases || []).some(a => a.toLowerCase() === key && a.length > 4);
+            if (!isExactAlias) continue;
+          }
+          const cnt = termCount.get(entry.term) || 0;
+          if (cnt >= 4) continue;
+          termCount.set(entry.term, cnt + 1);
+          if (match.index > lastIdx) frag.appendChild(doc.createTextNode(val.slice(lastIdx, match.index)));
+          const span = doc.createElement('span');
+          span.className = 'gl-term';
+          span.setAttribute('data-term', entry.term);
+          span.setAttribute('tabindex', '0');
+          span.textContent = matchedText;
+          frag.appendChild(span);
+          lastIdx = match.index + matchedText.length;
+          replaced = true;
+        }
+        if (replaced) {
+          if (lastIdx < val.length) frag.appendChild(doc.createTextNode(val.slice(lastIdx)));
+          node.parentNode.replaceChild(frag, node);
+        }
+      }
+    }
+    walk(root);
+    return root.innerHTML;
+  }
+
+  function bindGlossaryTermsIn(containerEl) {
+    if (!containerEl) return;
+    containerEl.querySelectorAll('.gl-term').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        if (!state.tooltips || pinnedTooltip) return;
+        showTooltipForTerm(el.dataset.term, el, false);
+      });
+      el.addEventListener('mouseleave', () => {
+        if (!pinnedTooltip) hideTooltip(false);
+      });
+      el.addEventListener('click', e => {
+        if (!state.tooltips) return;
+        e.stopPropagation();
+        showTooltipForTerm(el.dataset.term, el, true);
+      });
+    });
+  }
+
   // ==========================================================================
   // NATIVE-LIKE SLIDES VIEWER (BS2) & SHEETS WORKBOOK (BS3)
   // ==========================================================================
@@ -826,8 +894,8 @@
           <div class="sv-content-slide">
             <div class="sv-slide-head">
               <span class="sv-slide-num-tag">SLIDE ${String(s.num).padStart(2, '0')}</span>
-              <div class="sv-slide-title">${escapeHtml(s.title)}</div>
-              <div class="sv-slide-text">${escapeHtml(s.text).replace(/\n/g, '<br>')}</div>
+              <div class="sv-slide-title">${highlightTermsHtml(escapeHtml(s.title))}</div>
+              <div class="sv-slide-text">${highlightTermsHtml(escapeHtml(s.text).replace(/\n/g, '<br>'))}</div>
             </div>
             <div class="sv-slide-img-wrap">
               <img src="${escapeHtml(s.img)}" alt="Slide ${s.num}: ${escapeHtml(s.title)}" id="svActiveImg" title="Bấm để phóng to 1:1">
@@ -840,8 +908,10 @@
 
       notesBar.innerHTML = `
         <span class="sv-note-tag">GÓC NHÌN UA MARKETER</span>
-        <span class="sv-note-text">${escapeHtml(s.note)}</span>
+        <span class="sv-note-text">${highlightTermsHtml(escapeHtml(s.note))}</span>
       `;
+      bindGlossaryTermsIn(canvas);
+      bindGlossaryTermsIn(notesBar);
 
       filmstrip.querySelectorAll('.sv-thumb').forEach((t, ti) => {
         const active = ti === idx;
@@ -881,6 +951,10 @@
       if (document.fullscreenElement) document.exitFullscreen();
       else viewer.requestFullscreen?.();
     });
+    document.addEventListener('fullscreenchange', () => {
+      const btn = document.getElementById('svFullscreen');
+      if (btn) btn.textContent = document.fullscreenElement === viewer ? 'Thoát toàn màn hình' : 'Toàn màn hình';
+    });
 
     // Keyboard arrow navigation when on BS2 slide mode
     if (window.__bs2KeyHandler) document.removeEventListener('keydown', window.__bs2KeyHandler);
@@ -918,6 +992,7 @@
           </div>
           <div class="sh-actions">
             <input type="text" class="sh-search" id="shSearch" placeholder="Lọc dòng trong sheet...">
+            <button type="button" class="sv-btn sh-fs-btn" id="shFullscreen">Toàn màn hình</button>
             ${lesson.url ? `<a class="sv-btn sh-btn-accent" href="${escapeHtml(lesson.url)}" target="_blank" rel="noopener">Sheets gốc ↗</a>` : ''}
           </div>
         </div>
@@ -946,6 +1021,7 @@
     const cellRef = document.getElementById('shCellRef');
     const fxVal = document.getElementById('shFxValue');
     const searchEl = document.getElementById('shSearch');
+    const shFsBtn = document.getElementById('shFullscreen');
 
     let activeSheetIdx = 0;
     let query = '';
@@ -964,15 +1040,18 @@
         const rowNum = ri + 1;
         if (r.type === 'banner' || r.type === 'section' || r.type === 'subsection') {
           const cls = `sh-row-${r.type}`;
+          const cellHtml = r.type === 'banner' ? escapeHtml(r.cells[0]) : highlightTermsHtml(escapeHtml(r.cells[0]));
           bodyRows += `<tr class="${cls}">
             <th class="sh-row-hdr">${rowNum}</th>
-            <td colspan="${sh.cols.length}" class="sh-merged-cell" data-ref="A${rowNum}">${escapeHtml(r.cells[0])}</td>
+            <td colspan="${sh.cols.length}" class="sh-merged-cell" data-ref="A${rowNum}">${cellHtml}</td>
           </tr>`;
         } else {
           const rCls = r.type === 'header' ? 'sh-row-header' : '';
           const tds = r.cells.map((val, ci) => {
             const ref = `${sh.cols[ci]}${rowNum}`;
-            return `<td data-ref="${ref}" class="sh-cell">${escapeHtml(val).replace(/\n/g, '<br>')}</td>`;
+            const rawHtml = escapeHtml(val).replace(/\n/g, '<br>');
+            const content = r.type === 'header' ? rawHtml : highlightTermsHtml(rawHtml);
+            return `<td data-ref="${ref}" class="sh-cell">${content}</td>`;
           }).join('');
           bodyRows += `<tr class="${rCls}"><th class="sh-row-hdr">${rowNum}</th>${tds}</tr>`;
         }
@@ -986,7 +1065,8 @@
       `;
 
       gridScroll.querySelectorAll('td[data-ref]').forEach(td => {
-        td.addEventListener('click', () => {
+        td.addEventListener('click', e => {
+          if (e.target.closest && e.target.closest('.gl-term')) return;
           gridScroll.querySelectorAll('.sh-selected').forEach(x => x.classList.remove('sh-selected'));
           td.classList.add('sh-selected');
           cellRef.textContent = td.dataset.ref;
@@ -994,11 +1074,24 @@
         });
       });
 
+      bindGlossaryTermsIn(gridScroll);
+
       const firstCell = gridScroll.querySelector('td[data-ref]');
       if (firstCell) {
         cellRef.textContent = firstCell.dataset.ref;
         fxVal.textContent = firstCell.innerText.trim();
       }
+    }
+
+    if (shFsBtn) {
+      shFsBtn.addEventListener('click', () => {
+        if (document.fullscreenElement) document.exitFullscreen();
+        else viewer.requestFullscreen?.();
+      });
+      document.addEventListener('fullscreenchange', () => {
+        const btn = document.getElementById('shFullscreen');
+        if (btn) btn.textContent = document.fullscreenElement === viewer ? 'Thoát toàn màn hình' : 'Toàn màn hình';
+      });
     }
 
     viewer.querySelectorAll('.sh-tab').forEach(btn => {
@@ -1392,6 +1485,13 @@
     const entry = findGlossaryEntry(termName);
     if (!entry) return;
     pinnedTooltip = !!pin;
+    // Keep tooltip visible even inside Slides / Sheets Fullscreen mode
+    const fsEl = document.fullscreenElement;
+    if (fsEl && els.glTooltip.parentElement !== fsEl) {
+      fsEl.appendChild(els.glTooltip);
+    } else if (!fsEl && els.glTooltip.parentElement !== document.body) {
+      document.body.appendChild(els.glTooltip);
+    }
     els.glTooltip.innerHTML = `
       <div class="tt-head">
         <span class="tt-term">${escapeHtml(entry.term)}</span>
@@ -1425,6 +1525,9 @@
   function hideTooltip(force) {
     if (force) pinnedTooltip = false;
     els.glTooltip.classList.remove('open');
+    if (els.glTooltip.parentElement !== document.body) {
+      document.body.appendChild(els.glTooltip);
+    }
   }
 
   function renderGlossary() {

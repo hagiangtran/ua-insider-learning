@@ -465,14 +465,18 @@
     "before_reading": {
       "overview": "SOP thực chiến trọn vòng đời một game/app từ ngày nhận sản phẩm đến lúc scale nghìn đô và giữ profit — đi kèm bảng Benchmark chuẩn (Retention D1, Time per user, CPI US, CVR, Match FAN, Showrate, eCPM US) để UA Marketer ra quyết định Go / No-Go bằng số liệu rõ ràng.",
       "key_terms": [
-        "CPI",
-        "ROAS",
-        "eCPM",
-        "CVR",
-        "Retention",
-        "Scale",
-        "AdMob",
-        "ASO"
+        "Storekit",
+        "Monet",
+        "FAN",
+        "Match rate",
+        "Show rate",
+        "imp/AV",
+        "Waterfall",
+        "native_open",
+        "Crash free",
+        "ROI",
+        "Conversion Window",
+        "Localize"
       ]
     },
     "inline_callouts": [
