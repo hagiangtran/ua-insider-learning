@@ -1,0 +1,108 @@
+{
+  "id": 2,
+  "module_id": 1,
+  "difficulty": "Dễ",
+  "read_minutes": 6,
+  "before_reading": {
+    "overview": "Làm UA (User Acquisition) không phải chỉ 'bấm chạy quảng cáo cho có lượt tải', mà là kéo đúng tệp user có khả năng sử dụng và sinh lời cho app. Giống như làm YouTube không chỉ nhìn click vào thumbnail mà phải giữ được watch time và đúng khán giả kênh, bài này giúp bạn nắm bức tranh tổng thể về vai trò của UA Marketer.",
+    "key_terms": [
+      "UA (User Acquisition)",
+      "ASO",
+      "Paid Ads",
+      "Install",
+      "Retention",
+      "CPI",
+      "ROAS",
+      "LTV"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Tối ưu ASO để tăng install organic",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Paid Ads vs ASO giống như 'kéo traffic ngoài' và 'tối ưu SEO/mặt tiền kênh'",
+      "body": "Install organic là lượt tải tự nhiên từ tìm kiếm/đề xuất trên App Store/Google Play mà bạn không trả tiền ads trực tiếp. ASO (tối ưu gian hàng) giống như chăm chút ảnh bìa kênh, tiêu đề SEO và mô tả để tăng tỉ lệ chuyển đổi. Khi làm UA Marketer, bạn chủ yếu chi ngân sách lớn ở Paid Ads (Facebook, Google, TikTok, Unity...), nhưng vẫn phải phối hợp sát với team ASO vì nếu trang store sơ sài, tiền ads kéo khách vào cũng bị rớt lại."
+    },
+    {
+      "anchor_text": "Bạn có thể mua được install 0.2 USD, nhưng nếu user đó không:",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Mua install rẻ không chất lượng giống như chạy view ảo/clickbait trên YouTube",
+      "body": "Một thumbnail giật gân có thể đẩy CTR tăng vọt nhưng người xem thoát ngay ở giây thứ 4 làm gãy retention curve. Trong UA cũng y hệt: kéo được install 0.2 USD mà user không mở app lần 2, không nạp tiền, không xem quảng cáo hay biến mất sau 7 ngày thì chiến dịch vẫn lỗ. Tiền ngân sách phải mua được giá trị chứ không phải mua con số lượt cài cho đẹp báo cáo."
+    },
+    {
+      "anchor_text": "Chi 500 USD → thu về 1000 USD → ROAS = 200%",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Công thức ROAS nền tảng cho người cầm ngân sách",
+      "body": "Là UA Marketer, bạn sẽ mở dashboard kiểm tra ROAS mỗi ngày để biết 1 đồng ngân sách bỏ ra thu lại được mấy đồng doanh thu. Ví dụ trong bài cho thấy app A kiếm được 2 USD/user thì chấp nhận CPI 1.5 USD vẫn có lời, hơn hẳn app B chỉ kiếm 0.3 USD/user thì CPI 0.2 USD vẫn lỗ. Bài #06 sẽ đi sâu cách đọc chỉ số này theo từng mốc ngày.",
+      "formula": {
+        "expression": "ROAS = (Doanh thu / Chi phí quảng cáo) × 100%",
+        "meaning": "ROAS (Return on Ad Spend): Tỷ suất doanh thu thu về trên chi phí quảng cáo. D3, D7, D30, D45 là doanh thu cộng dồn tính đến ngày thứ 3, 7, 30, 45 kể từ lúc user cài app.",
+        "example": "Chi 500 USD chạy ads → thu về 1.000 USD từ nhóm user đó → ROAS = (1.000 / 500) × 100% = 200% (bỏ 1 đồng thu về 2 đồng).",
+        "benchmark": "Mốc 100% là hòa vốn chi phí ads thuần (chưa tính chi phí vận hành). Tùy mô hình kiếm tiền của app mà UA Marketer đánh giá điểm hòa vốn ở D3, D7, D30 hay D45."
+      }
+    },
+    {
+      "anchor_text": "Test nhiều bộ creative, phối hợp với team thiết kế",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Vai trò mới của bạn: lên kế hoạch test & brief thay vì tự tay đi cắt",
+      "body": "Trước đây bạn nhận yêu cầu export 3 bản khác hook 3s và thấy tốn công; giờ sang ghế UA Marketer, bạn chính là người lên giả thuyết test và viết brief rõ ràng cho team thiết kế/editor. Cũng giống như A/B test thumbnail và intro 30s trên YouTube, test creative có hệ thống giúp tìm ra góc tiếp cận kéo đúng user chất lượng với chi phí tối ưu nhất."
+    }
+  ],
+  "summary_3": [
+    "UA (User Acquisition) là thu hút đúng người dùng — có khả năng sử dụng và sinh lời cho app — đúng kênh, đúng thời điểm và chi phí hợp lý, phổ biến nhất qua Paid Ads kết hợp ASO.",
+    "Mục tiêu thật sự của UA Marketer không phải mua thật nhiều install giá rẻ, mà là cân bằng giữa chi phí đầu vào (CPI) và giá trị user tạo ra (ROAS, LTV, retention).",
+    "UA nằm ở giao điểm của 3 trụ cột: data – creative – chiến lược; bạn vừa quản lý media/ngân sách, vừa kết nối Product, Tech và team thiết kế/video."
+  ],
+  "ua_marketer_actions": [
+    "Xác định mục tiêu chiến dịch dựa trên cân bằng CPI – Retention – ROAS – LTV ngay từ đầu, tránh chạy theo KPI lượt cài giá rẻ đơn thuần.",
+    "Phối hợp rà soát trang App Store/Google Play (icon, screenshot, video preview) cùng team ASO trước khi đổ ngân sách lớn từ Paid Ads để giảm rò rỉ chuyển đổi.",
+    "Thiết kế quy trình A/B test creative có cấu trúc (giữ nguyên body, yêu cầu team editor làm 3–4 hook khác nhau) kèm giả thuyết rõ ràng trước khi đánh giá kết quả.",
+    "Làm cầu nối phản hồi ngược dữ liệu user (tỉ lệ giữ chân, điểm rơi funnel, feedback thực tế) cho team Product, Tech và Design/Editor để cùng nâng hiệu quả tăng trưởng."
+  ],
+  "quiz": [
+    {
+      "question": "Theo bài viết, mục tiêu thật sự của User Acquisition (UA) là gì?",
+      "options": [
+        "Mua được càng nhiều install giá rẻ nhất càng tốt",
+        "Đưa đúng người dùng có khả năng sử dụng và mang lại giá trị cho app với chi phí hợp lý",
+        "Chỉ làm đẹp trang gian hàng ASO trên App Store",
+        "Thay thế hoàn toàn vai trò của team kỹ thuật và sản phẩm"
+      ],
+      "answer_index": 1,
+      "explanation": "UA không chỉ để gom lượt cài, mà là mở ra dòng user có chi phí hợp lý, hoạt động tích cực, có retention và đem lại doanh thu hoặc tín hiệu tốt cho app."
+    },
+    {
+      "question": "Giữa App A (kiếm 2 USD/user, CPI = 1.5 USD) và App B (kiếm 0.3 USD/user, CPI = 0.2 USD), UA Marketer nên đánh giá thế nào?",
+      "options": [
+        "App B ngon hơn vì CPI rẻ hơn rất nhiều",
+        "Cả hai app đều chắc chắn lỗ",
+        "App A vẫn ngon dù CPI cao hơn, còn App B tuy CPI thấp nhưng vẫn lỗ",
+        "Không thể so sánh vì khác đơn vị tiền tệ"
+      ],
+      "answer_index": 2,
+      "explanation": "UA là bài toán cân bằng chi phí và giá trị. Bài gốc nêu rõ: App A kiếm 2 USD/user với CPI 1.5 USD vẫn ngon, còn App B kiếm 0.3 USD/user dù CPI chỉ 0.2 USD vẫn lỗ."
+    },
+    {
+      "question": "Nếu một chiến dịch chi 500 USD chạy quảng cáo và thu về 1.000 USD từ nhóm user đó, ROAS bằng bao nhiêu?",
+      "options": [
+        "50%",
+        "100%",
+        "150%",
+        "200%"
+      ],
+      "answer_index": 3,
+      "explanation": "Theo ví dụ trong bài: chi 500 USD → thu về 1.000 USD → ROAS = (1.000 / 500) × 100% = 200%."
+    },
+    {
+      "question": "Ba yếu tố nào tạo nên bản chất của nghề UA theo phần kết bài?",
+      "options": [
+        "Data – Creative – Chiến lược",
+        "SEO – Landing Page – Chatbot",
+        "Coding – Fix bug – Thiết kế icon",
+        "Livestream – KOL – Giảm giá"
+      ],
+      "answer_index": 0,
+      "explanation": "Bài viết chốt lại: User Acquisition là nghề nằm ở giữa 3 chữ: data – creative – chiến lược."
+    }
+  ]
+}

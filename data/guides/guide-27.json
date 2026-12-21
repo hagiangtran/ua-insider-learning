@@ -1,0 +1,143 @@
+{
+  "id": 27,
+  "module_id": 6,
+  "difficulty": "Khó",
+  "read_minutes": 16,
+  "before_reading": {
+    "overview": "Bài này giải thích cách ứng dụng kiếm tiền thực tế qua quảng cáo (IAA), mua hàng/đăng ký (IAP) và mô hình lai (Hybrid) — tương tự kênh YouTube kiếm tiền từ AdSense (RPM), hội viên kênh (Memberships) và gói tài trợ. Với UA Marketer, hiểu sâu Monetization, Mediation và Paywall giúp bạn phối hợp chặt với team Monetization, tính đúng trần giá thầu (CAC) và tối ưu chiến dịch tROAS/VBO sinh lời.",
+    "key_terms": [
+      "Monetization",
+      "IAA (In-App Ads) & IAP (In-App Purchases)",
+      "eCPM",
+      "Fill Rate / Match Rate",
+      "ARPDAU",
+      "In-App Bidding / Mediation",
+      "Paywall & Decoy Pricing",
+      "Hybrid Monetization & Predictive LTV"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "eCPM (Effective Cost Per Mille):",
+      "label": "Góc nhìn UA Marketer",
+      "title": "eCPM giống chỉ số RPM trên kênh YouTube của bạn",
+      "body": "Với app kiếm tiền bằng quảng cáo (IAA), ứng dụng \"bán thời gian xem\" cho nhà quảng cáo khác hệt như kênh YouTube bật AdSense. eCPM chính là RPM phiên bản mobile app — số tiền thu về trên mỗi 1.000 lượt hiện quảng cáo. Là UA Marketer, bạn phải nắm rõ eCPM chênh lệch lớn giữa các quốc gia (ví dụ Tier 1 Mỹ cao vượt trội Tier 3) để phân bổ ngân sách và đặt giá thầu sát với doanh thu thực tế.",
+      "formula": {
+        "expression": "eCPM = (Tổng doanh thu quảng cáo / Tổng lượt hiển thị) × 1.000",
+        "meaning": "Số tiền ứng dụng kiếm được trên mỗi 1.000 lượt quảng cáo thực sự hiển thị (Impressions).",
+        "example": "App có 50.000 lượt hiển thị và thu về 1.000$ → eCPM = (1.000 / 50.000) × 1.000 = 20$.",
+        "benchmark": "eCPM càng cao càng tốt (thường Tier 1 như Mỹ cao vượt trội Tier 3), nhưng cũng phụ thuộc định dạng quảng cáo và Fill Rate (tỷ lệ có quảng cáo trả về khi gọi)."
+      }
+    },
+    {
+      "anchor_text": "Đây là định dạng có eCPM cao nhất và mang lại tỷ lệ chuyển đổi cho nhà mạng quảng cáo tốt nhất.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Hiểu 3 định dạng IAA & Mediation để phối hợp team Monetization",
+      "body": "Trong ứng dụng có 3 chỗ đặt quảng cáo chính được đấu giá tự động qua Mediation / In-App Bidding: Banner (nhỏ, ít phiền nhưng eCPM thấp), Interstitial (chắn toàn màn hình 3–5 giây) và Rewarded Video (user tự nguyện xem hết 30 giây để nhận thưởng, eCPM cao nhất). Khi phối hợp cùng team Monetization, UA Marketer cần biết định dạng nào gánh doanh thu chính; đồng thời khi mua user ở các Ad Network có Interstitial/Rewarded, hãy brief nhịp creative khớp hành vi người xem (3 giây đầu cực gắt cho Interstitial, trình diễn trọn vẹn giá trị cho Rewarded)."
+    },
+    {
+      "anchor_text": "Gói 1 tháng ở đây thực chất đóng vai trò làm chim mồi, khiến gói 1 năm trông có vẻ như một món hời không thể bỏ lỡ.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Paywall & hiệu ứng chim mồi quyết định chất lượng phễu IAP",
+      "body": "Giống một kênh YouTube có 2–5% khán giả mua Membership/khóa học nhưng gánh tới 80% doanh thu, app IAP cũng sống nhờ nhóm \"cá voi\". Do đó màn hình Paywall luôn bán lợi ích cuối cùng kết hợp gói chim mồi và Free Trial 3 ngày. Là UA Marketer, hãy soi sát phễu Paywall cùng team Monetization: nếu quảng cáo kéo đông người xem Paywall nhưng ít ai bấm Trial_Start, có thể chiến dịch đang hút sai tệp hoặc creative hứa hẹn lệch kỳ vọng.",
+      "formula": {
+        "expression": "Trial Conversion = (Số user chuyển sang trả phí [Trial_Converted] / Số user bắt đầu dùng thử [Trial_Start]) × 100%",
+        "meaning": "Đo lường tỷ lệ người dùng bấm dùng thử miễn phí thực sự ở lại và thanh toán khi hết hạn thử.",
+        "example": "10.000 người xem Paywall (Paywall_View), 500 người bấm Trial_Start (5%), sau 3 ngày 150 người trả tiền → Trial Conversion = 30%.",
+        "benchmark": "Nếu Paywall_View cao nhưng Trial_Start quá thấp (như ví dụ 50/10.000 trong bài = 0,5%), cần phối hợp team Monetization A/B test lại giá/Paywall — đồng thời kiểm tra xem quảng cáo UA có hứa hẹn sai lệch kỳ vọng không."
+      }
+    },
+    {
+      "anchor_text": "Bản chất của Hybrid là việc bạn không đối xử với tất cả người dùng giống nhau.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Hybrid & ARPDAU: Ngôn ngữ chung của UA và Monetization",
+      "body": "Hybrid Monetization giống kênh YouTube kết hợp cả AdSense lẫn Membership thông minh: khách VIP (Whales) được ẩn quảng cáo ngày đầu để trải nghiệm mượt rồi mời mua gói Premium; khách chỉ dùng miễn phí (Minnows) sau 3 ngày sẽ được bật dần Banner/Interstitial. Chỉ số ARPDAU gom cả doanh thu IAA + IAP chia cho DAU — đây là thước đo chung để UA Marketer và team Monetization trao đổi chính xác sức khỏe kiếm tiền của từng cohort user.",
+      "formula": {
+        "expression": "ARPDAU = Tổng doanh thu trong ngày (IAA + IAP) / Tổng người dùng hoạt động trong ngày (DAU)",
+        "meaning": "Doanh thu trung bình kiếm được từ mỗi người dùng hoạt động hằng ngày.",
+        "example": "Hôm nay có 100.000 DAU, thu 15.000$ từ IAA và 35.000$ từ IAP → ARPDAU = 50.000 / 100.000 = 0,50$/user/ngày.",
+        "benchmark": "ARPDAU càng cao chứng tỏ phễu kiếm tiền càng khỏe, cho phép UA tự tin nâng giá thầu mua user chất lượng hơn."
+      }
+    },
+    {
+      "anchor_text": "Bạn chỉ có thể mua người dùng với mức giá rẻ hơn số tiền bạn kiếm được từ họ.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "LTV đặt trần giá thầu, Creative giữ đà cho ROAS",
+      "body": "Monetization chính là trần nhà cho UA: kiếm được càng nhiều trên mỗi user (ARPDAU/LTV cao), bạn càng có nhiều \"đạn\" để thắng đấu giá trên Meta/Google. Đặc biệt, bài viết nhấn mạnh khi UA Marketer vận hành các chiến dịch tối ưu giá trị (tROAS, VBO), khả năng giữ lợi nhuận lâu dài không bị giới hạn bởi ngân sách mà bị giới hạn bởi độ mới của creative — vì vậy bạn cần lập lịch đặt hàng và làm mới concept đều đặn.",
+      "formula": {
+        "expression": "ROAS = (Doanh thu thu về / Chi phí quảng cáo) × 100%",
+        "meaning": "Tỷ suất hoàn vốn quảng cáo; cho biết cứ bỏ 1$ chạy quảng cáo thì thu lại bao nhiêu tiền (và thường so sánh LTV > CAC để có lãi).",
+        "example": "Chi 1.000$ chạy quảng cáo, thu về 1.500$ từ IAA + IAP → ROAS = 150% (mức Target ROAS trong bài).",
+        "benchmark": "ROAS > 100% là vượt điểm hòa vốn (chưa tính chi phí vận hành khác). Ví dụ nếu ARPDAU chỉ 0,5$ thì không thể đặt giá thầu CPA 1$; nâng ARPDAU lên 2$ mới đủ sức thầu 1,5$."
+      }
+    }
+  ],
+  "summary_3": [
+    "Monetization là nghệ thuật cân bằng động giữa trải nghiệm người dùng và doanh thu qua 3 mô hình: IAA (kiếm tiền từ lượt hiển thị Banner, Interstitial, Rewarded thông qua In-App Bidding), IAP/Subscriptions (săn 2–5% \"cá voi\" gánh 80% doanh thu qua Paywall & Free Trial) và Hybrid (phân loại Whales/Minnows kết hợp Predictive LTV).",
+    "Các chỉ số cốt lõi bắt buộc nắm gồm Impressions, eCPM, Fill Rate, ARPDAU (cho IAA) và phễu sự kiện Paywall_View → Trial_Start → Trial_Converted/Canceled (cho IAP) để chẩn đoán điểm rơi doanh thu.",
+    "Monetization tạo ra vòng lặp cộng sinh với UA theo luật 'LTV dictates CAC': sản phẩm kiếm tiền giỏi nâng trần giá thầu và bắn tín hiệu doanh thu (Postback) cho Google tROAS / Meta & TikTok VBO — nhưng duy trì ROAS ổn định lâu dài lại phụ thuộc vào độ mới của creative."
+  ],
+  "ua_marketer_actions": [
+    "Họp đối chiếu thường xuyên với team Monetization về mô hình kiếm tiền (IAA, IAP hay Hybrid), eCPM theo từng quốc gia và ARPDAU trước khi thiết lập ngân sách hoặc đặt giá thầu CPI/CPA/tROAS.",
+    "Theo dõi sát phễu Paywall_View → Trial_Start → Trial_Converted/Canceled sau khi lên chiến dịch mới; nếu tỷ lệ rơi bất thường, rà soát lại tệp targeting và loại bỏ các quảng cáo kiểu \"miễn phí 100%\" gây lệch kỳ vọng.",
+    "Đảm bảo tín hiệu doanh thu Postback (từ Mediation / In-App Bidding và giao dịch IAP) được gửi chuẩn xác về Google/Meta/TikTok để thuật toán tối ưu giá trị (tROAS, VBO) học đúng chân dung \"cá voi\".",
+    "Lập lịch làm mới concept và order biến thể creative định kỳ cho các chiến dịch đấu thầu giá trị cao (khớp vị trí Interstitial 3s đầu gắt hay Rewarded Video 15–30s) để giữ vững ROAS khi mở rộng ngân sách."
+  ],
+  "quiz": [
+    {
+      "question": "Trong mô hình quảng cáo trong ứng dụng (IAA), định dạng nào thường có eCPM cao nhất vì người dùng chủ động tự nguyện xem?",
+      "options": [
+        "Banner Ads ở đáy màn hình",
+        "Interstitial Ads nhảy bất ngờ giữa lúc thao tác",
+        "Logo mở ứng dụng (Splash Screen)",
+        "Rewarded Video Ads (xem video nhận thưởng/mở khóa tính năng)"
+      ],
+      "answer_index": 3,
+      "explanation": "Người dùng tự nguyện xem hết video 30 giây để nhận thưởng/tính năng Premium nên Rewarded Video mang lại eCPM và tỷ lệ chuyển đổi cao nhất."
+    },
+    {
+      "question": "Nếu ứng dụng gọi mạng quảng cáo 100 lần nhưng chỉ có 80 lần trả về video, chỉ số nào đang ở mức 80%?",
+      "options": [
+        "eCPM",
+        "Fill Rate / Match Rate",
+        "ARPDAU",
+        "Trial Conversion"
+      ],
+      "answer_index": 1,
+      "explanation": "Fill Rate (tỷ lệ lấp đầy) đo phần trăm số yêu cầu quảng cáo thực sự nhận được quảng cáo để hiển thị."
+    },
+    {
+      "question": "Trong mô hình Hybrid Monetization, nhóm người dùng 'Whales' (tiềm năng chi trả cao) thường được xử lý thế nào trong 24 giờ đầu?",
+      "options": [
+        "Hiện liên tục 3 Interstitial mỗi 5 phút để thu hồi vốn ngay.",
+        "Khóa toàn bộ ứng dụng và không cho mở bất kỳ màn hình nào.",
+        "Chuyển hướng người dùng sang trang web của đối thủ.",
+        "Giấu toàn bộ quảng cáo để tạo trải nghiệm mượt mà, sau đó đưa lời mời mua gói Premium hấp dẫn."
+      ],
+      "answer_index": 3,
+      "explanation": "Với người dùng tiềm năng chi trả cao, trải nghiệm mượt không bị làm phiền giúp tăng khả năng họ mua gói Premium/IAP."
+    },
+    {
+      "question": "Quy tắc sinh tử 'LTV dictates CAC' có nghĩa là gì đối với đội ngũ UA?",
+      "options": [
+        "Bạn càng chạy nhiều video dài thì giá CPI càng tự động bằng 0.",
+        "Chỉ cần tăng ngân sách là ROAS luôn tự động tăng theo.",
+        "Bạn chỉ có thể mua người dùng với chi phí rẻ hơn số tiền bạn kiếm được từ họ (ví dụ ARPDAU 0,5$ không thể thầu CPA 1$).",
+        "Doanh thu quảng cáo không liên quan gì đến việc đặt giá thầu trên Google Ads."
+      ],
+      "answer_index": 2,
+      "explanation": "Mức kiếm tiền trên mỗi user (LTV/ARPDAU) quyết định trần chi phí tối đa mà UA có thể trả để giành chiến thắng đấu giá mà vẫn có lãi."
+    },
+    {
+      "question": "Theo dữ liệu thực chiến được nhắc ở cuối bài, yếu tố nào giới hạn khả năng duy trì ROAS ổn định lâu dài trong các chiến dịch đấu thầu giá trị cao (Highest Value / VBO)?",
+      "options": [
+        "Độ mới của nội dung sáng tạo (Creative)",
+        "Tên thương hiệu trên hóa đơn thanh toán",
+        "Màu sắc biểu tượng cài đặt của Google Ads",
+        "Số lượng máy tính trong văn phòng UA"
+      ],
+      "answer_index": 0,
+      "explanation": "Khi video/hình ảnh cũ đi, thuật toán cạn tệp người dùng tiềm năng và chi phí tăng lên, làm suy giảm lợi nhuận ROAS."
+    }
+  ]
+}

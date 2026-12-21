@@ -1,0 +1,117 @@
+{
+  "id": 14,
+  "module_id": 4,
+  "difficulty": "Trung bình",
+  "read_minutes": 8,
+  "before_reading": {
+    "overview": "Khi một chiến dịch chạy rất ngon, phản xạ dễ mắc nhất là đổ thêm tiền gấp đôi, gấp ba — nhưng kết quả thường gãy ngay sau một đêm. Bài này chỉ rõ luật Scale/Pause khác nhau trên Facebook, Google, TikTok và lý do vì sao UA Marketer phải vừa đọc số nhạy bén (CPI vs ROAS/eCPM) vừa chủ động đặt hàng đúng loại video (đặc biệt là UGC/Spark Ads) để nuôi đà tăng trưởng.",
+    "key_terms": [
+      "Scale dọc / Scale ngang",
+      "Advantage+ App Campaigns (AAC)",
+      "Smart+ Highest Value / tROAS",
+      "Spark Ads & Video UGC",
+      "eCPM"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "cung cấp tối thiểu 20 video cho mỗi chiến dịch Advantage+",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Tính trước 'quota creative' trước khi mở rộng ngân sách Facebook",
+      "body": "Nhiều UA mới than 'tăng tiền camp AAC là CPI bay nóc' — nguyên nhân hay gặp nhất là camp đó chỉ có 2–3 video. Giống như một kênh YouTube muốn giữ doanh thu quảng cáo đều thì không thể chỉ trông vào 1 video hit cũ, Advantage+ App Campaigns cần tối thiểu 20 video khác nhau để tự ghép cặp với nhiều nhóm người dùng. Trước khi scale ngang/dọc, hãy tính toán pipeline với team Editor để luôn có đủ biến thể (hook, nhạc, tỉ lệ, góc tiếp cận) nạp vào đúng nhịp."
+    },
+    {
+      "anchor_text": "tăng dần từ 10% đến 20%",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Scale Google như speed ramp mượt, không kéo giật cục",
+      "body": "Trên Google Ads, thao tác tăng ngân sách hay siết Target ROAS giống kỹ thuật kéo speed ramp trong edit: nâng đều 10%–20% mỗi nấc rồi chờ vài ngày để đường cong ổn định. Nếu bạn nhảy vọt ngân sách hoặc kéo tROAS từ 110% lên 150% chỉ sau một đêm, thuật toán lập tức 'sốc frame' và gãy hiệu suất. Hãy giữ kỷ luật ghi lịch sử chỉnh sửa (change log) và chuẩn bị sẵn nhóm creative dự phòng trước mỗi đợt nâng tiền."
+    },
+    {
+      "anchor_text": "hiển thị dưới danh nghĩa tài khoản nhà sáng tạo nội dung giúp giảm giá CPI lên tới 19%",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đặt hàng TikTok: Spark Ads & brief kiểu 'người thật đăng'",
+      "body": "Khán giả TikTok lướt qua quảng cáo TVC trong tích tắc nhưng lại dừng xem video bạn bè/creator chia sẻ — nên chạy Spark Ads dưới tài khoản creator giúp giảm CPI tới 19%. Dưới góc độ UA Marketer, bạn cần chủ động tìm creator/lấy mã Spark và khi viết brief cho Editor phải ghi rõ: giữ chất đời thường bản địa, không nhét logo to ở đầu, dùng font caption kiểu TikTok gốc thay vì hiệu ứng bóng bẩy làm lộ mùi quảng cáo."
+    },
+    {
+      "anchor_text": "tỷ lệ xem hoàn thành cao gấp 2.3 lần so với video đồ họa bóng bẩy từ studio",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Lợi thế đọc creative: Đừng đổ hết budget sản xuất vào VFX đắt đỏ",
+      "body": "Nhiều người mới vào nghề tưởng video xịn là phải đồ họa 3D bóng lộn. Thực tế trên TikTok, footage quay bằng điện thoại (UGC) chân thực có tỷ lệ xem hết cao gấp 2.3 lần video studio, và hơn 50% người dùng dừng lại vì âm thanh/voiceover. Với nền tảng hiểu dựng phim, bạn sẽ biết cách phân bổ ngân sách sản xuất thông minh hơn: ưu tiên kịch bản tự nhiên, bắt buộc có mục voiceover/SFX trong brief và duyệt nhịp cắt gọn gàng để kéo VCR lên cao.",
+      "formula": {
+        "expression": "Video Completion Rate (VCR) = (Số lượt xem hết 100% video / Số lượt bắt đầu phát video) × 100%",
+        "meaning": "Tỷ lệ phần trăm người xem ở lại từ giây đầu đến tận khung hình cuối cùng.",
+        "example": "10.000 lượt phát, có 1.800 người xem đến hết video → VCR = 18%.",
+        "benchmark": "Video UGC đạt VCR cao gấp ~2.3 lần video đồ họa studio nhờ cảm giác gần gũi và giữ nhịp tốt. Cắt bỏ đoạn thừa, giữ pacing gọn là cách tăng VCR nhanh nhất."
+      }
+    },
+    {
+      "anchor_text": "nếu CPI không có biến động bất thường nhưng ROAS giảm sâu ở một số quốc gia cụ thể",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Quyết định Pause đúng nguyên nhân: Do creative hay do eCPM?",
+      "body": "Giống như một video YouTube vẫn kéo view ầm ầm nhưng doanh thu tụt mạnh vì mùa quảng cáo CPM thấp — nếu trên báo cáo UA bạn thấy CPI vẫn rẻ đẹp (người dùng vẫn mê creative và bấm tải đều) nhưng ROAS rơi sâu ở vài thị trường, thủ phạm thường là eCPM trong app bị gãy. Đây là bài kiểm tra bản lĩnh UA Marketer: biết phanh gấp ngân sách (hoặc hạ bid ở quốc gia đó) để bảo vệ lợi nhuận, chứ KHÔNG cuống cuồng đổ lỗi và bắt team Editor làm lại video vô ích.",
+      "formula": {
+        "expression": "eCPM = (Tổng doanh thu quảng cáo trong app / Tổng lượt hiển thị quảng cáo) × 1.000",
+        "meaning": "Doanh thu app kiếm được trên mỗi 1.000 lượt hiển thị quảng cáo (IAA) cho người dùng.",
+        "example": "App phát 50.000 lượt quảng cáo, thu về 250$ → eCPM = (250 / 50.000) × 1.000 = 5$.",
+        "benchmark": "eCPM giảm mạnh kéo ROAS sụt sâu dù CPI vẫn rẻ; lúc này cần phanh ngân sách chờ thị trường quảng cáo ổn định lại chứ không phải đổi video vội."
+      }
+    }
+  ],
+  "summary_3": [
+    "Tăng tiền gấp 2–3 lần sau một đêm thường làm gãy hiệu suất; phải scale đúng luật từng kênh: Facebook mở rộng ngang (cần ≥20 video/AAC), Google tăng chậm 10–20%, TikTok phối hợp Smart+ Highest Value và Smart+ tROAS.",
+    "Trên TikTok, định dạng chân thực (Spark Ads giảm CPI tới 19%, video UGC có tỷ lệ xem hết cao gấp 2.3 lần đồ họa studio) kết hợp âm thanh/voiceover cuốn hút mang lại hiệu quả vượt trội — cần phản ánh rõ điều này trong brief đặt hàng.",
+    "Ra quyết định phanh gấp/Pause ngân sách ngay khi lợi nhuận ngày sụt mạnh, eCPM gãy ở quốc gia mục tiêu (dù CPI vẫn rẻ), hoặc dính cảnh báo vi phạm chính sách — tuyệt đối không chẩn đoán nhầm sang lỗi video."
+  ],
+  "ua_marketer_actions": [
+    "Lập quy tắc Scale/Pause riêng cho từng kênh: Facebook AAC giữ đủ tối thiểu 20 video trước khi mở rộng; Google App tăng budget/tROAS từng nấc 10%–20% cách nhau vài ngày và ghi log đầy đủ.",
+    "Xây dựng danh sách kiểm tra nguyên nhân trước khi Pause camp: tách bạch lỗi Acquisition (CPI tăng → đặt creative mới) và lỗi Monetization (CPI ổn nhưng ROAS tụt → kiểm tra eCPM từng quốc gia/policy).",
+    "Đưa yêu cầu cụ thể về định dạng UGC, phong cách text bản địa và lớp audio (voiceover/SFX/nhạc trend) vào brief sản xuất cho TikTok/Reels, đồng thời phối hợp lấy mã Spark Ads từ creator.",
+    "Theo dõi bộ chỉ số sức khỏe song song (CPI, ROAS, eCPM, VCR) theo từng market (geo) để điều phối ngân sách linh hoạt giữa các nước thay vì tắt oan cả chiến dịch."
+  ],
+  "quiz": [
+    {
+      "question": "Khi scale Facebook Advantage+ App Campaigns (AAC), UA Marketer nên chuẩn bị tối thiểu bao nhiêu video cho mỗi chiến dịch?",
+      "options": [
+        "1 đến 2 video xuất sắc nhất.",
+        "5 video khác nhau.",
+        "Tối thiểu 20 video.",
+        "Tối thiểu 100 video."
+      ],
+      "answer_index": 2,
+      "explanation": "AAC là chiến dịch tự động hóa cao và cần kho tài nguyên lớn — lý tưởng nhất là tối thiểu 20 video cho mỗi chiến dịch."
+    },
+    {
+      "question": "Nguyên tắc 'đạp ga' an toàn trên Google Ads sau khi Learning Phase kết thúc là gì?",
+      "options": [
+        "Tăng dần mục tiêu giá thầu hoặc ngân sách 10%–20% mỗi lần và chờ vài ngày ổn định.",
+        "Tăng thẳng Target ROAS từ 110% lên 150% sau một đêm.",
+        "Nhân bản liên tục 20 chiến dịch giống hệt nhau trong 1 giờ.",
+        "Xóa chiến dịch cũ và lập mới mỗi tuần."
+      ],
+      "answer_index": 0,
+      "explanation": "Scale trên Google là cuộc chạy marathon — tăng 10%–20% mỗi lần rồi để thuật toán thích nghi giúp tránh làm sốc máy học."
+    },
+    {
+      "question": "Trên TikTok, định dạng video UGC chân thực có tỷ lệ xem hoàn thành cao gấp bao nhiêu lần so với video đồ họa bóng bẩy từ studio?",
+      "options": [
+        "Gấp 1.2 lần.",
+        "Gấp 2.3 lần.",
+        "Gấp 5 lần.",
+        "Thấp hơn video studio."
+      ],
+      "answer_index": 1,
+      "explanation": "Video UGC quay bằng điện thoại, chân thực có tỷ lệ xem hoàn thành cao gấp 2.3 lần so với video đồ họa bóng bẩy từ studio."
+    },
+    {
+      "question": "Nếu báo cáo cho thấy CPI không đổi nhưng ROAS giảm sâu ở một số quốc gia cụ thể, UA Marketer nên nhận định nguyên nhân lớn nhất là gì?",
+      "options": [
+        "Video bị người xem chán nên không bấm tải nữa.",
+        "Editor xuất sai độ phân giải video.",
+        "Âm lượng nhạc nền quá nhỏ.",
+        "eCPM (luồng doanh thu quảng cáo trong app IAA) đang gặp sự cố tại thị trường đó."
+      ],
+      "answer_index": 3,
+      "explanation": "CPI ổn định nghĩa là creative vẫn hút lượt tải tốt; ROAS giảm sâu tại một số nước báo hiệu doanh thu eCPM từ quảng cáo trong app đang sụt giảm, cần giảm/phanh budget chứ không bắt làm lại video."
+    }
+  ]
+}

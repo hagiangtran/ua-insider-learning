@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing</title>
+  <meta name="description" content="Trang web học tập tổng hợp đầy đủ 33 bài viết UA Insider #1 đến #33 của tác giả Long Phan, dành cho người chuyển ngành từ YouTube/Video Editor sang UA Marketing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar Overlay (Mobile) -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Left Navigation Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng khóa học">
+      <div class="sidebar-header">
+        <div class="brand" id="brandHome" role="button" tabindex="0">
+          <div class="brand-logo" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M5 7v5.5a4 4 0 0 0 8 0V7" stroke="#f2f7f5" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M15.5 7.5 19.8 12l-4.3 4.5" stroke="#00f7a9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title">UA Insider <span class="brand-accent">#1–#33</span></div>
+            <div class="brand-sub">Chuyển ngành sang UA Marketing</div>
+          </div>
+        </div>
+        <div class="sidebar-progress">
+          <div class="progress-meta">
+            <span>Tiến độ lộ trình</span>
+            <span id="sidebarProgressText">0 / 33 bài</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sidebarProgressFill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-nav-shortcuts">
+        <button type="button" class="shortcut-btn active" id="navDashboard">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5"/></svg>
+          <span>Trang chủ</span>
+        </button>
+        <button type="button" class="shortcut-btn" id="navGlossary">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 19.5V5.5"/><path d="M8.5 7.5h7M8.5 11.5h5"/></svg>
+          <span>Từ điển UA</span>
+        </button>
+      </div>
+
+      <div class="sidebar-filters" id="sidebarFilters">
+        <button type="button" class="filter-chip active" data-filter="all">Tất cả</button>
+        <button type="button" class="filter-chip" data-filter="unread">Chưa học</button>
+        <button type="button" class="filter-chip" data-filter="done">Đã xong</button>
+        <button type="button" class="filter-chip" data-filter="saved">Đã lưu</button>
+      </div>
+
+      <div class="sidebar-list" id="sidebarList"></div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-wrap">
+      <!-- Sticky Topbar -->
+      <header class="topbar">
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Mở menu">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </span>
+          <input type="text" id="searchInput" placeholder="Tìm bài, thuật ngữ (Ctrl+K)" autocomplete="off">
+          <button type="button" class="search-clear" id="searchClear" aria-label="Xóa tìm kiếm">
+            <svg class="ic" style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="topbar-controls">
+          <div class="mode-switch" id="modeSwitch" role="group" aria-label="Chế độ đọc">
+            <button type="button" class="mode-btn active" data-mode="both" title="Đọc bài gốc kèm hộp giải thích">Song song</button>
+            <button type="button" class="mode-btn" data-mode="orig" title="Chỉ đọc nguyên văn tác giả">Chỉ gốc</button>
+            <button type="button" class="mode-btn" data-mode="summary" title="Chỉ đọc tóm tắt, ứng dụng & quiz">Tóm tắt</button>
+          </div>
+
+          <button type="button" class="icon-btn active" id="tooltipToggle" title="Bật/tắt giải thích nhanh thuật ngữ khi di chuột/bấm">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19 8.5 5h1L14 19"/><path d="M5.7 14h6.6"/><circle cx="18.5" cy="14" r="3"/></svg>
+            <span class="hide-sm">Tooltip</span>
+          </button>
+
+          <button type="button" class="icon-btn icon-circle" id="themeToggle" title="Chuyển chế độ Sáng / Tối" aria-label="Đổi giao diện Sáng/Tối">
+            <span id="themeIcon"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Global Search Dropdown -->
+      <div class="search-results-panel" id="searchResults"></div>
+
+      <!-- Page Content + Desktop TOC -->
+      <div class="content-layout">
+        <main class="content-container" id="mainContent">
+          <div style="padding: 40px 0; text-align: center; color: var(--text-3);">
+            Đang tải 33 bài học UA Insider...
+          </div>
+        </main>
+
+        <aside class="toc-panel" id="tocPanel" aria-label="Mục lục bài viết">
+          <div class="toc-title">Trong bài này</div>
+          <nav id="tocNav"></nav>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Glossary Tooltip -->
+  <div class="gl-tooltip" id="glTooltip" role="dialog" aria-live="polite"></div>
+
+  <!-- Image Lightbox (Zoomable high-res viewer) -->
+  <div class="lightbox" id="lightbox" aria-label="Xem ảnh phóng to">
+    <div class="lb-toolbar" id="lbToolbar">
+      <button type="button" class="lb-btn" id="lbZoomOut" title="Thu nhỏ">−</button>
+      <span class="lb-pct" id="lbZoomLabel">Vừa màn hình</span>
+      <button type="button" class="lb-btn" id="lbZoomIn" title="Phóng to">+</button>
+      <button type="button" class="lb-btn" id="lbReset" title="Đặt lại">1:1</button>
+      <button type="button" class="lb-btn lb-close" id="lbClose" title="Đóng (ESC)">✕</button>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <img id="lightboxImg" src="" alt="Ảnh phóng to">
+    </div>
+  </div>
+
+  <!-- Offline-compatible data bundle (works via file:// and http://) -->
+  <script src="data/site-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

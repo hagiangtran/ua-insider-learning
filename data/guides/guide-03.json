@@ -1,0 +1,102 @@
+{
+  "id": 3,
+  "module_id": 1,
+  "difficulty": "Trung bình",
+  "read_minutes": 7,
+  "before_reading": {
+    "overview": "Nếu bạn quen với kiểu đo lường content/YouTube (view, CTR, watch time, like/comment) hoặc Digital Marketing bán hàng qua web/lead, bước sang UA Marketing sẽ cần 'nâng cấp hệ điều hành tư duy'. Bài này bóc tách 5 khác biệt cốt lõi để bạn làm việc tự tin với MMP, dữ liệu cohort và các chiến dịch app-first.",
+    "key_terms": [
+      "Digital Marketing vs UA Marketing",
+      "Pixel / UTM",
+      "Postback",
+      "SKAN",
+      "In-app Event",
+      "Attribution",
+      "D0 / D3 / D7",
+      "Tư duy app-first"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Tập trung vào install, retention, ROAS, LTV.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Từ view/lead sang vòng đời người dùng trong app",
+      "body": "Trên YouTube hay Digital bán lẻ, một lượt click, inbox hoặc đơn hàng gần như khép lại nhiệm vụ quảng cáo. Trong UA Marketing, người dùng bấm cài app mới chỉ là phút mở màn. Là người chịu trách nhiệm ngân sách, bạn phải đo tiếp xem họ có mở app không, có quay lại sau 3–7 ngày không (retention) và tạo ra tổng bao nhiêu doanh thu trong suốt vòng đời (LTV, ROAS)."
+    },
+    {
+      "anchor_text": "không thể kiểm soát toàn bộ hành trình user (từ click → App Store/Play Store → cài → mở app → sử dụng app → quay lại …)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Ba khái niệm kỹ thuật UA Marketer bắt buộc nắm: in-app event, postback, SKAN",
+      "body": "Trên web, gắn pixel/UTM là lần được hành trình khá trọn vẹn. Trên mobile, user đi qua 'cửa khẩu' App Store/Google Play nên dấu vết đứt đoạn. Vì vậy bạn phải làm việc cùng MMP và Tech để: (1) chọn đúng in-app event quan trọng (mở app, đăng ký, dùng thử, mua gói), (2) kiểm tra postback gửi tín hiệu ngược về Ad Network để thuật toán tối ưu đúng tệp, và (3) hiểu cơ chế quyền riêng tư SKAN của Apple trên iOS để không hoảng hốt khi số liệu iOS có độ trễ hoặc bị gộp."
+    },
+    {
+      "anchor_text": "thường đo theo mốc thời gian như D0, D3, D7...",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đọc mốc D0, D3, D7 y như đọc retention curve của một video YouTube",
+      "body": "Khi làm YouTube, bạn quen xem còn bao nhiêu % người ở lại ở giây 3, giây 15, phút 1. Trong UA, chữ 'D' là Day kể từ ngày cài app: D0 là ngay trong ngày cài, D3 sau 3 ngày, D7 sau 7 ngày. Nhìn theo cohort ngày giúp bạn quyết định khách quan xem kênh/campaign nào đang kéo user chất lượng gắn bó thật, kênh nào chỉ hút người cài thử rồi xóa."
+    },
+    {
+      "anchor_text": "Mọi thứ đều phải đo được, từ nguồn user, hành vi đến doanh thu tạo ra.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Quản trị team creative bằng số liệu thay vì cảm tính",
+      "body": "Từng là editor, chắc bạn hiểu cảm giác khó chịu khi nhận feedback kiểu 'em chỉnh lại cho xịn hơn chút'. Giờ đứng ở vai UA Marketer, hãy nói chuyện với team editor bằng số liệu cụ thể: 'Bản A CPI cao hơn 20% nhưng D7 retention gấp đôi bản B — tuần sau mình nhân bản thêm 3 hook từ góc tiếp cận của bản B nhé'. Cách nói chuyện dựa trên data vừa thuyết phục vừa giúp cả team tiến bộ nhanh."
+    }
+  ],
+  "summary_3": [
+    "Digital Marketing và UA giống nhau ở mục tiêu đưa người dùng biết đến sản phẩm, nhưng khác hẳn về môi trường đo lường (web vs app), bộ chỉ số, attribution và nhịp test ngân sách.",
+    "Vì hành trình mobile đứt đoạn qua App Store/Google Play, UA Marketer phải sử dụng MMP và nắm vững tracking link, postback, SKAN, in-app event để đánh giá đúng hiệu quả theo mốc D0, D3, D7...",
+    "4 tư duy cốt lõi để chuyển ngành thành công sang UA là: app-first (tối ưu hành động trong app), data-driven (quyết định bằng số), nhìn vòng đời user (sau install) và phối hợp liên phòng ban (Product, Monetization, Data)."
+  ],
+  "ua_marketer_actions": [
+    "Thiết kế bảng theo dõi KPI theo phễu app-first (Impression → Click → Install → In-app Event → Retention D1/D7 → ROAS/LTV) thay vì chỉ báo cáo lượt xem hay tương tác.",
+    "Làm việc với team Tech/MMP trước khi scale để chắc chắn tracking link, postback sự kiện in-app và thiết lập SKAN (trên iOS) hoạt động chính xác, tránh tối ưu mù.",
+    "Chuẩn hóa cách review và feedback creative với team editor dựa trên dữ liệu thực tế (CPI, retention, ROAS từng bản) thay vì nhận xét thẩm mỹ cảm tính.",
+    "Khi mở rộng sang thị trường Global, nghiên cứu hành vi/ngôn ngữ bản địa và tách riêng báo cáo theo quốc gia để tối ưu ngân sách và brief creative đúng từng vùng."
+  ],
+  "quiz": [
+    {
+      "question": "Điểm giống nhau cốt lõi giữa Digital Marketing và UA Marketing là gì?",
+      "options": [
+        "Cả hai đều là hoạt động đưa người dùng biết đến và sử dụng sản phẩm, dịch vụ",
+        "Cả hai đều chỉ chạy quảng cáo trên website bằng pixel",
+        "Cả hai đều chỉ đo lường bằng giá tin nhắn (Mess) và Lead",
+        "Cả hai đều không cần quan tâm đến hành vi người dùng"
+      ],
+      "answer_index": 0,
+      "explanation": "Về bản chất, cả Digital Marketing và UA Marketing đều nhằm mang người dùng về biết đến và sử dụng sản phẩm qua quảng cáo, nội dung và tối ưu hiển thị."
+    },
+    {
+      "question": "Vì sao UA Marketer KHÔNG thể đo lường user app đơn giản chỉ bằng pixel hay UTM như trên web?",
+      "options": [
+        "Vì người dùng app không bao giờ bấm vào quảng cáo",
+        "Vì Facebook và Google cấm đo lường ứng dụng",
+        "Vì quảng cáo app không có nút kêu gọi hành động",
+        "Vì app có hành trình đứt đoạn qua cửa hàng ứng dụng (click → Store → cài → mở → dùng lại), cần MMP để đo"
+      ],
+      "answer_index": 3,
+      "explanation": "Trên web dễ gắn pixel/tag, còn trên app không kiểm soát trực tiếp toàn bộ hành trình qua App Store/Play Store nên phải dùng MMP kèm tracking link, postback, SKAN."
+    },
+    {
+      "question": "Bộ chỉ số nào đặc trưng cho công việc hằng ngày của UA Marketer hơn là Digital Marketing truyền thống?",
+      "options": [
+        "Bounce rate, traffic web, giá tin nhắn",
+        "Số lượng bài viết SEO mỗi tháng",
+        "CPI, CPA, ROAS, LTV, retention, in-app events (theo mốc D0, D3, D7...)",
+        "Chỉ số lượt thích và bình luận fanpage"
+      ],
+      "answer_index": 2,
+      "explanation": "Digital Marketing thường nhìn giá tin nhắn, lead, bounce rate; còn UA làm việc với CPI, CPA, ROAS, LTV, retention và in-app events theo mốc ngày."
+    },
+    {
+      "question": "Trong 4 thay đổi tư duy khi chuyển sang UA, 'tư duy app-first' nghĩa là gì?",
+      "options": [
+        "Chỉ dùng điện thoại để theo dõi báo cáo quảng cáo",
+        "Tối ưu các hành động diễn ra bên trong app (open rate, sign-up, purchase...) thay vì page view",
+        "Chỉ chạy quảng cáo duy nhất trên App Store",
+        "Luôn đặt logo app kín màn hình quảng cáo"
+      ],
+      "answer_index": 1,
+      "explanation": "Tư duy app-first chuyển trọng tâm từ tối ưu lượt xem trang web (page view) sang hành động thực sự bên trong app như mở app, đăng ký, mua hàng."
+    }
+  ]
+}

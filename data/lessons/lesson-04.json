@@ -1,0 +1,128 @@
+{
+  "id": 4,
+  "module_id": 1,
+  "title": "[UA Insider #04] Mô hình kiếm tiền trong ứng dụng: Ads, IAP, Subscription, Freemium...",
+  "slug": "ua-insider-04-mo-hinh-kiem-tien-trong",
+  "url": "https://longphan28blog.substack.com/p/ua-insider-04-mo-hinh-kiem-tien-trong",
+  "date": "2025-07-31",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "status": "OK",
+  "wordcount_substack": 674,
+  "wordcount_extracted": 644,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-04-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!Vpv5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6dfd54b-ab34-41bd-9dea-ae8942b0c8d0_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 47656,
+      "error": ""
+    }
+  ],
+  "body_html": "<figure class=\"orig-figure\"><img src=\"assets/images/lesson-04-01.jpg\" alt=\"Hình minh họa bài #04 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!Vpv5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6dfd54b-ab34-41bd-9dea-ae8942b0c8d0_1920x1080.png\"></figure><p>Làm app mà không nghĩ đến chuyện kiếm tiền thì... cũng được thôi, nhưng không phải mình. Nên bài này chúng ta sẽ cùng nhau bàn về cách kiếm tiền trong ứng dụng.</p><p>Việc chọn mô hình kiếm tiền ngay từ đầu giống như đi câu cá. Bạn cần biết mình đang câu ở đâu – hồ nhỏ hay biển lớn? Bạn muốn câu loại cá nào – cá bé tầng nông cắn mồi rất nhanh hay cá to tầng thấp nhưng cần chờ lâu mới cắn mồi? Từ đó, bạn mới biết nên chuẩn bị mồi gì, câu vào giờ nào, dùng cần câu loại nào cho phù hợp.</p><p>App cũng vậy. Tùy vào loại sản phẩm, thị trường và user mục tiêu mà bạn chọn mô hình kiếm tiền khác nhau: chạy quảng cáo (Ads), bán tính năng (IAP), thu phí định kỳ (Subscription), hay để dùng miễn phí rồi upsell dần (Freemium).</p><p>Bài viết này sẽ chia sẻ góc nhìn cá nhân của mình về từng mô hình – ưu nhược điểm, và quan trọng hơn: nó ảnh hưởng đến chiến lược UA như thế nào.</p><div><hr></div><h3>1. Ads: Kiếm tiền từ quảng cáo</h3><p>Phổ biến nhất với các app free, nhất là app game, app tiện ích. Doanh thu đến từ các mạng quảng cáo như AdMob, Max, Unity Ads, AppLovin...</p><p><strong>Các loại ads:</strong></p><ul><li><p>Banner</p></li><li><p>Interstitial (quảng cáo toàn màn hình)</p></li><li><p>Rewarded video</p></li><li><p>Native ads</p></li></ul><p><strong>Ưu điểm:</strong></p><ul><li><p>Càng nhiều user, doanh thu ads càng cao</p></li><li><p>User không cần mua gì, chỉ cần xem ads</p></li></ul><p><strong>Nhược điểm:</strong></p><ul><li><p>User chất lượng thường thấp hơn</p></li><li><p>Phụ thuộc nhiều vào match rate, show rate, eCPM của ad network</p></li></ul><p><strong>UA cần lưu ý:</strong></p><ul><li><p>Tìm nguồn user có thói quen xem ads</p></li><li><p>Theo dõi metric: impressions/user, ARPU, eCPM, LTV, CPI</p></li></ul><div><hr></div><h3>2. In-App Purchase (IAP): Bán hàng trong app</h3><p>User dùng miễn phí, nhưng muốn có trải nghiệm tốt hơn thì phải mua. Thường dùng trong game (mua vật phẩm, nâng cấp...) hoặc app tiện ích (mua bổ sung tính năng).</p><p><strong>Ưu điểm:</strong></p><ul><li><p>Doanh thu trực tiếp từ user</p></li><li><p>Khá linh hoạt trong việc thiết kế gói bán</p></li></ul><p><strong>Nhược điểm:</strong></p><ul><li><p>Phần lớn user không mua</p></li><li><p>Phụ thuộc nhiều vào tỉ lệ conversion</p></li></ul><p><strong>UA cần lưu ý:</strong></p><ul><li><p>Đánh giá user theo LTV, ROI chính xác</p></li><li><p>Tìm nguồn user có xu hướng chi tiêu cao</p></li></ul><div><hr></div><h3>3. Subscription: Thu tiền theo tháng/năm</h3><p>User đăng ký trả phí để dùng toàn bộ tính năng của app. Phổ biến trong các app AI, productivity, học tập, Tool...</p><p><strong>Ưu điểm:</strong></p><ul><li><p>Doanh thu ổn định, dài hạn</p></li><li><p>Tỷ suất LTV cao nếu giữ được user</p></li></ul><p><strong>Nhược điểm:</strong></p><ul><li><p>Đòi hỏi chất lượng app cao</p></li><li><p>Tỷ lệ hủy subscription cao nếu onboarding tệ</p></li></ul><p><strong>UA cần lưu ý:</strong></p><ul><li><p>Theo dõi conversion sau trial, churn rate</p></li><li><p>Tối ưu creative, targeting để thu hút user sẵn sàng chi tiền</p></li></ul><div><hr></div><h3>4. Freemium: Dùng thử trước, trả phí sau</h3><p>App cho dùng miễn phí một số tính năng. Muốn dùng đủ, user phải mua gói hoặc sub. Cách làm phổ biến để thu hút lượt cài, sau đó chạy flow onboarding để đẩy conversion.</p><p><strong>Ưu điểm:</strong></p><ul><li><p>Lượt cài cao, dễ test AB, thu thập data</p></li><li><p>Tối ưu được conversion funnel</p></li></ul><p><strong>Nhược điểm:</strong></p><ul><li><p>Cần thiết kế onboarding khéo</p></li><li><p>Nếu free tính năng quá tốt, user không mua</p></li></ul><p><strong>UA cần lưu ý:</strong></p><ul><li><p>Tối ưu cost install ban đầu</p></li><li><p>Theo dõi conversion từ free đến pay user</p></li></ul><div><hr></div><h3>Kết lại</h3><p>Không có mô hình nào là tốt nhất. Mỗi sản phẩm phù hợp với cách kiếm tiền khác nhau. Việc hiểu rõ mô hình monetization sẽ giúc UA lên chiến lược phù hợp, tính toán được ROAS mục tiêu, biết rõ khi nào CPI thấp mà vô nghĩa, khi nào có thể scale.</p><p>Bài sau trong chuỗi #UAInsider sẽ là về CPI, Retention &amp; LTV – các chỉ số cốt lõi quyết định hiệu quả UA.</p>",
+  "plain_text": "Làm app mà không nghĩ đến chuyện kiếm tiền thì... cũng được thôi, nhưng không phải mình. Nên bài này chúng ta sẽ cùng nhau bàn về cách kiếm tiền trong ứng dụng. Việc chọn mô hình kiếm tiền ngay từ đầu giống như đi câu cá. Bạn cần biết mình đang câu ở đâu – hồ nhỏ hay biển lớn? Bạn muốn câu loại cá nào – cá bé tầng nông cắn mồi rất nhanh hay cá to tầng thấp nhưng cần chờ lâu mới cắn mồi? Từ đó, bạn mới biết nên chuẩn bị mồi gì, câu vào giờ nào, dùng cần câu loại nào cho phù hợp. App cũng vậy. Tùy vào loại sản phẩm, thị trường và user mục tiêu mà bạn chọn mô hình kiếm tiền khác nhau: chạy quảng cáo (Ads), bán tính năng (IAP), thu phí định kỳ (Subscription), hay để dùng miễn phí rồi upsell dần (Freemium). Bài viết này sẽ chia sẻ góc nhìn cá nhân của mình về từng mô hình – ưu nhược điểm, và quan trọng hơn: nó ảnh hưởng đến chiến lược UA như thế nào. 1. Ads: Kiếm tiền từ quảng cáo Phổ biến nhất với các app free, nhất là app game, app tiện ích. Doanh thu đến từ các mạng quảng cáo như AdMob, Max, Unity Ads, AppLovin... Các loại ads: Banner Interstitial (quảng cáo toàn màn hình) Rewarded video Native ads Ưu điểm: Càng nhiều user, doanh thu ads càng cao User không cần mua gì, chỉ cần xem ads Nhược điểm: User chất lượng thường thấp hơn Phụ thuộc nhiều vào match rate, show rate, eCPM của ad network UA cần lưu ý: Tìm nguồn user có thói quen xem ads Theo dõi metric: impressions/user, ARPU, eCPM, LTV, CPI 2. In-App Purchase (IAP): Bán hàng trong app User dùng miễn phí, nhưng muốn có trải nghiệm tốt hơn thì phải mua. Thường dùng trong game (mua vật phẩm, nâng cấp...) hoặc app tiện ích (mua bổ sung tính năng). Ưu điểm: Doanh thu trực tiếp từ user Khá linh hoạt trong việc thiết kế gói bán Nhược điểm: Phần lớn user không mua Phụ thuộc nhiều vào tỉ lệ conversion UA cần lưu ý: Đánh giá user theo LTV, ROI chính xác Tìm nguồn user có xu hướng chi tiêu cao 3. Subscription: Thu tiền theo tháng/năm User đăng ký trả phí để dùng toàn bộ tính năng của app. Phổ biến trong các app AI, productivity, học tập, Tool... Ưu điểm: Doanh thu ổn định, dài hạn Tỷ suất LTV cao nếu giữ được user Nhược điểm: Đòi hỏi chất lượng app cao Tỷ lệ hủy subscription cao nếu onboarding tệ UA cần lưu ý: Theo dõi conversion sau trial, churn rate Tối ưu creative, targeting để thu hút user sẵn sàng chi tiền 4. Freemium: Dùng thử trước, trả phí sau App cho dùng miễn phí một số tính năng. Muốn dùng đủ, user phải mua gói hoặc sub. Cách làm phổ biến để thu hút lượt cài, sau đó chạy flow onboarding để đẩy conversion. Ưu điểm: Lượt cài cao, dễ test AB, thu thập data Tối ưu được conversion funnel Nhược điểm: Cần thiết kế onboarding khéo Nếu free tính năng quá tốt, user không mua UA cần lưu ý: Tối ưu cost install ban đầu Theo dõi conversion từ free đến pay user Kết lại Không có mô hình nào là tốt nhất. Mỗi sản phẩm phù hợp với cách kiếm tiền khác nhau. Việc hiểu rõ mô hình monetization sẽ giúc UA lên chiến lược phù hợp, tính toán được ROAS mục tiêu, biết rõ khi nào CPI thấp mà vô nghĩa, khi nào có thể scale. Bài sau trong chuỗi #UAInsider sẽ là về CPI, Retention & LTV – các chỉ số cốt lõi quyết định hiệu quả UA.",
+  "guide": {
+    "id": 4,
+    "module_id": 1,
+    "difficulty": "Dễ",
+    "read_minutes": 5,
+    "before_reading": {
+      "overview": "Với UA Marketer, chọn kênh chạy ads, đặt mục tiêu ROAS hay viết brief cho editor đều phụ thuộc trực tiếp vào cách app kiếm tiền. Giống như chọn cần câu và mồi trước khi thả dây (câu cá nhỏ ăn nhanh hay câu cá lớn cần chờ), bài này tổng hợp 4 mô hình kiếm tiền phổ biến nhất để bạn hoạch định chiến lược UA đúng ngay từ đầu.",
+      "key_terms": [
+        "Ads (Banner / Interstitial / Rewarded Video / Native Ads)",
+        "eCPM",
+        "IAP (In-App Purchase)",
+        "Subscription",
+        "Churn Rate",
+        "Freemium",
+        "Onboarding"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "Rewarded video",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Hiểu 4 vị trí ads để vừa mua traffic vừa tính bài toán thu hồi vốn",
+        "body": "App miễn phí kiếm tiền từ 4 dạng quảng cáo: Banner (dải nhỏ), Interstitial (che toàn màn hình), Native ads (hòa vào giao diện) và Rewarded video (user chủ động xem hết video để nhận thưởng như mạng chơi, xu...). Góc nhìn UA Marketer có 2 chiều: một là nắm cách app đối tác kiếm tiền nhờ tần suất xem ads của user bạn kéo về; hai là khi mua quảng cáo chạy trên Interstitial/Rewarded của mạng khác, bạn phải brief team editor làm nhịp rõ ràng và có endcard/CTA sắc nét cho khung hình tập trung toàn màn hình."
+      },
+      {
+        "anchor_text": "Phụ thuộc nhiều vào match rate, show rate, eCPM của ad network",
+        "label": "Góc nhìn UA Marketer",
+        "title": "3 chỉ số bên Monetization có thể khiến chiến dịch UA bỗng dưng… lỗ",
+        "body": "Khi làm việc với team Monetization trên app kiếm tiền bằng Ads, bạn cần theo dõi 3 chỉ số này: match rate (tỉ lệ mạng ads tìm được quảng cáo phù hợp trả về), show rate (tỉ lệ quảng cáo thực sự hiển thị được tới user) và eCPM (số tiền app thu được trên mỗi 1.000 lượt hiển thị ads). Nếu eCPM hoặc show rate tụt mạnh, doanh thu mỗi user giảm dù CPI của bạn không đổi — lúc đó UA Marketer phải chủ động hạ bid hoặc rà soát lại thị trường."
+      },
+      {
+        "anchor_text": "Tỷ lệ hủy subscription cao nếu onboarding tệ",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Cẩn thận bẫy 'hứa quá đà' trong brief cho app Subscription",
+        "body": "App AI, học tập hay Tool thường cho dùng thử (trial) rồi mới thu phí tháng/năm. Nếu bạn duyệt một creative phóng đại quá xa thực tế (giống clickbait gây thất vọng trên YouTube), user tải về xong thấy khác xa quảng cáo và hủy gói ngay ở bước onboarding — đẩy churn rate tăng vọt, phá hỏng ROAS dài hạn. Hãy làm việc sát với Product để đảm bảo lời hứa trong ads khớp với trải nghiệm thật."
+      },
+      {
+        "anchor_text": "Theo dõi conversion từ free đến pay user",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Tối ưu phễu Freemium: vừa kéo quy mô vừa nhắm khoảnh khắc nâng cấp",
+        "body": "Freemium giống như các phần mềm dựng phim bạn từng dùng (bản cơ bản miễn phí, hiệu ứng xịn thì nâng cấp Pro). Với mô hình này, UA Marketer không thể chỉ đếm install — bạn phải theo dõi sát tỉ lệ chuyển đổi từ free lên pay user và trao đổi với Product nếu phần free quá 'ngon' khiến user không chịu mua gói. Trong brief creative, hãy yêu cầu làm nổi bật đúng tính năng trả phí giải quyết nỗi đau để kéo user sẵn sàng nâng cấp."
+      }
+    ],
+    "summary_3": [
+      "Bốn mô hình kiếm tiền chính của app gồm: Ads (quảng cáo trong app), IAP (bán vật phẩm/tính năng lẻ), Subscription (thu phí định kỳ tháng/năm) và Freemium (dùng miễn phí một phần rồi nâng cấp bản trả phí).",
+      "Không có mô hình nào tối ưu tuyệt đối — mỗi mô hình quyết định một bài toán kinh tế khác nhau (Ads dễ gom volume nhưng doanh thu/user thấp hơn; Subscription bền vững dài hạn nhưng đòi hỏi onboarding và giữ chân tốt).",
+      "Hiểu đúng mô hình kiếm tiền giúp UA Marketer đặt chuẩn KPI, chọn geo/kênh hợp lý, viết brief creative sát sản phẩm và tính chính xác điểm hòa vốn ROAS."
+    ],
+    "ua_marketer_actions": [
+      "Ghi rõ mô hình kiếm tiền của app ngay ở đầu bản kế hoạch UA để xác định ưu tiên: kéo volume/engagement (Ads), tối ưu buyer intent (IAP), hay quản trị trial & giữ chân (Subscription).",
+      "Họp định kỳ với team Monetization để cập nhật eCPM, match rate, show rate (với app Ads) hoặc free-to-paid conversion & churn rate (với Subscription/Freemium) trước khi điều chỉnh bid/ngân sách.",
+      "Rà soát độ khớp giữa creative ads và màn hình onboarding thật trong app; thẳng tay loại bỏ các góc quảng cáo 'nổ' quá lố để bảo vệ chất lượng user và hạn chế hủy gói.",
+      "Viết brief tách riêng format cho từng vị trí chạy: ví dụ nếu mua inventory Rewarded/Interstitial thì yêu cầu rõ thông điệp cốt lõi, nhịp nhanh và endcard có CTA rõ ràng."
+    ],
+    "quiz": [
+      {
+        "question": "Bốn loại quảng cáo phổ biến trong mô hình kiếm tiền bằng Ads được liệt kê trong bài là gì?",
+        "options": [
+          "Banner, Interstitial, Rewarded video, Native ads",
+          "Pop-up, Email, SMS, Billboard",
+          "Livestream, Affiliate, SEO, PR",
+          "Trial, Annual plan, Bundle, Discount"
+        ],
+        "answer_index": 0,
+        "explanation": "Bài viết liệt kê 4 loại ads gồm: Banner, Interstitial (quảng cáo toàn màn hình), Rewarded video và Native ads."
+      },
+      {
+        "question": "Mô hình kiếm tiền nào phổ biến nhất trong các app AI, productivity, học tập hoặc Tool?",
+        "options": [
+          "Chỉ gắn Banner ads",
+          "Bán vật phẩm game theo lượt",
+          "Subscription (thu tiền theo tháng/năm)",
+          "Không thu tiền người dùng dưới mọi hình thức"
+        ],
+        "answer_index": 2,
+        "explanation": "Mô hình Subscription (thu phí định kỳ tháng/năm) phổ biến ở các app AI, productivity, học tập và Tool, đem lại doanh thu ổn định, dài hạn nếu giữ được user."
+      },
+      {
+        "question": "Đâu là nhược điểm của mô hình Freemium mà UA Marketer cần lưu ý khi làm việc với Product?",
+        "options": [
+          "Rất khó có lượt cài ban đầu",
+          "Không thể chạy thử nghiệm A/B testing",
+          "Hoàn toàn không thu thập được dữ liệu người dùng",
+          "Nếu để miễn phí các tính năng quá tốt, user sẽ không mua gói trả phí"
+        ],
+        "answer_index": 3,
+        "explanation": "Freemium có ưu điểm là lượt cài cao và dễ test A/B, nhưng cần onboarding khéo và nếu phần free quá tốt thì user không có lý do nâng cấp."
+      },
+      {
+        "question": "Vì sao tác giả so sánh việc chọn mô hình kiếm tiền giống như đi câu cá?",
+        "options": [
+          "Vì làm app phải ngồi chờ may mắn mới có người tải",
+          "Vì cần biết mình câu ở đâu, nhắm loại cá nào (cá bé cắn nhanh hay cá to chờ lâu) để chuẩn bị mồi và cách câu phù hợp",
+          "Vì ai đi câu cũng chỉ nên dùng một loại cần câu đắt nhất",
+          "Vì không ai có thể dự đoán trước chiến lược UA"
+        ],
+        "answer_index": 1,
+        "explanation": "Tùy sản phẩm, thị trường và user mục tiêu mà chọn mô hình kiếm tiền phù hợp, từ đó quyết định chiến lược UA, brief creative và mục tiêu doanh thu tương ứng."
+      }
+    ]
+  }
+}

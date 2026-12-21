@@ -1,0 +1,159 @@
+{
+  "id": 7,
+  "module_id": 2,
+  "title": "[UA Insider 07] Từ Unpublished đến Terminated: Những lý do khiến app của bạn \"bay màu\"",
+  "slug": "ua-insider-07-tu-unpublished-en-terminated",
+  "url": "https://longphan28blog.substack.com/p/ua-insider-07-tu-unpublished-en-terminated",
+  "date": "2025-08-19",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "status": "OK",
+  "wordcount_substack": 1026,
+  "wordcount_extracted": 1007,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-07-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!ihEK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15c6ba03-da99-41fe-875a-81559bd792ae_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 57591,
+      "error": ""
+    },
+    {
+      "index": 2,
+      "local_path": "assets/images/lesson-07-02.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!XXm5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47ebaf8d-fd72-453f-b85d-b41e33e391fd_1316x764.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 80597,
+      "error": ""
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/lesson-07-03.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!B00n!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2935432e-e82a-4558-9326-d102bf956a8a_541x612.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 46752,
+      "error": ""
+    },
+    {
+      "index": 4,
+      "local_path": "assets/images/lesson-07-04.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!qPEu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff59cb6a5-f116-43e7-b64f-bb5c359074e7_1072x403.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 38564,
+      "error": ""
+    }
+  ],
+  "body_html": "<figure class=\"orig-figure\"><img src=\"assets/images/lesson-07-01.jpg\" alt=\"Hình minh họa bài #07 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!ihEK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15c6ba03-da99-41fe-875a-81559bd792ae_1920x1080.png\"></figure><p>Nếu anh em làm app, chắc hẳn ít nhiều đã từng trải qua cảm giác “hoa mắt chóng mặt” khi nhận email từ Google hay Apple báo rằng app vừa bị gỡ. Lúc mới vào nghề, mình chỉ nghĩ đơn giản: “Làm app xong, submit, duyệt, thế là xong.” Nhưng thực tế thì app trên store có thể rơi vào nhiều trạng thái khác nhau, và nếu không hiểu rõ thì rất dễ “toang”.</p><p>Trong bài này, mình sẽ chia sẻ 5 trạng thái phổ biến nhất mà app thường gặp trên Google Play và App Store, cùng với nguyên nhân và cách xử lý. Đọc xong, ít nhất anh em sẽ hình dung được: lúc nào còn cứu được, lúc nào hết đường cứu.</p><div><hr></div><h3>1. <strong>Unpublished – App bị gỡ xuống (nhẹ nhất)</strong></h3><p>Đây là trạng thái “nhẹ nhàng” nhất. App biến mất khỏi store nhưng vẫn còn trong tài khoản.</p><p><strong>Vì sao xảy ra?</strong></p><ul><li><p>Thường là <strong>do team/aso tự gỡ</strong>: ví dụ muốn tạm ngưng để chỉnh sửa, test.</p></li><li><p><strong>Store yêu cầu</strong>: hay gặp nhất là thiếu privacy policy, screenshot sai guideline, metadata không đúng, hoặc app crash nhiều khi review.</p></li></ul><p><strong>Có cứu được không?</strong><br>Có. Với unpublished thì chuyện đơn giản, fix xong thì publish lại bình thường. Không ảnh hưởng account.</p><div><hr></div><h3>2. <strong>Rejected – Chưa kịp lên store đã bị từ chối</strong></h3><p>Đây là tình huống hay gặp với <strong>App Store</strong> (Apple), vì bên này review cực kỳ khắt khe. Google Play cũng có rejected khi submit app mới hoặc bản update.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-07-02.jpg\" alt=\"Hình minh họa bài #07 (2)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!XXm5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47ebaf8d-fd72-453f-b85d-b41e33e391fd_1316x764.png\"></figure><p><strong>Nguyên nhân thường gặp:</strong></p><ul><li><p>App sơ sài, chưa đủ tính năng (webview app, app rác).</p></li><li><p>Metadata sai: tên app, icon, screenshot không phản ánh đúng chức năng.</p></li><li><p>Crash ngay khi reviewer test.</p></li><li><p>Thiếu mô tả quyền (permissions).</p></li></ul><p><strong>Có cứu được không?</strong><br>Có. Apple/Google sẽ gửi lý do reject khá rõ. Team chỉ cần fix theo feedback và submit lại là được.</p><div><hr></div><h3>3. <strong>Removed – App từng live nhưng bị gỡ xuống</strong></h3><p>Đây là trạng thái khiến nhiều anh em bối rối:</p><p>“App đang chạy ngon mà, sao tự dưng bị gỡ?”</p><p><strong>Nguyên nhân thường gặp:</strong></p><ul><li><p><strong>Bản quyền/trademark:</strong> dùng logo, tên, nội dung liên quan thương hiệu khác (ví dụ: clone TikTok, YouTube downloader).</p></li><li><p><strong>Ads vi phạm guideline:</strong> ví dụ interstitial ads che mất nút bấm, hoặc hiện quá dày.</p></li><li><p><strong>Nội dung nhạy cảm:</strong> chưa đến mức suspended nhưng đủ để bị nhắc nhở.</p></li></ul><p><strong>Có cứu được không?</strong><br>Có thể. Removed thường là “thẻ vàng”. Dev có thể chỉnh sửa, giải trình, submit lại. Nhưng nếu tái phạm nhiều lần → dễ bị suspended.</p><div><hr></div><h3>4. <strong>Suspended – Đình chỉ vĩnh viễn (mất app)</strong></h3><p>Đây mới là trạng thái “thốn” thực sự. App bị suspend thì coi như biến mất hoàn toàn khỏi store, không thể đưa trở lại.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-07-03.jpg\" alt=\"Hình minh họa bài #07 (3)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!B00n!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2935432e-e82a-4558-9326-d102bf956a8a_541x612.png\"></figure><p><strong>Nguyên nhân thường gặp:</strong></p><ul><li><p><strong>Nội dung cấm tuyệt đối:</strong> gambling, sex, thuốc, hate speech…</p></li><li><p><strong>Ads lạm dụng:</strong> quảng cáo che nội dung, bắt buộc click mới dùng được app.</p></li><li><p><strong>Clone app hàng loạt:</strong> Google/Apple phát hiện spam.</p></li><li><p><strong>Fraud:</strong> traffic giả, incentive install không đúng chính sách.</p></li></ul><p><strong>Có cứu được không?</strong><br>Không. Suspended đồng nghĩa với việc app đó đi luôn. Dev có thể kháng nghị, nhưng tỉ lệ thành công cực thấp.</p><p><strong>Nguy hiểm hơn:</strong> Nếu nhiều app trong cùng account bị suspend → nguy cơ <strong>terminated cả account</strong>.</p><div><hr></div><h3>5. <strong>Terminated – Mất luôn tài khoản</strong></h3><p>Đây là trạng thái tệ nhất, còn đúng mỗi cái nịt thôi. Store khóa toàn bộ developer account, xóa tất cả app đi kèm.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-07-04.jpg\" alt=\"Hình minh họa bài #07 (4)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!qPEu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff59cb6a5-f116-43e7-b64f-bb5c359074e7_1072x403.png\"></figure><p><strong>Nguyên nhân:</strong></p><ul><li><p>Liên tục vi phạm policy.</p></li><li><p>Nhiều app trong account bị suspended/removed.</p></li><li><p>Gian lận, bypass billing, chạy content ads midleading (Google đặc biệt nhạy cảm với vụ này).</p></li></ul><p><strong>Có cứu được không?</strong><br>Rất khó, gần như là không. Một khi bị terminated, team phải mở account mới</p><div><hr></div><h3>Làm sao để không “chết oan”?</h3><p>Trải nghiệm cá nhân trong quá trình làm nghề, mình đã rút ra được một bài học xương máu: <strong>app bay hay account mất không phải chuyện may rủi, mà thường bắt nguồn từ cách mình tiếp cận thị trường</strong>.</p><p>Nhìn rộng ra, việc Google và Apple liên tục siết policy không phải để làm khó anh em, mà để bảo vệ người dùng và giữ cho hệ sinh thái app “sạch” hơn. Người dùng ngày càng khó tính, họ không chấp nhận app rác, app clone hay quảng cáo chen ngang trải nghiệm nữa.</p><p>Điều này đồng nghĩa với một thực tế rõ ràng:</p><ul><li><p>Những team chạy theo kiểu ăn xổi, spam app, clone tính năng… sẽ dần biến mất khỏi cuộc chơi.</p></li><li><p>Ngược lại, những team nào làm app tử tế, tính năng xịn, hữu ích, mang lại giá trị thật cho người dùng thì càng về sau càng có lợi thế, vì thị trường sẽ tự thanh lọc bớt đối thủ “rác”.</p></li></ul><p>Nói thẳng ra, đây không còn chỉ là câu chuyện một app bị gỡ hay một account bị suspend. Nó là xu hướng tất yếu: ai đi nghiêm túc, hiểu luật chơi và chấp nhận đầu tư dài hạn thì mới trụ lại được.</p><p>| <strong>Luật chơi ngày càng khó, nhưng cũng công bằng hơn cho những người làm tử tế.</strong></p><div><hr></div><h2>Kết luận</h2><p>Làm app trên store giống như chơi một trò chơi dài hạn. Muốn chơi lâu thì phải hiểu “luật chơi”.</p><p>Biết 5 trạng thái của app: <strong>Unpublished – Rejected – Removed – Suspended – Terminated</strong>, các bạn sẽ bớt hoang mang khi nhận email từ store, và quan trọng hơn, biết cách phòng tránh để không “bay màu” cả app lẫn account.</p><p>Nếu bạn có câu hỏi hay từng gặp tình huống thực tế (bị removed, suspended, hay thậm chí terminated), cứ để lại comment hoặc nhắn cho mình. Biết đâu kinh nghiệm của các bạn sẽ giúp người khác tránh được “cú đau” tương tự.</p><p>Ở bài tiếp theo, có thể mình sẽ chia sẻ về <strong>Policy Ads của Google</strong> – phần mà hầu hết các bạn làm UA đều dễ dính lỗi. Hẹn gặp lại!</p>",
+  "plain_text": "Nếu anh em làm app, chắc hẳn ít nhiều đã từng trải qua cảm giác “hoa mắt chóng mặt” khi nhận email từ Google hay Apple báo rằng app vừa bị gỡ. Lúc mới vào nghề, mình chỉ nghĩ đơn giản: “Làm app xong, submit, duyệt, thế là xong.” Nhưng thực tế thì app trên store có thể rơi vào nhiều trạng thái khác nhau, và nếu không hiểu rõ thì rất dễ “toang”. Trong bài này, mình sẽ chia sẻ 5 trạng thái phổ biến nhất mà app thường gặp trên Google Play và App Store, cùng với nguyên nhân và cách xử lý. Đọc xong, ít nhất anh em sẽ hình dung được: lúc nào còn cứu được, lúc nào hết đường cứu. 1. Unpublished – App bị gỡ xuống (nhẹ nhất) Đây là trạng thái “nhẹ nhàng” nhất. App biến mất khỏi store nhưng vẫn còn trong tài khoản. Vì sao xảy ra? Thường là do team/aso tự gỡ : ví dụ muốn tạm ngưng để chỉnh sửa, test. Store yêu cầu : hay gặp nhất là thiếu privacy policy, screenshot sai guideline, metadata không đúng, hoặc app crash nhiều khi review. Có cứu được không? Có. Với unpublished thì chuyện đơn giản, fix xong thì publish lại bình thường. Không ảnh hưởng account. 2. Rejected – Chưa kịp lên store đã bị từ chối Đây là tình huống hay gặp với App Store (Apple), vì bên này review cực kỳ khắt khe. Google Play cũng có rejected khi submit app mới hoặc bản update. Nguyên nhân thường gặp: App sơ sài, chưa đủ tính năng (webview app, app rác). Metadata sai: tên app, icon, screenshot không phản ánh đúng chức năng. Crash ngay khi reviewer test. Thiếu mô tả quyền (permissions). Có cứu được không? Có. Apple/Google sẽ gửi lý do reject khá rõ. Team chỉ cần fix theo feedback và submit lại là được. 3. Removed – App từng live nhưng bị gỡ xuống Đây là trạng thái khiến nhiều anh em bối rối: “App đang chạy ngon mà, sao tự dưng bị gỡ?” Nguyên nhân thường gặp: Bản quyền/trademark: dùng logo, tên, nội dung liên quan thương hiệu khác (ví dụ: clone TikTok, YouTube downloader). Ads vi phạm guideline: ví dụ interstitial ads che mất nút bấm, hoặc hiện quá dày. Nội dung nhạy cảm: chưa đến mức suspended nhưng đủ để bị nhắc nhở. Có cứu được không? Có thể. Removed thường là “thẻ vàng”. Dev có thể chỉnh sửa, giải trình, submit lại. Nhưng nếu tái phạm nhiều lần → dễ bị suspended. 4. Suspended – Đình chỉ vĩnh viễn (mất app) Đây mới là trạng thái “thốn” thực sự. App bị suspend thì coi như biến mất hoàn toàn khỏi store, không thể đưa trở lại. Nguyên nhân thường gặp: Nội dung cấm tuyệt đối: gambling, sex, thuốc, hate speech… Ads lạm dụng: quảng cáo che nội dung, bắt buộc click mới dùng được app. Clone app hàng loạt: Google/Apple phát hiện spam. Fraud: traffic giả, incentive install không đúng chính sách. Có cứu được không? Không. Suspended đồng nghĩa với việc app đó đi luôn. Dev có thể kháng nghị, nhưng tỉ lệ thành công cực thấp. Nguy hiểm hơn: Nếu nhiều app trong cùng account bị suspend → nguy cơ terminated cả account . 5. Terminated – Mất luôn tài khoản Đây là trạng thái tệ nhất, còn đúng mỗi cái nịt thôi. Store khóa toàn bộ developer account, xóa tất cả app đi kèm. Nguyên nhân: Liên tục vi phạm policy. Nhiều app trong account bị suspended/removed. Gian lận, bypass billing, chạy content ads midleading (Google đặc biệt nhạy cảm với vụ này). Có cứu được không? Rất khó, gần như là không. Một khi bị terminated, team phải mở account mới Làm sao để không “chết oan”? Trải nghiệm cá nhân trong quá trình làm nghề, mình đã rút ra được một bài học xương máu: app bay hay account mất không phải chuyện may rủi, mà thường bắt nguồn từ cách mình tiếp cận thị trường . Nhìn rộng ra, việc Google và Apple liên tục siết policy không phải để làm khó anh em, mà để bảo vệ người dùng và giữ cho hệ sinh thái app “sạch” hơn. Người dùng ngày càng khó tính, họ không chấp nhận app rác, app clone hay quảng cáo chen ngang trải nghiệm nữa. Điều này đồng nghĩa với một thực tế rõ ràng: Những team chạy theo kiểu ăn xổi, spam app, clone tính năng… sẽ dần biến mất khỏi cuộc chơi. Ngược lại, những team nào làm app tử tế, tính năng xịn, hữu ích, mang lại giá trị thật cho người dùng thì càng về sau càng có lợi thế, vì thị trường sẽ tự thanh lọc bớt đối thủ “rác”. Nói thẳng ra, đây không còn chỉ là câu chuyện một app bị gỡ hay một account bị suspend. Nó là xu hướng tất yếu: ai đi nghiêm túc, hiểu luật chơi và chấp nhận đầu tư dài hạn thì mới trụ lại được. | Luật chơi ngày càng khó, nhưng cũng công bằng hơn cho những người làm tử tế. Kết luận Làm app trên store giống như chơi một trò chơi dài hạn. Muốn chơi lâu thì phải hiểu “luật chơi”. Biết 5 trạng thái của app: Unpublished – Rejected – Removed – Suspended – Terminated , các bạn sẽ bớt hoang mang khi nhận email từ store, và quan trọng hơn, biết cách phòng tránh để không “bay màu” cả app lẫn account. Nếu bạn có câu hỏi hay từng gặp tình huống thực tế (bị removed, suspended, hay thậm chí terminated), cứ để lại comment hoặc nhắn cho mình. Biết đâu kinh nghiệm của các bạn sẽ giúp người khác tránh được “cú đau” tương tự. Ở bài tiếp theo, có thể mình sẽ chia sẻ về Policy Ads của Google – phần mà hầu hết các bạn làm UA đều dễ dính lỗi. Hẹn gặp lại!",
+  "guide": {
+    "id": 7,
+    "module_id": 2,
+    "difficulty": "Dễ",
+    "read_minutes": 6,
+    "before_reading": {
+      "overview": "Bài viết giải thích 5 mức độ “bị phạt” mà một ứng dụng (app) có thể gặp trên Google Play và App Store — từ lỗi nhẹ nhất là tạm ẩn đến nặng nhất là khóa vĩnh viễn cả tài khoản. Khi chuyển từ Video Editor/YouTube sang làm UA Marketer, nắm chắc 5 mức này giúp bạn quản trị rủi ro Policy cho cả app, tài khoản quảng cáo lẫn agency, đồng thời biết cách viết brief và duyệt creative an toàn cho team editor.",
+      "key_terms": [
+        "Unpublished (Tạm gỡ xuống)",
+        "Rejected (Bị từ chối duyệt)",
+        "Removed (Gỡ khỏi store)",
+        "Suspended (Đình chỉ vĩnh viễn)",
+        "Terminated (Khóa toàn bộ tài khoản)",
+        "Metadata (Tên, icon, screenshot trên store)",
+        "Trademark / Copyright (Nhãn hiệu / Bản quyền)",
+        "Misleading content ads (Quảng cáo gây hiểu lầm)"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "Unpublished – App bị gỡ xuống (nhẹ nhất)",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Unpublished & Rejected giống như video YouTube để Riêng tư hoặc lỗi kiểm duyệt lúc upload",
+        "body": "Hai mức đầu (Unpublished và Rejected) đều vẫn “cứu được”. Unpublished giống như bạn tự chuyển một video YouTube sang Riêng tư để sửa mô tả hoặc thay thumbnail — kênh vẫn an toàn. Rejected giống lúc upload bị nền tảng trả về kèm ghi chú “sai mô tả / thiếu thông tin / file lỗi” trước khi công khai. Là UA Marketer, bạn cần phối hợp đội ASO/PO rà soát kỹ metadata, screenshot và video preview để không làm trễ lịch launch campaign chỉ vì những lỗi kiểm duyệt nhỏ này."
+      },
+      {
+        "anchor_text": "Removed – App từng live nhưng bị gỡ xuống",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Removed là “thẻ vàng” — UA phải tạm dừng ngân sách kịp thời và truy nguồn vi phạm",
+        "body": "Khác với Rejected (chưa kịp lên sóng), Removed xảy ra khi app ĐÃ chạy ngon lành rồi đột ngột bị rút khỏi store — giống một video YouTube đang kiếm view thì bị báo bản quyền (logo, thương hiệu nổi tiếng, nội dung clone) hoặc chứa quảng cáo che nút bấm, hiện quá dày. Khi thấy tín hiệu Removed, việc đầu tiên của UA Marketer là tạm dừng/điều tiết các chiến dịch trỏ vào app để không đốt tiền vô ích, rồi phối hợp PO, Dev và team editor xử lý đúng điểm vi phạm trước khi resubmit (tái phạm nhiều lần rất dễ leo lên Suspended)."
+      },
+      {
+        "anchor_text": "Suspended – Đình chỉ vĩnh viễn (mất app)",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Suspended là “thẻ đỏ” xóa sổ toàn bộ công sức build app và lịch sử máy học UA",
+        "body": "Khi bị Suspended, app biến mất hoàn toàn và gần như không thể khôi phục (tỷ lệ kháng nghị thành công rất thấp). Nguyên nhân thường là vi phạm nghiêm trọng: nội dung cấm (cờ bạc, tình dục, thuốc, ngôn từ thù ghét), quảng cáo lạm dụng bắt buộc bấm mới dùng được, clone app hàng loạt hoặc gian lận traffic/install giả. Với UA Marketer, quản trị rủi ro ngay từ khâu chọn nguồn traffic sạch (tránh network bẩn/fraud) và kiểm duyệt nội dung đầu vào quan trọng không kém việc tối ưu CPI."
+      },
+      {
+        "anchor_text": "Terminated – Mất luôn tài khoản",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Một chiến dịch chạy misleading ads có thể kéo sập cả “kênh tổng” của công ty",
+        "body": "Terminated là mức án nặng nhất: mất toàn bộ tài khoản developer và toàn bộ app đi kèm, gần như không cứu được — tương đương bay luôn cả mạng lưới kênh YouTube chứ không chỉ mất 1 video. Bài viết nhấn mạnh Google đặc biệt nhạy cảm với content ads misleading (quảng cáo gây hiểu lầm). Là người lên brief và duyệt creative, UA Marketer tuyệt đối không vì áp lực kéo CTR/CPI ngắn hạn mà đặt đề bài kiểu “hứa lố tính năng không có thật” cho team editor."
+      }
+    ],
+    "summary_3": [
+      "App trên Google Play và App Store có 5 trạng thái từ nhẹ đến nặng: Unpublished (tạm gỡ, nhẹ nhất) → Rejected (chưa live đã bị từ chối) → Removed (từng live, bị rút xuống như thẻ vàng) → Suspended (đình chỉ vĩnh viễn app) → Terminated (khóa toàn bộ tài khoản và mọi app).",
+      "Với UA Marketer, các rủi ro lớn nhất liên quan trực tiếp đến công việc hàng ngày gồm: briefing/duyệt creative gây hiểu lầm (misleading ads), metadata/screenshot lệch sự thật, vi phạm bản quyền/trademark (logo, tên thương hiệu) và traffic bẩn/gian lận install.",
+      "Google và Apple siết luật để lọc app rác và bảo vệ người dùng; một UA Marketer bền vững phải biết bảo vệ tài khoản công ty/agency như bảo vệ tài sản cốt lõi chứ không chạy theo thủ thuật ngắn hạn."
+    ],
+    "ua_marketer_actions": [
+      "Xây dựng checklist Policy dùng chung khi viết brief và duyệt creative của team editor: cấm logo/thương hiệu chưa xin phép, cấm nội dung nhạy cảm và tuyệt đối không phóng đại tính năng app không có (misleading ads).",
+      "Trước mỗi đợt launch campaign mới, kiểm tra chéo với đội ASO/PO để đảm bảo metadata, screenshot và video preview trên store đồng nhất với tính năng thật, giảm rủi ro Unpublished hoặc Rejected làm trễ lịch chạy ads.",
+      "Lập sẵn quy trình ứng phó khẩn cấp (playbook) cùng PO, Dev và AM/agency: khi app bị Removed thì ai tắt/giảm ngân sách UA, ai rà nguyên nhân (trademark, ads trong app hay traffic), ai chuẩn bị bản sửa để resubmit.",
+      "Kiểm soát chặt chất lượng nguồn traffic (chọn ad network uy tín, theo dõi dấu hiệu fraud/install giả trên MMP) vì gian lận traffic không chỉ đốt ngân sách mà còn đẩy app tới mức Suspended hoặc Terminated cả tài khoản."
+    ],
+    "quiz": [
+      {
+        "question": "Trạng thái nào trên store cho phép app biến mất khỏi cửa hàng nhưng vẫn còn trong tài khoản, sửa xong đăng lại bình thường và KHÔNG ảnh hưởng account?",
+        "options": [
+          "Unpublished",
+          "Removed",
+          "Suspended",
+          "Terminated"
+        ],
+        "answer_index": 0,
+        "explanation": "Unpublished là trạng thái nhẹ nhất: app tạm gỡ khỏi store (do team tự gỡ hoặc lỗi nhỏ như thiếu privacy policy, screenshot sai guideline), sửa xong publish lại bình thường và không ảnh hưởng tài khoản."
+      },
+      {
+        "question": "Điểm khác biệt chính giữa Rejected và Removed là gì?",
+        "options": [
+          "Rejected chỉ xảy ra trên Google Play, Removed chỉ xảy ra trên App Store",
+          "Rejected là chưa kịp lên store đã bị từ chối; Removed là app từng live rồi bị gỡ xuống",
+          "Rejected mất luôn tài khoản, còn Removed chỉ mất một app",
+          "Rejected do bản quyền, Removed do app bị crash lúc test"
+        ],
+        "answer_index": 1,
+        "explanation": "Rejected xảy ra ngay khi submit app mới hoặc bản update (chưa live). Removed là app đã từng live trên store nhưng bị gỡ xuống như một 'thẻ vàng' cảnh cáo."
+      },
+      {
+        "question": "Theo bài viết, hành vi nào dễ khiến app bị đẩy thẳng lên mức Suspended (đình chỉ vĩnh viễn)?",
+        "options": [
+          "Thiếu mô tả quyền (permissions) khi gửi duyệt lần đầu",
+          "Đội ASO tự tạm gỡ app xuống để test giao diện mới",
+          "Nội dung cấm tuyệt đối (gambling, sex...), ads lạm dụng, clone spam hoặc fraud traffic giả",
+          "Quên cập nhật màu nền screenshot cho đồng bộ với mùa lễ"
+        ],
+        "answer_index": 2,
+        "explanation": "Suspended xảy ra với các vi phạm nghiêm trọng như nội dung cấm tuyệt đối, quảng cáo lạm dụng bắt buộc click, clone app hàng loạt hoặc gian lận traffic/install giả."
+      },
+      {
+        "question": "Tại sao UA Marketer tuyệt đối không nên viết brief quảng cáo gây hiểu lầm (misleading content ads) chỉ để kéo CTR/CPI ngắn hạn?",
+        "options": [
+          "Vì Google không cho phép dùng video làm quảng cáo app",
+          "Vì video sẽ tự động bị giảm độ phân giải xuống 480p",
+          "Vì chỉ làm tăng chi phí render video của team editor",
+          "Vì Google đặc biệt nhạy cảm với misleading ads, dễ kéo theo vi phạm nặng và nguy cơ Terminated cả tài khoản"
+        ],
+        "answer_index": 3,
+        "explanation": "Trong mục Terminated, bài viết nêu rõ chạy content ads misleading là một trong các nguyên nhân khiến tài khoản có nguy cơ bị khóa vĩnh viễn toàn bộ."
+      }
+    ]
+  }
+}

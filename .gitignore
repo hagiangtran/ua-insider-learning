@@ -1,0 +1,15 @@
+# OS & Editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files & logs
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# Local media / caches
+assets/videos/

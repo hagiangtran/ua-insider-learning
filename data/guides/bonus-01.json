@@ -1,0 +1,109 @@
+{
+  "id": 34,
+  "module_id": 8,
+  "difficulty": "Trung bình",
+  "read_minutes": 8,
+  "before_reading": {
+    "overview": "Cẩm nang thực chiến cầm tay chỉ việc để chạy Google Ads (App Campaign) từ lúc chuẩn bị sản phẩm, lên chiến dịch test CPI Global, dò Bid cho đến 3 đòn bẩy Scale lớn bằng Ngân sách lớn + Bid thấp và chỉ số Tỷ lệ tương tác (Interaction Rate).",
+    "key_terms": ["CPI", "ROAS", "CTR", "ASO", "Policy", "AdMob", "Retention", "Scale"]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Loại Iran khỏi danh sách quốc gia publish sản phẩm",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Vì sao phải chặn Iran ngay ở Store & loại 6 nước khi test Global?",
+      "body": "Trên Google Ads, bạn không thể loại Iran ở cấp chiến dịch nhưng lại có thể bỏ chọn ngay khi publish app trên Google Play Console. Tương tự, việc loại VN (nếu chưa nhắm VN), Nga/Ukraina (không có doanh thu quảng cáo) và Iraq/Pakistan/Bangladesh giúp ngân sách test không bị hút sạch vào những thị trường CPI cực rẻ nhưng gần như bằng 0 doanh thu AdMob.",
+      "formula": null
+    },
+    {
+      "anchor_text": "Nên nhập đủ 5 tiêu đề và 5 mô tả cho camp",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Checklist brief tài nguyên bắt buộc cho Google App Campaign",
+      "body": "Khác với khi bạn từng chỉ xuất 1 bản video 16:9 cho YouTube, Google Ads tự động xoay vòng text + ảnh + video trên mọi vị trí (Search, YouTube, Play Store, Display). Là UA Marketer, hãy luôn chuẩn hóa brief cho team designer/editor đủ 3 kích thước (dọc 9:16, vuông 1:1, ngang 16:9) và độ dài 10s–15s–30s để máy học không bị 'thiếu nguyên liệu'.",
+      "formula": null
+    },
+    {
+      "anchor_text": "thì tiến hành tăng bid từ từ (thường k quá 20%)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Quy tắc dò Bid 20% để không làm vỡ máy học",
+      "body": "Tăng bid quá sốc (ví dụ x2 ngay trong 1 ngày) giống như giật mạnh vô-lăng: Google sẽ tiêu tiền rất nhanh vào tệp người dùng chất lượng thấp hoặc đẩy CPI vọt trần. Hãy tăng tối đa 15–20% mỗi 24 giờ, kiên nhẫn chờ 1 ngày để xem phản ứng phân phối, và nếu đang cắn đều rồi thì tuyệt đối để yên 3–5 ngày cho thuật toán ổn định.",
+      "formula": null
+    },
+    {
+      "anchor_text": "1 tip có thể tận dụng đặc điểm này của Google ads",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Mẹo 'Ngân sách lớn + Bid thấp' (Sweet Spot Bidding)",
+      "body": "Google Ads ưu tiên phân phối cho chiến dịch có ngân sách lớn (signal mạnh). Thay vì tăng ngân sách từng chút một khiến CPI nhảy dựng, UA Marketer giàu kinh nghiệm thường mở trần ngân sách cao ngay từ đầu nhưng ghìm Bid thật thấp để lọc lượt cài rẻ nhất, rồi nâng Bid nhích dần đến đúng 'điểm ngọt' vừa tiêu được tiền lớn vừa giữ CPI có lãi.",
+      "formula": null
+    },
+    {
+      "anchor_text": "bật chỉ số tỉ lệ tương tác lên",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Tỷ lệ tương tác (Interaction Rate) — 'Thước đo YouTube' trên Google Ads",
+      "body": "Đây chính là nơi lợi thế làm YouTube cũ của bạn phát huy tối đa! Tỷ lệ tương tác đo xem bao nhiêu % người thấy quảng cáo chịu dừng lại tương tác/bấm thay vì lướt bỏ khó chịu. Chia mỗi concept video ra 1 nhóm quảng cáo (Ad Group) riêng để biết chính xác video nào vượt mốc 30%–50% rồi dồn tiền vào vít.",
+      "formula": {
+        "expression": "Interaction Rate (%) = (Lượt tương tác ÷ Lượt hiển thị) × 100%",
+        "meaning": "Số lượt người dùng tương tác thực với quảng cáo (xem video, bấm link, mở rộng...) chia cho tổng số lần quảng cáo hiển thị.",
+        "example": "Video có 10.000 lượt hiển thị (Impressions) và 5.200 lượt tương tác → Interaction Rate = (5.200 ÷ 10.000) × 100% = 52%.",
+        "benchmark": "Dưới 30%: creative yếu, dễ tụt reach khi scale. 30%–50%: tạm chấp nhận được. Trên 50%: creative rất ngon, đủ điều kiện bung ngân sách mạnh (Scale/ROAS)."
+      }
+    }
+  ],
+  "summary_3": [
+    "Launch camp chuẩn phải đi từ nền tảng sạch: app đúng Policy Play/AdMob, tối ưu Store Listing, chặn Iran trên Play Console, và test Global (loại 6 nước rác/không ads) để tìm mức Bid cắn tiền.",
+    "Lấp đầy mọi định dạng Google cần (5 tiêu đề, 5 mô tả, ảnh & video đủ 3 tỷ lệ dọc/vuông/ngang, 10s–15s–30s), dò Bid từ từ tối đa 20%/ngày và chờ đủ 1 tuần xem Retention trên Firebase + doanh thu AdMob trước khi tách camp từng nước.",
+    "Khi Scale, ngoài Bid và mẹo 'Ngân sách lớn + Bid thấp', vũ khí tối thượng là Creative có Tỷ lệ tương tác > 50% (tách từng Ad Group để đo). Đạt 10–50k lượt tải bằng camp CPI rồi chuyển sang camp ROAS để vít mạnh chiếm thị phần."
+  ],
+  "ua_marketer_actions": [
+    "Lập checklist Launch Google App Campaign: bỏ chọn Iran trên Google Play Console, loại 6 quốc gia test (VN nếu chưa target, Nga, Ukraina, Iraq, Pakistan, Bangladesh), kiểm tra đủ 5 tiêu đề + 5 mô tả + 3 kích thước ảnh/video.",
+    "Áp dụng quy tắc điều chỉnh Bid kỷ luật: nếu camp không cắn thì kiểm tra vi phạm Policy trước, sau đó chỉ tăng tối đa 20%/ngày; khi đã tiêu đều giữ nguyên 3–5 ngày rồi đọc Firebase & AdMob sau 1 tuần.",
+    "Bật cột Tỷ lệ tương tác (Interaction Rate) và tách Ad Group theo từng concept video để đánh giá & đặt brief mới cho team editor (mục tiêu > 30% đạt, > 50% scale mạnh).",
+    "Lên lộ trình chuyển đổi chiến dịch: dùng camp CPI kéo 10–50k download đầu tiên để nuôi dữ liệu & lọc creative thắng, sau đó bật camp tROAS chọn đúng các creative có Interaction Rate + ROAS cao để vít chiếm thị phần."
+  ],
+  "quiz": [
+    {
+      "question": "Tại sao tác giả khuyên phải loại Iran ngay từ danh sách quốc gia publish sản phẩm trên Google Play Console?",
+      "options": [
+        "Vì người dùng Iran không thể cài game miễn phí",
+        "Vì không thể loại trừ Iran trong cài đặt Google Ads nhưng đôi khi lại cắn nhiều tiền không hiệu quả",
+        "Vì Google Ads yêu cầu phải có phụ đề tiếng Ba Tư",
+        "Vì Iran không tính vào 10–50k download đầu tiên"
+      ],
+      "answer_index": 1,
+      "explanation": "Google Ads không cho phép loại trừ Iran ở cấp chiến dịch, nên bỏ chọn Iran ngay lúc publish app trên Play Console là cách duy nhất tránh lãng phí ngân sách."
+    },
+    {
+      "question": "Ngày đầu lên camp Google Ads mà chiến dịch không cắn tiền (không có thông báo vi phạm Policy), UA Marketer nên làm gì?",
+      "options": [
+        "Tăng Bid gấp 3 lần ngay lập tức để ép tiêu hết ngân sách",
+        "Tắt ngay campaign và tạo tài khoản quảng cáo mới",
+        "Tăng Bid từ từ (thường không quá 20%) rồi theo dõi tiếp 1 ngày",
+        "Đổi toàn bộ ảnh sang duy nhất kích thước ngang 16:9"
+      ],
+      "answer_index": 2,
+      "explanation": "Tăng Bid tối đa khoảng 20% mỗi ngày giúp dò đúng ngưỡng cắn tiền mà không làm vỡ thuật toán hay đẩy CPI tăng vọt bất thường."
+    },
+    {
+      "question": "Với video trên Google Ads, mức Tỷ lệ tương tác (Interaction Rate) bao nhiêu được xem là 'có thể vít ngon' khi scale ngân sách?",
+      "options": [
+        "Từ 5% đến 10%",
+        "Khoảng 15%",
+        "Trên 50%",
+        "Bắt buộc đạt 100%"
+      ],
+      "answer_index": 2,
+      "explanation": "Theo kinh nghiệm thực chiến trong bài: trên 30% là tạm chấp nhận được, còn trên 50% là video đủ hấp dẫn để Google bung reach và scale ngân sách lớn có lãi."
+    },
+    {
+      "question": "Theo tài liệu, chiến lược chuyển tiếp từ Launch sang Scale trên Google Play nên đi theo thứ tự nào?",
+      "options": [
+        "Chạy ngay camp ROAS từ 0 download để tiết kiệm thời gian",
+        "Chạy camp CPI để đạt 10–50k download và test chỉ số trước, sau đó dùng camp ROAS để scale các creative thắng",
+        "Chỉ chạy duy nhất text ads không cần video",
+        "Tăng ngân sách thật cao kèm Bid thật cao ngay từ ngày đầu"
+      ],
+      "answer_index": 1,
+      "explanation": "Camp CPI giúp tích lũy 10–50k lượt tải để kiểm chứng sản phẩm (Firebase/AdMob) và lọc ra creative tương tác cao, trước khi chuyển sang camp ROAS để scale bền vững."
+    }
+  ]
+}

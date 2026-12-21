@@ -1,0 +1,156 @@
+{
+  "id": 16,
+  "module_id": 4,
+  "title": "[UA Insider #16] Tối ưu quảng cáo thủ công đã biến mất. Máy học AI sẽ thế chỗ của bạn?",
+  "slug": "ua-insider-16-creative-is-the-new",
+  "url": "https://longphan28blog.substack.com/p/ua-insider-16-creative-is-the-new",
+  "date": "2026-02-24",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "status": "OK",
+  "wordcount_substack": 1172,
+  "wordcount_extracted": 1174,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-16-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!JFoo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7ea81bd-01d2-40a0-9816-8777b3bd2eb3_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 43416,
+      "error": ""
+    },
+    {
+      "index": 2,
+      "local_path": "assets/images/lesson-16-02.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!tcoQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5832197d-e88e-4773-b0e2-8ecd9cf3dd06_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 93730,
+      "error": ""
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/lesson-16-03.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!QfkN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54618dce-d0ee-47e6-9063-7070bc149fa9_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 140003,
+      "error": ""
+    },
+    {
+      "index": 4,
+      "local_path": "assets/images/lesson-16-04.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!3yGK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a8bde9a-1860-4c8d-960e-04a7ac58b126_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 133237,
+      "error": ""
+    }
+  ],
+  "body_html": "<p>Nếu bạn bước chân vào ngành Digital Marketing cách đây khoảng 5 năm, bạn sẽ thấy sự thành bại của một chiến dịch phụ thuộc rất nhiều vào kỹ năng thiết lập hệ thống. Những người chạy quảng cáo thời đó tự hào về việc họ biết cách phân lớp đối tượng, nhắm mục tiêu chéo các sở thích, loại trừ các hành vi cụ thể và chia nhỏ hàng chục nhóm quảng cáo để tìm ra tệp khách hàng vàng.</p><p>Nhưng nếu bạn mang tư duy đó áp dụng vào thị trường User Acquisition hiện tại, bạn sẽ thất bại.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-16-01.jpg\" alt=\"Hình minh họa bài #16 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!JFoo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7ea81bd-01d2-40a0-9816-8777b3bd2eb3_1920x1080.png\"></figure><p>Ngày nay, khi bạn thiết lập một chiến dịch thu hút người dùng trên Google, nền tảng thậm chí không cho phép bạn chọn độ tuổi, giới tính hay sở thích của người dùng. Tất cả những gì bạn có thể thiết lập chỉ là vị trí địa lý, ngôn ngữ, ngân sách và giá thầu,. Tương tự với Facebook, các chiến dịch tối ưu nhất hiện nay là Advantage+ App Campaigns, nơi mọi tính năng nhắm mục tiêu thủ công đều bị tước bỏ để nhường chỗ cho máy học.</p><p>Câu hỏi đặt ra là: Nếu tất cả các nhà quảng cáo đều chạy chung một tệp đối tượng mở rộng giống hệt nhau, thuật toán giống hệt nhau, thì yếu tố nào quyết định ai là người chiến thắng?</p><p>Câu trả lời chính là triết lý cốt lõi của ngành UA hiện nay: Creative chính là công cụ nhắm mục tiêu mới (Creative is the new Targeting).</p><div><hr></div><h3>1. Sự sụp đổ của nhắm mục tiêu thủ công</h3><p>Có hai nguyên nhân chính khiến thao tác kỹ thuật trên trình quản lý quảng cáo không còn mang tính quyết định:</p><p><strong>Sự trỗi dậy của quyền riêng tư:</strong> Kể từ khi Apple tung ra tính năng minh bạch theo dõi ứng dụng (ATT) và Google thắt chặt cookie, luồng dữ liệu hành vi người dùng truyền thống đã bị che mờ. Các nền tảng quảng cáo không còn đủ dữ liệu chính xác ở cấp độ cá nhân để phục vụ cho việc nhắm mục tiêu theo sở thích hẹp.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-16-02.jpg\" alt=\"Hình minh họa bài #16 (2)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!tcoQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5832197d-e88e-4773-b0e2-8ecd9cf3dd06_1376x768.jpeg\"></figure><p><strong>Sự tiến hóa của AI:</strong> Các thuật toán như Meta Advantage+ hay Google Smart Bidding đã đạt đến mức độ phân tích theo thời gian thực. Máy học chứng minh được rằng việc thả lỏng ngân sách vào một tệp đối tượng rộng mang lại chi phí chuyển đổi rẻ hơn nhiều so với việc con người tự võ đoán và bó hẹp tệp khách hàng.</p><p>Do đó, kỹ thuật thao tác cài đặt chiến dịch đã thoái trào. Công việc của một người UA  marketer không còn là ngồi điều chỉnh giá thầu từng xu hay thu hẹp độ tuổi, mà là điều hướng trí tuệ nhân tạo thông qua nội dung.</p><div><hr></div><h3>2. Nội dung sáng tạo phân loại người dùng như thế nào?</h3><p>Hãy hiểu bản chất này: Khi bạn thả một chiến dịch vào tệp đối tượng rộng, chính video và hình ảnh quảng cáo của bạn sẽ đảm nhiệm vai trò sàng lọc và thu hút đúng người cần tải ứng dụng.</p><p>Lấy ví dụ trực quan từ một ứng dụng thực tế trong hệ sinh thái của chúng ta: Ứng dụng quét tài liệu Document Scan. Cùng chạy trên một chiến dịch đối tượng rộng tại Mỹ, nhưng hai video khác nhau sẽ nhắm đến hai tệp người dùng hoàn toàn khác biệt:</p><p>• <strong>Video A:</strong> Mở đầu bằng cảnh một người nội trợ dùng điện thoại quét nhanh đống hóa đơn siêu thị đang vứt bừa bộn trên bàn, tự động lưu thành file PDF gọn gàng. Ngay lập tức, thuật toán sẽ ghi nhận tương tác từ nhóm phụ nữ có gia đình, người quản lý chi tiêu cá nhân và phân phối mạnh vào tệp này.</p><p>• <strong>Video B:</strong> Mở đầu bằng hình ảnh một nhân viên văn phòng đang ở sân bay nhưng cần ký gấp một bản hợp đồng định dạng PDF, họ dùng ứng dụng quét chữ ký tay và chèn vào văn bản chỉ trong vài giây. Thuật toán lập tức nhắm mục tiêu đến tệp doanh nhân, người hay đi công tác, có thu nhập cao.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-16-03.jpg\" alt=\"Hình minh họa bài #16 (3)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!QfkN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54618dce-d0ee-47e6-9063-7070bc149fa9_1376x768.jpeg\"></figure><p>Bạn không hề chạm vào bất kỳ nút điều chỉnh đối tượng nào trên hệ thống. Chính kịch bản video, góc quay, nhân vật và thông điệp đã thay bạn làm việc đó. Bạn muốn nhắm đến ai, hãy thiết kế nội dung giải quyết đúng nỗi đau của người đó.</p><div><hr></div><h3>3. Thay đổi tư duy vận hành cho UA Lead</h3><p>Khi thấu hiểu triết lý này, cách bạn vận hành đội ngũ và phân bổ thời gian sẽ phải thay đổi hoàn toàn:</p><p><strong>Dừng chia nhỏ chiến dịch một cách ám ảnh.</strong> Chia 10 nhóm quảng cáo cho 10 sở thích khác nhau chỉ làm phân tán dữ liệu, khiến máy học không đủ nguyên liệu vượt qua Learning Phase. Hãy gom chiến dịch lại, giữ cấu trúc tài khoản tinh gọn và dồn lực vào đa dạng hóa tài nguyên thiết kế.</p><p><strong>Đa dạng concept thay vì chỉnh sửa vụn vặt.</strong> Nếu một video không hiệu quả, đổi màu nút bấm không giải quyết được vấn đề nhắm mục tiêu. Bạn phải tạo ra những concept tiếp cận hoàn toàn khác biệt: kể chuyện qua tình huống thực tế, demo tính năng trực tiếp trên màn hình, hoặc xây dựng các tình huống giả định giật gân.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-16-04.jpg\" alt=\"Hình minh họa bài #16 (4)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!3yGK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a8bde9a-1860-4c8d-960e-04a7ac58b126_1376x768.jpeg\"></figure><p><strong>Dùng AI để gia tăng quy mô sản xuất.</strong> Vì nội dung là màng lọc đối tượng, bạn cần số lượng lớn hình ảnh và video để bao phủ toàn bộ thị trường. Thay vì thiết kế thủ công từng ảnh, hãy dùng Generative AI để tự động mở rộng bối cảnh và tạo ra hàng chục biến thể từ một tài nguyên gốc.</p><div><hr></div><h3>Kết luận</h3><p>Một nhà quảng cáo giỏi không phải là một chuyên gia về thông số kỹ thuật khô khan. Họ phải là sự lai tạo giữa một chuyên gia phân tích dữ liệu và một đạo diễn nội dung.</p><p>Bạn giao cho thuật toán một mảnh đất rộng lớn, và bạn dùng nội dung sáng tạo làm những chiếc phễu để lọc lấy những người dùng mang lại giá trị cao nhất.</p><p>Nếu hình ảnh và video là yếu tố định đoạt, thì phần quan trọng nhất của một video quảng cáo nằm ở đâu? Tại sao người dùng lướt qua hàng trăm nội dung mỗi ngày nhưng lại dừng lại ở quảng cáo của bạn?</p><p>Câu trả lời nằm gọn trong khoảnh khắc định đoạt số phận của mọi chiến dịch. Chúng ta sẽ cùng giải mã nó trong bài tiếp theo: <strong>[UA Insider #17] Công thức Hook 3 giây đầu: Nắm thóp tâm lý User</strong></p><p>Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.</p>",
+  "plain_text": "Nếu bạn bước chân vào ngành Digital Marketing cách đây khoảng 5 năm, bạn sẽ thấy sự thành bại của một chiến dịch phụ thuộc rất nhiều vào kỹ năng thiết lập hệ thống. Những người chạy quảng cáo thời đó tự hào về việc họ biết cách phân lớp đối tượng, nhắm mục tiêu chéo các sở thích, loại trừ các hành vi cụ thể và chia nhỏ hàng chục nhóm quảng cáo để tìm ra tệp khách hàng vàng. Nhưng nếu bạn mang tư duy đó áp dụng vào thị trường User Acquisition hiện tại, bạn sẽ thất bại. Ngày nay, khi bạn thiết lập một chiến dịch thu hút người dùng trên Google, nền tảng thậm chí không cho phép bạn chọn độ tuổi, giới tính hay sở thích của người dùng. Tất cả những gì bạn có thể thiết lập chỉ là vị trí địa lý, ngôn ngữ, ngân sách và giá thầu,. Tương tự với Facebook, các chiến dịch tối ưu nhất hiện nay là Advantage+ App Campaigns, nơi mọi tính năng nhắm mục tiêu thủ công đều bị tước bỏ để nhường chỗ cho máy học. Câu hỏi đặt ra là: Nếu tất cả các nhà quảng cáo đều chạy chung một tệp đối tượng mở rộng giống hệt nhau, thuật toán giống hệt nhau, thì yếu tố nào quyết định ai là người chiến thắng? Câu trả lời chính là triết lý cốt lõi của ngành UA hiện nay: Creative chính là công cụ nhắm mục tiêu mới (Creative is the new Targeting). 1. Sự sụp đổ của nhắm mục tiêu thủ công Có hai nguyên nhân chính khiến thao tác kỹ thuật trên trình quản lý quảng cáo không còn mang tính quyết định: Sự trỗi dậy của quyền riêng tư: Kể từ khi Apple tung ra tính năng minh bạch theo dõi ứng dụng (ATT) và Google thắt chặt cookie, luồng dữ liệu hành vi người dùng truyền thống đã bị che mờ. Các nền tảng quảng cáo không còn đủ dữ liệu chính xác ở cấp độ cá nhân để phục vụ cho việc nhắm mục tiêu theo sở thích hẹp. Sự tiến hóa của AI: Các thuật toán như Meta Advantage+ hay Google Smart Bidding đã đạt đến mức độ phân tích theo thời gian thực. Máy học chứng minh được rằng việc thả lỏng ngân sách vào một tệp đối tượng rộng mang lại chi phí chuyển đổi rẻ hơn nhiều so với việc con người tự võ đoán và bó hẹp tệp khách hàng. Do đó, kỹ thuật thao tác cài đặt chiến dịch đã thoái trào. Công việc của một người UA marketer không còn là ngồi điều chỉnh giá thầu từng xu hay thu hẹp độ tuổi, mà là điều hướng trí tuệ nhân tạo thông qua nội dung. 2. Nội dung sáng tạo phân loại người dùng như thế nào? Hãy hiểu bản chất này: Khi bạn thả một chiến dịch vào tệp đối tượng rộng, chính video và hình ảnh quảng cáo của bạn sẽ đảm nhiệm vai trò sàng lọc và thu hút đúng người cần tải ứng dụng. Lấy ví dụ trực quan từ một ứng dụng thực tế trong hệ sinh thái của chúng ta: Ứng dụng quét tài liệu Document Scan. Cùng chạy trên một chiến dịch đối tượng rộng tại Mỹ, nhưng hai video khác nhau sẽ nhắm đến hai tệp người dùng hoàn toàn khác biệt: • Video A: Mở đầu bằng cảnh một người nội trợ dùng điện thoại quét nhanh đống hóa đơn siêu thị đang vứt bừa bộn trên bàn, tự động lưu thành file PDF gọn gàng. Ngay lập tức, thuật toán sẽ ghi nhận tương tác từ nhóm phụ nữ có gia đình, người quản lý chi tiêu cá nhân và phân phối mạnh vào tệp này. • Video B: Mở đầu bằng hình ảnh một nhân viên văn phòng đang ở sân bay nhưng cần ký gấp một bản hợp đồng định dạng PDF, họ dùng ứng dụng quét chữ ký tay và chèn vào văn bản chỉ trong vài giây. Thuật toán lập tức nhắm mục tiêu đến tệp doanh nhân, người hay đi công tác, có thu nhập cao. Bạn không hề chạm vào bất kỳ nút điều chỉnh đối tượng nào trên hệ thống. Chính kịch bản video, góc quay, nhân vật và thông điệp đã thay bạn làm việc đó. Bạn muốn nhắm đến ai, hãy thiết kế nội dung giải quyết đúng nỗi đau của người đó. 3. Thay đổi tư duy vận hành cho UA Lead Khi thấu hiểu triết lý này, cách bạn vận hành đội ngũ và phân bổ thời gian sẽ phải thay đổi hoàn toàn: Dừng chia nhỏ chiến dịch một cách ám ảnh. Chia 10 nhóm quảng cáo cho 10 sở thích khác nhau chỉ làm phân tán dữ liệu, khiến máy học không đủ nguyên liệu vượt qua Learning Phase. Hãy gom chiến dịch lại, giữ cấu trúc tài khoản tinh gọn và dồn lực vào đa dạng hóa tài nguyên thiết kế. Đa dạng concept thay vì chỉnh sửa vụn vặt. Nếu một video không hiệu quả, đổi màu nút bấm không giải quyết được vấn đề nhắm mục tiêu. Bạn phải tạo ra những concept tiếp cận hoàn toàn khác biệt: kể chuyện qua tình huống thực tế, demo tính năng trực tiếp trên màn hình, hoặc xây dựng các tình huống giả định giật gân. Dùng AI để gia tăng quy mô sản xuất. Vì nội dung là màng lọc đối tượng, bạn cần số lượng lớn hình ảnh và video để bao phủ toàn bộ thị trường. Thay vì thiết kế thủ công từng ảnh, hãy dùng Generative AI để tự động mở rộng bối cảnh và tạo ra hàng chục biến thể từ một tài nguyên gốc. Kết luận Một nhà quảng cáo giỏi không phải là một chuyên gia về thông số kỹ thuật khô khan. Họ phải là sự lai tạo giữa một chuyên gia phân tích dữ liệu và một đạo diễn nội dung. Bạn giao cho thuật toán một mảnh đất rộng lớn, và bạn dùng nội dung sáng tạo làm những chiếc phễu để lọc lấy những người dùng mang lại giá trị cao nhất. Nếu hình ảnh và video là yếu tố định đoạt, thì phần quan trọng nhất của một video quảng cáo nằm ở đâu? Tại sao người dùng lướt qua hàng trăm nội dung mỗi ngày nhưng lại dừng lại ở quảng cáo của bạn? Câu trả lời nằm gọn trong khoảnh khắc định đoạt số phận của mọi chiến dịch. Chúng ta sẽ cùng giải mã nó trong bài tiếp theo: [UA Insider #17] Công thức Hook 3 giây đầu: Nắm thóp tâm lý User Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.",
+  "guide": {
+    "id": 16,
+    "module_id": 4,
+    "difficulty": "Trung bình",
+    "read_minutes": 6,
+    "before_reading": {
+      "overview": "Ngày xưa làm UA thắng nhờ bấm nút chọn đúng tuổi, giới tính, sở thích. Ngày nay, quyền riêng tư (ATT) và AI đã biến tệp mở rộng (Broad) thành chuẩn mực — chính ý tưởng creative trong brief của bạn mới là bộ lọc khách hàng ('Creative is the new Targeting'). Đây là sân chơi vàng cho người xuất thân hiểu video/YouTube bước sang làm chiến lược UA.",
+      "key_terms": [
+        "Creative is the new Targeting",
+        "ATT (App Tracking Transparency)",
+        "Broad Targeting (Tệp mở rộng)",
+        "Concept vs Iteration",
+        "Generative AI"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "Creative chính là công cụ nhắm mục tiêu mới (Creative is the new Targeting)",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Tư duy YouTube áp dụng thẳng vào UA: Video tự tìm đúng khán giả",
+        "body": "Trên YouTube, bạn đâu cần chọn tuổi hay sở thích người xem khi upload — chính thumbnail, tiêu đề và 15 giây đầu tự quyết định ai sẽ dừng lại bấm xem, từ đó thuật toán tự nhân rộng tệp tương tự. Sau Apple ATT và sự lên ngôi của AI, quảng cáo app cũng hoạt động y hệt. Vai trò UA Marketer của bạn không còn là ngồi bấm chục bộ lọc sở thích, mà là thiết kế chiến lược creative (chọn nhân vật, bối cảnh, nỗi đau, giọng điệu) để AI tự phân phối đúng chân dung khách hàng."
+      },
+      {
+        "anchor_text": "Ứng dụng quét tài liệu Document Scan",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Case study: Thiết kế ma trận test 1 camp Broad × nhiều persona",
+        "body": "Nhìn case Document Scan chạy cùng 1 chiến dịch Broad tại Mỹ:\n• Concept A (Nội trợ): quét đống hóa đơn siêu thị ở bàn ăn, tone ấm gần gũi → AI tự tìm phụ nữ gia đình.\n• Concept B (Doanh nhân): ký hợp đồng PDF gấp tại sân bay, tone lạnh dứt khoát → AI tự tìm dân văn phòng thu nhập cao.\nMột UA Marketer sắc bén sẽ biến điều này thành ma trận test có chủ đích: cùng tính năng cốt lõi nhưng phủ 3–4 tệp persona khác nhau ngay trong brief, giúp mở khóa những 'mỏ vàng' đối tượng mà bộ lọc thủ công không bao giờ chạm tới."
+      },
+      {
+        "anchor_text": "Dừng chia nhỏ chiến dịch một cách ám ảnh",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Gom cấu trúc Broad gọn gàng thay vì chia 10 ad set vụn",
+        "body": "Thói quen cũ chia nhỏ 10 nhóm quảng cáo theo 10 sở thích giống hệt việc xé lẻ lưu lượng của 1 chủ đề thành nhiều kênh nhỏ — không kênh nào gom đủ dữ liệu để thuật toán hiểu và tối ưu. Khi set up camp, hãy giữ cấu trúc Broad tinh gọn để dồn toàn bộ tín hiệu chuyển đổi vào một nơi, rồi đặt trọng tâm năng lượng vào việc đa dạng hóa Concept creative bên trong."
+      },
+      {
+        "anchor_text": "đổi màu nút bấm không giải quyết được vấn đề nhắm mục tiêu",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Phân biệt rõ Concept Test và Iteration khi review kết quả",
+        "body": "Khi một video chạy trượt (sai tệp, CPI cao), việc gửi feedback bắt Editor 'đổi nút Download từ xanh sang đỏ' chẳng khác nào sửa lỗi chính tả trên một video YouTube có ý tưởng nhạt. Hãy quản lý ma trận test thật rõ: video chưa thắng thì mở CONCEPT MỚI (đổi hẳn tình huống, persona, cách kể chuyện); chỉ khi đã có video thắng mới giao ITERATION (nhân bản nhẹ hook, màu, nhạc, nút bấm) để vắt kiệt hiệu suất."
+      }
+    ],
+    "summary_3": [
+      "Do chính sách quyền riêng tư (Apple ATT, cookie) và sức mạnh của AI (Meta Advantage+, Google Smart Bidding), target thủ công đã thoái trào — chính nội dung sáng tạo (creative) trở thành bộ lọc đối tượng mới.",
+      "Trên cùng một chiến dịch tệp rộng (Broad), các Concept khác nhau về nhân vật, bối cảnh và nỗi đau (như nội trợ quét hóa đơn vs doanh nhân ký hợp đồng sân bay) sẽ tự kéo về những tệp người dùng hoàn toàn khác biệt.",
+      "UA Marketer hiện đại cần giữ cấu trúc chiến dịch Broad tinh gọn (ngừng chia nhỏ ad set theo sở thích) và dồn lực xây ma trận test Concept mới (kết hợp Generative AI tạo bối cảnh đa dạng) thay vì chỉnh sửa tiểu tiết vô ích."
+    ],
+    "ua_marketer_actions": [
+      "Rà soát và tinh giản các tài khoản đang chia quá nhiều nhóm quảng cáo nhỏ lẻ theo sở thích/độ tuổi; hợp nhất về cấu trúc Broad để gom đủ dữ liệu chuyển đổi cho AI.",
+      "Thiết kế ma trận test Creative hàng tuần theo trục [Tính năng × Persona × Format] (ví dụ 1 tính năng scan PDF × 3 tệp: sinh viên / nội trợ / doanh nhân) trước khi giao brief.",
+      "Ghi rõ 1 dòng 'Tệp khách hàng mục tiêu & Bối cảnh' ở đầu mỗi brief để đội Editor hiểu rõ mình đang nhắm tới ai (casting, ánh sáng, tone màu, nhịp cắt, ngôn ngữ).",
+      "Áp dụng quy tắc phân loại rõ: creative FAIL → tạo Concept mới hoàn toàn (không yêu cầu đổi màu nút CTA); creative WIN → triển khai Iteration để mở rộng và kéo dài tuổi thọ."
+    ],
+    "quiz": [
+      {
+        "question": "Hai nguyên nhân chính khiến kỹ năng nhắm mục tiêu thủ công trên trình quản lý quảng cáo không còn quyết định thành bại là gì?",
+        "options": [
+          "Sự trỗi dậy của quyền riêng tư (Apple ATT, thắt chặt cookie) và sự tiến hóa vượt bậc của AI quảng cáo.",
+          "Internet chậm hơn và màn hình điện thoại nhỏ hơn.",
+          "Các app không còn dùng video để quảng cáo nữa.",
+          "Chi phí thuê Video Editor tăng quá cao."
+        ],
+        "answer_index": 0,
+        "explanation": "Quyền riêng tư làm dữ liệu cá nhân bị che mờ, trong khi AI chứng minh chạy tệp rộng mang lại hiệu quả rẻ hơn con người tự võ đoán."
+      },
+      {
+        "question": "Trong ví dụ ứng dụng Document Scan, yếu tố nào khiến Video A nhắm vào phụ nữ nội trợ còn Video B nhắm vào doanh nhân dù cùng chạy tệp rộng?",
+        "options": [
+          "UA bấm chọn tuổi và nghề nghiệp khác nhau ở hai nhóm quảng cáo.",
+          "Kịch bản video, góc quay, nhân vật, bối cảnh và thông điệp khác nhau tự động sàng lọc đúng người xem.",
+          "Video A chạy trên điện thoại Android, Video B chạy trên iOS.",
+          "Hai video dùng thời lượng khác nhau."
+        ],
+        "answer_index": 1,
+        "explanation": "Chính nội dung sáng tạo (tình huống hóa đơn siêu thị vs hợp đồng PDF tại sân bay) đã thay con người thực hiện việc nhắm mục tiêu."
+      },
+      {
+        "question": "Khi một video hoàn toàn không hiệu quả, đâu là quyết định đúng của UA Marketer theo triết lý của bài?",
+        "options": [
+          "Yêu cầu Editor đổi màu nút bấm CTA từ xanh sang vàng.",
+          "Chia nhỏ thành 10 nhóm quảng cáo theo 10 sở thích hẹp.",
+          "Tạo ra những concept tiếp cận hoàn toàn khác biệt (kể chuyện, demo trực tiếp, tình huống giả định...).",
+          "Hạ độ phân giải video xuống 720p."
+        ],
+        "answer_index": 2,
+        "explanation": "Chỉnh sửa vụn vặt không giải quyết được vấn đề nhắm mục tiêu; cần concept thực sự khác nhau để chạm đúng nỗi đau tệp người dùng."
+      },
+      {
+        "question": "Theo kết luận bài viết, người làm UA hiện đại cần là sự kết hợp giữa hai vai trò nào?",
+        "options": [
+          "Kế toán và nhân sự.",
+          "Lập trình viên backend và thiết kế UX.",
+          "Nhiếp ảnh gia và nhân viên bán hàng.",
+          "Chuyên gia phân tích dữ liệu và đạo diễn nội dung."
+        ],
+        "answer_index": 3,
+        "explanation": "Khi kỹ thuật cài đặt đã tự động hóa, lợi thế cạnh tranh thuộc về người vừa hiểu số liệu vừa biết chỉ đạo nội dung sáng tạo."
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": 36,
+  "module_id": 8,
+  "difficulty": "Khó",
+  "read_minutes": 10,
+  "before_reading": {
+    "overview": "SOP thực chiến trọn vòng đời một game/app từ ngày nhận sản phẩm đến lúc scale nghìn đô và giữ profit — đi kèm bảng Benchmark chuẩn (Retention D1, Time per user, CPI US, CVR, Match FAN, Showrate, eCPM US) để UA Marketer ra quyết định Go / No-Go bằng số liệu rõ ràng.",
+    "key_terms": ["CPI", "ROAS", "eCPM", "CVR", "Retention", "Scale", "AdMob", "ASO"]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Ít nhất 20 link video youtube",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Lợi thế cực lớn của người xuất thân YouTube/Video Editor!",
+      "body": "Ngay bước 5 trước khi tiêu 1 đồng ads, UA Marketer phải gom đủ 20 link video YouTube để nạp cho 2 campaign test. Nếu hiểu rõ cách phân loại concept (1 camp mô phỏng concept đối thủ nhiều view, 1 camp bám sát in-game thực tế), bạn sẽ viết brief cực trúng đích cho team editor và tiết kiệm được cả tuần test mù.",
+      "formula": null
+    },
+    {
+      "anchor_text": "làm cho camp ROAS spend",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Ngân sách $150/tuần — 'Tiền học phí mua dữ liệu' có kỷ luật",
+      "body": "Tuần 1 không ép lãi ngay! Mục tiêu duy nhất của $150 đầu tiên ($20/ngày sau khi tắt camp CPI $5) là làm cho camp ROAS cắn tiền và đổ đủ data UA + Monet + In-game. Nếu sau 3 ngày không chạy, bạn không hoảng — áp dụng ngay 3 thao tác kỹ thuật: nhân camp, hạ target ROAS, hạ conversion window.",
+      "formula": null
+    },
+    {
+      "anchor_text": "Monet sẽ gắn waterfall",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Sóng vàng Waterfall (Thứ 5 → Chủ Nhật) — Kỹ năng canh thời điểm của UA",
+      "body": "Khi team Monetization gắn Waterfall (thường chiều Thứ 5), eCPM có thể nhảy vọt gấp 1,5–2,5 lần rồi đạt đỉnh Thứ 6–Thứ 7 trước khi hạ nhiệt vào Chủ Nhật. Hiểu nhịp sóng này giúp UA Marketer dám 'mở van' ngân sách tối đa đúng đỉnh để chiếm top Store kiếm thêm organic, rồi chủ động kéo phanh ngay khi Match rate / eCPM hạ.",
+      "formula": {
+        "expression": "ROI (%) = [(Doanh thu − Chi phí Ads) ÷ Chi phí Ads] × 100%",
+        "meaning": "Chênh lệch lợi nhuận ròng trên tổng tiền quảng cáo đã chi (khác ROAS ở chỗ ROI 0% = hòa vốn, ROI âm 30% = đang lỗ 30% ngân sách).",
+        "example": "Tuần 2 chi $150 và thu về $115 → ROI = [(115 − 150) ÷ 150] × 100% = −23,3% (đạt ngưỡng mục tiêu lỗ < 30% để đi tiếp lên Scale).",
+        "benchmark": "Test Week 2: ROI âm < 30%. Scale Phase 1 ($2k–5k/ngày): ROI âm < 10%. Giai đoạn duy trì: giữ Profit ≥ $100/ngày."
+      }
+    },
+    {
+      "anchor_text": "TAB 2: BENCHMARK THAM CHIẾU",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Cách đọc bảng Benchmark để ra quyết định Go / No-Go không cảm tính",
+      "body": "Giống như khi xem YouTube Analytics để biết nên làm tiếp series hay đổi chủ đề, UA Marketer dựa vào 3 lớp số: (1) In-game đạt sàn chưa (Retention D1 > 15%, Time > 7 phút, Crash free > 99%), (2) UA kéo đủ rẻ chưa (CPI US < $0.70, CVR Store ~3%), và (3) Monet đủ khỏe chưa (Match FAN, Showrate, eCPM US native_inter ≥ $30). Đạt cả 3 mới đổ tiền scale lớn!",
+      "formula": null
+    }
+  ],
+  "summary_3": [
+    "Nhận game mới phải đi đủ 5 việc trước khi bấm chạy: soi đối thủ (UA/Monet/In-game), test app/ads thực tế, xin share tài khoản, báo cấu hình Monetize và chuẩn bị tối thiểu 20 link video YouTube.",
+    "Quy trình 4 chặng rõ KPI: Test 2 tuần ($150/tuần, W2 tối ưu ROI âm < 30%) → Scale Phase 1 ($1k–5k/ngày) → Scale Phase 2 canh đỉnh Waterfall (T5–CN, eCPM ×1.5–2.5) → Duy trì profit tối thiểu $100/ngày.",
+    "Mọi quyết định đi tiếp hay dừng lại dựa trên bảng Benchmark 3 tầng: In-game (D1 > 15%, > 7 phút, Crash free > 99%), UA (CPI US < $0.70, CVR ~3%) và Monet (Match FAN, imp/AV, CTR, Showrate, eCPM US native_inter ≥ $30)."
+  ],
+  "ua_marketer_actions": [
+    "Dùng quy trình 5 bước mục I làm checklist chuẩn mỗi lần nhận app mới và chuẩn bị sẵn 20 video (chia rõ 2 nhóm: concept đối thủ nhiều view vs in-game thực tế).",
+    "Theo dõi sát mốc cắt lỗ từng tuần: Week 1 mở camp CPI $5 tối đa 2 ngày để lấy ad_impression rồi chuyển sang 2 camp ROAS ($10/camp); Week 2 chốt báo cáo có đạt ROI âm < 30% hay không.",
+    "Phối hợp chặt với team Monetization vào chiều Thứ 5 khi gắn Waterfall để canh tăng ngân sách đúng đỉnh Thứ 6–Thứ 7 và chủ động hạ phanh vào Chủ Nhật.",
+    "Đối chiếu đều đặn chỉ số thực tế với bảng Benchmark (Retention D1 > 15%, Time > 7p, CPI US < $0.70, CVR ~3%, eCPM US native_inter ≥ 30) để đề xuất sửa product, đổi storekit hoặc dừng sớm game yếu."
+  ],
+  "quiz": [
+    {
+      "question": "Trong giai đoạn nhận game mới, tài nguyên tối thiểu cần chuẩn bị để setup 2 campaign test trên Google Ads là gì?",
+      "options": [
+        "5 bức ảnh banner tĩnh",
+        "Ít nhất 20 link video YouTube",
+        "100 bài viết blog SEO",
+        "1 video trailer dài 10 phút"
+      ],
+      "answer_index": 1,
+      "explanation": "Bảng quy trình ghi rõ mục 5: chuẩn bị ít nhất 20 link video YouTube để set up 2 campaign test trên Google Ads (1 camp đối thủ nhiều view, 1 camp in-game)."
+    },
+    {
+      "question": "Trong Week 1 (budget $150), camp CPI budget $5 được bật lên với mục đích chính là gì?",
+      "options": [
+        "Để chạy mãi mãi kiếm doanh thu chính",
+        "Để lấy event ad_impression (tối đa 2 ngày); khi Firebase hiện event thì tắt camp CPI ngay",
+        "Để tăng thứ hạng tìm kiếm miễn phí cho app",
+        "Để chặn đối thủ cạnh tranh ở Mỹ"
+      ],
+      "answer_index": 1,
+      "explanation": "Camp CPI $5 chỉ làm nhiệm vụ kích hoạt event ad_impression trên Firebase; vừa xuất hiện là tắt luôn để dồn ngân sách cho 2 camp ROAS."
+    },
+    {
+      "question": "Trong Scale Phase 2 (gắn Waterfall), khoảng thời gian nào thường là giai đoạn eCPM đạt đỉnh để bung ngân sách mạnh nhất?",
+      "options": [
+        "Sáng Thứ 2 hàng tuần",
+        "Chỉ trong 1 giờ đầu tiên sau khi tạo app",
+        "Thứ 6 và Thứ 7 (2–3 ngày sau khi gắn WF vào Thứ 5)",
+        "Cả tháng cố định không đổi"
+      ],
+      "answer_index": 2,
+      "explanation": "Theo SOP: Waterfall thường gắn vào Thứ 5, đạt đỉnh sau 2–3 ngày (Thứ 6–Thứ 7), và bắt đầu có dấu hiệu giảm dần vào Chủ Nhật nên cần theo dõi sát."
+    },
+    {
+      "question": "Theo tab Benchmark, nhóm chỉ số In-game & UA nào sau đây ĐẠT chuẩn tham chiếu?",
+      "options": [
+        "Retention D1 = 8%, Crash free = 90%, CPI US = $2.50",
+        "Retention D1 > 15%, Time per user > 7 phút, Crash free > 99%, CPI US < $0.70 (khi scale < $1k)",
+        "CVR = 0.2%, Session/user = 0.5",
+        "eCPM US native_inter = $2"
+      ],
+      "answer_index": 1,
+      "explanation": "Đúng theo bảng Benchmark: Retention D1 > 15%, Session/user > 1, Time per user > 7 phút, Crash free > 99%, CPI US < $0.70 khi scale dưới $1k, CVR ~3%, eCPM US native_inter tối thiểu 30."
+    }
+  ]
+}

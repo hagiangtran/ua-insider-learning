@@ -1,0 +1,111 @@
+{
+  "id": 18,
+  "module_id": 4,
+  "difficulty": "Khó",
+  "read_minutes": 14,
+  "before_reading": {
+    "overview": "Đây là cẩm nang vận hành dành cho UA Marketer làm Creative Strategy: nắm vững 5 định dạng video ads sinh lời nhất để chọn đúng 'vũ khí' cho từng thị trường, hiểu xác suất thành công (Creative Hit Rate ~10%), quản lý đội ngũ Editor bằng Form Order chuẩn 6 trường (giới hạn 2 lần sửa) và ứng dụng AI ngay từ khâu lên brief & reference.",
+    "key_terms": [
+      "5 Định dạng Video Ads (Level 1–4)",
+      "UGC kết hợp tình huống thực tế",
+      "Tracking Motion (VFX)",
+      "Exaggerated Simulation (Mô phỏng phóng đại)",
+      "Form Order & Giới hạn 2 lần sửa"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Nội dung do người dùng tự tạo kết hợp tình huống thực tế",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Định dạng 1 (Level 3–4): Quản lý kỳ vọng qua Creative Hit Rate",
+      "body": "Giống như một kênh YouTube sản xuất 10 video thường chỉ có 1 video viral kéo phần lớn subscribe, ngành UA chấp nhận sự thật phũ phàng: khoảng 90% creative thất bại và chỉ ~10% gánh toàn bộ doanh thu. Vì vậy khi lập kế hoạch sản lượng, UA Marketer không được 'cược tất tay' vào một ý tưởng UGC duy nhất — hãy phân bổ danh mục test (như case Cast TV Mexico dùng UGC streamer tạo cảm giác người thật chia sẻ tip) và liên tục nhân rộng định dạng đã có tín hiệu thắng.",
+      "formula": {
+        "expression": "Creative Hit Rate (%) = (Số video thắng / Tổng số video sản xuất) × 100%",
+        "meaning": "Tỷ lệ video tạo ra doanh thu/đạt KPI trên tổng số video được test — bài viết nhắc sự thật phũ phàng: khoảng 90% video thất bại, chỉ ~10% gánh toàn bộ doanh thu.",
+        "example": "Sản xuất 30 video trong tháng, có 3 video chạy ngon và scale được → Hit Rate = 10%.",
+        "benchmark": "Vì Hit Rate trung bình thấp, đừng nản khi video bị tắt — bí quyết của top Editor là chọn đúng 5 định dạng đã chứng minh hiệu quả và tối ưu tốc độ sản xuất biến thể."
+      }
+    },
+    {
+      "anchor_text": "Tương phản thị giác màn hình chia đôi",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Định dạng 2 (Level 2): Split-screen — Lựa chọn ROI sản xuất cao nhất",
+      "body": "Khi bạn cần test nhanh một thị trường mới hoặc gấp rút bổ sung kho creative cho camp AAC mà không có nhiều thời gian chờ VFX, Split-screen 50/50 (nỗi đau cách cũ vs giải pháp app Easy Math) là lựa chọn 'đáng tiền' nhất. Trong brief, hãy chỉ định rõ khoảnh khắc đồng bộ giữa 2 màn hình (lúc bên trái bế tắc → bên phải bật kết quả) và câu chữ ngắn gọn để Editor giao hàng nhanh trong nửa ngày."
+    },
+    {
+      "anchor_text": "Hiệu ứng thị giác theo dõi chuyển động",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Định dạng 3 (Level 3): Chỉ đầu tư VFX khi thị trường & KPI xứng đáng",
+      "body": "Tracking Motion (như case PDF Scanner ném hóa đơn bay rồi tia laser quét khóa mục tiêu) tốn nhiều công After Effects nên KHÔNG dùng tràn lan cho mọi app/market. Nhờ từng làm Video Editor, bạn hiểu rõ độ khó kỹ thuật — hãy chỉ đặt định dạng Level 3 này cho thị trường Tier 1 (Mỹ/Anh, nơi người dùng đã chai mặt với ads thường) và luôn đính kèm Reference chuyển động cụ thể trong brief để tránh đội ngũ phải sửa đi sửa lại."
+    },
+    {
+      "anchor_text": "Mô phỏng tính năng phóng đại",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Định dạng 4 (Level 4): Chuyển hóa tính năng khô khan thành câu chuyện bán được hàng",
+      "body": "Với các app tiện ích có giao diện thật nhàm chán (như dọn rác chỉ có thanh phần trăm), nhiệm vụ của UA Marketer khi viết concept là 'dịch' tính năng kỹ thuật thành hình ảnh phóng đại dễ hiểu trong 2 giây (điện thoại bốc khói → bấm nút → gió thổi bay rác sạch bong). Đồng thời bạn phải kiểm soát chặt ranh giới chính sách quảng cáo: phóng đại trực quan để minh họa lợi ích cốt lõi, tuyệt đối không hứa hẹn sai sự thật gây khóa tài khoản."
+    },
+    {
+      "anchor_text": "chỉ cho phép chỉnh sửa trên cùng một mã yêu cầu tối đa 2 lần",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Vận hành team bằng Form Order 6 trường & Luật 2 lần sửa",
+      "body": "Làm UA xuất thân từ phòng Dựng, bạn hiểu nỗi ám ảnh lớn nhất của Editor là brief miệng kiểu 'làm giúp em video thật cuốn'. Hãy trở thành người quản lý brief được đội Creative nể trọng nhất:\n• Luôn điền đủ 6 trường trong Form Order (Title 3s đầu, Subtitle 7–8 từ, Link Figma, Quốc gia mục tiêu, Style bố cục/màu sắc, Reference video mẫu).\n• Tôn trọng quy đổi năng lực sản xuất (3 L1 = 2 L2/L3 = 1 L4 = 10 lệnh đổi outro) khi xếp độ ưu tiên.\n• Kỷ luật tối đa 2 vòng feedback/1 mã order; đến lần 3 phải mở mã mới để đo đúng hiệu suất và tránh sửa vô tận."
+    }
+  ],
+  "summary_3": [
+    "Kho vũ khí 5 định dạng video ads sinh lời nhất được xếp theo Level để UA Marketer phân bổ nguồn lực hợp lý: L1 tái chế tốc độ cao, L2 Split-screen, L3 Tracking Motion (và UGC nâng cao), L4 Exaggerated Simulation & UGC tình huống thực tế.",
+    "Chuẩn hóa giao tiếp UA–Creative bằng Form Order đủ 6 trường (bắt buộc có Link Figma và Reference), tôn trọng quy đổi định mức sản xuất giữa các Level và giới hạn tối đa 2 lần chỉnh sửa trên cùng một mã yêu cầu.",
+    "Theo dõi Creative Hit Rate (~10% video thắng gánh doanh thu) và ứng dụng AI (ChatGPT, Gemini, DALL-E, Midjourney...) để nghiên cứu thông điệp, phác thảo visual reference giúp tăng tốc toàn bộ vòng đời từ Brief đến Testing."
+  ],
+  "ua_marketer_actions": [
+    "Phân bổ tỷ trọng brief hàng tuần theo danh mục cân bằng (ví dụ: phần lớn L1/L2 để nuôi volume & kéo Hit Rate nhanh, một phần L3/L4 để săn 'unicorn creative' đột phá tại thị trường Tier 1).",
+    "Áp dụng template Form Order bắt buộc 6 trường trước khi gửi bất kỳ yêu cầu nào cho team Editor — đặc biệt luôn đính kèm Video Reference và Link Figma, không bao giờ brief miệng.",
+    "Gắn tag đo lường cho từng định dạng/Level và tính Creative Hit Rate hàng tháng để biết format nào đang thực sự gánh doanh thu thay vì đặt hàng theo cảm tính.",
+    "Thực hiện nghiêm quy tắc 'tối đa 2 vòng feedback/1 order' với góp ý bám sát số liệu (Hook Rate, Hold Rate, tính rõ ràng của thông điệp) và quy đổi định mức công sức rõ ràng khi cần đẩy lệnh hỏa tốc."
+  ],
+  "quiz": [
+    {
+      "question": "Theo dữ liệu được nêu ở đầu bài, tỷ lệ video quảng cáo thất bại và thành công thường phân bổ như thế nào?",
+      "options": [
+        "90% video sản xuất ra thất bại, 10% còn lại gánh toàn bộ doanh thu.",
+        "50% thành công, 50% thất bại.",
+        "100% video đều sinh lời nếu đầu tư kỹ xảo đắt tiền.",
+        "70% thành công nhờ chạy ở thị trường Mỹ."
+      ],
+      "answer_index": 0,
+      "explanation": "Thực tế ngành UA là khoảng 90% video thất bại và 10% video thắng gánh vác toàn bộ doanh thu — nên UA Marketer cần quản lý Hit Rate, chọn đúng định dạng và nhân rộng cái đang thắng."
+    },
+    {
+      "question": "Với ứng dụng có giao diện thật quá khô khan (như app dọn rác chỉ có thanh phần trăm), UA Marketer nên đặt brief định dạng nào để người dùng hiểu giá trị tức thì?",
+      "options": [
+        "Quay màn hình thật từ đầu đến cuối không thêm gì.",
+        "Định dạng 4: Mô phỏng tính năng phóng đại (Exaggerated Simulation, Level 4).",
+        "Chỉ chạy ảnh chụp màn hình tĩnh.",
+        "Chèn logo công ty chiếm nửa màn hình."
+      ],
+      "answer_index": 1,
+      "explanation": "Mô phỏng tính năng phóng đại (như điện thoại bốc khói rác → thổi bay sạch bong) giúp người xem lập tức hiểu công dụng cốt lõi một cách trực quan."
+    },
+    {
+      "question": "Trong quy trình chuẩn giữa UA và Creative, một mã đặt hàng (order) được phép chỉnh sửa tối đa bao nhiêu lần?",
+      "options": [
+        "Không giới hạn cho đến khi UA ưng ý.",
+        "Tối đa 1 lần.",
+        "Tối đa 2 lần; nếu đến lần thứ 3 phải hủy và tạo mã đặt hàng mới.",
+        "Tối đa 5 lần."
+      ],
+      "answer_index": 2,
+      "explanation": "Hệ thống giới hạn tối đa 2 lần sửa trên cùng một mã để đảm bảo đo lường hiệu suất công bằng và tránh sửa đi sửa lại vô tận."
+    },
+    {
+      "question": "Trường thông tin nào trong Form Order được bài viết nhấn mạnh 'tuyệt đối không được thiếu' vì 'trăm nghe không bằng một thấy'?",
+      "options": [
+        "Ngày sinh của người làm UA.",
+        "Tên phần mềm render mà Editor đang dùng.",
+        "Dự toán ngân sách cả năm của công ty.",
+        "Reference (đường dẫn video hoặc ảnh mẫu tham khảo)."
+      ],
+      "answer_index": 3,
+      "explanation": "Reference là video/ảnh mẫu minh họa chính xác style, bố cục hoặc kiểu chuyển động cần làm — đặc biệt bắt buộc khi đặt video kỹ xảo Level 3."
+    }
+  ]
+}

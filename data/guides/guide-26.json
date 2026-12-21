@@ -1,0 +1,131 @@
+{
+  "id": 26,
+  "module_id": 6,
+  "difficulty": "Khó",
+  "read_minutes": 20,
+  "before_reading": {
+    "overview": "Bài bách khoa này giải thích toàn diện ASO (App Store Optimization) — tương tự làm SEO tiêu đề, từ khóa và thumbnail trên YouTube để đưa kênh lên top tìm kiếm. Với UA Marketer, hiểu sâu ASO giúp bạn phối hợp chặt với team ASO tối ưu trang Store, biết cách order ảnh screenshot và video preview đúng insight để tăng tỷ lệ chuyển đổi (CVR) và trực tiếp kéo giảm CPI cho chiến dịch Paid UA.",
+    "key_terms": [
+      "ASO (App Store Optimization)",
+      "Organic Traffic",
+      "Visibility & CRO",
+      "Install Velocity",
+      "Search Volume & Difficulty",
+      "Long-tail Keyword",
+      "App Preview Video",
+      "Cultural Localization"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Vận tốc tải (Install Velocity):",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Install Velocity giống video viral ngày đầu trên YouTube",
+      "body": "Trên YouTube hay TikTok, một video gom 10.000 lượt xem trong 2 ngày sẽ được thuật toán đẩy xu hướng mạnh hơn video lẹt đẹt gom 10.000 lượt xem trong cả tháng. Store cũng chấm điểm app tương tự: Paid UA do bạn vận hành chính là lực đẩy bơm Install Velocity ban đầu, còn trang Store được team ASO tối ưu tốt sẽ giữ chuyển đổi để app leo top tự nhiên bền vững.",
+      "formula": {
+        "expression": "Install Velocity = Tổng lượt cài đặt / Số ngày (hoặc giờ) đo lường",
+        "meaning": "Tốc độ app nhận được lượt tải mới trong một khoảng thời gian ngắn.",
+        "example": "App A có 10.000 tải trong 2 ngày = 5.000 tải/ngày. App B có 10.000 tải trong 30 ngày ≈ 333 tải/ngày.",
+        "benchmark": "Vận tốc tải càng cao (đi kèm Retention tốt và Crash Rate thấp) càng báo hiệu app đang hot và được thuật toán ưu tiên đẩy hạng."
+      }
+    },
+    {
+      "anchor_text": "Độ lớn của từ khóa (Search Volume):",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Chọn từ khóa như làm SEO tiêu đề YouTube",
+      "body": "Search Volume là lượng người tìm kiếm một chủ đề, còn Difficulty là mức độ cạnh tranh với các kênh/app ông lớn. Giống trên YouTube, app mới đánh tiêu đề chung chung như \"Chỉnh sửa video\" (Volume cao nhưng đầy đối thủ mạnh) rất khó nổi; đánh từ khóa đuôi dài cụ thể kiểu \"Cách ghép ảnh hóa đơn thành PDF\" ít người tìm hơn nhưng tỷ lệ tải rất cao. Là UA Marketer, nắm nhóm từ khóa mục tiêu của ASO giúp bạn đồng bộ thông điệp giữa quảng cáo và trang Store."
+    },
+    {
+      "anchor_text": "Kịch bản cho 3 bức ảnh tử huyệt này tuân theo công thức Tâm lý học hành vi",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Dùng tư duy thumbnail & 3 giây hook khi order tài nguyên Store",
+      "body": "Trên điện thoại, người dùng chỉ thấy 3 ảnh đầu tiên mà chưa cần vuốt — giống hệt thumbnail và 3 giây mở đầu quyết định người xem YouTube có bấm hay bỏ qua. Khi UA Marketer phối hợp cùng team ASO lên brief order ảnh Screenshot, hãy yêu cầu rõ công thức Vấn đề → Giải pháp → Kết quả. Riêng App Preview Video (15–30s), khán giả Store đã có ý định tải, nên brief phải nhấn mạnh show ngay UI/tính năng mạnh nhất trong 5 giây đầu, bỏ intro logo và bắt buộc có phụ đề lớn cho người tắt tiếng."
+    },
+    {
+      "anchor_text": "Thay vì mất 100 cú nhấp chuột mới có 10 người cài đặt, bây giờ bạn chỉ cần 100 cú nhấp chuột đã có 30 người cài đặt.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Trang Store tối ưu giúp hạ giá CPI cho ngân sách UA",
+      "body": "Mọi cú click từ chiến dịch Facebook/TikTok/Google bạn bỏ tiền chạy đều đổ về trang Store. Nếu trang Store xấu, nó giống chiếc thùng thủng đáy (hoặc kênh YouTube có thumbnail mờ nhạt khiến người bấm vào thoát ngay) làm rò rỉ ngân sách Ads. Khi bạn phối hợp team ASO nâng CVR Store từ 10% lên 30%, cùng một số tiền quảng cáo sẽ thu về gấp 3 lượt tải và kéo CPI giảm sâu.",
+      "formula": {
+        "expression": "CVR Store = (Số lượt cài đặt / Số lượt xem trang Store) × 100%",
+        "meaning": "Phần trăm người ghé trang ứng dụng trên Google Play/App Store thực sự bấm nút Cài đặt.",
+        "example": "100 lượt nhấp/vào Store: từ 10 người cài (CVR 10%) nâng lên 30 người cài (CVR 30%) → cùng số tiền Ads thu về gấp 3 lượt tải.",
+        "benchmark": "CVR Store càng cao thì chi phí CPI thực tế của chiến dịch Paid UA càng rẻ, tạo điều kiện cho thuật toán phân phối mạnh hơn."
+      }
+    },
+    {
+      "anchor_text": "Một lệnh đặt hàng bộ ảnh chụp màn hình (Screenshot) chuẩn xác phải bao gồm:",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Chuẩn hóa brief khi order ảnh/video Store đa quốc gia",
+      "body": "Xuất thân Video Editor giúp bạn viết brief đặt hàng cực kỳ rõ ràng cho đội thiết kế/dựng mà không tốn nhiều vòng sửa. Một lệnh Order chuẩn phối hợp giữa UA và ASO luôn gồm 4 phần: Mã Order/Quốc gia, Title-Hook (tối đa 5 từ), Subtitle (7–8 từ) và Style/Ref của đối thủ. Khi scale sang 5–9 quốc gia khác, hãy yêu cầu đội sản xuất giữ 1 file Master tách layer để tái chế nhanh và bản địa hóa hợp văn hóa thay vì dịch máy thô cứng."
+    }
+  ],
+  "summary_3": [
+    "ASO là phương trình hai vế gồm Khả năng hiển thị (Visibility — đưa app lên top bằng từ khóa và tín hiệu ngầm như Install Velocity, Retention, Crash Rate) và Tỷ lệ chuyển đổi (CRO — biến người xem trang Store thành lượt cài đặt).",
+    "Với app mới, cần tránh từ khóa ngắn quá cạnh tranh và ưu tiên từ khóa đuôi dài (Long-tail) theo quy trình 4 bước; trên Store, Icon, Title, 3 ảnh Screenshot đầu (Vấn đề → Giải pháp → Kết quả), Video Preview 15–30s và bản địa hóa văn hóa quyết định thắng bại trong 3 giây.",
+    "Paid UA và ASO tạo thành vòng lặp cộng sinh: UA Marketer bơm vận tốc tải đẩy thứ hạng ASO, còn trang Store chuyển đổi cao giúp kéo giảm CPI cho quảng cáo trả phí; order ấn phẩm Store cần brief chuẩn 4 mục và tư duy tái chế đa thị trường."
+  ],
+  "ua_marketer_actions": [
+    "Theo dõi chỉ số CVR Store song song với CTR/CPI của từng chiến dịch Paid UA: nếu quảng cáo có CTR cao nhưng CVR Store thấp, cần phối hợp ngay với team ASO để A/B test lại Icon, 3 ảnh Screenshot đầu hoặc App Preview Video.",
+    "Tận dụng lợi thế từng làm Video Editor để viết brief order video preview/screenshot sắc nét, đủ 4 phần (Mã Order/Quốc gia, Title-Hook ≤5 từ, Subtitle 7–8 từ, Style/Ref đối thủ) và nhấn rõ insight người dùng mục tiêu (show UI thật trong 5 giây đầu, rõ nghĩa khi tắt tiếng).",
+    "Đồng bộ thông điệp giữa quảng cáo Paid UA và trang Store theo nhóm từ khóa đuôi dài mà team ASO đang đẩy, giúp người dùng thấy đúng điều kỳ vọng khi vào Store để tối đa hóa CVR.",
+    "Lên kế hoạch phối hợp bơm Install Velocity từ Paid UA đúng dịp ASO cập nhật trang Store hoặc bản địa hóa thị trường mới, tạo vòng lặp cộng sinh tăng hạng Organic và kéo CPI trung bình giảm xuống."
+  ],
+  "quiz": [
+    {
+      "question": "Phương trình hai vế của một chiến lược ASO thành công bao gồm yếu tố nào?",
+      "options": [
+        "Khả năng hiển thị (Visibility) và Tỷ lệ chuyển đổi (CRO)",
+        "Ngân sách chạy Ads và Dung lượng file cài đặt",
+        "Tỷ lệ lấp đầy quảng cáo và Giá gói năm",
+        "Số lượng nhân viên thiết kế và Số ngôn ngữ hỗ trợ"
+      ],
+      "answer_index": 0,
+      "explanation": "ASO cần vừa giúp app xuất hiện khi người dùng tìm kiếm (Visibility), vừa thuyết phục họ bấm cài đặt trên trang Store (CRO)."
+    },
+    {
+      "question": "Với ứng dụng mới ra mắt, vì sao nên bắt đầu bằng từ khóa đuôi dài (Long-tail Keyword)?",
+      "options": [
+        "Vì từ khóa đuôi dài luôn có Search Volume cao hơn từ khóa ngắn.",
+        "Vì Google Play cấm sử dụng từ khóa 1–2 chữ trong tiêu đề.",
+        "Vì độ khó cạnh tranh thấp, sát nhu cầu cụ thể nên dễ lên top và chuyển đổi cao hơn.",
+        "Vì từ khóa đuôi dài giúp giảm dung lượng file APK/AAB."
+      ],
+      "answer_index": 2,
+      "explanation": "Đánh từ khóa ngách ít cạnh tranh giúp ứng dụng tích lũy lượt tải và độ uy tín trước khi leo dần lên từ khóa ngắn khó hơn."
+    },
+    {
+      "question": "Kịch bản tâm lý học chuẩn cho 3 bức ảnh Screenshot đầu tiên trên Store là gì?",
+      "options": [
+        "Logo → Giới thiệu đội ngũ → Đánh giá 5 sao",
+        "Bảng giá → Điều khoản sử dụng → Link mạng xã hội",
+        "3 ảnh chụp giao diện thô nguyên xi không chỉnh sửa",
+        "Vấn đề (Nỗi đau) → Giải pháp (Tính năng cốt lõi) → Kết quả (Sự thỏa mãn)"
+      ],
+      "answer_index": 3,
+      "explanation": "Người dùng chỉ thấy 3 ảnh đầu mà chưa cần vuốt, nên kể câu chuyện Vấn đề → Giải pháp → Kết quả là cách thuyết phục mạnh nhất."
+    },
+    {
+      "question": "Điểm khác biệt quan trọng nhất của App Preview Video trên Store so với video chạy Facebook/TikTok Ads là gì?",
+      "options": [
+        "Video Store nên kéo dài ít nhất 3 phút để kể chuyện thương hiệu.",
+        "Người vào Store đã có ý định tải, nên 5 giây đầu phải trình diễn ngay tính năng thực tế (Gameplay/UI Flow) và vẫn rõ nghĩa khi tắt tiếng.",
+        "Video Store cần chạy intro logo hoành tráng trong 10 giây đầu tiên.",
+        "Video Store bắt buộc không được có phụ đề hoặc đồ họa hướng dẫn."
+      ],
+      "answer_index": 1,
+      "explanation": "Khán giả trên Store cần xem nhanh app hoạt động thật ra sao, nên show ngay giá trị cốt lõi trong 5 giây đầu kèm text/hiệu ứng chạm rõ ràng."
+    },
+    {
+      "question": "Vì sao nói Paid UA và ASO có 'vòng lặp cộng sinh' hai chiều?",
+      "options": [
+        "Vì hai đội ngũ này dùng chung một công cụ chỉnh sửa video.",
+        "Vì chạy Paid UA càng đắt thì Google tự động tăng dung lượng ứng dụng.",
+        "Vì Paid UA tạo vận tốc tải giúp ASO leo top, còn ASO tăng chuyển đổi Store giúp kéo giảm CPI cho Paid UA.",
+        "Vì ASO thay thế hoàn toàn nhu cầu chạy quảng cáo trả phí ngay từ ngày đầu."
+      ],
+      "answer_index": 2,
+      "explanation": "Hai kênh bổ trợ trực tiếp: Paid UA đẩy Install Velocity để tăng hạng tự nhiên, còn trang Store tốt giúp biến click quảng cáo thành install với chi phí rẻ hơn."
+    }
+  ]
+}

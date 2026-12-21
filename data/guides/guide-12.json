@@ -1,0 +1,120 @@
+{
+  "id": 12,
+  "module_id": 3,
+  "difficulty": "Khó",
+  "read_minutes": 11,
+  "before_reading": {
+    "overview": "Nếu CPI là giá bạn trả để mua 1 user thì eCPM là thước đo tốc độ “đẻ ra tiền” của mỗi 1.000 lần app hiển thị quảng cáo. Với người từng làm YouTube, eCPM giống hệt RPM/CPM doanh thu kênh — nhưng ở vai trò UA Marketer, hiểu eCPM là chìa khóa để làm việc mượt với Monetization/AM, điều chỉnh bid theo quốc gia/khung giờ vàng và xử lý khủng hoảng khi doanh thu tụt dốc.",
+    "key_terms": [
+      "eCPM (Effective Cost Per Mille – Doanh thu hiệu quả trên 1.000 lượt hiển thị)",
+      "Advertiser / Publisher (Người mua quảng cáo / Chủ app bán chỗ hiển thị)",
+      "Fill Rate / Match Rate (Tỷ lệ lấp đầy quảng cáo)",
+      "Rewarded Video / Interstitial / Native / Banner (4 định dạng quảng cáo trong app)",
+      "Mediation / Floor Price (Đấu giá giữa nhiều mạng ads / Giá sàn)",
+      "Frequency Capping (Giới hạn tần suất hiện quảng cáo)",
+      "Ad Limit (Giới hạn hiển thị quảng cáo do dính policy)",
+      "Khung giờ vàng (7h–18h giờ địa phương)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "2. Công thức tính eCPM",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Với Publisher, eCPM chính là “RPM kênh YouTube” — thước đo doanh thu trên 1.000 lượt hiển thị!",
+      "body": "Đừng bị chữ “Cost” đánh lừa: ở phía người mua ads (Advertiser) nó là chi phí, nhưng ở phía chủ app (Publisher) thì eCPM là DOANH THU thực nhận. Khác với CPM cố định, đấu giá thời gian thực khiến mỗi lượt hiển thị bán giá khác nhau ($0.01 hay $0.05) — nên eCPM lấy trung bình động để UA và Monetization biết chính xác chất lượng kiếm tiền của app theo từng ngày, từng nước.",
+      "formula": {
+        "expression": "eCPM = (Tổng doanh thu / Tổng số lần hiển thị) × 1.000",
+        "meaning": "Total Revenue: tổng tiền các mạng quảng cáo (AdMob, Meta, Unity...) trả cho app. Total Impressions: tổng số lượt quảng cáo hiển thị trong app.",
+        "example": "Ví dụ trong bài: app hiển thị 200.000 lượt ads và kiếm được $800 → eCPM = (800 / 200.000) × 1.000 = $4. Cứ mỗi 1.000 lần hiện quảng cáo, app thu về $4.",
+        "benchmark": "eCPM càng cao, cùng 1 lượng user UA mua về sẽ tạo doanh thu càng lớn → mở rộng dư địa tăng giá bid để thắng thầu và scale volume."
+      }
+    },
+    {
+      "anchor_text": "4. Tam giác quyền lực: CPI - eCPM - Creative",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đặt đúng brief giúp cải thiện cả 2 đầu: ép giảm CPI mua vào VÀ đẩy tăng eCPM thu về!",
+      "body": "Các thuật toán Google/Meta luôn ưu tiên phân phối creative có CTR và CVR cao. Khi UA định hướng concept đúng tệp cho team editor, không chỉ chi phí mua user (CPI) giảm xuống mà chất lượng user và doanh thu quảng cáo (eCPM) phía Publisher cũng tăng lên. Trong mô hình Hybrid, eCPM tăng trực tiếp kéo LTV đi lên — cho phép bạn mạnh tay nâng bid CPI để scale trước đối thủ.",
+      "formula": {
+        "expression": "LTV = IAP Revenue + Ads Revenue (phụ thuộc eCPM) + Subscription",
+        "meaning": "Phần doanh thu quảng cáo (Ads Revenue) biến động trực tiếp theo eCPM — quyết định ngay biên lợi nhuận và mức trần bid CPI của UA.",
+        "example": "Nếu 1 user xem 200 ads trong vòng đời: eCPM = $4 → Ads Revenue = (200 / 1.000) × $4 = $0.80. Nếu eCPM tăng lên $6 → Ads Revenue nhảy lên (200 / 1.000) × $6 = $1.20 (+50% doanh thu ads!).",
+        "benchmark": "eCPM tăng → LTV tăng → UA tự tin nâng bid để chiếm volume. Ngược lại, eCPM giảm → UA buộc phải siết bid/CPI ngay để giữ ROAS."
+      }
+    },
+    {
+      "anchor_text": "Yếu tố Địa lý (Geo / Tier)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "eCPM Mỹ gấp ~50 lần Ấn Độ — chia ngân sách đúng Tier và canh khung giờ vàng địa phương",
+      "body": "Chiến lược chia geo phổ biến của team UA: test độ ổn định sản phẩm và phễu ở Tier 3 (Việt Nam, Ấn Độ, Brazil — CPI rẻ, volume lớn nhưng eCPM thấp), sau đó mới scale mạnh sang Tier 1 (Mỹ, Anh, Canada — CPI đắt $3–$5 nhưng eCPM cực cao). Ngoài ra đừng quên “khung giờ vàng”: 7h sáng – 6h tối (giờ địa phương của user) là lúc eCPM đạt đỉnh, còn 6h tối – 7h sáng là vùng trũng."
+    },
+    {
+      "anchor_text": "Định dạng Quảng cáo (Ad Format)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Biết xếp hạng 4 định dạng để phối hợp Monetization tối ưu doanh thu mà không làm hỏng Retention",
+      "body": "Xếp hạng eCPM từ cao đến thấp: (1) Rewarded Video (cao nhất — user chủ động mở xem để nhận thưởng, viewability 100%) → (2) Interstitial (toàn màn hình ở điểm ngắt tự nhiên) → (3) Native Ads (hòa nhập giao diện) → (4) Banner (thấp nhất). Hiểu rõ điều này giúp UA ngồi chung bàn với PO/Monetization góp ý: đẩy Rewarded đúng chỗ thay vì nhồi Interstitial quá dày (tránh tăng Churn và sập LTV như bài #11)."
+    },
+    {
+      "anchor_text": "6. Xử lý khủng hoảng khi eCPM bị gãy",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Playbook 3 bước bắt bệnh khi eCPM sập + dùng eCPM D0 lọc sớm kênh thắng",
+      "body": "Khi thấy eCPM tụt dốc (“gãy eCPM”), UA Marketer phải kiểm tra ngay theo 3 lớp: (1) Theo quốc gia (biến động mùa/lễ hay toàn cầu?), (2) Theo Ad Network (chỉ AdMob hay cả Meta/Unity?), (3) Policy (nguy hiểm nhất: dính Ad Limit khiến eCPM về gần 0 — PHẢI TẮT TOÀN BỘ ADS ngay!). Nếu không phải policy (vẫn còn doanh thu), chỉ hạ ngân sách nuôi camp cầm chừng để giữ máy học. Khi đánh giá kênh hàng ngày, hãy bám eCPM D0: user TikTok giá $1.0 nhưng eCPM cao có thể LÃI, còn user $0.5 không xem ads vẫn LỖ."
+    }
+  ],
+  "summary_3": [
+    "Với chủ app (Publisher), eCPM = (Tổng doanh thu / Tổng số lần hiển thị) × 1.000 — giống RPM trên YouTube nhưng tính trung bình động theo đấu giá thời gian thực.",
+    "Tam giác CPI – eCPM – Creative quyết định sức mạnh scale của UA: creative đúng tệp vừa giảm CPI mua vào vừa tăng eCPM/LTV thu về; đồng thời eCPM biến động mạnh theo Geo (Tier 1 vs Tier 3), giờ vàng (7h–18h giờ địa phương), OS và Ad Format (Rewarded Video cao nhất).",
+    "Khi “gãy eCPM”, UA rà theo thứ tự Quốc gia → Ad Network → Policy (dính Ad Limit phải tắt toàn bộ ads ngay; lỗi thị trường thì giảm budget nuôi camp giữ máy học) và ưu tiên đọc eCPM D0 để chọn kênh scale thực sự có lãi."
+  ],
+  "ua_marketer_actions": [
+    "Lập chiến lược test & scale theo Geo rõ ràng: test sự ổn định phễu/tracking ở Tier 3 trước, khi chỉ số đạt chuẩn mới mở ngân sách lên Tier 1 (để tận dụng eCPM cao gấp nhiều lần) và theo dõi theo khung giờ vàng 7h–18h địa phương.",
+    "Xây dựng báo cáo đối chiếu CPI bên cạnh eCPM D0 và ROAS cho từng ad network/campaign — tự tin giữ và tăng bid ở kênh CPI cao hơn nếu eCPM D0 vượt trội.",
+    "Áp dụng quy trình xử lý sự cố 3 bước khi eCPM sập: (1) check theo Geo → (2) check theo Ad Network → (3) hỏi PO/Monetization & AM check Policy/Ad Limit (nếu dính Policy phải tắt toàn bộ ads ngay; nếu do thị trường thì giảm ngân sách giữ máy học).",
+    "Định kỳ đồng bộ với team editor và Monetization: brief creative tối ưu CTR/CVR (đặc biệt cho vị trí Rewarded/Interstitial) để cải thiện đồng thời CPI và eCPM, đồng thời góp ý PO cân bằng tần suất quảng cáo (Frequency Capping) để không phá hỏng Retention."
+  ],
+  "quiz": [
+    {
+      "question": "Một app hiển thị 200.000 lượt quảng cáo trong ngày và thu về tổng cộng $800 từ các mạng quảng cáo. eCPM của app là bao nhiêu?",
+      "options": [
+        "$0.40",
+        "$2.50",
+        "$4.00",
+        "$40.00"
+      ],
+      "answer_index": 2,
+      "explanation": "Áp dụng công thức eCPM = (Tổng doanh thu / Tổng số lần hiển thị) × 1.000 = (800 / 200.000) × 1.000 = $4."
+    },
+    {
+      "question": "Trong 4 định dạng quảng cáo được nêu trong bài, định dạng nào thường có eCPM CAO NHẤT?",
+      "options": [
+        "Banner",
+        "Native Ads",
+        "Interstitial",
+        "Rewarded Video"
+      ],
+      "answer_index": 3,
+      "explanation": "Rewarded Video có eCPM cao nhất vì người dùng chủ động xem để nhận thưởng, viewability đạt 100% và tương tác cao."
+    },
+    {
+      "question": "Khung giờ nào (tính theo giờ địa phương của user) thường là “khung giờ vàng” có eCPM đạt đỉnh trong ngày?",
+      "options": [
+        "7h sáng – 6h tối",
+        "6h tối – 12h đêm",
+        "12h đêm – 5h sáng",
+        "eCPM luôn giữ nguyên cố định suốt 24 giờ"
+      ],
+      "answer_index": 0,
+      "explanation": "Mục 5 nêu rõ: 7h sáng – 6h tối giờ địa phương là lúc user active nhiều và advertiser bid giá cao nên eCPM đạt đỉnh; 6h tối – 7h sáng là vùng trũng."
+    },
+    {
+      "question": "Khi eCPM đột ngột tụt về gần bằng 0 do app dính Policy (bị Ad Limit), hành động đúng là gì?",
+      "options": [
+        "Tăng gấp đôi ngân sách UA để ép eCPM bật tăng trở lại",
+        "Tắt toàn bộ ads chạy UA để tránh tiêu tiền vô ích và phối hợp PO/MO, AM xử lý policy",
+        "Chỉ tăng tần suất hiển thị Banner lên gấp 5 lần",
+        "Xóa hết file video đã dựng và đổi sang chạy ảnh tĩnh"
+      ],
+      "answer_index": 1,
+      "explanation": "Bài viết phân biệt rõ: nếu gãy eCPM do thị trường vẫn có doanh thu thì nuôi camp cầm chừng để giữ máy học; riêng trường hợp dính Policy không về doanh thu thì cần tắt toàn bộ ads."
+    }
+  ]
+}

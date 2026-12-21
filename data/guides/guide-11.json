@@ -1,0 +1,139 @@
+{
+  "id": 11,
+  "module_id": 3,
+  "difficulty": "Khó",
+  "read_minutes": 12,
+  "before_reading": {
+    "overview": "Đây là bài học bước ngoặt giúp bạn chuyển từ tư duy “đếm lượt xem/kéo CPI rẻ nhất” sang tư duy cốt lõi của một UA Marketer thực thụ: mua user như một nhà đầu tư. Bạn sẽ nắm được cách tính LTV, CAC, thời gian hoàn vốn (Payback Period), ROAS và pLTV để tự tin quyết định giá bid, chia ngân sách và đánh giá chất lượng từng kênh/creative.",
+    "key_terms": [
+      "LTV (Lifetime Value – Giá trị trọn đời của 1 user)",
+      "CAC (Customer Acquisition Cost – Chi phí để có 1 user)",
+      "IAP / IAA / Subscription (Nạp tiền / Xem quảng cáo / Gói đăng ký)",
+      "Hybrid Monetization (Mô hình kiếm tiền kết hợp IAP + IAA)",
+      "ARPU / ARPPU (Doanh thu trung bình mỗi user / mỗi user trả phí)",
+      "ROAS (Return on Ad Spend – Tỷ suất hoàn vốn quảng cáo)",
+      "Churn Rate (Tỷ lệ rời bỏ app)",
+      "pLTV (Predictive LTV – Dự đoán LTV từ hành vi ngày đầu)",
+      "Retention D1 / D7 / D30 (Tỷ lệ quay lại sau 1 / 7 / 30 ngày)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "1. LTV là gì? (Lifetime Value)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "CPI chỉ là vé vào cửa — LTV mới quyết định mức trần giá bid UA được phép trả",
+      "body": "Giống như làm YouTube không chỉ nhìn view mà nhìn tổng doanh thu AdSense + Sponsor + Membership, với Mobile App hiện đại (mô hình Hybrid), user không nạp tiền vẫn sinh lời lớn qua xem quảng cáo thưởng (Rewarded Video). Nếu UA Marketer chỉ tính IAP mà bỏ quên IAA, bạn sẽ định giá thấp LTV và tự tay bỏ lỡ cơ hội bid thắng để scale. Cũng nhớ “Lifetime” tùy thể loại: hyper-casual chỉ 3–7 ngày, mid-core 6–12 tháng, còn app Fitness/Edu subscription có thể 1–2 năm.",
+      "formula": {
+        "expression": "Total LTV = IAP Revenue + IAA Revenue + Subscription Revenue",
+        "meaning": "Tổng giá trị 1 user mang về từ cả 3 nguồn: IAP (nạp lẻ), IAA (xem quảng cáo trong app) và Subscription (gói định kỳ). UA phải cộng đủ để xác định chính xác trần bid/CPI tối đa.",
+        "example": "Trong vòng đời dùng app, 1 user nạp lẻ $0 (IAP), xem quảng cáo thu $1.50 (IAA) và mua 1 tháng gói trải nghiệm $3.50 (Subscription) → Total LTV = $0 + $1.50 + $3.50 = $5.00.",
+        "benchmark": "Tính đủ cả 3 nguồn giúp UA không tắt nhầm kênh/creative tưởng là “không ra nạp tiền” nhưng thực tế lại kéo về nhóm user cày quảng cáo đều đặn và sinh lời cao."
+      }
+    },
+    {
+      "anchor_text": "Tỉ lệ vàng 3:1 (The Golden Ratio)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Báo cáo ROAS 100% (1:1) thực chất đang LỖ — đừng xin scale ở mốc hòa vốn media!",
+      "body": "Giống như quay một dự án tốn $1.000 và thu về đúng $1.000 — bạn mới trả tiền thuê thiết bị chứ chưa có lương ekip, thuế, phí nền tảng và tiền tái đầu tư. Với UA cũng vậy, LTV:CAC = 1:1 mới hòa vốn tiền ads, chưa trừ phí sàn Apple/Google (15–30%), server, lương team và thuế. Là UA Marketer, nắm chắc mốc 3:1 giúp bạn trình bày kế hoạch ngân sách thuyết phục với sếp/PO thay vì báo lãi ảo.",
+      "formula": {
+        "expression": "Tỷ lệ vàng khỏe mạnh: LTV : CAC = 3 : 1",
+        "meaning": "LTV: tổng doanh thu 1 user tạo ra. CAC: chi phí mua 1 user đó. Đây là công thức kiểm tra sức khỏe kinh tế đơn vị (unit economics) trước khi scale mạnh.",
+        "example": "Mất CAC = $2 để mua 1 user → mục tiêu dài hạn cần LTV = $6: $2 trả tiền ads, $2 trả chi phí vận hành/phát triển sản phẩm, $2 là lợi nhuận ròng.",
+        "benchmark": "1:1 là lỗ ngầm (càng scale càng lỗ nhanh). Tiến gần 3:1 là trạng thái khỏe mạnh để UA tự tin mở rộng ngân sách, test thị trường mới và đặt thêm creative."
+      }
+    },
+    {
+      "anchor_text": "Xác định “Thời gian hoàn vốn”",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Tính Payback Period để biết công ty phải “gồng dòng tiền” bao lâu khi bạn scale ads",
+      "body": "User không trả toàn bộ LTV ngay ngày tải app mà trả dần qua từng tháng gia hạn hoặc từng lượt xem ads. Trước khi đề xuất tăng ngân sách gấp đôi, UA Marketer bắt buộc phải tính Thời gian hoàn vốn (Payback Period) và thống nhất với PO/Finance xem dòng tiền công ty chịu được bao nhiêu tháng. Với app thuần bán gói nạp (IAP), hãy thay ARPU bằng ARPPU để tính riêng trên tệp trả tiền.",
+      "formula": {
+        "expression": "Thời gian hoàn vốn (tháng) = CAC / ARPU",
+        "meaning": "CAC: chi phí mua 1 user. ARPU (Average Revenue Per User): doanh thu trung bình 1 user/tháng (đổi thành ARPPU nếu chỉ xét riêng tệp trả phí IAP).",
+        "example": "Ví dụ trong bài: CAC = $10/user và ARPU = $3.5/tháng → Thời gian hoàn vốn = 10 / 3.5 ≈ 2.8 tháng.",
+        "benchmark": "Payback càng ngắn, dòng tiền quay vòng càng nhanh để tái đầu tư UA. Mốc ~2.8 tháng nghĩa là công ty phải chấp nhận âm vốn gần 3 tháng đầu cho mỗi cohort user bạn mua về."
+      }
+    },
+    {
+      "anchor_text": "5. Xác định qua chỉ số ROAS (Return on Ad Spend)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đọc ROAS theo đúng mô hình sản phẩm để không cắt nhầm camp ngon hoặc nuôi nhầm camp lỗ",
+      "body": "Trong vận hành hàng ngày, UA không thể đợi hết vòng đời user mới quyết định tắt/bật campaign — mà dùng ROAS D0/D7/D30 để điều chỉnh bid. Với game Hyper-casual hoặc app dùng 1 lần (quét QR, đèn pin) Retention gần 0, ROAS D0 là lằn ranh sinh tử (dưới 100% gần như không gỡ được). Ngược lại, app Subscription/Mid-core chấp nhận lỗ D0 và dựa vào Cohort + pLTV để theo dõi lộ trình hòa vốn D90/D180/D365.",
+      "formula": {
+        "expression": "ROAS = (LTV / CAC) × 100%   |   ROAS D0 = (Doanh thu D0 / Chi phí D0) × 100%",
+        "meaning": "ROAS đo tỷ lệ phần trăm doanh thu thu về trên chi phí quảng cáo. Dùng để chấm điểm hiệu quả từng campaign, quốc gia, ad network và quyết định tăng/giảm bid.",
+        "example": "Chi CAC = $2 thu về LTV = $6 → ROAS = (6 / 2) × 100% = 300%. Nếu chỉ thu $2 → ROAS = 100% (mới hòa vốn media, chưa tính phí sàn/vận hành).",
+        "benchmark": "Hyper-casual/utility: bắt buộc bám ROAS D0 (âm là cắt/giảm bid ngay). Subscription/Mid-core: đánh giá qua Cohort & pLTV để đặt target ROAS D0/D7 phù hợp thay vì cắt vội."
+      }
+    },
+    {
+      "anchor_text": "Retention - Móng nhà của LTV",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Retention curve gãy sớm (D1 thấp) là tín hiệu cảnh báo creative hứa lố hoặc app có lỗi",
+      "body": "Giống như một series YouTube tập 1 làm người xem thất vọng thì chẳng ai xem tới tập 7 (D7 — hình thành thói quen) hay tập 30 (D30 — gắn bó dài hạn). Khi Retention D1 dưới 20–30%, UA Marketer phải kiểm tra ngay 2 nguồn: (1) có phải brief/creative đang “treo đầu dê bán thịt chó” hút sai user không? (2) có phải bản build app đang crash/lag hoặc onboarding tệ? Giữ chân tốt (Churn nhỏ) kéo LTV tăng theo cấp số nhân.",
+      "formula": {
+        "expression": "LTV ≈ ARPU / Churn Rate",
+        "meaning": "ARPU: doanh thu trung bình/user theo chu kỳ. Churn Rate: tỷ lệ user rời bỏ app trong chu kỳ đó (số thập phân). Cho thấy UA mua đúng user chất lượng (Churn thấp) tạo lợi thế lớn ra sao.",
+        "example": "Nếu ARPU = $3/tháng và Churn = 20% (0.20) → LTV ≈ $3 / 0.20 = $15. Nhưng nếu vì quảng cáo gây khó chịu hoặc hứa lố làm Churn nhảy lên 50% (0.50) → LTV rớt còn $3 / 0.50 = $6!",
+        "benchmark": "Retention D1 < 20–30% là báo động đỏ — UA cần giảm/dừng scale để rà lại tệp target, thông điệp creative và báo PO/Dev xử lý lỗi trước khi tiếp tục chi tiền."
+      }
+    }
+  ],
+  "summary_3": [
+    "CPI chỉ là “vé vào cửa”, còn LTV (Total LTV = IAP + IAA + Subscription) mới xác định trần bid tối đa UA được phép trả và quyết định lợi nhuận thực.",
+    "Hòa vốn media (LTV:CAC = 1:1 / ROAS 100%) vẫn là lỗ sau khi trừ phí sàn 15–30%, server, lương và thuế — mục tiêu bền vững khi hoạch định ngân sách là LTV:CAC = 3:1 cùng thời gian hoàn vốn (Payback = CAC / ARPU) hợp dòng tiền.",
+    "Retention là móng nhà của LTV (LTV ≈ ARPU / Churn Rate): UA phải chọn đúng chỉ số ra quyết định theo loại app — bám ROAS D0 với hyper-casual/utility, và dùng Cohort/pLTV với subscription/mid-core."
+  ],
+  "ua_marketer_actions": [
+    "Trước khi chạy bất kỳ app nào, họp với PO/Monetization để chốt mô hình kiếm tiền (IAP, IAA, Subscription hay Hybrid), mục tiêu LTV:CAC (hướng tới 3:1) và Payback Period tối đa mà dòng tiền công ty chấp nhận.",
+    "Thiết lập bảng theo dõi kết hợp CPI + ROAS D0/D7 + Retention D1 + pLTV theo từng kênh/creative — tuyệt đối không tắt một campaign chỉ vì CPI cao nếu ROAS/pLTV đang vượt kỳ vọng.",
+    "Phân biệt cách ra quyết định theo sản phẩm: với Hyper-casual/utility dùng 1 lần, giữ kỷ luật ROAS D0 nghiêm ngặt; với app Subscription/Mid-core, dựa vào đường cong Cohort và pLTV để nuôi camp đúng ngưỡng hoàn vốn.",
+    "Khi thấy Retention D1 của một cohort tụt dưới 20–30%, chủ động kiểm tra lại độ thật của creative brief/target (có “treo đầu dê bán thịt chó” không?) trước khi phối hợp PO/Dev kiểm tra crash, lag và onboarding."
+  ],
+  "quiz": [
+    {
+      "question": "Tại sao một tỷ lệ LTV:CAC = 1:1 (ROAS 100%) vẫn khiến doanh nghiệp thực tế bị LỖ?",
+      "options": [
+        "Vì ROAS 100% chỉ mới hòa vốn chi phí media (tiền ads), chưa trừ phí sàn 15–30%, server, lương đội ngũ, thuế và chi phí vận hành",
+        "Vì công thức tính ROAS luôn sai gấp đôi",
+        "Vì Apple và Google thu phí bằng đúng 100% doanh thu",
+        "Vì người dùng luôn xóa app sau khi tải 1 phút"
+      ],
+      "answer_index": 0,
+      "explanation": "LTV = CAC mới chỉ trả đủ tiền chạy quảng cáo cho Google/Facebook. Chưa tính server, lương, thuế (VAT, nhà thầu), phí sàn 15–30% và chi phí văn phòng/tools nên càng scale càng lỗ."
+    },
+    {
+      "question": "Nếu một ứng dụng có chi phí mua user CAC = $10 và doanh thu trung bình mỗi user/tháng là ARPU = $3.5, thời gian hoàn vốn xấp xỉ bao lâu?",
+      "options": [
+        "Khoảng 1 tháng",
+        "Khoảng 2.8 tháng",
+        "Khoảng 6.5 tháng",
+        "Khoảng 35 tháng"
+      ],
+      "answer_index": 1,
+      "explanation": "Áp dụng công thức Thời gian hoàn vốn = CAC / ARPU = 10 / 3.5 ≈ 2.8 tháng."
+    },
+    {
+      "question": "Với ứng dụng có Retention rất thấp (gần bằng 0) như game Hyper-casual hay app quét mã QR dùng một lần, chỉ số nào là sống còn?",
+      "options": [
+        "Tỷ lệ giữ chân D30",
+        "Giá gói đăng ký theo năm",
+        "ROAS D0 (vì nếu ROAS D0 < 100% thì gần như không còn cơ hội gỡ lại)",
+        "Thời gian hoàn vốn trong 24 tháng"
+      ],
+      "answer_index": 2,
+      "explanation": "Do người dùng ít quay lại, LTV gần như chỉ nằm ở ngày D0–D1. Nếu ROAS D0 < 100%, công ty lỗ và gần như không thể gỡ về sau."
+    },
+    {
+      "question": "Theo bài viết, Retention D1 thấp (<20–30%) phản ánh trực tiếp vấn đề nào mà UA Marketer cần kiểm tra ngay?",
+      "options": [
+        "Tốc độ mạng Wi-Fi ở văn phòng công ty bị chậm",
+        "Độ phân giải video lưu trữ quá nét",
+        "Số lượng slot creative trong Advantage+ chưa đủ 50",
+        "Quảng cáo kiểu “treo đầu dê bán thịt chó” (misleading creative) khiến user hụt hẫng khi mở app (hoặc app lỗi kỹ thuật/crash)"
+      ],
+      "answer_index": 3,
+      "explanation": "Mục 7 ghi rõ: D1 thấp (<20–30%) chứng tỏ app có lỗi kỹ thuật (crash/lag) hoặc quảng cáo gây thất vọng kiểu treo đầu dê bán thịt chó."
+    }
+  ]
+}

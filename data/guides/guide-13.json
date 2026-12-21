@@ -1,0 +1,111 @@
+{
+  "id": 13,
+  "module_id": 4,
+  "difficulty": "Trung bình",
+  "read_minutes": 6,
+  "before_reading": {
+    "overview": "Khi một chiến dịch mới chạy ngày đầu thấy CPI đắt đỏ và lỗ nặng, phản xạ bản năng là tắt camp hoặc hối team Editor sửa video gấp. Thực tế trên Google Ads, đó là giai đoạn 'học việc' bắt buộc (Learning Phase) để AI thử nghiệm tệp người dùng và tổ hợp creative — hiểu đúng giúp UA Marketer giữ cái đầu lạnh, không phá hỏng dữ liệu máy học hay bắt team dựng render lại vô ích.",
+    "key_terms": [
+      "Learning Phase (Giai đoạn máy học)",
+      "Target CPA / Target ROAS",
+      "CPI (Cost Per Install)",
+      "MMP (Adjust/AppsFlyer)",
+      "Sự kiện chuyển đổi (Conversion Event)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "học phí bắt buộc phải trả cho AI",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đừng hoảng khi 48 giờ đầu số xấu",
+      "body": "Hồi làm YouTube, bạn đều biết khi vừa đăng một video mới, thuật toán phải thả thử cho nhiều nhóm khán giả ngẫu nhiên trước khi tìm đúng tệp fan — nên những giờ đầu CTR và retention thường nhảy loạn xạ. Google Ads cũng y hệt: AI chưa biết ai sẽ cài app của bạn, nên phải 'test rộng' và chấp nhận giá đắt để mua dữ liệu. Việc của UA Marketer lúc này là theo dõi tracking ổn định và ghi log chi phí, KHÔNG bấm tắt camp hay nhắn tin bắt Editor cắt lại video chỉ vì số 2 ngày đầu còn lỗ.",
+      "formula": {
+        "expression": "CPI = Tổng chi phí quảng cáo / Tổng lượt cài đặt",
+        "meaning": "Chi phí trung bình phải trả để có 1 người tải app.",
+        "example": "Tiêu 100$ trong ngày đầu thu được 50 lượt tải → CPI = 2$/install.",
+        "benchmark": "Trong Learning Phase, CPI thường vọt cao gấp 2–3 lần bình thường rồi mới hạ dần khi AI học xong; chỉ nên đánh giá video sau khi đủ dữ liệu."
+      }
+    },
+    {
+      "anchor_text": "thu thập khoảng 15 đến 50 sự kiện chuyển đổi",
+      "label": "Góc nhìn UA Marketer",
+      "title": "AI đếm bằng 'sự kiện', không đếm bằng ngày",
+      "body": "Giống như thuật toán YouTube cần đủ lượt click và watch time để định hình tệp khán giả cho video, AI quảng cáo cần 15–50 sự kiện chuyển đổi (install, trial, purchase) để vẽ xong chân dung người mua. Nếu UA đặt Target ROAS quá gắt ngay từ đầu hoặc ngân sách ngày quá nhỏ (không mua nổi đủ sự kiện), chiến dịch sẽ kẹt ở Learning Phase mãi mãi. Lợi thế hiểu video của bạn giúp soát sớm xem creative đã nói rõ công dụng app chưa, đồng thời kiểm tra MMP để đảm bảo dữ liệu chuyển đổi đổ về đúng.",
+      "formula": {
+        "expression": "Target ROAS (%) = (Doanh thu từ quảng cáo / Chi phí quảng cáo) × 100%",
+        "meaning": "Tỷ lệ doanh thu thu về trên mỗi đồng tiền quảng cáo chi ra.",
+        "example": "Chi 100$, người dùng mua gói & xem ads tạo ra 120$ → ROAS = 120%.",
+        "benchmark": "ROAS > 100% là hòa vốn trở lên (chưa trừ chi phí vận hành); đặt mục tiêu ROAS quá cao ngay từ đầu sẽ làm AI 'bị đói dữ liệu' và không học nổi."
+      }
+    },
+    {
+      "anchor_text": "Xóa hàng loạt video đang chạy và nạp toàn bộ video mới khi chiến dịch chưa đủ 14 ngày",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Lỗi 'xóa video re-upload' làm reset toàn bộ dữ liệu AI",
+      "body": "Trên YouTube, việc xóa một video đang chạy thử rồi re-upload bản sửa nhẹ sẽ khiến thuật toán phải quét lại từ đầu và mất sạch lịch sử phân phối. Trên Google Ads cũng vậy: nếu bạn hoảng loạn xóa hết video cũ để thay nguyên batch mới khi camp chưa qua 14 ngày (hoặc chỉnh budget/target nhảy vọt liên tục), toàn bộ trí nhớ máy học lập tức quay về 0. Hãy lập lịch cập nhật theo đợt: cần test hướng mới thì tách ad group/camp riêng hoặc gom toàn bộ thay đổi vào một lần sau khi hết Learning Phase."
+    },
+    {
+      "anchor_text": "Cung cấp đa dạng nguyên liệu từ đầu",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Ghi đủ 'combo tỉ lệ & hook' ngay trong brief khởi chạy",
+      "body": "Thay vì hôm nay xin Editor 1 bản dọc 9:16 rồi 3 ngày sau lại nhắc nộp thêm 16:9, UA Marketer chuyên nghiệp luôn đặt đủ gói tài nguyên ngay từ brief đầu tiên: bộ 3 tỉ lệ (9:16, 1:1, 16:9), vài biến thể hook và text khác nhau. AI của Google Ads sẽ tự phối các mảnh (video, ảnh, tiêu đề) để tìm tổ hợp thắng ở từng vị trí hiển thị. Đặt đủ ngay từ ngày 1 giúp AI 'tốt nghiệp' nhanh hơn và tránh việc chọc ngoáy vào camp đang học."
+    }
+  ],
+  "summary_3": [
+    "Trên Google Ads, CPI cao gấp 2–3 lần và lỗ vài ngày đầu thường là Learning Phase (học phí bắt buộc để AI tìm đúng tệp người dùng), không phải lý do để tắt camp hay đổ lỗi cho creative ngay lập tức.",
+    "Thuật toán cần khoảng 7 ngày (hoặc 14–30 ngày với sự kiện sâu như Purchase) và 15–50 sự kiện chuyển đổi để ổn định — mọi thao tác thay máu video, sửa budget hay target đột ngột đều làm AI học lại từ số 0.",
+    "UA Marketer giỏi luôn kiểm soát tốt ngân sách/target đủ để nuôi dữ liệu, đặt brief đủ đa dạng tỉ lệ & hook ngay từ ngày launch và gom các đợt refresh video thành batch rõ ràng."
+  ],
+  "ua_marketer_actions": [
+    "Thiết lập checklist 'Không đụng tay 7–14 ngày' cho chiến dịch mới: khóa nhắc lịch kiểm tra tracking MMP (Adjust/AppsFlyer) ngày 1 và chỉ đánh giá kết luận sau khi đủ 15–50 sự kiện chuyển đổi.",
+    "Tính ngân sách khởi chạy và đặt Target CPA/tROAS thực tế (đủ rộng để AI mua được dữ liệu) thay vì bóp target quá chặt ngay từ ngày đầu khiến camp kẹt học việc.",
+    "Chuẩn hóa template brief ra mắt camp mới luôn yêu cầu đủ bộ 3 tỉ lệ (9:16, 1:1, 16:9) cùng ít nhất 2–3 góc hook để AI có đủ nguyên liệu tự phối ngay từ đầu.",
+    "Lên lịch batch refresh creative cố định theo tuần/2 tuần (chỉ bổ sung hoặc thay theo đợt lớn) để tránh thói quen ngày nào cũng lẻ tẻ nạp/xóa video làm reset Learning Phase."
+  ],
+  "quiz": [
+    {
+      "question": "Trên Google Ads, nếu chiến dịch vừa chạy 2 ngày đầu và có CPI cao gấp 3 lần bình thường, UA Marketer nên phản ứng thế nào?",
+      "options": [
+        "Giữ nguyên và theo dõi để AI hoàn thành Learning Phase, không sửa vội budget hay target.",
+        "Tắt chiến dịch ngay lập tức để cắt lỗ.",
+        "Xóa hết video cũ và thay bằng một lô video mới toanh.",
+        "Tăng gấp đôi ngân sách để AI chạy nhanh hơn."
+      ],
+      "answer_index": 0,
+      "explanation": "Chi phí cao trong vài ngày đầu là 'học phí cho AI'. Can thiệp vội (tắt camp, thay máu video, đổi budget/target mạnh) sẽ khiến thuật toán phải học lại từ đầu."
+    },
+    {
+      "question": "Thuật toán thực sự dựa vào yếu tố nào để 'tốt nghiệp' khỏi Learning Phase?",
+      "options": [
+        "Số lượng file video được render trên máy Editor.",
+        "Chỉ cần chạy đủ đúng 24 giờ là tự động ổn định.",
+        "Khoảng 15 đến 50 sự kiện chuyển đổi thu thập đủ trong thời gian ngắn.",
+        "Độ phân giải video phải đạt chuẩn 4K."
+      ],
+      "answer_index": 2,
+      "explanation": "Hệ thống không đếm bằng ngày mà bằng dữ liệu chuyển đổi thực tế (15–50 sự kiện) để xây dựng mô hình phân phối chính xác."
+    },
+    {
+      "question": "Thao tác nào của UA Marketer có thể khiến hệ thống phải học lại từ vạch xuất phát?",
+      "options": [
+        "Chuẩn bị sẵn nhiều định dạng video ngay trong brief khởi chạy chiến dịch.",
+        "Xóa hàng loạt video đang chạy và nạp toàn bộ video mới khi chiến dịch chưa đủ 14 ngày.",
+        "Gom mọi thay đổi cần thiết và thực hiện trong cùng một lần.",
+        "Kiểm tra chắc chắn hệ thống tracking MMP hoạt động bình thường."
+      ],
+      "answer_index": 1,
+      "explanation": "Thay máu toàn bộ nội dung sáng tạo khi chiến dịch chưa đủ 14 ngày làm AI mất dữ liệu cũ và bị ném về đầu giai đoạn máy học."
+    },
+    {
+      "question": "Theo Nguyên tắc 3 trong bài, UA Marketer nên chuẩn bị brief tài nguyên như thế nào để AI nhanh tối ưu hạ CPI?",
+      "options": [
+        "Chỉ đặt 1 video dài 60 giây đẹp nhất để đỡ tốn công sản xuất.",
+        "Mỗi ngày nhắc team đổi nhạc nộp thêm 1 phiên bản nhỏ lẻ.",
+        "Chờ hết 30 ngày mới đặt bản video dọc 9:16.",
+        "Đặt đủ đa dạng biến thể (nhiều định dạng video, tỉ lệ, góc tiếp cận) ngay từ đầu."
+      ],
+      "answer_index": 3,
+      "explanation": "Nguyên liệu càng phong phú ngay từ lúc khởi chạy, máy học càng có nhiều tổ hợp để thử nghiệm và nhanh tìm ra phiên bản tối ưu."
+    }
+  ]
+}

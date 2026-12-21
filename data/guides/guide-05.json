@@ -1,0 +1,106 @@
+{
+  "id": 5,
+  "module_id": 2,
+  "difficulty": "Dễ",
+  "read_minutes": 5,
+  "before_reading": {
+    "overview": "CPI là chỉ số UA Marketer kiểm tra hằng ngày — giống như nhìn CTR thumbnail khi test video mới trên YouTube. Nhưng bài học quan trọng nhất của người cầm ngân sách là: một campaign hay creative đạt CPI siêu rẻ chưa chắc đã thắng nếu người tải về chẳng ở lại và chẳng mang lại doanh thu!",
+    "key_terms": [
+      "CPI (Cost Per Install)",
+      "Ad Spend",
+      "Install",
+      "A/B Creative Testing",
+      "User Quality",
+      "ROAS D7"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Bạn chi 100 USD để có 200 lượt install → CPI = 0.5 USD",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Cách tính CPI — 'giá vé' đầu vào trên mỗi lượt cài",
+      "body": "CPI là chi phí trung bình bạn bỏ ra để mua được 1 lượt tải app. Nó rất trực quan để theo dõi tốc độ tiêu tiền và khả năng kéo cài của creative/kênh ở đầu phễu. Tuy nhiên, hãy luôn nhớ CPI mới chỉ là giá vé mời khách bước vào cửa hàng — không phải thước đo lợi nhuận cuối cùng của chiến dịch.",
+      "formula": {
+        "expression": "CPI = Tổng chi phí quảng cáo / Tổng số lượt cài đặt (Installs)",
+        "meaning": "CPI (Cost Per Install): Chi phí trung bình để có được 1 lượt cài đặt ứng dụng từ chiến dịch quảng cáo.",
+        "example": "Chi 100 USD chạy quảng cáo → thu về 200 lượt cài đặt → CPI = 100 / 200 = 0.5 USD/install. Nếu cùng ngân sách 100 USD nhưng creative khác chỉ kéo được 50 install → CPI = 2 USD/install.",
+        "benchmark": "Không có 1 mốc CPI chuẩn cho mọi app và thị trường. Với góc nhìn người cầm ngân sách, ngay cả CPI 0.02 USD vẫn là lỗ nếu user không mở app/ROAS âm; ngược lại CPI cao hơn vẫn rất đáng scale nếu LTV và ROAS D7/D30 vượt mục tiêu."
+      }
+    },
+    {
+      "anchor_text": "dùng creative giật gân để kéo install",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đừng tự sập bẫy clickbait khi duyệt creative của team",
+      "body": "Khi nhận video từ editor, các hook giật gân hoặc phóng đại quá mức rất dễ khiến bạn mê vì nhìn số test ban đầu CPI tụt rất đẹp — giống hệt thumbnail câu view đẩy CTR lên cao nhưng watch time gãy đứng ở giây thứ 4. Hậu quả là bạn đốt ngân sách cho tệp user tò mò: mở app xong xóa ngay, không mua gói, không xem ads, kéo ROAS tụt thê thảm."
+    },
+    {
+      "anchor_text": "Bạn so sánh hiệu suất giữa các quốc gia, nhóm user",
+      "label": "Góc nhìn UA Marketer",
+      "title": "3 tình huống chuẩn để UA Marketer dùng CPI ra quyết định nhanh",
+      "body": "CPI không hề vô dụng — nó cực kỳ hữu ích khi bạn sàng lọc nhanh ở vòng đầu: test creative mới, thử nghiệm một Ad Network/kênh traffic mới, hoặc so sánh mặt bằng chi phí giữa các quốc gia và nhóm user. Cũng giống như so CTR của 2 thumbnail A/B test trên cùng một tập khán giả trước, bạn dùng CPI để khoanh vùng ứng viên sáng giá rồi mới chấm tiếp bằng retention và ROAS."
+    },
+    {
+      "anchor_text": "Creative B: CPI = 0.12 USD → ROAS D7 = 140%",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Case study Mexico: khi nào mạnh dạn giữ bản CPI đắt gấp hơn 2 lần?",
+      "body": "Trong case study app AI Photo ở Mexico: Creative A có CPI siêu đẹp (0.05 USD) nhưng ROAS D7 chỉ đạt 90% (lỗ 10%). Creative B có CPI cao hơn gấp 2.4 lần (0.12 USD) nhưng ROAS D7 đạt 140% (lãi 40%). Quyết định đúng của UA Marketer là tắt A, dồn ngân sách scale B, và viết brief cho team editor nhân bản thêm các biến thể từ góc nội dung của B."
+    }
+  ],
+  "summary_3": [
+    "CPI (Cost Per Install) là chi phí trung bình cho 1 lượt cài đặt app, tính bằng Tổng chi phí quảng cáo chia cho Tổng lượt install.",
+    "CPI thấp không đồng nghĩa hiệu quả vì nó chỉ đo chi phí bề mặt đầu vào, không phản ánh chất lượng user (retention, doanh thu, LTV).",
+    "UA Marketer nên dùng CPI để sàng lọc nhanh khi test creative, kênh mới hoặc so sánh thị trường, nhưng quyết định tắt hay scale chiến dịch phải đặt CPI cạnh ROAS và retention."
+  ],
+  "ua_marketer_actions": [
+    "Không bao giờ tắt/scale chiến dịch hay chọn 'creative thắng' chỉ dựa vào CPI thấp nhất; luôn đối chiếu song song CPI với Retention D1/D7 và ROAS D7.",
+    "Kiểm duyệt kỹ hook 3s đầu trong các bản nháp editor gửi lên: loại bỏ yếu tố giật gân sai tính năng để tránh kéo nhầm user rác làm hỏng dữ liệu chiến dịch.",
+    "Khi chạy A/B test so sánh CPI giữa các creative hoặc kênh, đảm bảo giữ điều kiện công bằng (cùng quốc gia, cùng nhóm user mục tiêu, cùng mốc thời gian).",
+    "Với các bản creative giống trường hợp B (CPI cao hơn nhưng ROAS vượt trội), lập tức ghi nhận insight vì sao nó lọc đúng user chất và brief team editor làm biến thể mở rộng."
+  ],
+  "quiz": [
+    {
+      "question": "Một chiến dịch quảng cáo app chi 200 USD và mang về 400 lượt cài đặt (install). CPI của chiến dịch là bao nhiêu?",
+      "options": [
+        "0.2 USD",
+        "2 USD",
+        "0.5 USD",
+        "200 USD"
+      ],
+      "answer_index": 2,
+      "explanation": "CPI = Tổng chi phí / Tổng lượt install = 200 / 400 = 0.5 USD."
+    },
+    {
+      "question": "Vì sao UA Marketer KHÔNG nên xem CPI thấp là dấu hiệu duy nhất của một chiến dịch tốt?",
+      "options": [
+        "Vì CPI không phản ánh chất lượng user (có quay lại, chi tiền, xem ads hay không)",
+        "Vì CPI thấp nghĩa là video quảng cáo quá mờ",
+        "Vì các nền tảng như Google Ads hay TikTok không hiển thị được CPI",
+        "Vì CPI luôn bắt buộc phải lớn hơn 1 USD mới có lãi"
+      ],
+      "answer_index": 0,
+      "explanation": "CPI chỉ là bề mặt chi phí đầu vào. Ví dụ CPI 0.02 USD nhưng user không mở app lần 2, ROAS âm, LTV gần bằng 0 thì vẫn là chiến dịch thất bại."
+    },
+    {
+      "question": "Trong case study app AI Photo tại Mexico, vì sao UA Marketer chọn scale Creative B (CPI 0.12 USD, ROAS D7 = 140%) thay vì Creative A (CPI 0.05 USD, ROAS D7 = 90%)?",
+      "options": [
+        "Vì Creative B rẻ hơn Creative A",
+        "Vì Creative A vi phạm chính sách của Mexico",
+        "Vì người chạy ads chỉ thích CPI trên 0.1 USD",
+        "Vì Creative B mang về giá trị user và lợi nhuận cao hơn (ROAS D7 đạt 140% trong khi A chỉ đạt 90%)"
+      ],
+      "answer_index": 3,
+      "explanation": "Bài học cốt lõi của UA: giá trị user và lợi nhuận (ROAS) mới là thứ cần tối ưu, không phải chỉ chạy theo chi phí mua lượt cài."
+    },
+    {
+      "question": "Trường hợp nào sau đây CPI là chỉ số hữu ích để UA Marketer theo dõi?",
+      "options": [
+        "Thay thế hoàn toàn ROAS và LTV khi đánh giá lợi nhuận dài hạn",
+        "Test creative mới, test kênh traffic mới, so sánh hiệu suất giữa các quốc gia hoặc nhóm user",
+        "Đo xem bao nhiêu phần trăm user hủy gói Subscription",
+        "Kiểm tra tốc độ tải trang web"
+      ],
+      "answer_index": 1,
+      "explanation": "CPI giúp kiểm soát chi phí ban đầu và rất tiện khi test creative mới, kênh mới, so sánh thị trường hoặc giao KPI đầu vào ban đầu."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": 8,
+  "module_id": 2,
+  "difficulty": "Trung bình",
+  "read_minutes": 7,
+  "before_reading": {
+    "overview": "Bài viết bóc tách toàn bộ hành trình người dùng (User Journey) từ lúc thấy quảng cáo cho đến khi tải app, mở dùng và tạo ra doanh thu. Nắm vững “phễu 6 chặng” này là kỹ năng lõi giúp UA Marketer bắt đúng bệnh khi campaign tụt số: khi nào cần tối ưu brief creative, khi nào lỗi do trang Store/ASO, khi nào do MMP/Dev, và khi nào do onboarding trong app.",
+    "key_terms": [
+      "Impression (Lượt hiển thị)",
+      "Hook (1–2 giây mở đầu giữ chân)",
+      "CTR (Click-Through Rate – Tỷ lệ nhấp)",
+      "CTI (Click-to-Install Rate – Tỷ lệ từ nhấp sang cài đặt)",
+      "ASO (App Store Optimization – Tối ưu trang cửa hàng)",
+      "Localize (Bản địa hóa ngôn ngữ/văn hóa)",
+      "CPI (Cost Per Install – Chi phí mỗi lượt cài đặt)",
+      "Time to Value (Thời gian user thấy giá trị thật)",
+      "Retention D1 (Tỷ lệ quay lại ngày đầu sau cài)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "1. Impression – Khi user nhìn thấy bạn lần đầu",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Bước này quyết định ~70% kết quả UA — đây là nơi bạn điều phối concept & hook với team editor",
+      "body": "Giống như CTR quyết định số người bấm vào video YouTube ngay trên trang chủ, creative ở bước Impression quyết định phần lớn hiệu quả mua user. Khi viết brief cho team editor, hãy yêu cầu đánh thẳng vào vấn đề/kết quả cụ thể trong 1–2 giây đầu (VD: “Biến ảnh mờ thành nét trong 1 giây”) thay vì slogan chung chung. Với tư cách UA Marketer, hãy cảnh giác nếu CTR cao bất thường nhưng install ít: đó là dấu hiệu bạn đang kéo nhầm tệp user bằng mồi câu tò mò.",
+      "formula": {
+        "expression": "CTR = (Số lượt Click / Số lượt Impression) × 100%",
+        "meaning": "CTR (Click-Through Rate): tỷ lệ người bấm vào quảng cáo sau khi nhìn thấy. UA dùng CTR để đánh giá sức hút của concept/hook và mức độ trúng đối tượng.",
+        "example": "Campaign hiển thị 10.000 lần (Impressions) và có 200 lượt bấm (Clicks) → CTR = (200 / 10.000) × 100% = 2%.",
+        "benchmark": "CTR thấp → kiểm tra lại target hoặc brief hook/angle mới cho team editor. CTR cao đột biến nhưng ít install → cảnh báo creative “câu nhầm người” hoặc lệch trang store, UA phải khoanh vùng xử lý ngay."
+      }
+    },
+    {
+      "anchor_text": "2. Click – Khi user bắt đầu tò mò",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đồng bộ Creative – Store – Product giống như thumbnail phải khớp nội dung video YouTube",
+      "body": "Trên YouTube, thumbnail hứa A mà mở video ra là B thì khán giả thoát ngay ở giây thứ 5. Trong UA cũng vậy: nếu ads quảng cáo tính năng A nhưng vào Store toàn ảnh tính năng B (hoặc lỗi tracking link/deep link), user rời đi lập tức và kéo tụt CTI. UA Marketer phải chịu trách nhiệm rà soát sự liền mạch giữa thông điệp chạy ads, trang đích Store và link đo lường trước khi tăng ngân sách.",
+      "formula": {
+        "expression": "CTI = (Số lượt Install / Số lượt Click) × 100%",
+        "meaning": "CTI (Click-to-Install Rate): tỷ lệ người thực sự cài app sau khi bấm vào quảng cáo. Đây là thước đo độ khớp giữa lời hứa quảng cáo và trang Store.",
+        "example": "Có 200 lượt bấm (Clicks) nhưng chỉ 40 lượt cài (Installs) → CTI = (40 / 200) × 100% = 20%.",
+        "benchmark": "CTR cao nhưng CTI thấp là tín hiệu bắt buộc UA phải kiểm tra bộ ba Creative – Store – Product và kỹ thuật redirect/MMP trước khi yêu cầu team editor làm thêm bản mới."
+      }
+    },
+    {
+      "anchor_text": "3. App Store/CH Play – “Trang bán hàng” quan trọng nhất",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Phối hợp chặt với ASO: 3 screenshot đầu là storyboard chốt đơn, localize cứu 30–40% install",
+      "body": "Nhiều UA mới chỉ tối ưu trong trình quản lý quảng cáo mà quên rằng Store chính là “landing page” chốt chuyển đổi. Khi phối hợp team ASO/design, hãy ưu tiên kể chuyện bằng 3 screenshot đầu: (1) Vấn đề user gặp → (2) Cách app giải quyết → (3) Kết quả nhận được. Đặc biệt khi scale đa quốc gia, hãy đề xuất bản địa hóa (localize) cả ads lẫn store: chạy Indonesia mà để tiếng Anh có thể làm bốc hơi 30–40% lượt cài."
+    },
+    {
+      "anchor_text": "Khi user bắt đầu “xuống tiền” bằng thời gian và dung lượng",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Đọc đúng nguyên nhân khi CPI tăng hoặc rớt install — đừng đổ lỗi vội cho creative",
+      "body": "Ở bước tải về, app nặng 200MB ở thị trường mạng yếu (3G), bị khóa vùng (region lock) hoặc không tương thích OS cũng làm rớt install dù ads chạy rất tốt. Lợi thế lớn của UA Marketer giỏi là biết khoanh vùng vấn đề: đối chiếu dữ liệu theo quốc gia, phiên bản OS, dung lượng build cùng Dev/PO để sửa đúng nút thắt thay vì lãng phí nguồn lực team editor.",
+      "formula": {
+        "expression": "CPI = Tổng chi phí quảng cáo / Tổng số lượt Install",
+        "meaning": "CPI (Cost Per Install): chi phí trung bình UA phải trả cho 1 lượt cài đặt. Thực chất CPI bị chi phối bởi cả CTR và CTI trong phễu.",
+        "example": "Campaign tiêu $100 và mang về 200 lượt cài → CPI = $100 / 200 = $0.50/install.",
+        "benchmark": "Đừng đánh giá campaign chỉ qua CPI rẻ — CPI thấp nhưng user không mở app hoặc không tạo doanh thu chỉ là 'số ảo' gây lỗ ngân sách."
+      }
+    },
+    {
+      "anchor_text": "Cài xong rồi, nhưng có mở không?",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Time to Value trong 30 giây đầu quyết định chất lượng cohort bạn mua về (giống 30s đầu retention curve)",
+      "body": "Tương tự đường cong giữ chân khán giả (retention curve) trên YouTube hay rơi mạnh ở 30 giây đầu, nếu user mở app lên bị chặn bởi pop-up xin quyền hoặc form đăng ký dài thì Open Rate và Retention D1 sẽ sập ngay. UA Marketer không trực tiếp code app, nhưng cần gửi feedback dữ liệu D0/D1 về cho PO/Product để tối ưu onboarding, đưa user tới giá trị thật trong 30 giây đầu trước khi đặt paywall hay ads dày đặc."
+    }
+  ],
+  "summary_3": [
+    "Phễu UA hoàn chỉnh gồm: Impression → Click → App Store/Play Store → Install → First Open → In-App Action → Value; nếu tiêu $20–$30 mà 0 install thì chắc chắn lỗi setup nền tảng UA/Dev/MMP chứ chưa phải tối ưu creative.",
+    "Bước Impression chiếm ~70% kết quả UA, nhưng UA Marketer phải giữ đồng bộ cả Creative – Store – Product (và localize theo từng quốc gia) để CTR cao thực sự chuyển thành CTI và install chất lượng.",
+    "Mục tiêu cuối cùng của UA không phải mua CPI rẻ nhất mà là mua đúng user có Time to Value tốt, Retention D1 ổn định và sinh doanh thu (ROAS)."
+  ],
+  "ua_marketer_actions": [
+    "Áp dụng quy tắc chẩn đoán lỗi kỹ thuật đầu tiên: mọi campaign mới nếu chi $20–$30 (tier 3/tier 1) mà 0 install thì dừng ngay và kiểm tra setup nền tảng UA, tracking link, MMP và Dev trước khi sửa ads.",
+    "Đọc phễu kết hợp CTR × CTI × CPI hàng ngày để giao việc đúng người: CTR thấp → brief hook/concept mới cho team editor; CTR cao nhưng CTI thấp → kiểm tra độ khớp Store/ASO/tracking link; CTI ổn nhưng rớt Install → kiểm tra dung lượng app/region/OS cùng Dev.",
+    "Trước khi duyệt một đợt creative scale sang thị trường mới (như Indonesia, Brazil, Nhật...), lập yêu cầu localize đồng bộ từ video ads, text cho đến bộ screenshot/video preview trên Store để tránh mất 30–40% lượt cài.",
+    "Theo dõi sát Open Rate, In-App Event và Retention D1 theo từng nguồn/concept; chủ động phản hồi PO/Product nếu thấy phễu rớt mạnh ở bước First Open do onboarding rườm rà hoặc Time to Value quá chậm."
+  ],
+  "quiz": [
+    {
+      "question": "Nếu một chiến dịch đã tiêu $20 ở thị trường tier 3 hoặc $30 ở tier 1 nhưng về đúng 0 lượt install, bạn nên làm gì đầu tiên?",
+      "options": [
+        "Brief team editor dựng ngay thêm 10 biến thể hook mới",
+        "Đổi sang nhạc nền đang trend trên TikTok",
+        "Kiểm tra lại setup nền tảng UA, dev, MMP cùng BA/PO và Dev",
+        "Tăng gấp đôi ngân sách quảng cáo để máy học chạy nhanh hơn"
+      ],
+      "answer_index": 2,
+      "explanation": "Bài viết mở đầu khẳng định: tiêu $20–$30 mà 0 install thì chắc chắn có lỗi setup nền tảng UA, dev hoặc MMP chứ không phải vấn đề tối ưu creative."
+    },
+    {
+      "question": "Tình huống CTR cao bất thường nhưng CTI (Click-to-Install) lại thấp thường báo hiệu vấn đề gì?",
+      "options": [
+        "App đang kiếm được rất nhiều tiền từ quảng cáo trong app",
+        "Quảng cáo câu nhầm người hoặc Creative – Store – Product chưa ăn khớp (hoặc lỗi redirect/tracking link)",
+        "Video có dung lượng file MP4 quá nhỏ",
+        "Time to Value trong app đang quá nhanh"
+      ],
+      "answer_index": 1,
+      "explanation": "Khi user bấm nhiều nhưng không tải, nghĩa là họ thấy tò mò từ quảng cáo nhưng vào Store lại thấy không liên quan (hoặc gặp lỗi chuyển hướng link)."
+    },
+    {
+      "question": "Thứ tự kể chuyện được gợi ý cho 3 screenshot đầu tiên trên trang Store là gì?",
+      "options": [
+        "Giá gói đăng ký → Đội ngũ phát triển → Logo công ty",
+        "Chính sách bảo mật → Điều khoản sử dụng → Đánh giá 5 sao",
+        "Kết quả đẹp → Giá khuyến mãi → Link mạng xã hội",
+        "Vấn đề user đang gặp → Cách app giải quyết → Kết quả user nhận được"
+      ],
+      "answer_index": 3,
+      "explanation": "Bài viết hướng dẫn kể câu chuyện trong 3 screenshot đầu theo mạch: Vấn đề → Giải pháp → Kết quả."
+    },
+    {
+      "question": "Khái niệm “Time to Value” ở bước First Open & Onboarding nói về điều gì?",
+      "options": [
+        "Cho user thấy giá trị thật của app trong 30 giây đầu tiên trước khi xin quyền/yêu cầu trả tiền",
+        "Tổng thời gian một user giữ app trong vòng 1 năm",
+        "Thời gian tải file APK/IPA từ Google Play về máy",
+        "Thời gian team editor hoàn thiện một bản cut mới"
+      ],
+      "answer_index": 0,
+      "explanation": "Time to Value là giúp người dùng trải nghiệm giá trị cốt lõi ngay trong 30 giây đầu (như thử filter ngay, test 1 câu hội thoại ngay) thay vì chặn họ bằng pop-up xin quyền hay paywall."
+    }
+  ]
+}

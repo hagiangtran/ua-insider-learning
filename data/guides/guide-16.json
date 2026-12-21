@@ -1,0 +1,99 @@
+{
+  "id": 16,
+  "module_id": 4,
+  "difficulty": "Trung bình",
+  "read_minutes": 6,
+  "before_reading": {
+    "overview": "Ngày xưa làm UA thắng nhờ bấm nút chọn đúng tuổi, giới tính, sở thích. Ngày nay, quyền riêng tư (ATT) và AI đã biến tệp mở rộng (Broad) thành chuẩn mực — chính ý tưởng creative trong brief của bạn mới là bộ lọc khách hàng ('Creative is the new Targeting'). Đây là sân chơi vàng cho người xuất thân hiểu video/YouTube bước sang làm chiến lược UA.",
+    "key_terms": [
+      "Creative is the new Targeting",
+      "ATT (App Tracking Transparency)",
+      "Broad Targeting (Tệp mở rộng)",
+      "Concept vs Iteration",
+      "Generative AI"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Creative chính là công cụ nhắm mục tiêu mới (Creative is the new Targeting)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Tư duy YouTube áp dụng thẳng vào UA: Video tự tìm đúng khán giả",
+      "body": "Trên YouTube, bạn đâu cần chọn tuổi hay sở thích người xem khi upload — chính thumbnail, tiêu đề và 15 giây đầu tự quyết định ai sẽ dừng lại bấm xem, từ đó thuật toán tự nhân rộng tệp tương tự. Sau Apple ATT và sự lên ngôi của AI, quảng cáo app cũng hoạt động y hệt. Vai trò UA Marketer của bạn không còn là ngồi bấm chục bộ lọc sở thích, mà là thiết kế chiến lược creative (chọn nhân vật, bối cảnh, nỗi đau, giọng điệu) để AI tự phân phối đúng chân dung khách hàng."
+    },
+    {
+      "anchor_text": "Ứng dụng quét tài liệu Document Scan",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Case study: Thiết kế ma trận test 1 camp Broad × nhiều persona",
+      "body": "Nhìn case Document Scan chạy cùng 1 chiến dịch Broad tại Mỹ:\n• Concept A (Nội trợ): quét đống hóa đơn siêu thị ở bàn ăn, tone ấm gần gũi → AI tự tìm phụ nữ gia đình.\n• Concept B (Doanh nhân): ký hợp đồng PDF gấp tại sân bay, tone lạnh dứt khoát → AI tự tìm dân văn phòng thu nhập cao.\nMột UA Marketer sắc bén sẽ biến điều này thành ma trận test có chủ đích: cùng tính năng cốt lõi nhưng phủ 3–4 tệp persona khác nhau ngay trong brief, giúp mở khóa những 'mỏ vàng' đối tượng mà bộ lọc thủ công không bao giờ chạm tới."
+    },
+    {
+      "anchor_text": "Dừng chia nhỏ chiến dịch một cách ám ảnh",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Gom cấu trúc Broad gọn gàng thay vì chia 10 ad set vụn",
+      "body": "Thói quen cũ chia nhỏ 10 nhóm quảng cáo theo 10 sở thích giống hệt việc xé lẻ lưu lượng của 1 chủ đề thành nhiều kênh nhỏ — không kênh nào gom đủ dữ liệu để thuật toán hiểu và tối ưu. Khi set up camp, hãy giữ cấu trúc Broad tinh gọn để dồn toàn bộ tín hiệu chuyển đổi vào một nơi, rồi đặt trọng tâm năng lượng vào việc đa dạng hóa Concept creative bên trong."
+    },
+    {
+      "anchor_text": "đổi màu nút bấm không giải quyết được vấn đề nhắm mục tiêu",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Phân biệt rõ Concept Test và Iteration khi review kết quả",
+      "body": "Khi một video chạy trượt (sai tệp, CPI cao), việc gửi feedback bắt Editor 'đổi nút Download từ xanh sang đỏ' chẳng khác nào sửa lỗi chính tả trên một video YouTube có ý tưởng nhạt. Hãy quản lý ma trận test thật rõ: video chưa thắng thì mở CONCEPT MỚI (đổi hẳn tình huống, persona, cách kể chuyện); chỉ khi đã có video thắng mới giao ITERATION (nhân bản nhẹ hook, màu, nhạc, nút bấm) để vắt kiệt hiệu suất."
+    }
+  ],
+  "summary_3": [
+    "Do chính sách quyền riêng tư (Apple ATT, cookie) và sức mạnh của AI (Meta Advantage+, Google Smart Bidding), target thủ công đã thoái trào — chính nội dung sáng tạo (creative) trở thành bộ lọc đối tượng mới.",
+    "Trên cùng một chiến dịch tệp rộng (Broad), các Concept khác nhau về nhân vật, bối cảnh và nỗi đau (như nội trợ quét hóa đơn vs doanh nhân ký hợp đồng sân bay) sẽ tự kéo về những tệp người dùng hoàn toàn khác biệt.",
+    "UA Marketer hiện đại cần giữ cấu trúc chiến dịch Broad tinh gọn (ngừng chia nhỏ ad set theo sở thích) và dồn lực xây ma trận test Concept mới (kết hợp Generative AI tạo bối cảnh đa dạng) thay vì chỉnh sửa tiểu tiết vô ích."
+  ],
+  "ua_marketer_actions": [
+    "Rà soát và tinh giản các tài khoản đang chia quá nhiều nhóm quảng cáo nhỏ lẻ theo sở thích/độ tuổi; hợp nhất về cấu trúc Broad để gom đủ dữ liệu chuyển đổi cho AI.",
+    "Thiết kế ma trận test Creative hàng tuần theo trục [Tính năng × Persona × Format] (ví dụ 1 tính năng scan PDF × 3 tệp: sinh viên / nội trợ / doanh nhân) trước khi giao brief.",
+    "Ghi rõ 1 dòng 'Tệp khách hàng mục tiêu & Bối cảnh' ở đầu mỗi brief để đội Editor hiểu rõ mình đang nhắm tới ai (casting, ánh sáng, tone màu, nhịp cắt, ngôn ngữ).",
+    "Áp dụng quy tắc phân loại rõ: creative FAIL → tạo Concept mới hoàn toàn (không yêu cầu đổi màu nút CTA); creative WIN → triển khai Iteration để mở rộng và kéo dài tuổi thọ."
+  ],
+  "quiz": [
+    {
+      "question": "Hai nguyên nhân chính khiến kỹ năng nhắm mục tiêu thủ công trên trình quản lý quảng cáo không còn quyết định thành bại là gì?",
+      "options": [
+        "Sự trỗi dậy của quyền riêng tư (Apple ATT, thắt chặt cookie) và sự tiến hóa vượt bậc của AI quảng cáo.",
+        "Internet chậm hơn và màn hình điện thoại nhỏ hơn.",
+        "Các app không còn dùng video để quảng cáo nữa.",
+        "Chi phí thuê Video Editor tăng quá cao."
+      ],
+      "answer_index": 0,
+      "explanation": "Quyền riêng tư làm dữ liệu cá nhân bị che mờ, trong khi AI chứng minh chạy tệp rộng mang lại hiệu quả rẻ hơn con người tự võ đoán."
+    },
+    {
+      "question": "Trong ví dụ ứng dụng Document Scan, yếu tố nào khiến Video A nhắm vào phụ nữ nội trợ còn Video B nhắm vào doanh nhân dù cùng chạy tệp rộng?",
+      "options": [
+        "UA bấm chọn tuổi và nghề nghiệp khác nhau ở hai nhóm quảng cáo.",
+        "Kịch bản video, góc quay, nhân vật, bối cảnh và thông điệp khác nhau tự động sàng lọc đúng người xem.",
+        "Video A chạy trên điện thoại Android, Video B chạy trên iOS.",
+        "Hai video dùng thời lượng khác nhau."
+      ],
+      "answer_index": 1,
+      "explanation": "Chính nội dung sáng tạo (tình huống hóa đơn siêu thị vs hợp đồng PDF tại sân bay) đã thay con người thực hiện việc nhắm mục tiêu."
+    },
+    {
+      "question": "Khi một video hoàn toàn không hiệu quả, đâu là quyết định đúng của UA Marketer theo triết lý của bài?",
+      "options": [
+        "Yêu cầu Editor đổi màu nút bấm CTA từ xanh sang vàng.",
+        "Chia nhỏ thành 10 nhóm quảng cáo theo 10 sở thích hẹp.",
+        "Tạo ra những concept tiếp cận hoàn toàn khác biệt (kể chuyện, demo trực tiếp, tình huống giả định...).",
+        "Hạ độ phân giải video xuống 720p."
+      ],
+      "answer_index": 2,
+      "explanation": "Chỉnh sửa vụn vặt không giải quyết được vấn đề nhắm mục tiêu; cần concept thực sự khác nhau để chạm đúng nỗi đau tệp người dùng."
+    },
+    {
+      "question": "Theo kết luận bài viết, người làm UA hiện đại cần là sự kết hợp giữa hai vai trò nào?",
+      "options": [
+        "Kế toán và nhân sự.",
+        "Lập trình viên backend và thiết kế UX.",
+        "Nhiếp ảnh gia và nhân viên bán hàng.",
+        "Chuyên gia phân tích dữ liệu và đạo diễn nội dung."
+      ],
+      "answer_index": 3,
+      "explanation": "Khi kỹ thuật cài đặt đã tự động hóa, lợi thế cạnh tranh thuộc về người vừa hiểu số liệu vừa biết chỉ đạo nội dung sáng tạo."
+    }
+  ]
+}

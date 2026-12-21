@@ -1,0 +1,113 @@
+{
+  "id": 23,
+  "module_id": 5,
+  "difficulty": "Trung bình",
+  "read_minutes": 8,
+  "before_reading": {
+    "overview": "Trong ngành app, không phải người dùng nào cũng tạo ra số tiền bằng nhau: đôi khi chỉ 2% người dùng (\"Cá Voi\" - Whales) gánh tới 98% doanh thu! Giống trên YouTube nơi một nhóm nhỏ super-fan tạo phần lớn doanh thu hội viên hoặc tài trợ, bài này hướng dẫn UA Marketer thiết kế chiến dịch săn Cá Voi bằng value-based bidding và viết creative brief nhắm thẳng vào user có LTV cao.",
+    "key_terms": [
+      "Nguyên lý 98/2 (Pareto cực đoan)",
+      "Whales (Cá Voi - user chi tiêu lớn)",
+      "Target ROAS (Google Ads)",
+      "Highest Value (Đấu thầu giá trị cao nhất - Meta/TikTok)",
+      "Smart+ IAA",
+      "ROAS D0 (Hoàn vốn ngày đầu)",
+      "Creative freshness (Độ mới của nội dung sáng tạo)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "98 phần trăm doanh thu của toàn bộ dự án thường chỉ được tạo ra bởi 2 phần trăm lượng người dùng cốt lõi.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Quy luật Cá Voi 98/2: Không phải install nào cũng đáng tiền như nhau",
+      "body": "Trên YouTube, 1.000 view ở ngách tài chính Mỹ kiếm gấp nhiều lần 10.000 view giải trí đại trà. Trong app cũng cực đoan không kém: phần lớn doanh thu thường nằm ở nhóm rất nhỏ user sẵn sàng mua gói năm 50$ hoặc nạp lớn (\"Cá Voi\"). Vì vậy, UA Marketer không được đặt KPI cào bằng số lượng install — hãy phân tích tỷ trọng doanh thu theo nhóm chi trả để ưu tiên đúng tệp giá trị cao.",
+      "formula": {
+        "expression": "Tỷ trọng doanh thu Cá Voi = (Doanh thu từ nhóm top 2% user / Tổng doanh thu dự án) × 100%",
+        "meaning": "Đo mức độ tập trung doanh thu vào nhóm khách hàng chi trả cao nhất (trong bài minh họa có thể lên tới quy luật cực đoan 98/2).",
+        "example": "Có 1.000 người tải app mang về tổng 1.000$, trong đó chỉ 20 người (2%) mua gói 49$/năm = 980$ (98% tổng doanh thu), 980 người còn lại chỉ mang về 20$ từ xem ads.",
+        "benchmark": "Tỷ trọng càng lệch về nhóm trả phí cao (như IAP/Subscription/game), chiến dịch càng phải ưu tiên săn đúng \"Cá Voi\" thay vì ham số lượng cài đặt đại trà."
+      }
+    },
+    {
+      "anchor_text": "Chi phí để thu hút một khách hàng cao cấp luôn đắt đỏ hơn gấp nhiều lần so với người dùng thông thường.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Thiết kế creative brief săn khách VIP thay vì tệp ham miễn phí",
+      "body": "Chi phí mua 1 Cá Voi đắt hơn nhiều lần user thường, nhưng ROI vượt xa gom 100 user tải rồi xóa. Khi viết creative brief, hãy chuyển hẳn giọng điệu: thay vì nhồi chữ neon, nhạc giật gân hay hứa \"miễn phí 0 đồng\" (kéo tệp săn hàng free), hãy brief hình ảnh tinh tế, giải quyết bài toán khó mà người dùng sẵn sàng trả tiền để mua hiệu suất và sự tiện lợi."
+    },
+    {
+      "anchor_text": "từ bỏ việc tối ưu hóa theo chi phí CPA và chuyển sang tối ưu hóa theo giá trị ROAS.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Vận hành Value-based Bidding: Target ROAS & Highest Value",
+      "body": "Chuyển từ CPA sang đấu thầu theo giá trị giúp AI tự học \"mùi Cá Voi\": Google Target ROAS sẽ săn hồ sơ giống user mang lại ROAS 30 thay vì ROAS 3; Meta/TikTok có Highest Value (VD: Smart+ IAA), thường đạt trần ROAS D0 vượt trội ở US và EU. Nguyên tắc sống còn của người vận hành campaign: không bẻ lái mục tiêu ROAS đột ngột — chỉ nới nhẹ 5%–10%–20% sau khi giai đoạn máy học ổn định.",
+      "formula": {
+        "expression": "ROAS = Doanh thu mang lại / Chi phí thu hút (CPA)",
+        "meaning": "So sánh giá trị thu về trên mỗi 1$ chi tiêu quảng cáo. Target ROAS hướng thuật toán săn người mang lại hệ số lớn hơn thay vì chỉ tìm CPA rẻ.",
+        "example": "User 1: CPA = 1$, doanh thu = 3$ → ROAS = 3 (300%). User 2: CPA = 1$, doanh thu = 30$ → ROAS = 30 (3.000%). Thuật toán sẽ đuổi theo hồ sơ của User 2.",
+        "benchmark": "Tối ưu theo Target ROAS hay Highest Value giúp mở rộng ngân sách tốt hơn, nhưng mức trần lợi nhuận thường cao hơn rõ rệt tại thị trường Tier 1 (US, EU)."
+      }
+    },
+    {
+      "anchor_text": "Khả năng duy trì mức ROAS ổn định bị giới hạn trực tiếp bởi độ mới của nội dung sáng tạo",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Thuật toán tìm vùng biển, creative brief là mồi câu & nhịp giữ ROAS",
+      "body": "Đây là giao điểm vàng giữa nền tảng cũ của bạn và nghề UA: thuật toán value-based bidding chỉ đưa bạn tới \"vùng biển có Cá Voi\"; thứ quyết định ROAS có giữ vững khi scale hay không chính là độ mới và chất lượng của creative! Brief hiệu quả cho chiến dịch săn high-LTV user phải có:\n• Màn demo UI thật mượt mà, chuyên nghiệp.\n• Hook xoáy thẳng vào pain point nâng cao của gói trả phí, khớp 100% trải nghiệm trong app."
+    }
+  ],
+  "summary_3": [
+    "Nhiều app vận hành theo quy luật Cá Voi 98/2: số ít user chi trả cao gánh gần hết doanh thu, nên UA Marketer phải ưu tiên tối ưu giá trị thay vì ham lượng cài đặt giá rẻ đại trà.",
+    "Để săn Cá Voi, hãy chuyển từ tối ưu CPA sang value-based bidding như Target ROAS (Google) và Highest Value / Smart+ IAA (Meta/TikTok), ưu tiên thị trường sức mua cao (US, EU) và chỉ nới target 5%–10%–20% sau giai đoạn học ổn định.",
+    "Độ mới của creative giới hạn trực tiếp trần ROAS khi scale — brief phải tập trung vào UI thật mượt mà, hook đánh trúng nhu cầu nâng cao của bản trả phí và nhất quán tuyệt đối với trải nghiệm trong app."
+  ],
+  "ua_marketer_actions": [
+    "Phân tích mức độ tập trung doanh thu trên MMP xem app có tuân theo quy luật Cá Voi (Whales) hay không, từ đó đặt KPI ưu tiên doanh thu/ROAS thay vì số lượng install rẻ.",
+    "Thiết kế chiến dịch value-based bidding đúng nền tảng: thử nghiệm Target ROAS trên Google Ads và Highest Value / Smart+ IAA trên Meta/TikTok, ưu tiên phân bổ ngân sách tại thị trường sức mua cao (US, EU).",
+    "Tuân thủ kỷ luật chỉnh giá thầu ROAS: tuyệt đối không tăng/giảm đột ngột làm vỡ learning phase; chỉ điều chỉnh nấc 5%–10%–20% rồi chờ hệ thống ổn định vài ngày trước khi hành động tiếp.",
+    "Viết creative brief săn high-LTV user (bỏ tone \"free/clickbait\", demo UI thật chuyên nghiệp, hook đánh đúng pain point trả phí) và duy trì lịch refresh creative đều đặn để giữ vững ROAS khi mở rộng ngân sách."
+  ],
+  "quiz": [
+    {
+      "question": "Thuật ngữ \"Cá Voi\" (Whales) trong ngành User Acquisition dùng để chỉ nhóm người dùng nào?",
+      "options": [
+        "Những người tải ứng dụng rồi xóa ngay trong 5 phút",
+        "Nhóm người dùng số ít nhưng mang lại phần lớn doanh thu nhờ chi trả lớn (gói năm, nạp vật phẩm...)",
+        "Những tài khoản ảo chuyên xem quảng cáo miễn phí ở thị trường giá rẻ",
+        "Đội ngũ nhân viên chạy quảng cáo của công ty"
+      ],
+      "answer_index": 1,
+      "explanation": "Cá Voi là nhóm người dùng cốt lõi số ít (có thể chỉ chiếm ~2%) nhưng đóng góp phần lớn doanh thu (tới ~98%) cho ứng dụng."
+    },
+    {
+      "question": "Khi chạy Target ROAS trên Google Ads và muốn tăng quy mô doanh thu, nguyên tắc điều chỉnh mục tiêu ROAS an toàn là gì?",
+      "options": [
+        "Giảm mục tiêu ROAS về 0% ngay trong ngày đầu chạy",
+        "Thay đổi mục tiêu ROAS đột ngột gấp đôi mỗi sáng",
+        "Tắt chiến dịch rồi nhân bản lên 10 chiến dịch mới mỗi giờ",
+        "Chờ qua giai đoạn học ban đầu rồi nới lỏng từ từ 5%, 10% đến 20% và để hệ thống ổn định vài ngày"
+      ],
+      "answer_index": 3,
+      "explanation": "Không được thay đổi Target ROAS đột ngột vì sẽ làm vỡ giai đoạn học của thuật toán; cần nới từng nấc 5%–20% để máy ổn định."
+    },
+    {
+      "question": "Theo dữ liệu thực chiến trong bài, khả năng duy trì mức ROAS ổn định ở các chiến dịch quy mô lớn bị giới hạn trực tiếp bởi yếu tố nào?",
+      "options": [
+        "Độ mới của nội dung sáng tạo (creative)",
+        "Tên của chiến dịch quảng cáo",
+        "Màu nền giao diện trình quản lý quảng cáo",
+        "Số lượng múi giờ trên điện thoại của người làm UA"
+      ],
+      "answer_index": 0,
+      "explanation": "Thuật toán giúp tìm vùng biển có cá lớn, nhưng khả năng giữ ROAS ổn định khi scale bị giới hạn trực tiếp bởi độ mới và chất lượng của nội dung sáng tạo."
+    },
+    {
+      "question": "Để thu hút tệp khách hàng cao cấp sẵn sàng trả tiền, nội dung video cần đáp ứng hai tiêu chí nào?",
+      "options": [
+        "Nhấn mạnh \"miễn phí 100% mãi mãi\" và giấu đi giao diện thật",
+        "Dùng tối đa hiệu ứng giật tít clickbait để tăng CTR thật cao",
+        "Trình diễn giao diện người dùng thực tế mượt mà và hook đánh trúng nhu cầu nâng cao của bản trả phí",
+        "Chỉ sử dụng ảnh tĩnh chữ nhỏ không có âm thanh"
+      ],
+      "answer_index": 2,
+      "explanation": "Khách hàng giá trị cao đòi hỏi sự chuyên nghiệp và đồng nhất giữa quảng cáo với trải nghiệm trong app — UI mượt mà và hook đánh đúng bài toán nâng cao."
+    }
+  ]
+}

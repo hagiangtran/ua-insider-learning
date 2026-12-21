@@ -1,0 +1,115 @@
+{
+  "id": 21,
+  "module_id": 5,
+  "difficulty": "Trung bình",
+  "read_minutes": 8,
+  "before_reading": {
+    "overview": "Nhìn CPI rẻ rồi tăng tiền, thấy CPI đắt rồi tắt quảng cáo không phải là Data-driven — đó chỉ là phản xạ cảm tính, giống làm YouTube mà chỉ nhìn CTR cao mà quên đọc biểu đồ giữ chân. Bài này huấn luyện bạn đọc Cohort/ROAS Dn như một UA Marketer thực thụ để tránh bẫy vanity metrics, chẩn đoán full phễu tìm đúng \"chỗ rò tiền\" và ra quyết định tối ưu liên phòng ban bằng số liệu.",
+    "key_terms": [
+      "Data-driven (Tư duy dựa trên dữ liệu)",
+      "CPI (Cost Per Install)",
+      "ROAS D0 / D7 (Hoàn vốn ngày 0 / ngày 7)",
+      "CTR (Click-Through Rate)",
+      "Clickbait (Nội dung giật tít/lừa dối)",
+      "Tracking link (Liên kết theo dõi)",
+      "3s Retention / Hook Rate (Giữ chân 3 giây đầu)",
+      "Flow/UI (Luồng trải nghiệm trong app)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Người có tư duy Data-driven sẽ chọn B, chấp nhận mua người dùng giá cao nhưng mang lại lợi nhuận thực tế.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Thoát bẫy vanity metrics: CPI rẻ chưa chắc đã có lãi",
+      "body": "Trên YouTube, một thumbnail giật tít cho CTR rất cao nhưng người xem thoát sớm lại tạo RPM thấp hơn một video CTR vừa phải nhưng giữ chân sâu. Trong UA cũng y hệt: ở case app chỉnh ảnh AI tại Mexico, creative A có CPI 0.05$ nhìn rất mê nhưng ROAS D7 chỉ 90% (lỗ 10%); creative B có CPI 0.12$ (đắt hơn gấp đôi) nhưng ROAS D7 đạt 140% (lãi 40%). UA Marketer phân bổ tiền vào cohort sinh lời thật chứ không chạy theo CPI \"đẹp mặt\".",
+      "formula": {
+        "expression": "ROAS D7 = (Doanh thu 7 ngày của nhóm user mới / Chi phí quảng cáo) × 100%",
+        "meaning": "Kiểm tra xem cùng số tiền bỏ ra chạy video A hay B thì sau 7 ngày thu về bao nhiêu % vốn (ví dụ: \"tiêu 10 về mấy\").",
+        "example": "Video A (CPI 0.05$): ROAS D7 = 90% → bỏ 100$ chỉ thu về 90$ (lỗ 10$). Video B (CPI 0.12$): ROAS D7 = 140% → bỏ 100$ thu về 140$ (lãi 40%).",
+        "benchmark": "Cùng một khoảng thời gian (D7), >100% là đã sinh lời; <100% cần xem có tiềm năng hồi vốn dài hạn hay đang đốt tiền."
+      }
+    },
+    {
+      "anchor_text": "không phân biệt rõ ràng doanh thu đến từ tập người dùng mới vừa mua hay đến từ tập người dùng cũ quay lại",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Bẫy gộp Cohort: Lẫn doanh thu user cũ vào campaign mới",
+      "body": "Nếu bạn làm YouTube mà lấy doanh thu từ kho video cũ cộng vào hiệu suất của video mới đăng thì chắc chắn đánh giá sai nội dung nào đang kéo kênh. Trong UA, sai lầm kinh điển là gộp chung doanh thu người dùng cũ với người mới mua — hoặc phán quyết sống chết bằng ROAS ngày đầu (D0) cho những app cần nhiều ngày để tích lũy giá trị. Luôn tách cohort chuẩn xác trên MMP trước khi quyết định scale ngân sách."
+    },
+    {
+      "anchor_text": "Nếu CTR cao bất thường nhưng lượt tải cực thấp, chứng tỏ nội dung đang mang tính lừa dối (clickbait)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Chẩn đoán full phễu như soi điểm rơi trên YouTube Analytics",
+      "body": "Thay vì nhìn lẻ CPI, UA Marketer kết nối trọn phễu: Hiển thị → Click → Store → Install → Mở app → Hành động → Doanh thu để bắt đúng điểm đứt:\n• CTR thấp: Hook/thông điệp chưa chạm nhu cầu (tương đương thumbnail yếu).\n• CTR cao vọt nhưng Install tụt: Creative clickbait lệch hẳn trang Store.\n• Click nhiều nhưng Install rớt kỹ thuật: Nghi ngờ lỗi tracking link hoặc chuyển hướng.\n• CPI ổn mà ROAS thấp: User vào app không dùng sâu/xem ads/trả phí — cần kiểm tra chất lượng tệp, UX hoặc Monetization."
+    },
+    {
+      "anchor_text": "Dùng chỉ số tỷ lệ giữ chân người xem trong 3 giây đầu tiên để chứng minh thông điệp mở đầu đang thất bại",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Dùng số liệu Hook Rate để brief lại đúng chỗ thay vì chê cảm tính",
+      "body": "Lợi thế từ nghề dựng giúp bạn giao tiếp cực mượt với team Creative: một UA Marketer Data-driven không bao giờ nói mơ hồ \"video này chưa hay, làm lại cái khác\". Bạn đọc Hook Rate (giữ chân 3s đầu) để chỉ yêu cầu thay góc quay/tiêu đề 0–3s và giữ nguyên phần thân hiệu quả; báo điểm rớt màn đăng ký cho Product; và đưa số liệu tần suất quảng cáo cho Monetization. Mỗi phòng ban sửa đúng 1 nút thắt dựa trên dữ liệu."
+    ,
+      "formula": {
+        "expression": "Tỷ lệ giữ chân 3 giây (Hook Rate) = (Số lượt xem ≥ 3 giây / Tổng lượt hiển thị) × 100%",
+        "meaning": "Đo xem trong 100 người lướt ngang video thì có bao nhiêu người dừng lại xem qua 3 giây đầu tiên.",
+        "example": "Video có 10.000 lượt hiển thị và 3.200 lượt xem đạt 3 giây → Hook Rate = (3.200 / 10.000) × 100% = 32%.",
+        "benchmark": "Tỷ lệ càng thấp chứng tỏ cảnh mở đầu/headline chưa đủ dừng ngón tay (scroll-stopper); khi thử nhiều bản hook, bản có Hook Rate cao hơn kèm ROAS tốt là hướng nên nhân rộng."
+      }
+    }
+  ],
+  "summary_3": [
+    "Tư duy Data-driven trong UA là thoát khỏi bẫy vanity metrics (CPI rẻ, CTR cao, ROAS D0 ảo) và đánh giá campaign bằng Cohort ROAS Dn/LTV, tách bạch rạch ròi doanh thu của user mới với user cũ.",
+    "Đọc dữ liệu phải đi xuyên suốt phễu Hiển thị → Click → Store → Install → Mở app → Hành động → Doanh thu để chẩn đoán chính xác điểm rò rỉ (hook yếu, clickbait lệch Store, lỗi tracking link hay rớt UX/Monetization).",
+    "Con số mạnh nhất khi biến thành hành động liên phòng ban: dùng Hook Rate 3s để brief Creative sửa đúng đoạn mở đầu, chỉ rõ bước rơi cho Product và tối ưu mật độ/vị trí ads cùng Monetization."
+  ],
+  "ua_marketer_actions": [
+    "Thiết lập quy chuẩn báo cáo đánh giá campaign theo Cohort ROAS D7/Dn trên MMP (tách riêng user mới khỏi user cũ), ngưng tăng/giảm tiền theo phản xạ cảm tính nhìn CPI rẻ hoặc ROAS D0.",
+    "Đọc full phễu định kỳ (Impression → Click → Store → Install → Open → Event → Revenue) mỗi khi chỉ số lệch; kiểm tra ngay tracking link và độ khớp Store khi thấy CTR cao bất thường mà Install thấp.",
+    "Viết feedback cho team Creative dựa trên Hook Rate 3s (chỉ đặt sửa phần mở đầu 0–3s, giữ nguyên Body hiệu quả) và lưu trữ thư viện \"winning hooks\" kèm kết quả ROAS thực tế, không chỉ CTR/CPI.",
+    "Điều phối liên phòng ban khi CPI ổn nhưng ROAS kém: tổng hợp điểm rơi onboarding gửi Product tối ưu UI/flow và dữ liệu doanh thu/user gửi Monetization cân bằng tần suất hiển thị quảng cáo."
+  ],
+  "quiz": [
+    {
+      "question": "Trong ví dụ app chỉnh sửa ảnh AI tại Mexico, tại sao người có tư duy Data-driven lại chọn Nội dung B (CPI 0.12$, ROAS D7 140%) thay vì Nội dung A (CPI 0.05$, ROAS D7 90%)?",
+      "options": [
+        "Vì B mang lại lợi nhuận thực tế (140%), còn A tuy rẻ nhưng đang lỗ 10% (90%)",
+        "Vì B chắc chắn có nhiều lượt tải hơn A",
+        "Vì CPI càng cao thì Facebook càng ưu tiên hiển thị miễn phí",
+        "Vì chỉ số ROAS D7 không bao giờ chính xác"
+      ],
+      "answer_index": 0,
+      "explanation": "Giá trị người dùng quan trọng hơn giá tải. Nội dung B có CPI cao hơn nhưng tạo ra lợi nhuận thật sau 7 ngày, trong khi A càng chạy càng lỗ."
+    },
+    {
+      "question": "Nếu một video có tỷ lệ nhấp chuột (CTR) cao bất thường nhưng lượt cài đặt thực tế (Install) cực thấp, nguyên nhân khả dĩ nhất là gì?",
+      "options": [
+        "Người dùng ở thị trường đó không biết dùng điện thoại",
+        "Ngân sách chiến dịch quá lớn",
+        "Tỷ lệ giữ chân người dùng trong app quá cao",
+        "Nội dung mang tính lừa dối (clickbait) khiến người dùng vào Store thấy không giống nên thoát, hoặc có lỗi tracking link"
+      ],
+      "answer_index": 3,
+      "explanation": "CTR cao mà Install rớt mạnh thường báo hiệu video phóng đại/clickbait làm hụt hẫng khi vào cửa hàng, hoặc lỗi kỹ thuật ở tracking link/chuyển hướng."
+    },
+    {
+      "question": "Khi làm việc với đội ngũ Thiết kế/Video Editor, UA Lead nên dựa vào chỉ số nào để yêu cầu sửa góc quay hoặc tiêu đề mở đầu thay vì làm lại toàn bộ video?",
+      "options": [
+        "Tổng số nhân sự của công ty",
+        "Tỷ lệ giữ chân người xem trong 3 giây đầu tiên",
+        "Dung lượng ổ cứng còn trống của máy dựng",
+        "Tần suất hiển thị quảng cáo trong màn hình đăng ký"
+      ],
+      "answer_index": 1,
+      "explanation": "Chỉ số giữ chân 3 giây đầu phản ánh trực tiếp sức hút của hook mở đầu, giúp đội Thiết kế/Editor sửa đúng điểm yếu mà không lãng phí công sức làm lại từ đầu."
+    },
+    {
+      "question": "Hai sai lầm kinh điển khi đọc chỉ số ROAS được cảnh báo trong bài là gì?",
+      "options": [
+        "Dùng MMP để đo lường và nhìn ROAS theo chuỗi phễu",
+        "Tách riêng người dùng mới và người dùng cũ",
+        "Chỉ nhìn ROAS ngày đầu (D0) với app dài hạn và lẫn lộn doanh thu giữa user mới với user cũ",
+        "Hỏi nhau câu \"Hôm nay tiêu 10 về mấy\""
+      ],
+      "answer_index": 2,
+      "explanation": "Nhìn quá ngắn hạn (D0) hoặc cộng gộp doanh thu user cũ vào chiến dịch mới sẽ làm sai lệch hoàn toàn quyết định phân bổ ngân sách."
+    }
+  ]
+}

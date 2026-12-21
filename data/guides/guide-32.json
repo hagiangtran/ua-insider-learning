@@ -1,0 +1,110 @@
+{
+  "id": 32,
+  "module_id": 7,
+  "difficulty": "Trung bình",
+  "read_minutes": 7,
+  "before_reading": {
+    "overview": "Khách hàng trung thành rồi cũng có ngày giảm tương tác — bài này chỉ bạn cách đọc tín hiệu cảnh báo sớm (Drifting) để biết nguồn user UA nào rẻ nhưng Churn cao, cách phối hợp hỏi lý do thật thay vì đoán mò, vì sao phải tôn trọng trải nghiệm hủy gói và cái bẫy đốt ngân sách khi vung mã giảm giá trong chiến dịch win-back.",
+    "key_terms": [
+      "Drifting Signals (Tín hiệu xa lánh)",
+      "Churn (Tỷ lệ rời bỏ)",
+      "Cancellation Experience (Trải nghiệm hủy gói)",
+      "Win-back Strategy (Chiến lược kéo khách quay lại)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "khoảng cách giữa các phiên truy cập ngày càng kéo dài",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Dấu hiệu rời bỏ lộ ra từ trước — đừng đổ thêm ngân sách UA vào cái xô thủng",
+      "body": "Trên kênh YouTube, returning viewers hiếm khi biến mất trong 1 đêm: họ vẫn theo dõi kênh nhưng chuyển từ xem ngay lúc mới đăng sang 2 tuần mới xem 1 lần, rồi lướt qua cả thông báo. Trong UA cũng vậy: nếu một nguồn user kéo rất rẻ nhưng Churn Rate vọt cao vì user nhanh chóng giãn tần suất mở app, bơm thêm tiền mua user mới chỉ là đổ nước vào cái xô thủng. Hãy theo dõi Churn theo từng kênh/campaign và báo sớm cho Product/Lifecycle từ giai đoạn Drifting.",
+      "formula": {
+        "expression": "Churn Rate = (Số user trả phí hủy gói trong kỳ / Tổng số user trả phí đầu kỳ) × 100%",
+        "meaning": "Thước đo tốc độ 'chảy máu' khách hàng trả phí của app trong một tháng hoặc một quý.",
+        "example": "Đầu tháng có 1.000 khách trả phí, cuối tháng có 60 người hủy gói → Churn Rate = (60 / 1.000) × 100% = 6%/tháng.",
+        "benchmark": "Giảm được vài phần trăm Churn thường giúp doanh thu tăng mạnh hơn nhiều so với cố tăng thêm ngân sách kéo khách mới, vì không phải liên tục đổ nước vào cái xô thủng."
+      }
+    },
+    {
+      "anchor_text": "neo lại động lực ban đầu, nhắc nhở họ lý do thực sự khiến họ tải ứng dụng",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Brief retargeting cho tệp Drifting: nhắc đúng nỗi đau gốc, đừng van nài",
+      "body": "Sai lầm hay gặp khi chạy chiến dịch retargeting kéo khách sắp rời bỏ là viết brief sướt mướt kiểu 'Chúng tôi nhớ bạn lắm!'. Khán giả không quan tâm app nhớ họ hay không — họ chỉ quan tâm vấn đề của họ có được giải quyết tiếp không. UA Marketer nên lấy kết quả khảo sát thật từ team Lifecycle để viết brief creative neo lại đúng lý do ban đầu khiến họ tải app (hoặc gợi ý cách dùng mới phù hợp nhịp sống hiện tại)."
+    },
+    {
+      "anchor_text": "một trải nghiệm hủy gói mượt mà và tôn trọng khách hàng",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Chia tay văn minh giống outro tôn trọng khán giả — giữ cửa cho Win-back",
+      "body": "Không ai thích một app cứ hỏi 'Bạn chắc chắn muốn đánh mất sức khỏe chứ?' bằng nút bấm gây tội lỗi hay giấu nút Hủy sau 7 lớp menu. Cũng như trên YouTube: lời tạm biệt lịch sự giữ lại thiện cảm thương hiệu. Với UA Marketer, trải nghiệm hủy gói văn minh giúp bảo vệ điểm rating trên App Store (tác động trực tiếp đến tỷ lệ cài đặt của quảng cáo!) và giữ thiện cảm để chiến dịch win-back sau này còn cơ hội kéo khách quay lại."
+    },
+    {
+      "anchor_text": "vung mã giảm giá vô tội vạ",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Win-back bằng giảm giá sốc: dễ kéo tệp 'ăn xổi' và làm lỗ ngân sách UA",
+      "body": "Nếu chiến dịch win-back nào cũng chạy banner 'GIẢM 80% QUAY LẠI NGAY', bạn đang vô tình dạy khách cũ cứ hủy gói rồi ngồi chờ mã giảm giá — giống kênh YouTube sống bằng giveaway. Tệ hơn, những người quay lại chỉ vì rẻ sẽ hủy tiếp ngay khi hết ưu đãi hoặc đòi hoàn tiền. Là UA Marketer, hãy kiểm soát chặt offer: ưu tiên viết brief creative 'Bản cập nhật lớn kể từ lần cuối bạn ghé thăm' và chỉ scale nhóm có tỷ lệ gia hạn sau quay lại tốt.",
+      "formula": {
+        "expression": "Win-back Rate = (Số user đã rời bỏ quay lại trả phí / Tổng số user rời bỏ được tiếp cận chiến dịch) × 100%",
+        "meaning": "Đo xem chiến dịch kéo khách cũ quay lại thành công được bao nhiêu phần trăm trên tổng số người đã nhận quảng cáo/thông điệp.",
+        "example": "Tiếp cận 1.000 khách cũ đã hủy gói bằng chiến dịch giới thiệu tính năng mới, có 50 người quay lại trả phí → Win-back Rate = (50 / 1.000) × 100% = 5%.",
+        "benchmark": "Đừng chỉ nhìn Win-back Rate cao hay thấp: một chiến dịch giảm giá 80% có thể kéo tỷ lệ này lên 12% nhưng lỗ vốn vì khách quay lại toàn săn rẻ rồi hủy tiếp và đòi hoàn tiền."
+      }
+    }
+  ],
+  "summary_3": [
+    "Khách hiếm khi rời đi đột ngột: tín hiệu Drifting (giãn cách phiên truy cập, lướt thụ động, bỏ qua tính năng Pro, phớt lờ thông báo) luôn hiện ra trước khi họ bấm hủy gói.",
+    "Đừng đoán mò lý do khách chán mà hãy khảo sát ngắn ngay trong app, rồi kéo họ lại bằng cách neo đúng động lực ban đầu hoặc gợi ý tình huống sử dụng mới — tuyệt đối không van nài sáo rỗng.",
+    "Tôn trọng trải nghiệm hủy gói (không gây tội lỗi, không làm khó dễ) và tránh vung mã giảm giá bừa bãi vì giảm giá rèn thói quen chờ sale và thu hút tệp khách chất lượng kém."
+  ],
+  "ua_marketer_actions": [
+    "Bóc tách Churn Rate theo từng nguồn user, kênh và angle quảng cáo — mạnh dạn ngừng scale hoặc giảm bid ngay những nguồn có CPA ban đầu rẻ nhưng khách rời bỏ hàng loạt ở chu kỳ đầu.",
+    "Lấy dữ liệu khảo sát lý do giảm tương tác/hủy gói từ team Lifecycle & CS để cập nhật lại brief creative Acquisition (tránh hút sai kỳ vọng) và Retargeting (nhắc đúng nỗi đau thật).",
+    "Rà soát toàn bộ creative đang chạy cho tệp Drifting/Win-back: loại bỏ ngôn từ gây tội lỗi (guilt-tripping), đồng thời tách 2 hướng A/B test rõ ràng: Hướng 1 (Tính năng mới / đã sửa lỗi) vs Hướng 2 (Ưu đãi nhỏ có điều kiện).",
+    "Đánh giá hiệu quả chiến dịch win-back bằng Win-back Rate đi kèm tỷ lệ gia hạn tiếp theo và Refund Rate, tuyệt đối không dồn ngân sách chỉ vì một offer giảm sâu tạo nhiều lượt mua quay lại ảo."
+  ],
+  "quiz": [
+    {
+      "question": "Khi phát hiện người dùng đang có dấu hiệu giảm tương tác (xa lánh), bước đầu tiên đội ngũ nên làm là gì?",
+      "options": [
+        "Tự phỏng đoán một lý do chung chung rồi bắn mã giảm giá cho toàn bộ người dùng.",
+        "Triển khai khảo sát ngắn gọn trong app (kèm ô trả lời mở) để hỏi thẳng lý do họ ít tương tác.",
+        "Khóa tạm tài khoản vài ngày để tạo cảm giác khan hiếm và tò mò.",
+        "Bỏ qua nhóm này vì chắc chắn họ sẽ hủy gói dù làm gì đi nữa."
+      ],
+      "answer_index": 1,
+      "explanation": "Nguyên tắc là tuyệt đối không phỏng đoán: khảo sát ngắn có ô mở giúp phát hiện đúng nguyên nhân thật như cạn nội dung, mệt vì streak hay đổi lối sống."
+    },
+    {
+      "question": "Vì sao không nên dùng ngôn từ gây cảm giác tội lỗi hoặc làm khó dễ khi khách hàng muốn hủy gói?",
+      "options": [
+        "Vì việc rời bỏ có thể chỉ là tạm thời; làm khó dễ sẽ gây tức giận và xóa sạch cơ hội họ quay lại sau này.",
+        "Vì điều đó làm tăng thời lượng video hướng dẫn hủy gói lên quá 1 phút.",
+        "Vì khách hàng chưa bao giờ đọc chữ hiển thị trên màn hình hủy gói.",
+        "Vì hệ thống thanh toán sẽ tự động tặng miễn phí 1 năm cho khách hàng."
+      ],
+      "answer_index": 0,
+      "explanation": "Rời bỏ không phải lúc nào cũng vĩnh viễn. Chia tay mượt mà và tôn trọng giúp giữ thiện cảm thương hiệu và thu thập dữ liệu quý để sửa sản phẩm."
+    },
+    {
+      "question": "Tác hại nguy hiểm của việc vung mã giảm giá sâu để níu kéo người dùng rời bỏ là gì?",
+      "options": [
+        "Làm ứng dụng bị giảm điểm hiển thị hình ảnh trên mạng xã hội.",
+        "Khiến người dùng hiện tại tự nguyện nâng cấp lên gói đắt nhất.",
+        "Rèn thói quen trì hoãn gia hạn chờ khuyến mãi, hút tệp mua vì rẻ rồi hủy tiếp và làm nhiễu dự phóng doanh thu.",
+        "Giúp loại bỏ hoàn toàn tỷ lệ yêu cầu hoàn tiền trong dự án."
+      ],
+      "answer_index": 2,
+      "explanation": "Giảm giá vô tội vạ biến win-back thành vòng lặp rời bỏ đắt đỏ, tăng yêu cầu hoàn tiền và phá hỏng dữ liệu dự báo doanh thu."
+    },
+    {
+      "question": "Theo bài viết, chiến lược kéo người dùng cũ quay lại thông minh nhất là gì?",
+      "options": [
+        "Gửi thông báo van nài mỗi ngày cho đến khi họ mở lại ứng dụng.",
+        "Đổi tên ứng dụng liên tục để người dùng cũ tưởng là app mới.",
+        "Chỉ dùng mã giảm giá từ 70% trở lên ngay từ thông báo đầu tiên.",
+        "Cập nhật cho họ biết những tính năng mới đã bổ sung và lỗi kỹ thuật đã khắc phục từ lúc họ vắng mặt."
+      ],
+      "answer_index": 3,
+      "explanation": "Mã giảm giá chỉ nên là cú hích cuối cùng sau khi mọi nỗ lực chứng minh giá trị đã thất bại; thuyết phục bằng cải tiến thật mới kéo được khách chất lượng."
+    }
+  ]
+}

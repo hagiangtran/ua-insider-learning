@@ -1,0 +1,167 @@
+{
+  "id": 9,
+  "title": "[UA Insider #09] Bí kíp sinh tồn với Google Ads Policy",
+  "slug": "bi-kip-sinh-ton-voi-google-ads-policy",
+  "url": "https://longphan28blog.substack.com/p/bi-kip-sinh-ton-voi-google-ads-policy",
+  "date": "2025-11-08",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "audience": "everyone",
+  "status": "OK",
+  "wordcount_substack": 1562,
+  "wordcount_extracted": 1606,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-09-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!m6Im!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b3260db-e9a4-409b-b1c0-711ce369d4fc_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 46776,
+      "error": ""
+    },
+    {
+      "index": 2,
+      "local_path": "assets/images/lesson-09-02.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!SxBr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfaa0d50-92ca-4dd0-b429-589c01d88be4_1574x634.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 179531,
+      "error": ""
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/lesson-09-03.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!kEza!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F527b4408-c000-4629-8b10-7ca5aaadb70f_1360x822.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 79396,
+      "error": ""
+    },
+    {
+      "index": 4,
+      "local_path": "assets/images/lesson-09-04.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!N7Ob!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8fe7442-32ec-4721-bd7f-26ee8aaec576_2076x1044.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 701790,
+      "error": ""
+    },
+    {
+      "index": 5,
+      "local_path": "assets/images/lesson-09-05.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!oe1F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ed1521d-f6b7-4334-bd32-37135b2f531e_2230x1010.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 687418,
+      "error": ""
+    },
+    {
+      "index": 6,
+      "local_path": "assets/images/lesson-09-06.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!l-l2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F512e1c35-8e33-4870-b4b8-eb1aa65391dc_2388x1074.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 516926,
+      "error": ""
+    },
+    {
+      "index": 7,
+      "local_path": "assets/images/lesson-09-07.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!6YnN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedf0a005-4c74-4527-8e33-4c43156bfeae_2150x640.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 732650,
+      "error": ""
+    },
+    {
+      "index": 8,
+      "local_path": "assets/images/lesson-09-08.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!KtDP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe82cc810-504d-4466-a026-e42ac5e5ce38_1738x532.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 838070,
+      "error": ""
+    },
+    {
+      "index": 9,
+      "local_path": "assets/images/lesson-09-09.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!d6Jo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24cb5dee-f128-4dd6-8d4b-15d00e9508f7_1216x952.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 657289,
+      "error": ""
+    },
+    {
+      "index": 10,
+      "local_path": "assets/images/lesson-09-10.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!CREt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21662108-3f80-45f9-9235-3fb9fea19ff2_1470x782.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 278618,
+      "error": ""
+    },
+    {
+      "index": 11,
+      "local_path": "assets/images/lesson-09-11.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!5mAB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71c6e8b1-223c-4e7e-8180-3ebe1e06f558_1302x922.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 390433,
+      "error": ""
+    },
+    {
+      "index": 12,
+      "local_path": "assets/images/lesson-09-12.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!z1xn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f0cdb3d-3ecf-454c-b884-cbe26591aafa_1406x680.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 548142,
+      "error": ""
+    },
+    {
+      "index": 13,
+      "local_path": "assets/images/lesson-09-13.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!6jEX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98efaa3b-6b28-4bc0-8c22-8d42884dbbf9_1358x1042.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 823174,
+      "error": ""
+    },
+    {
+      "index": 14,
+      "local_path": "assets/images/lesson-09-14.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!uQIe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddd03e12-2dd5-4797-a78e-c16f5975013a_1522x1524.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 2925851,
+      "error": ""
+    },
+    {
+      "index": 15,
+      "local_path": "assets/images/lesson-09-15.png",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!Y2pK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc06899af-afcf-4f5a-868d-21ad82945947_1912x1058.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 414402,
+      "error": ""
+    }
+  ],
+  "body_html": "<figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-01.jpg\" alt=\"Hình minh họa bài #09 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!m6Im!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b3260db-e9a4-409b-b1c0-711ce369d4fc_1920x1080.png\"></figure><p>Nếu bạn làm UA đủ lâu, chắc chắn đã từng gặp cảm giác “cay” khi vừa setup xong camp, creative ngon, CTR ấn tượng và rồi… Google gửi mail: <strong>“Ad Disapproved – Misleading Content.” </strong>Khoảnh khắc đó, tâm trạng chắc cũng chẳng khác gì fan MU mỗi cuối tuần: <strong>biết là sẽ có chuyện, nhưng vẫn hy vọng lần này khác.</strong><br>Nhiều bạn phản ứng theo bản năng: <em>“Thôi tạo lại adgroup khác cho nhanh.”</em><br>Nhưng cứ né mãi mà không hiểu luật chơi của Google Ads, đến một ngày, bạn sẽ gặp thứ nặng hơn disapprove: Strike, rồi Account Suspension.</p><p>Trong lúc đào tạo team, mình nhận ra phần khiến nhiều bạn “đuối” nhất chính là <strong>Google Ads Policy</strong>. Không phải vì nó khó, mà vì… nó khô. Toàn là chữ, quy định, link support, đọc một lần là muốn ngủ. Nhưng nghịch lý ở chỗ: chính phần khô khan này lại là phần sống còn để bạn có thể làm đúng và sống khoẻ với Google Ads.</p><p>Vì nếu bạn không hiểu policy, bạn không thể setup đúng. Không setup đúng, bạn không thể chạy ổn. Và không chạy ổn, tài khoản của bạn sẽ “chết” trước khi kịp tối ưu CPI hay ROAS gì hết.</p><p>Thế nên trong bài này, mình sẽ gom lại <strong>những lỗi policy mà dân UA hay dính nhất</strong>, kèm <strong>ví dụ thực tế và cách xử lý cụ thể</strong>, để các bạn vừa hiểu, làm được và quan trọng hơn hết: <strong>chơi đúng luật của Google và sống khỏe.</strong></p><h3><strong>Phần 1. Vì sao người làm UA cần hiểu Policy</strong></h3><p>Google không cấm bạn quá khắt khe tới mức không chạy được ads. Họ chỉ muốn quảng cáo của bạn không làm ảnh hưởng đến<strong> trải nghiệm người dùng</strong>.</p><p>Nhưng vấn đề là: <strong>UA marketer</strong> thường lười đọc policy, mà chỉ học “truyền miệng” kiểu “creative này chạy được, creative kia không”. Đến khi ads bị reject, lại đổ cho Google khó tính.</p><p>Thực tế, 90% lỗi policy là <strong>có thể tránh được</strong> nếu bạn hiểu đúng.<br>Còn 10% còn lại <strong>kháng được</strong> nếu bạn nắm được bản chất.</p><h3><strong>Phần 2. 4 nhóm Policy chính của Google Ads</strong></h3><p>Google chia toàn bộ chính sách quảng cáo thành 4 nhóm lớn. Chỉ cần bạn hiểu rõ 4 nhóm này, 80% vấn đề sẽ biến mất.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-02.png\" alt=\"Hình minh họa bài #09 (2)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!SxBr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfaa0d50-92ca-4dd0-b429-589c01d88be4_1574x634.png\"></figure><ul><li><p><strong>Prohibited Content (</strong>Nội dung bị cấm tuyệt đối): Hàng giả, hack tool, chính trị, khiêu dâm, bạo lực, vũ khí…</p></li><li><p><strong>Prohibited Practices (</strong>Hành vi bị cấm):  Gian lận, lừa đảo, quảng cáo sai sự thật, thu thập data ẩn, redirect link mờ ám…</p></li><li><p><strong>Restricted Content (</strong>Được phép chạy nhưng có giới hạn): Rượu, tài chính, sức khỏe, gambling, app cho trẻ em, chính trị…</p></li><li><p><strong>Editorial &amp; Technical (</strong>Lỗi hình thức / kỹ thuật): Ký tự đặc biệt, viết hoa toàn bộ, lỗi destination, misleading, trademark…</p></li></ul><p>Trong thực tế, team UA gặp nhiều nhất ở nhóm cuối cùng vì đây là nơi mọi thứ “rất nhỏ nhưng dễ dính”. Mình cũng sẽ đi chi tiết và lấy ví dụ cụ thể để mọi người nắm được.</p><h3><strong>Phần 3. Các lỗi Policy kinh điển mà dân UA hay dính</strong></h3><h4><strong>1. Misleading Ad Design – Quảng cáo “dụ click”</strong></h4><p>Đây là lỗi <strong>nặng nhất</strong> mà Google theo dõi sát trong ngành app. “Dụ dỗ” người dùng tương tác với quảng cáo. Cụ thể là các creative khiến người dùng <strong>nghĩ họ có thể tương tác</strong>, nhưng thực ra là không.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-03.png\" alt=\"Hình minh họa bài #09 (3)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!kEza!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F527b4408-c000-4629-8b10-7ca5aaadb70f_1360x822.png\"></figure><p>Ví dụ:</p><ul><li><p>Hình có nút “Download”, “Install”, “X” giả. ❌</p></li><li><p>Ảnh mô phỏng thông báo hệ thống, dropdown, checkbox IQ test, play button, hay popup message. ❌</p></li><li><p>“Download app now” trong text, không nằm trên nút ảo. ✅</p></li><li><p>“Play Now” dùng như CTA bình thường, không mô phỏng UI. ✅</p></li></ul><p>Google gọi đây là <strong>“Misrepresentation”</strong> tức là “lừa người dùng click”. Nếu dính nhiều lần thì cảnh báo tài khoản, rồi <em>strike</em>, rồi <em>bay màu</em>.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-04.png\" alt=\"Hình minh họa bài #09 (4)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!N7Ob!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8fe7442-32ec-4721-bd7f-26ee8aaec576_2076x1044.png\"></figure><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-05.png\" alt=\"Hình minh họa bài #09 (5)\" loading=\"lazy\" data-orig-src=\"assets/images/lesson-09-05.png\"></figure><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-06.png\" alt=\"Hình minh họa bài #09 (6)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!l-l2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F512e1c35-8e33-4870-b4b8-eb1aa65391dc_2388x1074.png\"></figure><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-07.png\" alt=\"Hình minh họa bài #09 (7)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!6YnN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedf0a005-4c74-4527-8e33-4c43156bfeae_2150x640.png\"></figure><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-08.png\" alt=\"Hình minh họa bài #09 (8)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!KtDP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe82cc810-504d-4466-a026-e42ac5e5ce38_1738x532.png\"></figure><p><strong>Cách xử lý:</strong></p><ul><li><p>Khi bị disapprove, hãy <strong>soi kỹ creative</strong>: có chi tiết nào khiến người dùng tưởng là có thể bấm không?</p></li><li><p>Nếu có, <strong>sửa lại và appeal</strong> và tuyệt đối không cố tạo adgroup mới để “né tránh”.</p></li></ul><div><hr></div><h4><strong>2. Destination Not Working – Đích đến lỗi hoặc không truy cập được</strong></h4><p>Lỗi này nghe đơn giản mà cực nguy hiểm. Google đánh giá <strong>link tải app hoặc landing page</strong> theo hệ thống crawler toàn cầu. Nếu crawler của họ trả về các mã lỗi như <strong>404, 500, 403</strong>, hoặc “site not accessible in your location” sẽ bị reject.</p><p>Ngoài ra, các lỗi thường gặp:</p><ul><li><p>Destination mismatch ( Trang đích không khớp): URL hiển thị không khớp với URL cuối cùng hoặc URL di động.</p></li><li><p>Destination not crawlable (Không thể thu thập thông tin): Các đích đến mà Google Ads không thể thu thập thông tin, Sử dụng tệp loại trừ (chẳng hạn như ‘robots.txt’)</p></li><li><p>Redirect nhiều lớp, tracking URL lạ.</p></li><li><p>Popup chặn, countdown trước khi truy cập.</p></li><li><p>Dùng IP hoặc ký tự đặc biệt trong URL (!, *, #, @…).</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-09.png\" alt=\"Hình minh họa bài #09 (9)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!d6Jo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24cb5dee-f128-4dd6-8d4b-15d00e9508f7_1216x952.png\"></figure></li></ul><p><strong>Cách né:</strong></p><ul><li><p>Dùng domain sạch, theo chuẩn Google.</p></li><li><p>Kiểm tra LP bằng VPN ở nhiều vùng.</p></li><li><p>Tránh redirect quá nhiều hoặc gắn tracking rối.</p></li></ul><div><hr></div><h4><strong>3. Symbols, Punctuation &amp; Capitalization – Lỗi hình thức “xàm”</strong></h4><p>Đây là lỗi nhẹ nhưng tốn thời gian nhất vì bị lặp lại liên tục.</p><p><strong>Ví dụ bị reject:</strong></p><ul><li><p>Viết “FREE!!!”, “Download NOW!!??”, “BEST APP EVER!!!”.</p></li><li><p>Dùng ký tự đặc biệt: “&lt;3”, “@home”, “∞”, “f1owers”, “fl@wers”.</p></li><li><p>Viết hoa toàn bộ tên công ty hoặc app mà không nhất quán.</p></li></ul><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-10.png\" alt=\"Hình minh họa bài #09 (10)\" loading=\"lazy\" data-orig-src=\"assets/images/lesson-09-10.png\"></figure><p><strong>Ngoại lệ được phép:</strong></p><ul><li><p>Brand name chính thức viết hoa (VD: “CAPCUT”, “SNAPCHAT”).</p></li><li><p>Dạng số thường dùng: “24/7”, “Buy 1 Get 1”.</p></li><li><p>Coupon code, từ viết tắt (ASAP, USA, v.v.)</p></li></ul><p><strong>Cách sửa:</strong></p><ul><li><p>Chuẩn hoá ad text và metadata trên store.</p></li><li><p>Viết đúng format, đúng chính tả.</p></li><li><p>Nếu brand của bạn thực sự viết hoa toàn bộ, cần phải thể hiện nhất quán trong app + landing page.</p></li></ul><div><hr></div><h4><strong>4. Clickbait Messaging </strong></h4><p>Google cấm các ad dạng kích thích tò mò quá mức, ví dụ:</p><ul><li><p>“You won’t believe what happened…”</p></li><li><p>“Click here to find out.”</p></li><li><p>Ảnh “before–after”, cận mặt, tai nạn, shock visual.</p></li></ul><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-11.png\" alt=\"Hình minh họa bài #09 (11)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!5mAB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71c6e8b1-223c-4e7e-8180-3ebe1e06f558_1302x922.png\"></figure><p>Đây là nhóm policy tên chính thức là <strong>“Shocking Content”</strong> hoặc <strong>“Clickbait”</strong>. Tưởng là lỗi nhỏ, nhưng nếu spam hàng loạt, bạn sẽ bị đánh vào <strong>ad account reputation</strong>.</p><div><hr></div><h4><strong>5. Trademark / Copyright</strong></h4><p>Nếu creative hoặc text chứa từ khoá thương hiệu có bản quyền (như “Gucci”, “iPhone”, “TikTok”) mà không có quyền sử dụng, Google sẽ <strong>restrict hoặc disapprove</strong>. Và nếu chủ thương hiệu gửi khiếu nại, ads của bạn sẽ bị xoá hàng loạt.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-12.png\" alt=\"Hình minh họa bài #09 (12)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!z1xn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f0cdb3d-3ecf-454c-b884-cbe26591aafa_1406x680.png\"></figure><p><strong>Cách xử lý:</strong></p><ul><li><p>Không mượn thương hiệu để mô tả (trừ khi được phép).</p></li><li><p>Với app, tuyệt đối không dùng icon hoặc text trùng app nổi tiếng.</p></li></ul><div><hr></div><h4><strong>6. Unidentified Business – Doanh nghiệp không xác định</strong></h4><p>App ad hoặc LP mà không hiển thị rõ:</p><ul><li><p>Tên app, logo, hoặc nguồn tải (Play Store / App Store) sẽ bị từ chối.</p></li><li><p>Quảng cáo hoặc trang đích quảng bá sản phẩm, dịch vụ không nêu tên</p></li></ul><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-13.png\" alt=\"Hình minh họa bài #09 (13)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!6jEX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98efaa3b-6b28-4bc0-8c22-8d42884dbbf9_1358x1042.png\"></figure><p><strong>Cách khắc phục:</strong></p><ul><li><p>Luôn có logo + “Available on Google Play / App Store” ở khung cuối creative.</p></li><li><p>Không dùng ảnh trắng tinh, không có brand nào xuất hiện.</p></li></ul><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-14.png\" alt=\"Hình minh họa bài #09 (14)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!uQIe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddd03e12-2dd5-4797-a78e-c16f5975013a_1522x1524.png\"></figure><div><hr></div><h4><strong>7. Image &amp; Video Quality – Hình ảnh xấu, video lỗi</strong></h4><p>Google không thích:</p><ul><li><p>Ảnh mờ, collage, lộn ngược, gif, hoặc text mờ không đọc được.</p></li><li><p>Video bị private, xoá, livestream, hoặc chất lượng kém.</p></li></ul><p><strong>Tip:</strong><br>Đừng sửa thumbnail hoặc đổi độ dài video sau khi đã upload lên Google Ads, hệ thống sẽ coi đó là asset khác và re-scan toàn bộ.</p><div><hr></div><h3><strong>Phần 4. Khi nào nên “cãi”, khi nào nên “né”</strong></h3><p>Câu này team mình vẫn hay đùa nhau:</p><blockquote><p>“Đúng – thì cãi, sai – thì né.”</p></blockquote><p>Nhưng đằng sau đó là quy tắc:</p><ul><li><p>Quảng cáo bị từ chối vì lỗi rõ ràng: Sửa creative, text, các lỗi báo vàng hoặc báo đỏ rồi submit lại</p></li></ul><ul><li><p>Bạn chắc chắn creative hợp lệ: Appeal ngay trong tài khoản Google Ads </p></li><li><p>Appeal 3 lần vẫn lỗi: Check lại xem mình đúng thật chưa, vẫn kháng và nhắn thêm cho Google Team Support.</p></li><li><p>Biết sai nhưng cố tình né, tạo adgroup mới liên tục: Nên bỏ đi mà làm người bạn ạ, rủi ro suspend tài khoản cao, hiệu quả performance của camp cũng sẽ giảm.</p></li></ul><figure class=\"orig-figure\"><img src=\"assets/images/lesson-09-15.png\" alt=\"Hình minh họa bài #09 (15)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!Y2pK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc06899af-afcf-4f5a-868d-21ad82945947_1912x1058.png\"></figure><p>Điều Google không thích không phải là <strong>việc bạn sai sót</strong>, mà là <strong>thiếu minh bạch và lặp lại sai phạm</strong>. Họ có hệ thống theo dõi tần suất vi phạm. Một tài khoản bị “strike” 3 lần trong 90 ngày có nguy cơ khóa vĩnh viễn.</p><div><hr></div><h3><strong>Kết bài: Hiểu luật để chơi lâu, và scale thật “trâu”</strong></h3><p>Làm nghề UA không phải cuộc đua xem ai “đốt tiền” nhanh hơn, mà là <strong>cuộc chơi đường dài của những người hiểu luật</strong>. Nhiều bạn mới vào nghề hay than: <em>“Google khó quá, policy lắm quá.” </em>Nhưng thật ra, Google không khó, họ chỉ nghiêm để giữ cho hệ thống sạch, người dùng an toàn, và quảng cáo có chất lượng.</p><p>Vậy nên hãy nhớ:</p><ul><li><p><strong>Cãi đúng</strong> – là đang bảo vệ quyền lợi của mình.</p></li><li><p><strong>Né đúng</strong> – là đang bảo vệ tài khoản của mình.</p></li></ul><blockquote><p><strong>Hiểu luật để chơi lâu, và scale thật “trâu”</strong></p></blockquote><p>Đó là mindset mà bất kỳ UA nào cũng cần khắc ghi.</p><p>Chuỗi <strong>UA Insider</strong> là nơi mình chia sẻ góc nhìn thực chiến của dân UA. Nếu bạn muốn mình khai thác thêm chủ đề nào, cứ comment phía dưới, biết đâu đó lại là bài tiếp theo.</p>",
+  "plain_text": "Nếu bạn làm UA đủ lâu, chắc chắn đã từng gặp cảm giác “cay” khi vừa setup xong camp, creative ngon, CTR ấn tượng và rồi… Google gửi mail: “Ad Disapproved – Misleading Content.” Khoảnh khắc đó, tâm trạng chắc cũng chẳng khác gì fan MU mỗi cuối tuần: biết là sẽ có chuyện, nhưng vẫn hy vọng lần này khác. Nhiều bạn phản ứng theo bản năng: “Thôi tạo lại adgroup khác cho nhanh.” Nhưng cứ né mãi mà không hiểu luật chơi của Google Ads, đến một ngày, bạn sẽ gặp thứ nặng hơn disapprove: Strike, rồi Account Suspension. Trong lúc đào tạo team, mình nhận ra phần khiến nhiều bạn “đuối” nhất chính là Google Ads Policy . Không phải vì nó khó, mà vì… nó khô. Toàn là chữ, quy định, link support, đọc một lần là muốn ngủ. Nhưng nghịch lý ở chỗ: chính phần khô khan này lại là phần sống còn để bạn có thể làm đúng và sống khoẻ với Google Ads. Vì nếu bạn không hiểu policy, bạn không thể setup đúng. Không setup đúng, bạn không thể chạy ổn. Và không chạy ổn, tài khoản của bạn sẽ “chết” trước khi kịp tối ưu CPI hay ROAS gì hết. Thế nên trong bài này, mình sẽ gom lại những lỗi policy mà dân UA hay dính nhất , kèm ví dụ thực tế và cách xử lý cụ thể , để các bạn vừa hiểu, làm được và quan trọng hơn hết: chơi đúng luật của Google và sống khỏe. Phần 1. Vì sao người làm UA cần hiểu Policy Google không cấm bạn quá khắt khe tới mức không chạy được ads. Họ chỉ muốn quảng cáo của bạn không làm ảnh hưởng đến trải nghiệm người dùng . Nhưng vấn đề là: UA marketer thường lười đọc policy, mà chỉ học “truyền miệng” kiểu “creative này chạy được, creative kia không”. Đến khi ads bị reject, lại đổ cho Google khó tính. Thực tế, 90% lỗi policy là có thể tránh được nếu bạn hiểu đúng. Còn 10% còn lại kháng được nếu bạn nắm được bản chất. Phần 2. 4 nhóm Policy chính của Google Ads Google chia toàn bộ chính sách quảng cáo thành 4 nhóm lớn. Chỉ cần bạn hiểu rõ 4 nhóm này, 80% vấn đề sẽ biến mất. Prohibited Content ( Nội dung bị cấm tuyệt đối): Hàng giả, hack tool, chính trị, khiêu dâm, bạo lực, vũ khí… Prohibited Practices ( Hành vi bị cấm): Gian lận, lừa đảo, quảng cáo sai sự thật, thu thập data ẩn, redirect link mờ ám… Restricted Content ( Được phép chạy nhưng có giới hạn): Rượu, tài chính, sức khỏe, gambling, app cho trẻ em, chính trị… Editorial & Technical ( Lỗi hình thức / kỹ thuật): Ký tự đặc biệt, viết hoa toàn bộ, lỗi destination, misleading, trademark… Trong thực tế, team UA gặp nhiều nhất ở nhóm cuối cùng vì đây là nơi mọi thứ “rất nhỏ nhưng dễ dính”. Mình cũng sẽ đi chi tiết và lấy ví dụ cụ thể để mọi người nắm được. Phần 3. Các lỗi Policy kinh điển mà dân UA hay dính 1. Misleading Ad Design – Quảng cáo “dụ click” Đây là lỗi nặng nhất mà Google theo dõi sát trong ngành app. “Dụ dỗ” người dùng tương tác với quảng cáo. Cụ thể là các creative khiến người dùng nghĩ họ có thể tương tác , nhưng thực ra là không. Ví dụ: Hình có nút “Download”, “Install”, “X” giả. ❌ Ảnh mô phỏng thông báo hệ thống, dropdown, checkbox IQ test, play button, hay popup message. ❌ “Download app now” trong text, không nằm trên nút ảo. ✅ “Play Now” dùng như CTA bình thường, không mô phỏng UI. ✅ Google gọi đây là “Misrepresentation” tức là “lừa người dùng click”. Nếu dính nhiều lần thì cảnh báo tài khoản, rồi strike , rồi bay màu . Cách xử lý: Khi bị disapprove, hãy soi kỹ creative : có chi tiết nào khiến người dùng tưởng là có thể bấm không? Nếu có, sửa lại và appeal và tuyệt đối không cố tạo adgroup mới để “né tránh”. 2. Destination Not Working – Đích đến lỗi hoặc không truy cập được Lỗi này nghe đơn giản mà cực nguy hiểm. Google đánh giá link tải app hoặc landing page theo hệ thống crawler toàn cầu. Nếu crawler của họ trả về các mã lỗi như 404, 500, 403 , hoặc “site not accessible in your location” sẽ bị reject. Ngoài ra, các lỗi thường gặp: Destination mismatch ( Trang đích không khớp): URL hiển thị không khớp với URL cuối cùng hoặc URL di động. Destination not crawlable (Không thể thu thập thông tin): Các đích đến mà Google Ads không thể thu thập thông tin, Sử dụng tệp loại trừ (chẳng hạn như ‘robots.txt’) Redirect nhiều lớp, tracking URL lạ. Popup chặn, countdown trước khi truy cập. Dùng IP hoặc ký tự đặc biệt trong URL (!, *, #, @…). Cách né: Dùng domain sạch, theo chuẩn Google. Kiểm tra LP bằng VPN ở nhiều vùng. Tránh redirect quá nhiều hoặc gắn tracking rối. 3. Symbols, Punctuation & Capitalization – Lỗi hình thức “xàm” Đây là lỗi nhẹ nhưng tốn thời gian nhất vì bị lặp lại liên tục. Ví dụ bị reject: Viết “FREE!!!”, “Download NOW!!??”, “BEST APP EVER!!!”. Dùng ký tự đặc biệt: “<3”, “@home”, “∞”, “f1owers”, “fl@wers”. Viết hoa toàn bộ tên công ty hoặc app mà không nhất quán. Ngoại lệ được phép: Brand name chính thức viết hoa (VD: “CAPCUT”, “SNAPCHAT”). Dạng số thường dùng: “24/7”, “Buy 1 Get 1”. Coupon code, từ viết tắt (ASAP, USA, v.v.) Cách sửa: Chuẩn hoá ad text và metadata trên store. Viết đúng format, đúng chính tả. Nếu brand của bạn thực sự viết hoa toàn bộ, cần phải thể hiện nhất quán trong app + landing page. 4. Clickbait Messaging Google cấm các ad dạng kích thích tò mò quá mức, ví dụ: “You won’t believe what happened…” “Click here to find out.” Ảnh “before–after”, cận mặt, tai nạn, shock visual. Đây là nhóm policy tên chính thức là “Shocking Content” hoặc “Clickbait” . Tưởng là lỗi nhỏ, nhưng nếu spam hàng loạt, bạn sẽ bị đánh vào ad account reputation . 5. Trademark / Copyright Nếu creative hoặc text chứa từ khoá thương hiệu có bản quyền (như “Gucci”, “iPhone”, “TikTok”) mà không có quyền sử dụng, Google sẽ restrict hoặc disapprove . Và nếu chủ thương hiệu gửi khiếu nại, ads của bạn sẽ bị xoá hàng loạt. Cách xử lý: Không mượn thương hiệu để mô tả (trừ khi được phép). Với app, tuyệt đối không dùng icon hoặc text trùng app nổi tiếng. 6. Unidentified Business – Doanh nghiệp không xác định App ad hoặc LP mà không hiển thị rõ: Tên app, logo, hoặc nguồn tải (Play Store / App Store) sẽ bị từ chối. Quảng cáo hoặc trang đích quảng bá sản phẩm, dịch vụ không nêu tên Cách khắc phục: Luôn có logo + “Available on Google Play / App Store” ở khung cuối creative. Không dùng ảnh trắng tinh, không có brand nào xuất hiện. 7. Image & Video Quality – Hình ảnh xấu, video lỗi Google không thích: Ảnh mờ, collage, lộn ngược, gif, hoặc text mờ không đọc được. Video bị private, xoá, livestream, hoặc chất lượng kém. Tip: Đừng sửa thumbnail hoặc đổi độ dài video sau khi đã upload lên Google Ads, hệ thống sẽ coi đó là asset khác và re-scan toàn bộ. Phần 4. Khi nào nên “cãi”, khi nào nên “né” Câu này team mình vẫn hay đùa nhau: “Đúng – thì cãi, sai – thì né.” Nhưng đằng sau đó là quy tắc: Quảng cáo bị từ chối vì lỗi rõ ràng: Sửa creative, text, các lỗi báo vàng hoặc báo đỏ rồi submit lại Bạn chắc chắn creative hợp lệ: Appeal ngay trong tài khoản Google Ads Appeal 3 lần vẫn lỗi: Check lại xem mình đúng thật chưa, vẫn kháng và nhắn thêm cho Google Team Support. Biết sai nhưng cố tình né, tạo adgroup mới liên tục: Nên bỏ đi mà làm người bạn ạ, rủi ro suspend tài khoản cao, hiệu quả performance của camp cũng sẽ giảm. Điều Google không thích không phải là việc bạn sai sót , mà là thiếu minh bạch và lặp lại sai phạm . Họ có hệ thống theo dõi tần suất vi phạm. Một tài khoản bị “strike” 3 lần trong 90 ngày có nguy cơ khóa vĩnh viễn. Kết bài: Hiểu luật để chơi lâu, và scale thật “trâu” Làm nghề UA không phải cuộc đua xem ai “đốt tiền” nhanh hơn, mà là cuộc chơi đường dài của những người hiểu luật . Nhiều bạn mới vào nghề hay than: “Google khó quá, policy lắm quá.” Nhưng thật ra, Google không khó, họ chỉ nghiêm để giữ cho hệ thống sạch, người dùng an toàn, và quảng cáo có chất lượng. Vậy nên hãy nhớ: Cãi đúng – là đang bảo vệ quyền lợi của mình. Né đúng – là đang bảo vệ tài khoản của mình. Hiểu luật để chơi lâu, và scale thật “trâu” Đó là mindset mà bất kỳ UA nào cũng cần khắc ghi. Chuỗi UA Insider là nơi mình chia sẻ góc nhìn thực chiến của dân UA. Nếu bạn muốn mình khai thác thêm chủ đề nào, cứ comment phía dưới, biết đâu đó lại là bài tiếp theo."
+}

@@ -1,0 +1,102 @@
+{
+  "id": 7,
+  "module_id": 2,
+  "difficulty": "Dễ",
+  "read_minutes": 6,
+  "before_reading": {
+    "overview": "Bài viết giải thích 5 mức độ “bị phạt” mà một ứng dụng (app) có thể gặp trên Google Play và App Store — từ lỗi nhẹ nhất là tạm ẩn đến nặng nhất là khóa vĩnh viễn cả tài khoản. Khi chuyển từ Video Editor/YouTube sang làm UA Marketer, nắm chắc 5 mức này giúp bạn quản trị rủi ro Policy cho cả app, tài khoản quảng cáo lẫn agency, đồng thời biết cách viết brief và duyệt creative an toàn cho team editor.",
+    "key_terms": [
+      "Unpublished (Tạm gỡ xuống)",
+      "Rejected (Bị từ chối duyệt)",
+      "Removed (Gỡ khỏi store)",
+      "Suspended (Đình chỉ vĩnh viễn)",
+      "Terminated (Khóa toàn bộ tài khoản)",
+      "Metadata (Tên, icon, screenshot trên store)",
+      "Trademark / Copyright (Nhãn hiệu / Bản quyền)",
+      "Misleading content ads (Quảng cáo gây hiểu lầm)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Unpublished – App bị gỡ xuống (nhẹ nhất)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Unpublished & Rejected giống như video YouTube để Riêng tư hoặc lỗi kiểm duyệt lúc upload",
+      "body": "Hai mức đầu (Unpublished và Rejected) đều vẫn “cứu được”. Unpublished giống như bạn tự chuyển một video YouTube sang Riêng tư để sửa mô tả hoặc thay thumbnail — kênh vẫn an toàn. Rejected giống lúc upload bị nền tảng trả về kèm ghi chú “sai mô tả / thiếu thông tin / file lỗi” trước khi công khai. Là UA Marketer, bạn cần phối hợp đội ASO/PO rà soát kỹ metadata, screenshot và video preview để không làm trễ lịch launch campaign chỉ vì những lỗi kiểm duyệt nhỏ này."
+    },
+    {
+      "anchor_text": "Removed – App từng live nhưng bị gỡ xuống",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Removed là “thẻ vàng” — UA phải tạm dừng ngân sách kịp thời và truy nguồn vi phạm",
+      "body": "Khác với Rejected (chưa kịp lên sóng), Removed xảy ra khi app ĐÃ chạy ngon lành rồi đột ngột bị rút khỏi store — giống một video YouTube đang kiếm view thì bị báo bản quyền (logo, thương hiệu nổi tiếng, nội dung clone) hoặc chứa quảng cáo che nút bấm, hiện quá dày. Khi thấy tín hiệu Removed, việc đầu tiên của UA Marketer là tạm dừng/điều tiết các chiến dịch trỏ vào app để không đốt tiền vô ích, rồi phối hợp PO, Dev và team editor xử lý đúng điểm vi phạm trước khi resubmit (tái phạm nhiều lần rất dễ leo lên Suspended)."
+    },
+    {
+      "anchor_text": "Suspended – Đình chỉ vĩnh viễn (mất app)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Suspended là “thẻ đỏ” xóa sổ toàn bộ công sức build app và lịch sử máy học UA",
+      "body": "Khi bị Suspended, app biến mất hoàn toàn và gần như không thể khôi phục (tỷ lệ kháng nghị thành công rất thấp). Nguyên nhân thường là vi phạm nghiêm trọng: nội dung cấm (cờ bạc, tình dục, thuốc, ngôn từ thù ghét), quảng cáo lạm dụng bắt buộc bấm mới dùng được, clone app hàng loạt hoặc gian lận traffic/install giả. Với UA Marketer, quản trị rủi ro ngay từ khâu chọn nguồn traffic sạch (tránh network bẩn/fraud) và kiểm duyệt nội dung đầu vào quan trọng không kém việc tối ưu CPI."
+    },
+    {
+      "anchor_text": "Terminated – Mất luôn tài khoản",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Một chiến dịch chạy misleading ads có thể kéo sập cả “kênh tổng” của công ty",
+      "body": "Terminated là mức án nặng nhất: mất toàn bộ tài khoản developer và toàn bộ app đi kèm, gần như không cứu được — tương đương bay luôn cả mạng lưới kênh YouTube chứ không chỉ mất 1 video. Bài viết nhấn mạnh Google đặc biệt nhạy cảm với content ads misleading (quảng cáo gây hiểu lầm). Là người lên brief và duyệt creative, UA Marketer tuyệt đối không vì áp lực kéo CTR/CPI ngắn hạn mà đặt đề bài kiểu “hứa lố tính năng không có thật” cho team editor."
+    }
+  ],
+  "summary_3": [
+    "App trên Google Play và App Store có 5 trạng thái từ nhẹ đến nặng: Unpublished (tạm gỡ, nhẹ nhất) → Rejected (chưa live đã bị từ chối) → Removed (từng live, bị rút xuống như thẻ vàng) → Suspended (đình chỉ vĩnh viễn app) → Terminated (khóa toàn bộ tài khoản và mọi app).",
+    "Với UA Marketer, các rủi ro lớn nhất liên quan trực tiếp đến công việc hàng ngày gồm: briefing/duyệt creative gây hiểu lầm (misleading ads), metadata/screenshot lệch sự thật, vi phạm bản quyền/trademark (logo, tên thương hiệu) và traffic bẩn/gian lận install.",
+    "Google và Apple siết luật để lọc app rác và bảo vệ người dùng; một UA Marketer bền vững phải biết bảo vệ tài khoản công ty/agency như bảo vệ tài sản cốt lõi chứ không chạy theo thủ thuật ngắn hạn."
+  ],
+  "ua_marketer_actions": [
+    "Xây dựng checklist Policy dùng chung khi viết brief và duyệt creative của team editor: cấm logo/thương hiệu chưa xin phép, cấm nội dung nhạy cảm và tuyệt đối không phóng đại tính năng app không có (misleading ads).",
+    "Trước mỗi đợt launch campaign mới, kiểm tra chéo với đội ASO/PO để đảm bảo metadata, screenshot và video preview trên store đồng nhất với tính năng thật, giảm rủi ro Unpublished hoặc Rejected làm trễ lịch chạy ads.",
+    "Lập sẵn quy trình ứng phó khẩn cấp (playbook) cùng PO, Dev và AM/agency: khi app bị Removed thì ai tắt/giảm ngân sách UA, ai rà nguyên nhân (trademark, ads trong app hay traffic), ai chuẩn bị bản sửa để resubmit.",
+    "Kiểm soát chặt chất lượng nguồn traffic (chọn ad network uy tín, theo dõi dấu hiệu fraud/install giả trên MMP) vì gian lận traffic không chỉ đốt ngân sách mà còn đẩy app tới mức Suspended hoặc Terminated cả tài khoản."
+  ],
+  "quiz": [
+    {
+      "question": "Trạng thái nào trên store cho phép app biến mất khỏi cửa hàng nhưng vẫn còn trong tài khoản, sửa xong đăng lại bình thường và KHÔNG ảnh hưởng account?",
+      "options": [
+        "Unpublished",
+        "Removed",
+        "Suspended",
+        "Terminated"
+      ],
+      "answer_index": 0,
+      "explanation": "Unpublished là trạng thái nhẹ nhất: app tạm gỡ khỏi store (do team tự gỡ hoặc lỗi nhỏ như thiếu privacy policy, screenshot sai guideline), sửa xong publish lại bình thường và không ảnh hưởng tài khoản."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa Rejected và Removed là gì?",
+      "options": [
+        "Rejected chỉ xảy ra trên Google Play, Removed chỉ xảy ra trên App Store",
+        "Rejected là chưa kịp lên store đã bị từ chối; Removed là app từng live rồi bị gỡ xuống",
+        "Rejected mất luôn tài khoản, còn Removed chỉ mất một app",
+        "Rejected do bản quyền, Removed do app bị crash lúc test"
+      ],
+      "answer_index": 1,
+      "explanation": "Rejected xảy ra ngay khi submit app mới hoặc bản update (chưa live). Removed là app đã từng live trên store nhưng bị gỡ xuống như một 'thẻ vàng' cảnh cáo."
+    },
+    {
+      "question": "Theo bài viết, hành vi nào dễ khiến app bị đẩy thẳng lên mức Suspended (đình chỉ vĩnh viễn)?",
+      "options": [
+        "Thiếu mô tả quyền (permissions) khi gửi duyệt lần đầu",
+        "Đội ASO tự tạm gỡ app xuống để test giao diện mới",
+        "Nội dung cấm tuyệt đối (gambling, sex...), ads lạm dụng, clone spam hoặc fraud traffic giả",
+        "Quên cập nhật màu nền screenshot cho đồng bộ với mùa lễ"
+      ],
+      "answer_index": 2,
+      "explanation": "Suspended xảy ra với các vi phạm nghiêm trọng như nội dung cấm tuyệt đối, quảng cáo lạm dụng bắt buộc click, clone app hàng loạt hoặc gian lận traffic/install giả."
+    },
+    {
+      "question": "Tại sao UA Marketer tuyệt đối không nên viết brief quảng cáo gây hiểu lầm (misleading content ads) chỉ để kéo CTR/CPI ngắn hạn?",
+      "options": [
+        "Vì Google không cho phép dùng video làm quảng cáo app",
+        "Vì video sẽ tự động bị giảm độ phân giải xuống 480p",
+        "Vì chỉ làm tăng chi phí render video của team editor",
+        "Vì Google đặc biệt nhạy cảm với misleading ads, dễ kéo theo vi phạm nặng và nguy cơ Terminated cả tài khoản"
+      ],
+      "answer_index": 3,
+      "explanation": "Trong mục Terminated, bài viết nêu rõ chạy content ads misleading là một trong các nguyên nhân khiến tài khoản có nguy cơ bị khóa vĩnh viễn toàn bộ."
+    }
+  ]
+}

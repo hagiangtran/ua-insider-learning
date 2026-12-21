@@ -1,0 +1,136 @@
+{
+  "id": 19,
+  "module_id": 5,
+  "title": "[UA Insider #19] Facebook Ads 3 Tầng: Hiểu đúng, chạy đúng, ra tiền đúng",
+  "slug": "ua-insider-19-facebook-ads-3-tang",
+  "url": "https://longphan28blog.substack.com/p/ua-insider-19-facebook-ads-3-tang",
+  "date": "2026-02-27",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "status": "OK",
+  "wordcount_substack": 1298,
+  "wordcount_extracted": 1297,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-19-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!xAZm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e8d064c-5b1b-4589-a1e4-e5b8ce774527_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 51543,
+      "error": ""
+    }
+  ],
+  "body_html": "<p>Bạn đã có trong tay những video đỉnh cao nhất,bước tiếp theo là đưa chúng vào luồng phân phối của Facebook.</p><p>Trình quản lý quảng cáo của Meta là một hệ thống đồ sộ và phức tạp. Đối với những người mới chuyển từ mảng thương mại điện tử sang làm User Acquisition, giao diện này có thể gây ra sự bối rối lớn. Tuy nhiên, bản chất của việc vận hành quảng cáo ứng dụng lại tuân theo một tư duy logic rất mạch lạc.</p><p>Bài viết này sẽ bóc tách cấu trúc ba tầng cốt lõi của Facebook Ads và hướng dẫn bạn cách thiết lập một chiến dịch thu hút người dùng chuẩn mực nhất.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-19-01.jpg\" alt=\"Hình minh họa bài #19 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!xAZm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e8d064c-5b1b-4589-a1e4-e5b8ce774527_1920x1080.png\"></figure><div><hr></div><h3>1. Tư duy cấu trúc 3 tầng cốt lõi</h3><p>Dù nền tảng có cập nhật bao nhiêu phiên bản, hệ thống quảng cáo của Facebook vẫn luôn vận hành dựa trên một trục xương sống gồm ba cấp độ rõ ràng. Một người làm UA giỏi phải trả lời được ba câu hỏi chiến lược tương ứng với ba cấp độ này:</p><p><strong>Cấp độ Chiến dịch (Campaign): Chạy để làm gì?</strong> Đây là tầng cao nhất, nơi bạn giao nhiệm vụ tối thượng cho thuật toán. Bạn muốn người dùng tải ứng dụng, hay bạn muốn họ nhắn tin cho Fanpage? Quyết định ở đây sẽ định hướng toàn bộ luồng máy học phía sau.</p><p><strong>Cấp độ Nhóm quảng cáo (Ad Set): Chạy cho ai xem và tiêu bao nhiêu tiền?</strong> Tại tầng này, bạn thiết lập các thông số về ngân sách, lịch chạy, vị trí địa lý, vị trí hiển thị trên các nền tảng (Facebook Feed, Instagram Reels, Audience Network) và đặc biệt là chiến lược giá thầu.</p><p><strong>Cấp độ Quảng cáo (Ad): Cho người dùng xem cái gì?</strong> Đây là tầng cuối cùng, nơi bạn tải lên các hình ảnh, video, tiêu đề và mô tả. Như chúng ta đã thống nhất ở các bài trước, tầng này hiện tại đóng vai trò như một bộ lọc đối tượng mục tiêu.</p><div><hr></div><h3>2. Chọn đúng mục tiêu - Sai một ly đi một dặm</h3><p>Khi bạn nhấn nút Tạo chiến dịch mới, hệ thống sẽ bày ra một loạt các lựa chọn mục tiêu như Mức độ nhận biết, Lưu lượng truy cập, Lượt tương tác, Khách hàng tiềm năng và Doanh số.</p><p>Đối với các nhà phát triển ứng dụng di động, bạn hãy bỏ qua tất cả những lựa chọn trên và chỉ tập trung vào một mục tiêu duy nhất: Quảng cáo ứng dụng (App Promotion).</p><p>Thuật toán của mục tiêu này được thiết kế chuyên biệt để tìm kiếm những người dùng có thói quen click vào liên kết dẫn đến cửa hàng Google Play hoặc Apple Store và thực hiện hành vi tải xuống. Nếu bạn chọn sai mục tiêu thành Lưu lượng truy cập, hệ thống sẽ mang về cho bạn rất nhiều lượt nhấp chuột giá rẻ, nhưng tỷ lệ chuyển đổi thành lượt cài đặt thực tế sẽ gần như bằng không.</p><div><hr></div><h3>3. Hai trường phái thiết lập chiến dịch</h3><p>Sau khi chọn mục tiêu Quảng cáo ứng dụng, Facebook sẽ yêu cầu bạn đưa ra một quyết định quan trọng định hình phong cách vận hành: Lựa chọn giữa chiến dịch tự động hóa hoặc chiến dịch thủ công.</p><p><strong>Chiến dịch ứng dụng Advantage+ (AAC)</strong> Đây là giải pháp hiện đại nhất của Meta, được vận hành hoàn toàn bằng AI.</p><ul><li><p><strong>Đặc điểm:</strong> Hệ thống loại bỏ gần như mọi tùy chọn nhắm mục tiêu thủ công. Bạn không thể chia nhỏ nhóm quảng cáo. Thuật toán sẽ tự động điều chỉnh ngân sách và tìm kiếm người dùng trên phạm vi đối tượng cực kỳ rộng.</p></li><li><p><strong>Ưu điểm:</strong> Hiệu suất duy trì sự ổn định cao khi tiêu ngân sách lớn. Khả năng tìm kiếm người dùng mới rất mạnh mẽ.</p></li></ul><p><strong>Quảng cáo ứng dụng thủ công (Manual App Campaigns)</strong> Đây là phương pháp thiết lập truyền thống.</p><ul><li><p><strong>Đặc điểm:</strong> Bạn nắm toàn quyền kiểm soát thiết lập. Bạn có thể chia nhiều nhóm quảng cáo, lựa chọn độ tuổi, giới tính và thiết bị cụ thể.</p></li><li><p><strong>Ứng dụng thực chiến:</strong> Trong quy trình hiện đại, loại chiến dịch này thường được dùng làm môi trường thử nghiệm (Sandbox) để kiểm tra độ hiệu quả của nội dung mới trước khi đưa vào các chiến dịch Advantage+ chạy quy mô lớn. Hoặc dùng khi bạn muốn ép hệ thống chạy bằng các ID bài viết đã có sẵn lượng tương tác cao trên Fanpage.</p></li></ul><div><hr></div><h3>4. Thiết lập nhóm quảng cáo và tối ưu hoá giá thầu</h3><p>Bước vào cấu hình chi tiết tại cấp độ Nhóm quảng cáo, có ba thao tác kỹ thuật mang tính chất sống còn bạn phải kiểm soát chặt chẽ:</p><p><strong>Xác định ứng dụng đích</strong> Bạn phải chọn đúng cửa hàng phân phối là Google Play hay App Store, sau đó trỏ chính xác tên ứng dụng đang được liên kết với tài khoản quảng cáo của bạn. Đừng để xảy ra lỗi thiết lập nội dung cho phiên bản Android nhưng lại trỏ nhầm link ứng dụng iOS.</p><p><strong>Chọn sự kiện tối ưu hóa</strong> Hệ thống Meta cho phép bạn tối ưu hóa theo nhiều lớp phễu hành vi khác nhau:</p><ul><li><p><strong>Lượt cài đặt ứng dụng (App Installs):</strong> Thuật toán tập trung tìm kiếm người dùng tải ứng dụng với mức giá rẻ nhất có thể. Phù hợp cho giai đoạn đẩy số lượng hoặc đối với các ứng dụng kiếm tiền hoàn toàn bằng quảng cáo hiển thị (IAA).</p></li><li><p><strong>Sự kiện trong ứng dụng (In-app Events):</strong> Thuật toán bỏ qua những người chỉ tải rồi để đó. Nó đi tìm những người dùng có khả năng thực hiện các hành động sâu hơn như hoàn thành đăng ký, xem quảng cáo nhận thưởng, hoặc thanh toán mua hàng. Số lượng mang về sẽ ít hơn, giá thu khách hàng (CPI) sẽ đắt hơn, nhưng chất lượng vượt trội.</p></li></ul><p><strong>Mục tiêu chi phí trên mỗi kết quả (CPA Target)</strong> Hệ thống mặc định sẽ cố gắng chi tiêu toàn bộ ngân sách của bạn và đạt được nhiều kết quả nhất. Tuy nhiên, để kiểm soát dòng tiền, bạn có thể thiết lập mức giá trần mà bạn sẵn sàng chi trả cho một lượt cài đặt. Việc thiết lập giá thầu này giúp bảo vệ biên lợi nhuận của bạn trong những ngày thị trường biến động mạnh.</p><div><hr></div><h3>TỔNG KẾT</h3><p>Việc thiết lập quảng cáo trên Facebook giống như việc lập trình cho một cỗ máy in tiền. Thao tác có thể diễn ra rất nhanh chỉ trong vài phút, nhưng logic đằng sau việc phân bổ chiến dịch, chọn sự kiện tối ưu và giới hạn giá thầu mới là thứ quyết định bạn có thu hồi được vốn hay không.</p><p>Hoàn tất thiết lập và nhấn nút công khai chỉ là điểm khởi đầu. Cuộc chiến thực sự sẽ bắt đầu khi chiến dịch cắn tiền và dữ liệu bắt đầu đổ về. Sẽ có những lúc chiến dịch tiêu tiền mạnh nhưng giá lại đắt, hoặc có những lúc chiến dịch đứng im không chịu tiêu tiền.</p><p>Để đối phó với những biến động này, chúng ta sẽ bước sang bài tiếp theo về kỹ thuật theo dõi và xử lý dữ liệu trực tiếp trên luồng phân phối: <strong>[UA Insider #20] Kỷ luật Testing: Đừng test quảng cáo kiểu cảm tính và cách vận hành quy trình thử nghiệm tốc độ cao.</strong></p><p>Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.</p>",
+  "plain_text": "Bạn đã có trong tay những video đỉnh cao nhất,bước tiếp theo là đưa chúng vào luồng phân phối của Facebook. Trình quản lý quảng cáo của Meta là một hệ thống đồ sộ và phức tạp. Đối với những người mới chuyển từ mảng thương mại điện tử sang làm User Acquisition, giao diện này có thể gây ra sự bối rối lớn. Tuy nhiên, bản chất của việc vận hành quảng cáo ứng dụng lại tuân theo một tư duy logic rất mạch lạc. Bài viết này sẽ bóc tách cấu trúc ba tầng cốt lõi của Facebook Ads và hướng dẫn bạn cách thiết lập một chiến dịch thu hút người dùng chuẩn mực nhất. 1. Tư duy cấu trúc 3 tầng cốt lõi Dù nền tảng có cập nhật bao nhiêu phiên bản, hệ thống quảng cáo của Facebook vẫn luôn vận hành dựa trên một trục xương sống gồm ba cấp độ rõ ràng. Một người làm UA giỏi phải trả lời được ba câu hỏi chiến lược tương ứng với ba cấp độ này: Cấp độ Chiến dịch (Campaign): Chạy để làm gì? Đây là tầng cao nhất, nơi bạn giao nhiệm vụ tối thượng cho thuật toán. Bạn muốn người dùng tải ứng dụng, hay bạn muốn họ nhắn tin cho Fanpage? Quyết định ở đây sẽ định hướng toàn bộ luồng máy học phía sau. Cấp độ Nhóm quảng cáo (Ad Set): Chạy cho ai xem và tiêu bao nhiêu tiền? Tại tầng này, bạn thiết lập các thông số về ngân sách, lịch chạy, vị trí địa lý, vị trí hiển thị trên các nền tảng (Facebook Feed, Instagram Reels, Audience Network) và đặc biệt là chiến lược giá thầu. Cấp độ Quảng cáo (Ad): Cho người dùng xem cái gì? Đây là tầng cuối cùng, nơi bạn tải lên các hình ảnh, video, tiêu đề và mô tả. Như chúng ta đã thống nhất ở các bài trước, tầng này hiện tại đóng vai trò như một bộ lọc đối tượng mục tiêu. 2. Chọn đúng mục tiêu - Sai một ly đi một dặm Khi bạn nhấn nút Tạo chiến dịch mới, hệ thống sẽ bày ra một loạt các lựa chọn mục tiêu như Mức độ nhận biết, Lưu lượng truy cập, Lượt tương tác, Khách hàng tiềm năng và Doanh số. Đối với các nhà phát triển ứng dụng di động, bạn hãy bỏ qua tất cả những lựa chọn trên và chỉ tập trung vào một mục tiêu duy nhất: Quảng cáo ứng dụng (App Promotion). Thuật toán của mục tiêu này được thiết kế chuyên biệt để tìm kiếm những người dùng có thói quen click vào liên kết dẫn đến cửa hàng Google Play hoặc Apple Store và thực hiện hành vi tải xuống. Nếu bạn chọn sai mục tiêu thành Lưu lượng truy cập, hệ thống sẽ mang về cho bạn rất nhiều lượt nhấp chuột giá rẻ, nhưng tỷ lệ chuyển đổi thành lượt cài đặt thực tế sẽ gần như bằng không. 3. Hai trường phái thiết lập chiến dịch Sau khi chọn mục tiêu Quảng cáo ứng dụng, Facebook sẽ yêu cầu bạn đưa ra một quyết định quan trọng định hình phong cách vận hành: Lựa chọn giữa chiến dịch tự động hóa hoặc chiến dịch thủ công. Chiến dịch ứng dụng Advantage+ (AAC) Đây là giải pháp hiện đại nhất của Meta, được vận hành hoàn toàn bằng AI. Đặc điểm: Hệ thống loại bỏ gần như mọi tùy chọn nhắm mục tiêu thủ công. Bạn không thể chia nhỏ nhóm quảng cáo. Thuật toán sẽ tự động điều chỉnh ngân sách và tìm kiếm người dùng trên phạm vi đối tượng cực kỳ rộng. Ưu điểm: Hiệu suất duy trì sự ổn định cao khi tiêu ngân sách lớn. Khả năng tìm kiếm người dùng mới rất mạnh mẽ. Quảng cáo ứng dụng thủ công (Manual App Campaigns) Đây là phương pháp thiết lập truyền thống. Đặc điểm: Bạn nắm toàn quyền kiểm soát thiết lập. Bạn có thể chia nhiều nhóm quảng cáo, lựa chọn độ tuổi, giới tính và thiết bị cụ thể. Ứng dụng thực chiến: Trong quy trình hiện đại, loại chiến dịch này thường được dùng làm môi trường thử nghiệm (Sandbox) để kiểm tra độ hiệu quả của nội dung mới trước khi đưa vào các chiến dịch Advantage+ chạy quy mô lớn. Hoặc dùng khi bạn muốn ép hệ thống chạy bằng các ID bài viết đã có sẵn lượng tương tác cao trên Fanpage. 4. Thiết lập nhóm quảng cáo và tối ưu hoá giá thầu Bước vào cấu hình chi tiết tại cấp độ Nhóm quảng cáo, có ba thao tác kỹ thuật mang tính chất sống còn bạn phải kiểm soát chặt chẽ: Xác định ứng dụng đích Bạn phải chọn đúng cửa hàng phân phối là Google Play hay App Store, sau đó trỏ chính xác tên ứng dụng đang được liên kết với tài khoản quảng cáo của bạn. Đừng để xảy ra lỗi thiết lập nội dung cho phiên bản Android nhưng lại trỏ nhầm link ứng dụng iOS. Chọn sự kiện tối ưu hóa Hệ thống Meta cho phép bạn tối ưu hóa theo nhiều lớp phễu hành vi khác nhau: Lượt cài đặt ứng dụng (App Installs): Thuật toán tập trung tìm kiếm người dùng tải ứng dụng với mức giá rẻ nhất có thể. Phù hợp cho giai đoạn đẩy số lượng hoặc đối với các ứng dụng kiếm tiền hoàn toàn bằng quảng cáo hiển thị (IAA). Sự kiện trong ứng dụng (In-app Events): Thuật toán bỏ qua những người chỉ tải rồi để đó. Nó đi tìm những người dùng có khả năng thực hiện các hành động sâu hơn như hoàn thành đăng ký, xem quảng cáo nhận thưởng, hoặc thanh toán mua hàng. Số lượng mang về sẽ ít hơn, giá thu khách hàng (CPI) sẽ đắt hơn, nhưng chất lượng vượt trội. Mục tiêu chi phí trên mỗi kết quả (CPA Target) Hệ thống mặc định sẽ cố gắng chi tiêu toàn bộ ngân sách của bạn và đạt được nhiều kết quả nhất. Tuy nhiên, để kiểm soát dòng tiền, bạn có thể thiết lập mức giá trần mà bạn sẵn sàng chi trả cho một lượt cài đặt. Việc thiết lập giá thầu này giúp bảo vệ biên lợi nhuận của bạn trong những ngày thị trường biến động mạnh. TỔNG KẾT Việc thiết lập quảng cáo trên Facebook giống như việc lập trình cho một cỗ máy in tiền. Thao tác có thể diễn ra rất nhanh chỉ trong vài phút, nhưng logic đằng sau việc phân bổ chiến dịch, chọn sự kiện tối ưu và giới hạn giá thầu mới là thứ quyết định bạn có thu hồi được vốn hay không. Hoàn tất thiết lập và nhấn nút công khai chỉ là điểm khởi đầu. Cuộc chiến thực sự sẽ bắt đầu khi chiến dịch cắn tiền và dữ liệu bắt đầu đổ về. Sẽ có những lúc chiến dịch tiêu tiền mạnh nhưng giá lại đắt, hoặc có những lúc chiến dịch đứng im không chịu tiêu tiền. Để đối phó với những biến động này, chúng ta sẽ bước sang bài tiếp theo về kỹ thuật theo dõi và xử lý dữ liệu trực tiếp trên luồng phân phối: [UA Insider #20] Kỷ luật Testing: Đừng test quảng cáo kiểu cảm tính và cách vận hành quy trình thử nghiệm tốc độ cao. Nếu có chủ đề nào trong UA anh em muốn mình đào sâu hơn, cứ comment bên dưới. Rất có thể bài tiếp theo sẽ được viết từ chính câu hỏi của bạn.",
+  "guide": {
+    "id": 19,
+    "module_id": 5,
+    "difficulty": "Dễ",
+    "read_minutes": 7,
+    "before_reading": {
+      "overview": "Bài này giải thích cách Facebook Ads (Meta) sắp xếp quảng cáo thành 3 tầng giống như cấu trúc project dựng phim quen thuộc. Khi chuyển từ Video Editor / YouTube sang làm UA Marketer, hiểu đúng 3 tầng giúp bạn tự dựng campaign sạch sẽ, phân tách rõ khu test (Sandbox) và khu scale (Advantage+), và chẩn đoán đúng chỗ cần sửa khi số liệu lệch.",
+      "key_terms": [
+        "Campaign (Chiến dịch)",
+        "Ad Set (Nhóm quảng cáo)",
+        "Ad (Quảng cáo)",
+        "App Promotion (Quảng cáo ứng dụng)",
+        "Advantage+ App Campaign (AAC)",
+        "Manual App Campaign / Sandbox",
+        "CPI (Cost Per Install)",
+        "In-app Event (Sự kiện trong ứng dụng)",
+        "CPA Target (Mục tiêu chi phí/kết quả)"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "tầng này hiện tại đóng vai trò như một bộ lọc đối tượng mục tiêu.",
+        "label": "Góc nhìn UA Marketer",
+        "title": "3 tầng FB Ads nhìn qua lăng kính project dựng phim",
+        "body": "Hãy mường tượng trình quản lý quảng cáo như một project trên Premiere/CapCut mà bạn từng quen:\n• Campaign (Chiến dịch) = Mục tiêu cả dự án (tối ưu hành động nào trên Store).\n• Ad Set (Nhóm quảng cáo) = Cài đặt sequence & xuất bản (quốc gia, ngân sách, lịch chạy, giá thầu).\n• Ad (Quảng cáo) = Clip đặt lên timeline để tiếp cận khán giả.\nỞ vai trò UA Marketer hiện đại, AI tự phân phối rộng nên tầng Ad (creative bạn lên brief và chọn đưa vào chạy) chính là \"audience signal\" và bộ lọc đối tượng thực sự — hệt như thumbnail + 3 giây đầu trên YouTube quyết định ai bấm xem và ai lướt qua."
+      },
+      {
+        "anchor_text": "Thuật toán của mục tiêu này được thiết kế chuyên biệt để tìm kiếm những người dùng có thói quen click vào liên kết dẫn đến cửa hàng Google Play hoặc Apple Store",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Chọn sai mục tiêu như xuất video sai chuẩn",
+        "body": "Nếu bạn chọn nhầm mục tiêu \"Lưu lượng truy cập\" (Traffic) thay vì \"Quảng cáo ứng dụng\" (App Promotion), Meta sẽ kéo về những người thích bấm link dạo chứ không có thói quen tải app. Giống như dựng video chuẩn nét nhưng lại xuất sai định dạng hoặc gắn sai danh mục kênh YouTube khiến thuật toán đẩy nhầm tệp. Khi audit campaign thấy nhiều click nhưng gần như 0 install, việc đầu tiên của UA Marketer là kiểm tra tầng Campaign objective thay vì vội đổ lỗi cho creative."
+      },
+      {
+        "anchor_text": "loại chiến dịch này thường được dùng làm môi trường thử nghiệm (Sandbox)",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Manual (Sandbox) để test có kiểm soát, Advantage+ để scale",
+        "body": "Tương tự cách người làm YouTube A/B test thumbnail/title trước khi chốt bản chính cho video chủ lực, UA Marketer không ném thẳng mọi creative mới vào Advantage+ (AAC) vì AI ở đó dồn tiền rất mạnh vào bài thắng cũ và khó đo lẻ từng ý tưởng mới. Thay vào đó, hãy dùng Manual App Campaign làm \"Sandbox\" (môi trường thử nghiệm) để test từng giả thuyết creative công bằng; bản nào chứng minh được hiệu quả mới đưa sang Advantage+ để bơm ngân sách lớn và ổn định."
+      },
+      {
+        "anchor_text": "mức giá trần mà bạn sẵn sàng chi trả cho một lượt cài đặt",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Chọn sự kiện tối ưu & khóa giá trần CPA Target",
+        "body": "Tối ưu App Installs hướng AI tìm người tải app càng rẻ càng tốt (phù hợp app sống nhờ quảng cáo hiển thị - IAA). Tối ưu In-app Events hướng AI lọc người chịu đăng ký hoặc mua gói (CPI đắt hơn nhưng chất lượng cao hơn nhiều). Là UA Marketer, bạn dùng CPA Target làm mức giá trần bảo vệ biên lợi nhuận khi đấu giá biến động — đồng thời điều chỉnh creative brief tương ứng (Install cần hook rộng dễ hiểu; Event cần demo sâu đúng tính năng trả phí).",
+        "formula": {
+          "expression": "CPI / CPA = Tổng chi phí quảng cáo / Số lượt cài đặt (hoặc Sự kiện trong app)",
+          "meaning": "Chi phí trung bình để mua được 1 lượt tải (CPI) hoặc 1 hành động giá trị như đăng ký/mua hàng (CPA). CPA Target là mức giá tối đa bạn cho phép thuật toán trả.",
+          "example": "Chạy 500$ thu về 250 lượt tải thì CPI = 500 / 250 = 2$. Nếu chỉ có 25 người mua gói trong app thì CPA (sự kiện mua hàng) = 500 / 25 = 20$.",
+          "benchmark": "Thấp hơn mức trần mục tiêu là đang an toàn biên lợi nhuận; cao vượt trần liên tục nghĩa là video chưa đủ hút đúng người hoặc giá thầu/target bị lệch."
+        }
+      }
+    ],
+    "summary_3": [
+      "Cấu trúc Facebook Ads 3 tầng giúp UA Marketer quản trị rõ ràng: Campaign (chọn đúng mục tiêu App Promotion), Ad Set (ngân sách, lịch chạy, sự kiện tối ưu, CPA Target), và Ad (creative làm bộ lọc đối tượng thực tế).",
+      "Chọn sai mục tiêu sang Traffic thay vì App Promotion sẽ thu nhiều click ảo nhưng gần như không có lượt tải; cần kiểm tra tầng Campaign đầu tiên khi thấy lệch click–install.",
+      "Quy trình vận hành chuẩn là dùng Manual App Campaign làm Sandbox để test creative mới có kiểm soát, rồi chuyển các bản thắng cuộc vào Advantage+ (AAC) để scale ngân sách bền vững."
+    ],
+    "ua_marketer_actions": [
+      "Dựng cấu trúc campaign 3 tầng tách bạch: dùng Manual App Campaign làm Sandbox test biến thể creative mới theo từng giả thuyết dễ đọc số, chỉ đưa creative thắng vào Advantage+ (AAC) để scale ngân sách.",
+      "Rà checklist kỹ thuật trước khi bấm chạy: xác nhận đúng mục tiêu App Promotion (không nhầm Traffic), đúng nền tảng đích (Google Play hay App Store) và khớp tracking link với hệ điều hành.",
+      "Chọn sự kiện tối ưu theo mô hình kiếm tiền của app (App Installs cho volume/IAA, In-app Events cho chất lượng/IAP) và cài mức trần CPA Target để không mua lố khi đấu giá biến động.",
+      "Chuẩn hóa quy tắc đặt tên Campaign/Ad Set/Ad rõ giả thuyết và phiên bản (VD: AppX_iOS_Sandbox_HookA_v01) để lọc báo cáo nhanh trên Meta/MMP và phản hồi chính xác lại cho team Creative."
+    ],
+    "quiz": [
+      {
+        "question": "Trong cấu trúc 3 tầng của Facebook Ads, tầng nào chịu trách nhiệm chứa video, hình ảnh và đóng vai trò như bộ lọc đối tượng mục tiêu?",
+        "options": [
+          "Cấp độ Chiến dịch (Campaign)",
+          "Cấp độ Quảng cáo (Ad)",
+          "Cấp độ Nhóm quảng cáo (Ad Set)",
+          "Cấp độ Cửa hàng ứng dụng (App Store)"
+        ],
+        "answer_index": 1,
+        "explanation": "Campaign chọn mục tiêu, Ad Set cài ngân sách/lịch/giá thầu, còn Ad là nơi tải video/hình ảnh và đóng vai trò bộ lọc đối tượng thực tế."
+      },
+      {
+        "question": "Điều gì thường xảy ra nếu bạn chạy quảng cáo cho app di động nhưng chọn nhầm mục tiêu là Lưu lượng truy cập (Traffic) thay vì Quảng cáo ứng dụng (App Promotion)?",
+        "options": [
+          "Chi phí mỗi lượt cài đặt (CPI) tự động giảm một nửa",
+          "Facebook tự động chuyển sang chạy trên cả Android và iOS",
+          "Thu về nhiều lượt nhấp chuột giá rẻ nhưng tỷ lệ cài đặt thực tế gần như bằng không",
+          "Chiến dịch tự động trở thành chiến dịch Advantage+ (AAC)"
+        ],
+        "answer_index": 2,
+        "explanation": "Thuật toán Traffic tối ưu cho người thích bấm link chứ không phải người có thói quen tải ứng dụng từ Google Play hoặc App Store."
+      },
+      {
+        "question": "Trong quy trình vận hành hiện đại, chiến dịch Quảng cáo ứng dụng thủ công (Manual App Campaigns) thường được tận dụng để làm gì?",
+        "options": [
+          "Làm môi trường thử nghiệm (Sandbox) test creative mới hoặc chạy bằng ID bài viết có sẵn tương tác",
+          "Thay thế hoàn toàn việc cần có tài khoản Google Play",
+          "Tắt hoàn toàn thuật toán máy học để không phải trả tiền cho Meta",
+          "Tự động chỉnh sửa video và viết caption bằng AI"
+        ],
+        "answer_index": 0,
+        "explanation": "Manual App Campaigns cho phép kiểm soát chi tiết nên thường dùng làm Sandbox thử nghiệm nội dung trước khi chuyển winner sang Advantage+ để scale lớn."
+      },
+      {
+        "question": "Sự khác biệt chính khi chọn tối ưu hóa Sự kiện trong ứng dụng (In-app Events) thay vì Lượt cài đặt (App Installs) là gì?",
+        "options": [
+          "Người dùng sẽ không cần tải ứng dụng vẫn dùng được",
+          "Số lượt tải sẽ tăng đột biến và giá CPI rẻ nhất có thể",
+          "Quảng cáo sẽ chỉ hiển thị trên máy tính bảng",
+          "Số lượng mang về ít hơn và CPI đắt hơn, nhưng chất lượng người dùng vượt trội hơn"
+        ],
+        "answer_index": 3,
+        "explanation": "Tối ưu In-app Events hướng AI tìm người có khả năng đăng ký, xem quảng cáo thưởng hoặc thanh toán nên đắt hơn nhưng giá trị cao hơn."
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": 1,
+  "module_id": 1,
+  "title": "[UA Insider #01] Mobile App Ecosystem là gì? Ai đang kiếm tiền?",
+  "slug": "coming-soon",
+  "url": "https://longphan28blog.substack.com/p/coming-soon",
+  "date": "2025-07-21",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "status": "OK",
+  "wordcount_substack": 796,
+  "wordcount_extracted": 806,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-01-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!Jx5y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff11a1abc-f10b-4c7c-91e8-4f743a259c0d_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 52690,
+      "error": ""
+    },
+    {
+      "index": 2,
+      "local_path": "assets/images/lesson-01-02.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!6aMK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38438ef7-8eab-40c0-8e51-fa299bb6fc8b_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 82234,
+      "error": ""
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/lesson-01-03.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!sMvE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F28ff289e-e74f-432d-b386-0edc09c3ff73_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 160974,
+      "error": ""
+    }
+  ],
+  "body_html": "<figure class=\"orig-figure\"><img src=\"assets/images/lesson-01-01.jpg\" alt=\"Hình minh họa bài #01 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!Jx5y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff11a1abc-f10b-4c7c-91e8-4f743a259c0d_1920x1080.png\"></figure><blockquote><p>Làm mobile marketing một thời gian, mình nhận ra nhiều bạn mới vào nghề vẫn khá mơ hồ về cái hệ sinh thái mà mình đang hoạt động trong đó. Ai là người làm app? Ai chạy quảng cáo? Ai kiếm được tiền? Tiền đến từ đâu, và đi về đâu?</p><p>Bài viết đầu tiên trong chuỗi chia sẻ này sẽ cùng nhau nhìn lại bức tranh toàn cảnh về Mobile App Ecosystem – hệ sinh thái ứng dụng di động. Không lý thuyết suông, không giáo điều, chỉ là những gì người trong ngành thật sự gặp phải, hoặc bản thân mình đã - đang và sẽ gặp phải.</p></blockquote><div><hr></div><h3><strong>Ai đang tham gia trong hệ sinh thái này?</strong></h3><blockquote><p>\"Mobile App Ecosystem\" là một thuật ngữ nói thật là mình ít dùng trong công việc hằng ngày, nhưng nếu cần một cụm từ để mô tả bức tranh toàn cảnh ngành Mobile App mà mình đang làm, thì đây là cái tên bao quát và dễ hình dung nhất. Nó giống như một hệ sinh thái – nơi có nhiều bên tham gia, mỗi người làm một phần, tương tác qua lại, và tất cả cùng xoay quanh một mục tiêu: đưa app ra thị trường và kiếm được tiền.</p><p>Mobile app ecosystem không chỉ gồm người viết app và người dùng app. Thực tế, để một app hoạt động được và sinh lời, phát triển được trong App Store hay Google Play, phía sau nó là một chuỗi những vai trò liên quan:</p></blockquote><figure class=\"orig-figure\"><img src=\"assets/images/lesson-01-02.jpg\" alt=\"Hình minh họa bài #01 (2)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!6aMK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38438ef7-8eab-40c0-8e51-fa299bb6fc8b_1376x768.jpeg\"></figure><ul><li><p><strong>Developer (nhà phát triển)</strong> Viết app, fix bug, tối ưu performance. Họ có thể là team in-house, freelance hoặc studio.</p></li><li><p><strong>Publisher</strong> Người đẩy app ra thị trường, tìm user, kiếm tiền từ user. Thường trùng với dev, nhưng cũng có khi là hai bên riêng biệt.</p></li><li><p><strong>Ad Network</strong> Bên trung gian giữa publisher và user. Cung cấp traffic (Google Ads, Facebook Ads, TikTok Ads), hoặc là mạng hiển thị quảng cáo trong app (AdMob, Unity Ads...).</p></li><li><p><strong>MMP (Mobile Measurement Partner)</strong> Đo lường hiệu quả ads. Cho publisher biết user đến từ đâu, chi bao nhiêu, giữ được bao lâu. AppsFlyer, Adjust, Singular...</p></li><li><p><strong>Platform (Google Play / App Store)</strong> 2 cái chợ to nhất của ngành nàynày. Kiểm duyệt app, thu phí giao dịch, phân phối cho người dùng.</p></li><li><p><strong>User</strong> Trung tâm của mọi hoạt động. Càng nhiều user tích cực, app càng có cơ hội kiếm tiền.</p></li></ul><div><hr></div><h3><strong>Ai là người cầm đằng chuôi?</strong></h3><blockquote><p>Rồi, giờ thử nhìn ngược lại một chút, dòng tiền trong ngành này đang chảy theo hướng nào, và mỗi bên trong hệ sinh thái đang tạo ra doanh thu theo cách nào?</p></blockquote><figure class=\"orig-figure\"><img src=\"assets/images/lesson-01-03.jpg\" alt=\"Hình minh họa bài #01 (3)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!sMvE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F28ff289e-e74f-432d-b386-0edc09c3ff73_1376x768.jpeg\"></figure><ul><li><p><strong>Developer/publisher</strong>: Là người tạo ra sản phẩm chính – tức là app. Họ có thể kiếm tiền qua nhiều cách: hiển thị ads, bán hàng trong app (IAP), thu phí cài đặt, hoặc subscription. Tuy nhiên, tỉ lệ app kiếm được tiền thường không cao – vì phần lớn phụ thuộc vào khâu UA: có user hay không, user có chi tiêu hay không.</p></li><li><p><strong>Ad Network</strong>: Người chắc chắn kiếm được tiền. Các ad network sống nhờ tiền quảng cáo từ bên mua user (như mình, marketer UA). Hệ thống càng tối ưu targeting và tracking, càng kiếm nhiều.</p></li><li><p><strong>MMP</strong>: Tưởng không quan trọng nhưng là một trong những bên \"thu tiền đều đầu\". Họ thu phí dựa trên số lượt cài đặt được ghi nhận hoặc số event trong app. App chạy UA càng nhiều, MMP càng hưởng lợi.</p></li><li><p><strong>Google/Apple</strong>: Họ sở hữu platform, nên hô một cái, app phải nghe. Mỗi giao dịch trong app (IAP, subscription) họ lấy một % doanh thu không hề nhỏ.</p></li><li><p><strong>Người làm marketing/UA</strong>: Marketer UA không trực tiếp thu tiền từ user, nhưng là bên chìa khóa cho revenue. Nếu chạy ads tốt – có user chất, cost hợp lý, giá trị cao – thì toàn team được hưởng. Ngược lại, UA chạy lỗ, app đốt tiền, chỉ sống bằng niềm tin.</p></li></ul><div><hr></div><h3><strong>Kết lại</strong></h3><blockquote><p>Ngành này rất rộng, và càng tìm hiểu mình càng thấy thú vị. Có những mối quan hệ phức tạp giữa các bên, có những dòng tiền chảy mà nếu không để ý kỹ, sẽ rất dễ hiểu sai hoặc bỏ lỡ cơ hội.</p><p>Trên đây là một vài chia sẻ mở đầu của mình sau vài năm làm UA, sống trong hệ sinh thái này và cũng được va chạm nhiều thứ. Nếu bạn thấy có góc nhìn nào khác, hoặc đang làm ở một vị trí khác trong ecosystem và có thêm quan điểm, hãy comment bên dưới post này để cùng trao đổi nhé.</p><p>Chuỗi #UAInside sẽ tiếp tục với các bài viết về CPI, ROAS, LTV, retention, SKAN và nhiều thứ thực chiến khác nữa.</p><p>Mọi người cùng đón đọc các bài tiếp theo nhé.</p></blockquote>",
+  "plain_text": "Làm mobile marketing một thời gian, mình nhận ra nhiều bạn mới vào nghề vẫn khá mơ hồ về cái hệ sinh thái mà mình đang hoạt động trong đó. Ai là người làm app? Ai chạy quảng cáo? Ai kiếm được tiền? Tiền đến từ đâu, và đi về đâu? Bài viết đầu tiên trong chuỗi chia sẻ này sẽ cùng nhau nhìn lại bức tranh toàn cảnh về Mobile App Ecosystem – hệ sinh thái ứng dụng di động. Không lý thuyết suông, không giáo điều, chỉ là những gì người trong ngành thật sự gặp phải, hoặc bản thân mình đã - đang và sẽ gặp phải. Ai đang tham gia trong hệ sinh thái này? \"Mobile App Ecosystem\" là một thuật ngữ nói thật là mình ít dùng trong công việc hằng ngày, nhưng nếu cần một cụm từ để mô tả bức tranh toàn cảnh ngành Mobile App mà mình đang làm, thì đây là cái tên bao quát và dễ hình dung nhất. Nó giống như một hệ sinh thái – nơi có nhiều bên tham gia, mỗi người làm một phần, tương tác qua lại, và tất cả cùng xoay quanh một mục tiêu: đưa app ra thị trường và kiếm được tiền. Mobile app ecosystem không chỉ gồm người viết app và người dùng app. Thực tế, để một app hoạt động được và sinh lời, phát triển được trong App Store hay Google Play, phía sau nó là một chuỗi những vai trò liên quan: Developer (nhà phát triển) Viết app, fix bug, tối ưu performance. Họ có thể là team in-house, freelance hoặc studio. Publisher Người đẩy app ra thị trường, tìm user, kiếm tiền từ user. Thường trùng với dev, nhưng cũng có khi là hai bên riêng biệt. Ad Network Bên trung gian giữa publisher và user. Cung cấp traffic (Google Ads, Facebook Ads, TikTok Ads), hoặc là mạng hiển thị quảng cáo trong app (AdMob, Unity Ads...). MMP (Mobile Measurement Partner) Đo lường hiệu quả ads. Cho publisher biết user đến từ đâu, chi bao nhiêu, giữ được bao lâu. AppsFlyer, Adjust, Singular... Platform (Google Play / App Store) 2 cái chợ to nhất của ngành nàynày. Kiểm duyệt app, thu phí giao dịch, phân phối cho người dùng. User Trung tâm của mọi hoạt động. Càng nhiều user tích cực, app càng có cơ hội kiếm tiền. Ai là người cầm đằng chuôi? Rồi, giờ thử nhìn ngược lại một chút, dòng tiền trong ngành này đang chảy theo hướng nào, và mỗi bên trong hệ sinh thái đang tạo ra doanh thu theo cách nào? Developer/publisher : Là người tạo ra sản phẩm chính – tức là app. Họ có thể kiếm tiền qua nhiều cách: hiển thị ads, bán hàng trong app (IAP), thu phí cài đặt, hoặc subscription. Tuy nhiên, tỉ lệ app kiếm được tiền thường không cao – vì phần lớn phụ thuộc vào khâu UA: có user hay không, user có chi tiêu hay không. Ad Network : Người chắc chắn kiếm được tiền. Các ad network sống nhờ tiền quảng cáo từ bên mua user (như mình, marketer UA). Hệ thống càng tối ưu targeting và tracking, càng kiếm nhiều. MMP : Tưởng không quan trọng nhưng là một trong những bên \"thu tiền đều đầu\". Họ thu phí dựa trên số lượt cài đặt được ghi nhận hoặc số event trong app. App chạy UA càng nhiều, MMP càng hưởng lợi. Google/Apple : Họ sở hữu platform, nên hô một cái, app phải nghe. Mỗi giao dịch trong app (IAP, subscription) họ lấy một % doanh thu không hề nhỏ. Người làm marketing/UA : Marketer UA không trực tiếp thu tiền từ user, nhưng là bên chìa khóa cho revenue. Nếu chạy ads tốt – có user chất, cost hợp lý, giá trị cao – thì toàn team được hưởng. Ngược lại, UA chạy lỗ, app đốt tiền, chỉ sống bằng niềm tin. Kết lại Ngành này rất rộng, và càng tìm hiểu mình càng thấy thú vị. Có những mối quan hệ phức tạp giữa các bên, có những dòng tiền chảy mà nếu không để ý kỹ, sẽ rất dễ hiểu sai hoặc bỏ lỡ cơ hội. Trên đây là một vài chia sẻ mở đầu của mình sau vài năm làm UA, sống trong hệ sinh thái này và cũng được va chạm nhiều thứ. Nếu bạn thấy có góc nhìn nào khác, hoặc đang làm ở một vị trí khác trong ecosystem và có thêm quan điểm, hãy comment bên dưới post này để cùng trao đổi nhé. Chuỗi #UAInside sẽ tiếp tục với các bài viết về CPI, ROAS, LTV, retention, SKAN và nhiều thứ thực chiến khác nữa. Mọi người cùng đón đọc các bài tiếp theo nhé.",
+  "guide": {
+    "id": 1,
+    "module_id": 1,
+    "difficulty": "Dễ",
+    "read_minutes": 5,
+    "before_reading": {
+      "overview": "Nếu trước đây ở vị trí Video Editor bạn quen nhận brief và dựng video, thì khi bước sang làm UA Marketing bạn đang chuyển lên vai 'người cầm ngân sách và phân phối' — giống như nhà sản xuất quyết định chiếu trailer ở rạp nào và đo xem vé bán có lời không. Bài này vẽ toàn cảnh hệ sinh thái Mobile App để bạn biết tiền chảy đi đâu và vị trí chiến lược của UA.",
+      "key_terms": [
+        "Mobile App Ecosystem",
+        "Developer",
+        "Publisher",
+        "Ad Network",
+        "MMP (Mobile Measurement Partner)",
+        "Platform (Google Play / App Store)",
+        "IAP",
+        "Subscription",
+        "UA (User Acquisition)"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "Cung cấp traffic (Google Ads, Facebook Ads, TikTok Ads)",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Ad Network là các 'hệ thống rạp chiếu' nơi bạn mua traffic",
+        "body": "Hãy tưởng tượng video quảng cáo như một trailer phim: trước đây bạn lo cắt trailer, còn giờ làm UA Marketer bạn quyết định bỏ tiền chiếu ở 'rạp' nào — Google Ads, Facebook Ads, TikTok Ads hay các mạng trong game như AdMob, Unity Ads. Mỗi kênh có tệp khán giả, thuật toán phân phối và định dạng thắng khác nhau (ví dụ hook 3s nhanh gọn trên TikTok Feed khác với quảng cáo toàn màn hình trong game), nên bạn phải chọn kênh phù hợp và brief đúng format cho team editor."
+      },
+      {
+        "anchor_text": "Đo lường hiệu quả ads. Cho publisher biết user đến từ đâu",
+        "label": "Góc nhìn UA Marketer",
+        "title": "MMP là 'YouTube Studio trung lập' thay vì tin báo cáo từng kênh",
+        "body": "Khi bạn chi ngân sách đồng thời trên Facebook, TikTok lẫn Google, nền tảng nào cũng có xu hướng 'nhận công' là user cài app nhờ mình. MMP (AppsFlyer, Adjust, Singular) đứng giữa như camera VAR: ghi nhận chính xác user đến từ campaign/creative nào, giá bao nhiêu và giữ chân được bao lâu. Nhờ MMP, bạn mới có dữ liệu sạch để phân bổ lại ngân sách và feedback chính xác cho team editor bản nào đang thắng."
+      },
+      {
+        "anchor_text": "hiển thị ads, bán hàng trong app (IAP), thu phí cài đặt, hoặc subscription",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Câu hỏi đầu tiên trước khi lập kế hoạch UA: app kiếm tiền kiểu gì?",
+        "body": "IAP (In-App Purchase) là mua lẻ vật phẩm/tính năng trong app, còn Subscription là thu phí định kỳ theo tháng/năm. Là UA Marketer, bạn bắt buộc nắm rõ mô hình kiếm tiền trước khi chọn kênh, đặt KPI và viết brief: app kiếm tiền từ ads thường cần kéo lượng lớn user dễ tiếp cận, còn app Subscription phải nhắm đúng tệp chịu chi và brief creative nhấn mạnh giá trị thật thay vì gây tò mò cho vui."
+      },
+      {
+        "anchor_text": "Nếu chạy ads tốt – có user chất, cost hợp lý, giá trị cao – thì toàn team được hưởng.",
+        "label": "Góc nhìn UA Marketer",
+        "title": "UA nắm ngay khâu quyết định sống còn của cả doanh nghiệp",
+        "body": "Ad Network, MMP hay Google/Apple đều thu phí khá chắc chắn theo lượt hiển thị, lượt cài/event hoặc % giao dịch. Ngược lại, Developer và Publisher chỉ thực sự có lãi khi người làm UA kéo được user chất lượng với chi phí hợp lý. Bạn không chỉ bấm nút setup camp — bạn là người điều phối ngân sách, dữ liệu và định hướng creative để biến tiền quảng cáo thành doanh thu thật."
+      }
+    ],
+    "summary_3": [
+      "Hệ sinh thái Mobile App gồm 6 vai trò chính: Developer (làm app), Publisher (phát hành & tăng trưởng), Ad Network (bán traffic quảng cáo), MMP (đo lường độc lập), Platform (App Store/Google Play) và User (người dùng).",
+      "Platform, Ad Network và MMP thường có nguồn thu ổn định từ phí giao dịch, ngân sách ads hoặc phí đo lường, còn Developer/Publisher sống khỏe hay không phụ thuộc lớn vào hiệu quả UA.",
+      "UA Marketer là mắt xích chìa khóa tạo doanh thu: tối ưu được user chất, cost hợp lý và giá trị cao thì toàn team hưởng lợi; ngược lại app sẽ đốt tiền."
+    ],
+    "ua_marketer_actions": [
+      "Trước khi nhận dự án mới, xác nhận đủ 3 yếu tố nền tảng: app kiếm tiền theo mô hình nào (Ads/IAP/Paid/Subscription), target thị trường nào và dự kiến phân bổ ngân sách vào các Ad Network nào.",
+      "Phối hợp với team Tech/Product kiểm tra quyền truy cập MMP (AppsFlyer, Adjust, Singular...) và đảm bảo tracking ghi nhận đúng nguồn user trước khi chi tiền thật.",
+      "Thống nhất quy ước đặt tên (naming convention) cho campaign, ad group và mã creative với team editor để khi số đổ về MMP bạn dễ dàng đọc và so sánh hiệu suất từng ý tưởng.",
+      "Chuyển hóa mục tiêu doanh thu thành brief rõ ràng (kênh chạy, đối tượng, mô hình kiếm tiền) thay vì chỉ giao editor làm 'một video thật đẹp'."
+    ],
+    "quiz": [
+      {
+        "question": "Trong hệ sinh thái Mobile App, công cụ/bên nào giúp UA Marketer đo lường độc lập để biết user đến từ kênh nào và chi bao nhiêu?",
+        "options": [
+          "Developer (nhà phát triển)",
+          "Platform (Google Play / App Store)",
+          "User (người dùng cuối)",
+          "MMP (Mobile Measurement Partner) như AppsFlyer, Adjust, Singular"
+        ],
+        "answer_index": 3,
+        "explanation": "MMP (Mobile Measurement Partner) đứng giữa đo lường hiệu quả ads độc lập, cho publisher và UA biết nguồn gốc user, chi phí và mức độ gắn bó với app."
+      },
+      {
+        "question": "Google và Apple (Platform) kiếm tiền trong hệ sinh thái Mobile App chủ yếu bằng cách nào theo bài viết?",
+        "options": [
+          "Chạy hộ chiến dịch quảng cáo trên TikTok",
+          "Bán dữ liệu người dùng cho Developer",
+          "Thu một phần trăm doanh thu từ mỗi giao dịch trong app (IAP, subscription)",
+          "Thu phí cố định mỗi khi UA lên chiến dịch mới"
+        ],
+        "answer_index": 2,
+        "explanation": "Vì sở hữu App Store và Google Play, Google/Apple kiểm duyệt, phân phối app và lấy một % doanh thu từ mỗi giao dịch IAP, subscription."
+      },
+      {
+        "question": "Nhận định nào sau đây phản ánh đúng nhất bài toán kiếm tiền của Developer/Publisher?",
+        "options": [
+          "Họ kiếm tiền bằng IAP, ads, subscription hoặc phí cài đặt, nhưng tỉ lệ thành công phụ thuộc rất lớn vào khâu UA",
+          "Cứ viết app xong đăng lên store là chắc chắn có lãi",
+          "Họ luôn là bên kiếm tiền chắc chắn nhất, cao hơn cả Ad Network",
+          "Họ chỉ thu được tiền từ MMP chứ không thu từ user"
+        ],
+        "answer_index": 0,
+        "explanation": "Bài viết nêu rõ tỉ lệ app kiếm được tiền thường không cao vì còn phụ thuộc vào việc khâu UA có kéo được user chất và user có chi tiêu hay không."
+      },
+      {
+        "question": "Vì sao UA Marketer được xem là 'chìa khóa cho revenue' dù không trực tiếp thu tiền từ user?",
+        "options": [
+          "Vì UA tự lập trình tính năng thanh toán trong app",
+          "Vì UA quyết định việc mang về user chất lượng với chi phí hợp lý và giá trị cao cho toàn team",
+          "Vì UA thu phí theo số lượt cài đặt giống MMP",
+          "Vì UA sở hữu các mạng quảng cáo như Google Ads và Unity Ads"
+        ],
+        "answer_index": 1,
+        "explanation": "UA kết nối sản phẩm với người dùng trả tiền; nếu UA chạy tốt (user chất, cost hợp lý, giá trị cao) thì cả team được hưởng, ngược lại app sẽ đốt tiền."
+      }
+    ]
+  }
+}

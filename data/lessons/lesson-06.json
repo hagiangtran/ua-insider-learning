@@ -1,0 +1,133 @@
+{
+  "id": 6,
+  "module_id": 2,
+  "title": "[UA Insider 06] ROAS: Đo hiệu quả UA bằng cách nào?",
+  "slug": "ua-insider-04-roas-o-hieu-qua-ua",
+  "url": "https://longphan28blog.substack.com/p/ua-insider-04-roas-o-hieu-qua-ua",
+  "date": "2025-08-11",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "status": "OK",
+  "wordcount_substack": 703,
+  "wordcount_extracted": 696,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-06-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!So_K!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d13362a-3894-4150-95d9-b950759c8595_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 50114,
+      "error": ""
+    }
+  ],
+  "body_html": "<figure class=\"orig-figure\"><img src=\"assets/images/lesson-06-01.jpg\" alt=\"Hình minh họa bài #06 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!So_K!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d13362a-3894-4150-95d9-b950759c8595_1920x1080.png\"></figure><p>Sau CPI, chỉ số mà người làm UA cần nắm thật rõ – chính là ROAS.</p><p>Ở công ty mình, anh em hay hỏi nhau câu: Hôm nay tiêu 10 về mấy? nó thành thói quen, thành câu cửa miệng của UA với nhau, thực chất là hỏi về ROAS.</p><p><strong>ROAS (Return on Ad Spend)</strong> đơn giản là tỉ lệ doanh thu thu về so với chi phí quảng cáo đã bỏ ra. Nhưng trong UA, hiểu đúng ROAS không hề đơn giản. Nhất là khi dòng tiền đến từ user có thể chậm, nhỏ giọt và không đồng đều. Mỗi thị trường lại có hành vi người dùng rất khác nhau, nên ROAS ở từng nơi cũng lên xuống rất khác, dù bạn đang chạy cùng một app, cùng một creative.</p><div><hr></div><h3>ROAS là gì?</h3><p>Công thức tính: <strong>ROAS = (Revenue / Ad Spend) x 100%</strong></p><p>Ví dụ:</p><ul><li><p>Bạn chạy ads 1.000 USD</p></li><li><p>App thu về 1.500 USD từ những user đó (trong 7 ngày)</p></li><li><p>→ ROAS D7 = (1.500 / 1.000) x 100% = 150%</p></li></ul><p>Chỉ số ROAS thường được đo theo mốc thời gian: D1, D3, D7, D30… tùy app và vòng đời user. Với game hoặc app có in-app purchase, đây là chỉ số sống còn.</p><div><hr></div><h3>Vì sao ROAS quan trọng hơn CPI?</h3><p>ROAS phản ánh kết quả thật. CPI chỉ cho biết bạn bỏ bao nhiêu để có một lượt install, nhưng ROAS cho biết bạn <strong>kiếm lại bao nhiêu từ những install đó</strong>.</p><p>Một chiến dịch có CPI cao nhưng ROAS tốt vẫn là chiến dịch nên scale. Ngược lại, CPI thấp nhưng ROAS âm thì càng đẩy càng lỗ.</p><div><hr></div><h3>ROAS bao nhiêu là tốt?</h3><p>Không có con số cố định. Nhưng thường:</p><ul><li><p>ROAS &gt; 100% → bạn đã hoà vốn hoặc có lãi (tùy theo app có chi phí vận hành hay không)</p></li><li><p>ROAS = 50–80% ở D1 hoặc D3 → có thể scale nếu D30 về hoà vốn</p></li><li><p>ROAS &lt; 30% sau D7 → nên dừng hoặc tối ưu lại</p></li></ul><p>Tuy nhiên, điều quan trọng là <strong>hiểu rõ vòng đời user của app bạn</strong>. Có những app ROAS chỉ cần hoà vốn ở D60 là ổn – miễn là user vẫn còn sử dụng và phát sinh doanh thu.</p><div><hr></div><h3>Những sai lầm hay gặp khi dùng ROAS</h3><ol><li><p><strong>Chỉ nhìn ROAS ngắn hạn (D1, D3)</strong>: với app cần retention dài, đây là cái bẫy.</p></li><li><p><strong>Không phân biệt revenue đến từ đâu</strong>: có khi ROAS cao do user cũ quay lại, không phải từ ad. Ở bên mình, marketer cần tách rất rõ doanh thu từ gói cũ và gói mới rất rõ ràng, từ đó mới có action về UA cho hiệu quả.</p></li><li><p><strong>Dùng sai attribution window</strong>: đổ tiền vào ad nhưng lại set thời gian ghi nhận quá ngắn. Phần này rất hay, mình sẽ dành một phần riêng để nói về chủ đề này.</p></li></ol><p>ROAS phải được đọc trong đúng ngữ cảnh và kết hợp với các chỉ số khác như retention, LTV.</p><div><hr></div><h3>Làm sao để cải thiện ROAS?</h3><p>ROAS không chỉ phụ thuộc vào UA, mà còn là sự kết hợp giữa UA – Product – Monetization:</p><ul><li><p><strong>UA tốt</strong> → chọn đúng người, đúng thời điểm</p></li><li><p><strong>Product tốt</strong> → giữ user ở lại</p></li><li><p><strong>Monetization tốt</strong> → biến user thành doanh thu</p></li></ul><p>Chỉ cần một trong ba yếu tố này yếu, ROAS sẽ thấp. Còn nữa, hãy tập trung tối ưu creative quảng cáo vì nó ảnh hưởng rất lớn đến cả chất lượng user lẫn khả năng kiếm tiền.</p><div><hr></div><h3>Kết lại</h3><p>CPI khiến bạn vui, nhưng ROAS mới quyết định bạn sống được không.</p><p>Để làm UA bền vững, hãy tập trung vào giá trị tạo ra, chứ không chỉ chi phí bỏ ra. ROAS không chỉ là con số – nó là chỉ báo sức khỏe cho toàn bộ chuỗi tăng trưởng.</p><p>Ở bài tiếp theo, chúng ta sẽ bàn về <strong>Retention &amp; LTV</strong> – những chỉ số mình thấy các bạn UA hay bỏ qua, nhưng lại là chìa khóa để biết user có đáng tiền hay không, quyết định scale ads tiếp như thế nào?</p><p>Đón đọc tiếp nhé!</p>",
+  "plain_text": "Sau CPI, chỉ số mà người làm UA cần nắm thật rõ – chính là ROAS. Ở công ty mình, anh em hay hỏi nhau câu: Hôm nay tiêu 10 về mấy? nó thành thói quen, thành câu cửa miệng của UA với nhau, thực chất là hỏi về ROAS. ROAS (Return on Ad Spend) đơn giản là tỉ lệ doanh thu thu về so với chi phí quảng cáo đã bỏ ra. Nhưng trong UA, hiểu đúng ROAS không hề đơn giản. Nhất là khi dòng tiền đến từ user có thể chậm, nhỏ giọt và không đồng đều. Mỗi thị trường lại có hành vi người dùng rất khác nhau, nên ROAS ở từng nơi cũng lên xuống rất khác, dù bạn đang chạy cùng một app, cùng một creative. ROAS là gì? Công thức tính: ROAS = (Revenue / Ad Spend) x 100% Ví dụ: Bạn chạy ads 1.000 USD App thu về 1.500 USD từ những user đó (trong 7 ngày) → ROAS D7 = (1.500 / 1.000) x 100% = 150% Chỉ số ROAS thường được đo theo mốc thời gian: D1, D3, D7, D30… tùy app và vòng đời user. Với game hoặc app có in-app purchase, đây là chỉ số sống còn. Vì sao ROAS quan trọng hơn CPI? ROAS phản ánh kết quả thật. CPI chỉ cho biết bạn bỏ bao nhiêu để có một lượt install, nhưng ROAS cho biết bạn kiếm lại bao nhiêu từ những install đó . Một chiến dịch có CPI cao nhưng ROAS tốt vẫn là chiến dịch nên scale. Ngược lại, CPI thấp nhưng ROAS âm thì càng đẩy càng lỗ. ROAS bao nhiêu là tốt? Không có con số cố định. Nhưng thường: ROAS > 100% → bạn đã hoà vốn hoặc có lãi (tùy theo app có chi phí vận hành hay không) ROAS = 50–80% ở D1 hoặc D3 → có thể scale nếu D30 về hoà vốn ROAS < 30% sau D7 → nên dừng hoặc tối ưu lại Tuy nhiên, điều quan trọng là hiểu rõ vòng đời user của app bạn . Có những app ROAS chỉ cần hoà vốn ở D60 là ổn – miễn là user vẫn còn sử dụng và phát sinh doanh thu. Những sai lầm hay gặp khi dùng ROAS Chỉ nhìn ROAS ngắn hạn (D1, D3) : với app cần retention dài, đây là cái bẫy. Không phân biệt revenue đến từ đâu : có khi ROAS cao do user cũ quay lại, không phải từ ad. Ở bên mình, marketer cần tách rất rõ doanh thu từ gói cũ và gói mới rất rõ ràng, từ đó mới có action về UA cho hiệu quả. Dùng sai attribution window : đổ tiền vào ad nhưng lại set thời gian ghi nhận quá ngắn. Phần này rất hay, mình sẽ dành một phần riêng để nói về chủ đề này. ROAS phải được đọc trong đúng ngữ cảnh và kết hợp với các chỉ số khác như retention, LTV. Làm sao để cải thiện ROAS? ROAS không chỉ phụ thuộc vào UA, mà còn là sự kết hợp giữa UA – Product – Monetization: UA tốt → chọn đúng người, đúng thời điểm Product tốt → giữ user ở lại Monetization tốt → biến user thành doanh thu Chỉ cần một trong ba yếu tố này yếu, ROAS sẽ thấp. Còn nữa, hãy tập trung tối ưu creative quảng cáo vì nó ảnh hưởng rất lớn đến cả chất lượng user lẫn khả năng kiếm tiền. Kết lại CPI khiến bạn vui, nhưng ROAS mới quyết định bạn sống được không. Để làm UA bền vững, hãy tập trung vào giá trị tạo ra, chứ không chỉ chi phí bỏ ra. ROAS không chỉ là con số – nó là chỉ báo sức khỏe cho toàn bộ chuỗi tăng trưởng. Ở bài tiếp theo, chúng ta sẽ bàn về Retention & LTV – những chỉ số mình thấy các bạn UA hay bỏ qua, nhưng lại là chìa khóa để biết user có đáng tiền hay không, quyết định scale ads tiếp như thế nào? Đón đọc tiếp nhé!",
+  "guide": {
+    "id": 6,
+    "module_id": 2,
+    "difficulty": "Trung bình",
+    "read_minutes": 6,
+    "before_reading": {
+      "overview": "Nếu CPI trả lời câu hỏi 'chi phí mua 1 lượt tải có rẻ không?', thì ROAS là thước đo sinh tử mà sếp và CFO hỏi UA Marketer mỗi tuần: 'chi 10 đồng ngân sách thì thu về được mấy đồng?'. Giống như khi làm kênh YouTube chuyên nghiệp bạn nhìn doanh thu ròng thay vì chỉ đếm view, nắm vững ROAS giúp bạn tự tin quyết định scale, giữ nguyên hay tắt chiến dịch.",
+      "key_terms": [
+        "ROAS (Return on Ad Spend)",
+        "Revenue",
+        "Ad Spend",
+        "ROAS D1 / D3 / D7 / D30 / D60",
+        "Attribution Window",
+        "Scale"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "ROAS = (Revenue / Ad Spend) x 100%",
+        "label": "Góc nhìn UA Marketer",
+        "title": "La bàn cầm ngân sách: 'hôm nay tiêu 10 về mấy?'",
+        "body": "ROAS là chỉ số trực tiếp trả lời tiền quảng cáo của bạn đang đẻ ra tiền hay đang bốc hơi. Khi chi 1.000 USD cho một nhóm user và thu về 1.500 USD trong 7 ngày đầu, bạn có ROAS D7 = 150% ('tiêu 10 về 15') — đây là tín hiệu rõ ràng để cân nhắc tăng ngân sách và mở rộng các góc creative đang thắng.",
+        "formula": {
+          "expression": "ROAS = (Revenue / Ad Spend) × 100%",
+          "meaning": "Revenue: Doanh thu cộng dồn thu về từ nhóm user đó. Ad Spend: Tổng chi phí quảng cáo đã bỏ ra. Các hậu tố D1, D3, D7, D30 chỉ doanh thu tính đến ngày thứ 1, 3, 7, 30 kể từ khi user cài app.",
+          "example": "Ad Spend = 1.000 USD → trong 7 ngày nhóm user đó tạo Revenue = 1.500 USD → ROAS D7 = (1.500 / 1.000) × 100% = 150%.",
+          "benchmark": "Ngưỡng hành động tham khảo từ bài viết: ROAS > 100% thường đã hòa vốn chi phí ads hoặc có lãi (tùy chi phí vận hành khác); ROAS D1/D3 đạt 50–80% vẫn có thể scale nếu cohort dự kiến hòa vốn ở D30; ROAS < 30% sau D7 là lúc UA Marketer nên dừng hoặc tối ưu lại."
+        }
+      },
+      {
+        "anchor_text": "Có những app ROAS chỉ cần hoà vốn ở D60 là ổn",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Đừng tắt nhầm campaign ngon chỉ vì ngày 1 chưa về 100%",
+        "body": "Mỗi sản phẩm có một chu kỳ thu hồi vốn (payback window) khác nhau — cũng giống như video YouTube dài dạng evergreen có lượng view và doanh thu tích lũy dần theo nhiều tuần thay vì nổ hết trong giờ đầu tiên. Có app thu nhanh ở D1/D3, nhưng app Subscription hay game mid-core có thể hòa vốn ở D30–D60 vẫn cực kỳ khỏe. Trước khi set rule tắt camp, hãy thống nhất mốc ngày hòa vốn và dòng tiền với Lead/Tài chính."
+      },
+      {
+        "anchor_text": "Dùng sai attribution window",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Kiểm tra 'thời gian ghi nhận công' trước khi kết tội một kênh hay creative",
+        "body": "Attribution window quy định nếu user xem quảng cáo hôm nay rồi vài ngày sau mới cài/mua gói thì có còn ghi nhận doanh thu đó cho chiến dịch hay không. Nếu bạn cấu hình cửa sổ quá ngắn trên MMP hoặc Ad Network, những kênh/creative tạo nhận thức tốt nhưng user ra quyết định chậm sẽ bị báo ROAS thấp oan — dẫn tới cắt nhầm nguồn traffic đang sinh lời."
+      },
+      {
+        "anchor_text": "hãy tập trung tối ưu creative quảng cáo vì nó ảnh hưởng rất lớn đến cả chất lượng user lẫn khả năng kiếm tiền",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Chẩn đoán ROAS yếu bằng tam giác UA – Product – Monetization",
+        "body": "ROAS không phải trách nhiệm của riêng thao tác bấm bid trên trình quảng cáo: nó cần cả 3 chân kiềng UA (đúng tệp), Product (giữ chân tốt) và Monetization (chuyển đổi ra tiền). Khi ROAS tụt, đừng vội đổi target liên tục — hãy kiểm tra xem điểm yếu nằm ở khâu nào, đồng thời ưu tiên tối ưu creative qua việc viết brief chất lượng cho team editor vì creative tác động thẳng tới chất lượng user ngay đầu phễu."
+      }
+    ],
+    "summary_3": [
+      "ROAS (Return on Ad Spend) đo tỷ lệ doanh thu thu về trên chi phí quảng cáo: ROAS = (Revenue / Ad Spend) × 100%, luôn đọc theo mốc cohort D1, D3, D7, D30...",
+      "ROAS quyết định hiệu quả thật tốt hơn CPI: chiến dịch CPI cao nhưng ROAS đạt mục tiêu vẫn xứng đáng scale, còn CPI thấp nhưng ROAS âm thì càng tăng ngân sách càng lỗ.",
+      "Tránh 3 sai lầm kinh điển (chỉ nhìn D1/D3 quá ngắn hạn, gộp lẫn doanh thu user cũ và user mới, dùng sai attribution window) và nhìn ROAS trong tam giác UA – Product – Monetization cùng chất lượng creative."
+    ],
+    "ua_marketer_actions": [
+      "Xác nhận rõ mục tiêu ROAS hòa vốn và payback window của sản phẩm (D7, D30 hay D60) trước khi xây bộ rule tắt/giữ/scale ngân sách.",
+      "Kiểm tra cấu hình attribution window trên MMP và đảm bảo báo cáo đã tách bạch cohort user mới từ từng chiến dịch, không bị trộn doanh thu user cũ quay lại.",
+      "Khi phát hiện concept creative đạt ROAS tốt, chủ động lập kế hoạch scale ngân sách song song với việc brief team editor sản xuất nhanh biến thể (hook, pacing, CTA, text) để tránh mỏi creative.",
+      "Mỗi khi ROAS xuống dưới ngưỡng kỳ vọng (ví dụ < 30% sau D7), rà soát đủ 3 trục: targeting/creative (UA), retention/onboarding (Product) và tỷ lệ chuyển đổi/eCPM (Monetization) thay vì chỉ chỉnh bid mù quáng."
+    ],
+    "quiz": [
+      {
+        "question": "Một chiến dịch chi 1.000 USD chạy quảng cáo và thu về 1.500 USD trong 7 ngày đầu. ROAS D7 bằng bao nhiêu?",
+        "options": [
+          "67%",
+          "100%",
+          "250%",
+          "150%"
+        ],
+        "answer_index": 3,
+        "explanation": "Theo công thức trong bài: ROAS = (Revenue / Ad Spend) × 100% = (1.500 / 1.000) × 100% = 150%."
+      },
+      {
+        "question": "Theo gợi ý tham khảo trong bài, tình huống nào UA Marketer thường nên dừng hoặc tối ưu lại chiến dịch?",
+        "options": [
+          "Khi ROAS D7 > 100%",
+          "Khi ROAS < 30% sau D7",
+          "Khi ROAS D1 đạt 70% và dự kiến D30 hòa vốn",
+          "Khi CPI cao hơn 0.1 USD dù ROAS đạt 150%"
+        ],
+        "answer_index": 1,
+        "explanation": "Bài viết nêu mốc tham khảo: ROAS < 30% sau D7 nên dừng hoặc tối ưu lại; còn ROAS 50–80% ở D1/D3 vẫn có thể scale nếu D30 hòa vốn."
+      },
+      {
+        "question": "Đâu KHÔNG phải là sai lầm hay gặp khi đọc ROAS được liệt kê trong bài viết?",
+        "options": [
+          "Chỉ nhìn ROAS ngắn hạn (D1, D3) với app cần retention dài",
+          "Không phân biệt doanh thu từ user cũ quay lại hay từ quảng cáo mới",
+          "Kết hợp đọc ROAS cùng retention và LTV trong đúng ngữ cảnh",
+          "Dùng sai attribution window (set thời gian ghi nhận quá ngắn)"
+        ],
+        "answer_index": 2,
+        "explanation": "Đọc ROAS trong đúng ngữ cảnh và kết hợp cùng retention, LTV chính là cách làm đúng của UA Marketer."
+      },
+      {
+        "question": "Ba yếu tố nào cùng quyết định việc cải thiện ROAS?",
+        "options": [
+          "UA – Product – Monetization (cùng việc tối ưu creative quảng cáo)",
+          "Logo – Font chữ – Nhạc nền",
+          "Server – Domain – Email marketing",
+          "Livestream – KOL – Bình luận"
+        ],
+        "answer_index": 0,
+        "explanation": "Bài viết khẳng định ROAS là sự kết hợp giữa UA tốt, Product tốt và Monetization tốt; đồng thời nhấn mạnh tối ưu creative quảng cáo ảnh hưởng lớn đến chất lượng user và doanh thu."
+      }
+    ]
+  }
+}

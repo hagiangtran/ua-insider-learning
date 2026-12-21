@@ -1,0 +1,67 @@
+{
+  "id": 2,
+  "title": "[UA Insider #02] User Acquisition: Nghề đốt tiền, thật không?",
+  "slug": "ua-insider-02-user-acquisition-nghe",
+  "url": "https://longphan28blog.substack.com/p/ua-insider-02-user-acquisition-nghe",
+  "date": "2025-07-22",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "audience": "everyone",
+  "status": "OK",
+  "wordcount_substack": 846,
+  "wordcount_extracted": 848,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-02-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!EdQF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d1806da-8b44-48f2-ac94-9060f9619dee_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 51985,
+      "error": ""
+    },
+    {
+      "index": 2,
+      "local_path": "assets/images/lesson-02-02.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!rfhn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09ad5f87-dc78-4e57-a64a-06ae6d0c3d39_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 92582,
+      "error": ""
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/lesson-02-03.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!RE0q!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc874b591-bc25-4b40-8ec1-42ab9199011c_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 83660,
+      "error": ""
+    },
+    {
+      "index": 4,
+      "local_path": "assets/images/lesson-02-04.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!40lT!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab90e93c-5e73-4814-9f90-6733b40cc1a2_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 102975,
+      "error": ""
+    },
+    {
+      "index": 5,
+      "local_path": "assets/images/lesson-02-05.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!HCUP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F82cfc76d-2015-4b78-b0bc-8c090f11d0a0_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 94555,
+      "error": ""
+    }
+  ],
+  "body_html": "<figure class=\"orig-figure\"><img src=\"assets/images/lesson-02-01.jpg\" alt=\"Hình minh họa bài #02 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!EdQF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d1806da-8b44-48f2-ac94-9060f9619dee_1920x1080.png\"></figure><p>Nhiều người hay đùa mình rằng nghề này \"đốt tiền ác nhỉ\". Và đúng là tiền được đốt thật – mỗi ngày, mỗi giờ, mỗi chiến dịch. Nhưng nếu chỉ nhìn như vậy thì sẽ rất dễ hiểu sai bản chất.</p><p>Làm UA không chỉ là chạy quảng cáo, setup chiến dịch, tối ưu CPI. Đây là công việc nằm ở trung tâm của mọi quyết định liên quan đến tăng trưởng app. Nó đòi hỏi một sự pha trộn giữa dữ liệu, trực giác, khả năng giao tiếp và cả tư duy sản phẩm.</p><h2>UA là gì? Làm sao để kéo người dùng về app?</h2><p>UA – viết tắt của User Acquisition – là cách gọi cho việc thu hút người dùng mới cho ứng dụng. Nói dễ hiểu thì đây là công việc tìm cách làm sao để người ta biết tới app, cài về và bắt đầu sử dụng.</p><p>Nghe thì đơn giản, nhưng đằng sau là cả một chuỗi công việc: từ chạy quảng cáo, tối ưu gian hàng trên store (ASO), tham gia sản xuất creative thu hút người dùng, phân tích nhóm người dùng nào đang mang lại hiệu quả.</p><p>Tóm lại, UA là cách để đưa những người dùng đúng – tức là có khả năng sử dụng và mang lại giá trị cho app – vào đúng thời điểm, qua các kênh phù hợp với chi phí hợp lý.</p><p>Bao gồm:</p><ul><li><p>Chạy quảng cáo trả tiền: Facebook, Google, TikTok, Unity...</p></li><li><p>Tối ưu ASO để tăng install organic</p></li><li><p>Cross-promotion, chương trình giới thiệu bạn bè, hợp tác KOL...</p></li><li><p>Retargeting user cũ hoặc chưa convert</p></li></ul><p>Nhưng phổ biến nhất vẫn là paid ads. Và paid ads là nơi tiền được chi – rất nhiều tiền – nên UA là vai trò cực kỳ nhạy cảm và sống còn với app.</p><div><hr></div><h3>Mục tiêu thật sự của UA không phải là install</h3><p>Nghe nghịch lý, nhưng đúng: <strong>UA không chỉ để có lượt cài</strong>.</p><p>Bạn có thể mua được install 0.2 USD, nhưng nếu user đó không:</p><ul><li><p>Mở app lần 2</p></li><li><p>Đăng ký, nạp tiền, xem quảng cáo</p></li><li><p>Quay lại trong 7 ngày</p></li></ul><p>... thì app vẫn lỗ.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-02-02.jpg\" alt=\"Hình minh họa bài #02 (2)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!rfhn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09ad5f87-dc78-4e57-a64a-06ae6d0c3d39_1376x768.jpeg\"></figure><p>Làm UA tức là bạn đang mở ra một dòng user. Dòng đó chỉ có giá trị nếu:</p><ul><li><p>Cost per user rẻ hợp lý</p></li><li><p>User active, có retention</p></li><li><p>User đem lại revenue hoặc signal tích cực cho app</p></li></ul><div><hr></div><h3>Chạy theo CPI hay tối ưu ROAS?</h3><p>Người mới hay hỏi: “CPI bao nhiêu là hợp lý?” Nhưng câu hỏi đúng nên là: “User đem về bao nhiêu tiền?”</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-02-03.jpg\" alt=\"Hình minh họa bài #02 (3)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!RE0q!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc874b591-bc25-4b40-8ec1-42ab9199011c_1376x768.jpeg\"></figure><p>Ví dụ:</p><ul><li><p>App A: kiếm được 2 USD/user → CPI 1.5 USD vẫn ngon</p></li><li><p>App B: kiếm 0.3 USD/user → CPI 0.2 USD vẫn lỗ</p></li></ul><p>UA không chỉ là tối ưu chi phí, mà là <strong>cân bằng giữa chi phí và giá trị</strong>. Đó là lúc ROAS (Return on Ad Spend) xuất hiện:</p><ul><li><p>Chi 500 USD → thu về 1000 USD → ROAS = 200%</p></li><li><p>Có team đặt ngưỡng ROAS break-even, có team nhìn ROAS D3, D7, D30, D45 …</p></li></ul><p>Làm UA tốt là hiểu khi nào CPI quan trọng, khi nào ROAS mới là thứ sống còn.</p><div><hr></div><h3>UA không chỉ là media buying</h3><p>Nhiều bạn mới làm UA chăm chăm vào chọn kênh, setup target, test ad. Đúng – nhưng chưa đủ.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-02-04.jpg\" alt=\"Hình minh họa bài #02 (4)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!40lT!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab90e93c-5e73-4814-9f90-6733b40cc1a2_1376x768.jpeg\"></figure><p>UA là người kết nối giữa marketing – sản phẩm – tech. Một số việc UA phải làm:</p><ul><li><p>Gợi ý chỉnh onboarding để user không drop ở bước 1</p></li><li><p>Test nhiều bộ creative, phối hợp với team thiết kế</p></li><li><p>Feedback lại cho dev khi phát hiện user out ở một màn cụ thể</p></li><li><p>Làm việc với MMP để tracking event chuẩn từng channel</p></li><li><p>Theo dõi retention và phân tích cohort theo từng batch user</p></li></ul><p>Chạy ads là một phần. Tối ưu toàn bộ funnel mới là việc khó và cần kinh nghiệm.</p><div><hr></div><h3>Những chỉ số căn bản người làm UA phải hiểu</h3><ul><li><p><strong>CPI (Cost per Install)</strong></p></li><li><p><strong>ROAS (Return on Ad Spend)</strong></p></li><li><p><strong>LTV (Lifetime Value)</strong></p></li><li><p><strong>Retention (D1, D7, D30...)</strong></p></li></ul><figure class=\"orig-figure\"><img src=\"assets/images/lesson-02-05.jpg\" alt=\"Hình minh họa bài #02 (5)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!HCUP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F82cfc76d-2015-4b78-b0bc-8c090f11d0a0_1376x768.jpeg\"></figure><p>Những chỉ số này không chỉ để báo cáo, mà giúp bạn:</p><ul><li><p>Biết khi nào nên scale chiến dịch</p></li><li><p>Dừng kênh đốt tiền sớm</p></li><li><p>Đề xuất với product team thay đổi flow, UI</p></li><li><p>Đàm phán với creative team trên cùng một ngôn ngữ</p></li></ul><div><hr></div><h3>Kết lại</h3><p>User Acquisition là nghề ở giữa 3 chữ: <strong>data – creative – chiến lược</strong>. Không đơn thuần là \"đốt tiền\", mà là người giữ nhịp sống cho app: đưa user phù hợp vào đúng thời điểm với chi phí hiệu quả.</p><p>Ngành này không dễ, nhưng càng làm càng thấy thú vị. Và càng hiểu bản chất UA, bạn sẽ càng thấy đây là một trong những vai trò đáng học nhất trong ngành mobile.</p><p>Nếu bạn đang làm UA hoặc mới bước vào nghề, rất mong được nghe thêm góc nhìn của bạn dưới bài viết này.</p><p>Chuỗi #UAInsider sẽ tiếp tục với các bài viết về CPI, ROAS, LTV, retention, SKAN và nhiều thứ thực chiến khác nữa.</p><p>Mọi người cùng đón đọc các bài tiếp theo nhé.</p><div><hr></div>",
+  "plain_text": "Nhiều người hay đùa mình rằng nghề này \"đốt tiền ác nhỉ\". Và đúng là tiền được đốt thật – mỗi ngày, mỗi giờ, mỗi chiến dịch. Nhưng nếu chỉ nhìn như vậy thì sẽ rất dễ hiểu sai bản chất. Làm UA không chỉ là chạy quảng cáo, setup chiến dịch, tối ưu CPI. Đây là công việc nằm ở trung tâm của mọi quyết định liên quan đến tăng trưởng app. Nó đòi hỏi một sự pha trộn giữa dữ liệu, trực giác, khả năng giao tiếp và cả tư duy sản phẩm. UA là gì? Làm sao để kéo người dùng về app? UA – viết tắt của User Acquisition – là cách gọi cho việc thu hút người dùng mới cho ứng dụng. Nói dễ hiểu thì đây là công việc tìm cách làm sao để người ta biết tới app, cài về và bắt đầu sử dụng. Nghe thì đơn giản, nhưng đằng sau là cả một chuỗi công việc: từ chạy quảng cáo, tối ưu gian hàng trên store (ASO), tham gia sản xuất creative thu hút người dùng, phân tích nhóm người dùng nào đang mang lại hiệu quả. Tóm lại, UA là cách để đưa những người dùng đúng – tức là có khả năng sử dụng và mang lại giá trị cho app – vào đúng thời điểm, qua các kênh phù hợp với chi phí hợp lý. Bao gồm: Chạy quảng cáo trả tiền: Facebook, Google, TikTok, Unity... Tối ưu ASO để tăng install organic Cross-promotion, chương trình giới thiệu bạn bè, hợp tác KOL... Retargeting user cũ hoặc chưa convert Nhưng phổ biến nhất vẫn là paid ads. Và paid ads là nơi tiền được chi – rất nhiều tiền – nên UA là vai trò cực kỳ nhạy cảm và sống còn với app. Mục tiêu thật sự của UA không phải là install Nghe nghịch lý, nhưng đúng: UA không chỉ để có lượt cài . Bạn có thể mua được install 0.2 USD, nhưng nếu user đó không: Mở app lần 2 Đăng ký, nạp tiền, xem quảng cáo Quay lại trong 7 ngày ... thì app vẫn lỗ. Làm UA tức là bạn đang mở ra một dòng user. Dòng đó chỉ có giá trị nếu: Cost per user rẻ hợp lý User active, có retention User đem lại revenue hoặc signal tích cực cho app Chạy theo CPI hay tối ưu ROAS? Người mới hay hỏi: “CPI bao nhiêu là hợp lý?” Nhưng câu hỏi đúng nên là: “User đem về bao nhiêu tiền?” Ví dụ: App A: kiếm được 2 USD/user → CPI 1.5 USD vẫn ngon App B: kiếm 0.3 USD/user → CPI 0.2 USD vẫn lỗ UA không chỉ là tối ưu chi phí, mà là cân bằng giữa chi phí và giá trị . Đó là lúc ROAS (Return on Ad Spend) xuất hiện: Chi 500 USD → thu về 1000 USD → ROAS = 200% Có team đặt ngưỡng ROAS break-even, có team nhìn ROAS D3, D7, D30, D45 … Làm UA tốt là hiểu khi nào CPI quan trọng, khi nào ROAS mới là thứ sống còn. UA không chỉ là media buying Nhiều bạn mới làm UA chăm chăm vào chọn kênh, setup target, test ad. Đúng – nhưng chưa đủ. UA là người kết nối giữa marketing – sản phẩm – tech. Một số việc UA phải làm: Gợi ý chỉnh onboarding để user không drop ở bước 1 Test nhiều bộ creative, phối hợp với team thiết kế Feedback lại cho dev khi phát hiện user out ở một màn cụ thể Làm việc với MMP để tracking event chuẩn từng channel Theo dõi retention và phân tích cohort theo từng batch user Chạy ads là một phần. Tối ưu toàn bộ funnel mới là việc khó và cần kinh nghiệm. Những chỉ số căn bản người làm UA phải hiểu CPI (Cost per Install) ROAS (Return on Ad Spend) LTV (Lifetime Value) Retention (D1, D7, D30...) Những chỉ số này không chỉ để báo cáo, mà giúp bạn: Biết khi nào nên scale chiến dịch Dừng kênh đốt tiền sớm Đề xuất với product team thay đổi flow, UI Đàm phán với creative team trên cùng một ngôn ngữ Kết lại User Acquisition là nghề ở giữa 3 chữ: data – creative – chiến lược . Không đơn thuần là \"đốt tiền\", mà là người giữ nhịp sống cho app: đưa user phù hợp vào đúng thời điểm với chi phí hiệu quả. Ngành này không dễ, nhưng càng làm càng thấy thú vị. Và càng hiểu bản chất UA, bạn sẽ càng thấy đây là một trong những vai trò đáng học nhất trong ngành mobile. Nếu bạn đang làm UA hoặc mới bước vào nghề, rất mong được nghe thêm góc nhìn của bạn dưới bài viết này. Chuỗi #UAInsider sẽ tiếp tục với các bài viết về CPI, ROAS, LTV, retention, SKAN và nhiều thứ thực chiến khác nữa. Mọi người cùng đón đọc các bài tiếp theo nhé."
+}

@@ -1,0 +1,108 @@
+{
+  "id": 9,
+  "module_id": 3,
+  "difficulty": "Trung bình",
+  "read_minutes": 9,
+  "before_reading": {
+    "overview": "Bài viết là bản đồ sống còn giúp UA Marketer vận hành Google Ads (App Campaigns) an toàn, tránh bị từ chối quảng cáo (Ad Disapproved), ăn gậy (Strike) hoặc khóa tài khoản. Nền tảng video/YouTube trước đây giúp bạn hiểu nhanh cơ chế kiểm duyệt tự động của Google; nay ở vai trò UA Marketer, bạn dùng kiến thức này để viết brief chuẩn Policy, duyệt asset đầu vào và xử lý kháng cáo đúng luật.",
+    "key_terms": [
+      "Ad Disapproved (Quảng cáo bị từ chối)",
+      "Strike (Cảnh cáo vi phạm tài khoản)",
+      "Misleading Ad Design / Misrepresentation (Thiết kế dụ click giả)",
+      "Destination Not Working (Link đích lỗi / không crawl được)",
+      "Clickbait / Shocking Content (Giật tít / hình gây sốc)",
+      "Trademark / Copyright (Nhãn hiệu / Bản quyền)",
+      "Unidentified Business (Không rõ tên app/thương hiệu)",
+      "Appeal (Kháng cáo xét duyệt lại)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Phần 2. 4 nhóm Policy chính của Google Ads",
+      "label": "Góc nhìn UA Marketer",
+      "title": "4 nhóm luật Google Ads giống như Luật Cộng đồng + Chuẩn Kiếm tiền trên YouTube",
+      "body": "Google chia chính sách thành 4 nhóm: Nội dung cấm (Prohibited Content), Hành vi cấm (Prohibited Practices), Nội dung giới hạn (Restricted Content — tài chính, rượu, sức khỏe, trẻ em...) và Hình thức/Kỹ thuật (Editorial & Technical). Trong vận hành thực tế, team UA dính lỗi nhiều nhất ở nhóm thứ 4 — toàn những chi tiết nhỏ như ký tự text ad, nút bấm giả, chất lượng asset hay logo lại cực dễ bị bot quét rớt và làm gián đoạn phân phối ngân sách."
+    },
+    {
+      "anchor_text": "1. Misleading Ad Design – Quảng cáo “dụ click”",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Cấm tuyệt đối nút bấm giả hay popup hệ thống giả trong cả brief lẫn khâu duyệt creative",
+      "body": "Đây là lỗi nặng nhất Google soi trong ngành app. Khi brief hoặc duyệt asset từ team editor/designer, UA Marketer phải loại ngay mọi đồ họa giả nút “Download”, “Install”, nút “X” đóng quảng cáo, nút Play giả, cảnh báo pin yếu/virus giả hoặc checkbox IQ test giả. Bạn vẫn được dùng câu kêu gọi hành động dạng text/CTA bình thường như “Download app now” hay “Play Now”, miễn không giả lập giao diện bấm được."
+    },
+    {
+      "anchor_text": "Lỗi hình thức “xàm”",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Soát sạch Headline/Description và text on-screen kiểu spam dấu chấm than, ký tự lạ",
+      "body": "Không chỉ ở video của editor mà cả phần Headline/Description bạn tự nhập trên Google Ads: viết “FREE!!!”, “Download NOW!!??”, dùng ký tự thay chữ (“f1owers”, “fl@wers”, “<3”, “∞”) hoặc viết IN HOA tràn lan đều khiến ad bị reject lặp đi lặp lại. Ngoại lệ hợp lệ gồm tên thương hiệu vốn viết hoa nhất quán trên app & landing page (VD: CAPCUT, SNAPCHAT), cụm số quen thuộc (24/7, Buy 1 Get 1) hoặc từ viết tắt phổ biến (ASAP, USA)."
+    },
+    {
+      "anchor_text": "5. Trademark / Copyright",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Kiểm duyệt bản quyền trước khi upload — và bắt buộc Endcard có đủ nhận diện app!",
+      "body": "Tương tự khâu rà bản quyền trước khi đăng YouTube, UA Marketer phải kiểm tra cả ad text lẫn hình ảnh/video xem có lọt logo, icon hay từ khóa thương hiệu như Gucci, iPhone, TikTok khi chưa có phép không — chủ thương hiệu khiếu nại là ad bay hàng loạt. Ngược lại (mục Unidentified Business ngay dưới), khi duyệt file cuối hãy luôn yêu cầu team editor gắn rõ logo/tên app kèm badge “Available on Google Play / App Store” ở endcard."
+    },
+    {
+      "anchor_text": "Hình ảnh xấu, video lỗi",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Chốt kỹ chất lượng asset trước khi lên camp — tránh đổi thumbnail/độ dài gây re-scan",
+      "body": "Google từ chối ảnh mờ, collage lộn xộn, lộn ngược, GIF, chữ khó đọc và video bị để Private/xóa/chất lượng kém trên YouTube. Mẹo vận hành cực quan trọng cho UA Marketer: kiểm tra kỹ video đã để Public/Unlisted đúng quy định, độ nét, chữ và độ dài TRƯỚC khi đưa vào chiến dịch — vì đổi thumbnail hoặc độ dài sau khi upload sẽ khiến Google coi là asset mới và re-scan duyệt lại từ đầu, làm xáo trộn hiệu suất phân phối."
+    }
+  ],
+  "summary_3": [
+    "90% lỗi Google Ads Policy có thể chặn trước nếu UA Marketer nắm chắc 4 nhóm chính sách (đặc biệt là Editorial & Technical — nơi chiến dịch app hay vướng lỗi nhất).",
+    "Các lỗi thường gặp cần soát ở cả ad text (UA viết) lẫn hình ảnh/video (UA duyệt) gồm: nút bấm/thông báo giả (Misleading Ad Design), spam ký tự/chấm than, clickbait phản cảm, vi phạm trademark/copyright, thiếu endcard nhận diện app và asset mờ/lỗi/Private.",
+    "Nguyên tắc vận hành sống còn: “Đúng thì cãi (Appeal), sai thì sửa/né”. Tuyệt đối không tạo adgroup/campaign mới để lách luật vì 3 Strike trong 90 ngày có nguy cơ khóa tài khoản vĩnh viễn."
+  ],
+  "ua_marketer_actions": [
+    "Đưa checklist Google Ads Policy vào ngay template brief giao team editor/designer: cấm nút Download/Install/X/Play giả, cấm thông báo hệ thống giả, cấm before-after/clickbait phản cảm, bắt buộc có endcard logo app + badge Google Play/App Store.",
+    "Rà soát toàn bộ Headline/Description trước khi bật campaign: loại bỏ dấu chấm than lặp (!!!), ký tự đặc biệt (<3, fl@wers), không viết IN HOA tràn lan trừ tên brand/từ viết tắt hợp lệ, và không chèn tên thương hiệu bên thứ ba không có quyền.",
+    "Trước khi add asset video lên Google Ads, kiểm tra trạng thái video (không để Private/bị xóa), độ nét chữ và thời lượng cuối cùng để tránh phải sửa thumbnail hoặc cắt lại độ dài gây re-scan toàn bộ.",
+    "Thiết lập quy trình xử lý Disapproved theo nguyên tắc “Đúng thì Appeal, sai thì sửa”: ghi nhật ký lỗi Policy theo tài khoản để kiểm soát ngưỡng 3 Strike/90 ngày, tuyệt đối không nhân bản adgroup lách duyệt."
+  ],
+  "quiz": [
+    {
+      "question": "Chi tiết thiết kế nào sau đây VI PHẠM chính sách Misleading Ad Design của Google Ads?",
+      "options": [
+        "Ghi câu text “Play Now” bình thường không mô phỏng nút giao diện",
+        "Chèn nút “Install” hoặc dấu “X” đóng quảng cáo giả để người dùng tưởng bấm được",
+        "Hiện logo app kèm dòng “Available on Google Play” ở cuối video",
+        "Dùng cụm từ viết tắt quen thuộc như “24/7” trong câu giới thiệu"
+      ],
+      "answer_index": 1,
+      "explanation": "Google cấm mọi yếu tố đồ họa khiến người dùng tưởng có thể tương tác nhưng thực tế không được, như nút Download/Install/X giả, popup thông báo giả hoặc nút Play giả."
+    },
+    {
+      "question": "Vì sao UA Marketer không nên đổi thumbnail hoặc chỉnh độ dài video sau khi đã upload lên Google Ads?",
+      "options": [
+        "Vì hệ thống Google Ads sẽ tự động xóa vĩnh viễn kênh YouTube của công ty",
+        "Vì Google sẽ tính phí lưu trữ gấp đôi cho video mới",
+        "Vì hệ thống sẽ coi đó là một asset khác và re-scan (quét duyệt lại) toàn bộ",
+        "Vì video sẽ tự động bị chuyển sang tỷ lệ khung hình 1:1"
+      ],
+      "answer_index": 2,
+      "explanation": "Tip trong mục 7 nêu rõ: đổi thumbnail hoặc độ dài sau khi upload khiến Google Ads coi là asset khác và quét lại từ đầu."
+    },
+    {
+      "question": "Để tránh lỗi “Unidentified Business” (Doanh nghiệp không xác định), UA Marketer nên yêu cầu team editor luôn thêm gì ở khung cuối creative?",
+      "options": [
+        "Logo + tên app kèm “Available on Google Play / App Store”",
+        "Một màn hình trắng tinh để tăng sự tò mò",
+        "Tên và logo của một ứng dụng nổi tiếng khác để người dùng dễ hình dung",
+        "Dòng chữ kêu gọi “Click here to find out”"
+      ],
+      "answer_index": 0,
+      "explanation": "Mục 6 hướng dẫn luôn hiển thị rõ logo + nguồn tải (Google Play / App Store) ở khung cuối creative để xác định rõ sản phẩm quảng bá."
+    },
+    {
+      "question": "Khi quảng cáo bị từ chối vì một lỗi vi phạm rõ ràng, cách xử lý đúng theo nguyên tắc “Đúng thì cãi, sai thì né” là gì?",
+      "options": [
+        "Cố tình nhân bản sang thật nhiều adgroup mới để lọt lưới kiểm duyệt",
+        "Đợi 90 ngày rồi đăng lại đúng file video cũ",
+        "Nhắn thẳng cho đối thủ cạnh tranh để hỏi cách chạy",
+        "Sửa lại đúng creative/text bị lỗi rồi submit lại — tuyệt đối không cố lách luật vì 3 lần Strike trong 90 ngày có thể khóa tài khoản"
+      ],
+      "answer_index": 3,
+      "explanation": "Bài viết cảnh báo việc cố né bằng cách tạo adgroup mới liên tục rất rủi ro suspend tài khoản; Google theo dõi tần suất vi phạm và 3 strike trong 90 ngày có nguy cơ khóa vĩnh viễn."
+    }
+  ]
+}

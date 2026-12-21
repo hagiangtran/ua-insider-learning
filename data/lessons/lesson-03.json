@@ -1,0 +1,149 @@
+{
+  "id": 3,
+  "module_id": 1,
+  "title": "[UA Insider #03] Digital Marketing vs UA Marketing khác gì nhau – Chuyển ngành được không?",
+  "slug": "ua-insider-03-digital-marketing-vs",
+  "url": "https://longphan28blog.substack.com/p/ua-insider-03-digital-marketing-vs",
+  "date": "2025-07-28",
+  "subtitle": "",
+  "author": "Long Phan | UA Insider",
+  "status": "OK",
+  "wordcount_substack": 976,
+  "wordcount_extracted": 950,
+  "images": [
+    {
+      "index": 1,
+      "local_path": "assets/images/lesson-03-01.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!00kq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdfec2b5-8e49-406e-8e2e-9e6fd30b0168_1920x1080.png",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 55756,
+      "error": ""
+    },
+    {
+      "index": 2,
+      "local_path": "assets/images/lesson-03-02.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!8Qs4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F668fe0a5-290d-4db5-bd2b-4384eae12149_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 146832,
+      "error": ""
+    },
+    {
+      "index": 3,
+      "local_path": "assets/images/lesson-03-03.jpg",
+      "orig_url": "https://substackcdn.com/image/fetch/$s_!uxv9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea0e79bf-d715-43f5-8558-2dcc147dbb37_1376x768.jpeg",
+      "alt": "",
+      "caption": "",
+      "downloaded": true,
+      "bytes": 72066,
+      "error": ""
+    }
+  ],
+  "body_html": "<figure class=\"orig-figure\"><img src=\"assets/images/lesson-03-01.jpg\" alt=\"Hình minh họa bài #03 (1)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!00kq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdfec2b5-8e49-406e-8e2e-9e6fd30b0168_1920x1080.png\"></figure><p>Khi tuyển dụng vị trí UA (User Acquisition), mình gặp rất nhiều bạn đến từ background Digital Marketing, làm SEO, Content, chạy Facebook Ads...</p><p>Những bạn này đều đã quen với việc viết content page, web, chỉnh budget ads, tối ưu landing page, … hay nhìn chỉ số CTR, CPC, Mess, Lead. Nhưng khi bước chân sang UA, nhiều bạn vẫn bị ngợp.<br><br>Những tuần đầu đào tạo hay có câu: \"Em quen chạy Inbox, Lead đo khá dễ, nhưng sang UA nhiều chỉ số quá.\" Hay: \"Trước giờ em chỉ chạy Việt Nam, Indo, qua đây chạy Global thấy khác hẳn, đặc biệt là cách đọc chỉ số và cách hành xử theo từng quốc gia, khu vực.\"</p><p>Nếu bạn cũng đang cân nhắc chuyển sang UA, đây là một vài quan sát cá nhân từ góc nhìn tuyển dụng và làm nghề. Hi vọng sẽ giúp bạn bớt bỡ ngỡ khi bước vào ngành, và nếu có thêm góc nhìn nào khác, rất mong được cùng trao đổi để hiểu đúng hơn về UA Marketing.</p><div><hr></div><h4>Giống nhau: Cùng là mang người dùng về</h4><p>Về bản chất, cả Digital Marketing và UA Marketing đều là các hoạt động để đưa người dùng biết đến và sử dụng một sản phẩm, dịch vụ nào đó thông qua quảng cáo, làm nội dung, tối ưu hiển thị, …</p><p>Nếu bạn đã từng chạy quảng cáo Google, Facebook, TikTok, viết content SEO, tối ưu Landing page… thì tư duy nền tảng về hành vi người dùng, thiết lập campaign, hay phân tích chỉ số vẫn rất hữu ích trong ngành UA.</p><p>Tuy nhiên, khi bước sang lĩnh vực UA, bạn sẽ phải \"học lại từ đầu\" khá nhiều thứ, vì môi trường, chỉ số, và cách đo lường rất khác.</p><figure class=\"orig-figure\"><img src=\"assets/images/lesson-03-02.jpg\" alt=\"Hình minh họa bài #03 (2)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!8Qs4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F668fe0a5-290d-4db5-bd2b-4384eae12149_1376x768.jpeg\"></figure><div><hr></div><h4>Khác nhau #1: Mục tiêu khác nhau</h4><p><strong>Digital Marketing:</strong> Thường tập trung vào các chỉ số như inbox, lead, traffic, đơn hàng. Đo hiệu quả thông qua tỷ lệ chuyển đổi trực tiếp.</p><p><strong>UA Marketing:</strong> Tập trung vào install, retention, ROAS, LTV. Không chỉ kéo user về mà còn phải quan tâm đến việc họ có ở lại, có chi tiền, và tạo ra bao nhiêu giá trị trong suốt vòng đời sử dụng app.</p><h4>Khác nhau #2: Môi trường đo lường khác nhau</h4><p><strong>Digital Marketing:</strong> Làm trên nền tảng web nên dễ dàng gắn pixel, cài tag và theo dõi hành vi người dùng từ click đến chuyển đổi.</p><p><strong>UA Marketing:</strong> Làm trên app nên không thể kiểm soát toàn bộ hành trình user (từ click → App Store/Play Store → cài → mở app → sử dụng app → quay lại …). Muốn đo chính xác, phải dùng MMP (AppsFlyer, Adjust...) và hiểu các khái niệm như postback, SKAN, in-app event.</p><h4>Khác nhau #3: Chỉ số khác nhau</h4><p><strong>Digital Marketing:</strong> Quan tâm đến các chỉ số như giá tin nhắn, giá lead, traffic web, CTR, CPM, CPC, CVR, bounce rate...</p><p><strong>UA Marketing:</strong> Làm việc với CPI, CPA, ROAS, LTV, retention, in-app events… Các chỉ số phản ánh giá trị và hành vi sau khi cài đặt, thường đo theo mốc thời gian như D0, D3, D7...</p><h4>Khác nhau #4: Attribution và công cụ đo lường</h4><p><strong>Digital Marketing:</strong> Dễ dàng theo dõi với UTM, pixel, Google Analytics.</p><p><strong>UA Marketing:</strong> Phải làm việc với MMP để xác định chính xác nguồn user, thường dùng tracking link, postback, SKAN. Việc đọc dữ liệu đòi hỏi hiểu sâu về hệ thống đo lường. Đây là phần mình thấy các bạn UA khi mới vào ngành hay loay hoay nhất.</p><h4>Khác nhau #5: Cách test và phân bổ ngân sách</h4><p><strong>Digital Marketing:</strong> Có thể test nhỏ với ngân sách thấp, tập trung vào content, landing page.</p><p><strong>UA Marketing:</strong> Thường test creative, targeting, bid strategy ở quy mô lớn hơn. Ngân sách phải gắn liền với chỉ số cụ thể (CPI mục tiêu, ROAS kỳ vọng, thời gian hoàn vốn). Với UA không chỉ test để ra Install mà cần tối ưu LTV, ROAS về lâu dài.</p><div><hr></div><h4>Muốn chuyển sang UA: Cần thay đổi tư duy gì?</h4><figure class=\"orig-figure\"><img src=\"assets/images/lesson-03-03.jpg\" alt=\"Hình minh họa bài #03 (3)\" loading=\"lazy\" data-orig-src=\"https://substackcdn.com/image/fetch/$s_!uxv9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea0e79bf-d715-43f5-8558-2dcc147dbb37_1376x768.jpeg\"></figure><ul><li><p><strong>Tư duy app-first</strong>: Không còn là tối ưu page view, mà là tối ưu in-app action: open rate, sign-up, purchase...</p></li><li><p><strong>Tư duy số liệu</strong>: Mọi thứ đều phải đo được, từ nguồn user, hành vi đến doanh thu tạo ra. Không có \"cảm tính\", khi team giao tiếp với nhau thường phải có “số”, mọi quyết định dựa trên data.</p></li><li><p><strong>Tư duy vòng đời user</strong>: Không chỉ kéo về, mà còn phải biết họ có quay lại không, có chi tiền không, họ đang làm gì trong ứng dụng.</p></li><li><p><strong>Tư duy phối hợp</strong>: UA không thể làm một mình. Phải làm việc chặt với team Product, Monetization, Data để hiểu rõ hành vi và giá trị user. Việc phối hợp này cũng cần có nhiều kỹ năng, mình sẽ có bài nói chi tiết ở các phần sau.</p></li></ul><div><hr></div><h4>Kết lại</h4><p>Ngành UA Marketing đòi hỏi sự kết hợp giữa tư duy quảng cáo và khả năng phân tích dữ liệu. Nếu bạn từng làm Digital Marketing và đang muốn chuyển ngành, đừng nản nếu thấy khác biệt quá lớn.</p><p>Thật ra, nền tảng của bạn là một lợi thế, chỉ cần học thêm cách đo lường, cách nhìn chỉ số, và cách làm việc với sản phẩm, bạn sẽ bắt kịp rất nhanh.</p><p>Hy vọng bài viết này giúp bạn hiểu rõ hơn về sự khác biệt giữa hai ngành, và nếu có góc nhìn nào khác, hãy cùng trao đổi ở phần bình luận nhé.</p><blockquote><p>Mình sẽ tiếp tục chia sẻ các bài viết trong chuỗi UA Insider, mọi người cùng đón đọc nhé.</p></blockquote>",
+  "plain_text": "Khi tuyển dụng vị trí UA (User Acquisition), mình gặp rất nhiều bạn đến từ background Digital Marketing, làm SEO, Content, chạy Facebook Ads... Những bạn này đều đã quen với việc viết content page, web, chỉnh budget ads, tối ưu landing page, … hay nhìn chỉ số CTR, CPC, Mess, Lead. Nhưng khi bước chân sang UA, nhiều bạn vẫn bị ngợp. Những tuần đầu đào tạo hay có câu: \"Em quen chạy Inbox, Lead đo khá dễ, nhưng sang UA nhiều chỉ số quá.\" Hay: \"Trước giờ em chỉ chạy Việt Nam, Indo, qua đây chạy Global thấy khác hẳn, đặc biệt là cách đọc chỉ số và cách hành xử theo từng quốc gia, khu vực.\" Nếu bạn cũng đang cân nhắc chuyển sang UA, đây là một vài quan sát cá nhân từ góc nhìn tuyển dụng và làm nghề. Hi vọng sẽ giúp bạn bớt bỡ ngỡ khi bước vào ngành, và nếu có thêm góc nhìn nào khác, rất mong được cùng trao đổi để hiểu đúng hơn về UA Marketing. Giống nhau: Cùng là mang người dùng về Về bản chất, cả Digital Marketing và UA Marketing đều là các hoạt động để đưa người dùng biết đến và sử dụng một sản phẩm, dịch vụ nào đó thông qua quảng cáo, làm nội dung, tối ưu hiển thị, … Nếu bạn đã từng chạy quảng cáo Google, Facebook, TikTok, viết content SEO, tối ưu Landing page… thì tư duy nền tảng về hành vi người dùng, thiết lập campaign, hay phân tích chỉ số vẫn rất hữu ích trong ngành UA. Tuy nhiên, khi bước sang lĩnh vực UA, bạn sẽ phải \"học lại từ đầu\" khá nhiều thứ, vì môi trường, chỉ số, và cách đo lường rất khác. Khác nhau #1: Mục tiêu khác nhau Digital Marketing: Thường tập trung vào các chỉ số như inbox, lead, traffic, đơn hàng. Đo hiệu quả thông qua tỷ lệ chuyển đổi trực tiếp. UA Marketing: Tập trung vào install, retention, ROAS, LTV. Không chỉ kéo user về mà còn phải quan tâm đến việc họ có ở lại, có chi tiền, và tạo ra bao nhiêu giá trị trong suốt vòng đời sử dụng app. Khác nhau #2: Môi trường đo lường khác nhau Digital Marketing: Làm trên nền tảng web nên dễ dàng gắn pixel, cài tag và theo dõi hành vi người dùng từ click đến chuyển đổi. UA Marketing: Làm trên app nên không thể kiểm soát toàn bộ hành trình user (từ click → App Store/Play Store → cài → mở app → sử dụng app → quay lại …). Muốn đo chính xác, phải dùng MMP (AppsFlyer, Adjust...) và hiểu các khái niệm như postback, SKAN, in-app event. Khác nhau #3: Chỉ số khác nhau Digital Marketing: Quan tâm đến các chỉ số như giá tin nhắn, giá lead, traffic web, CTR, CPM, CPC, CVR, bounce rate... UA Marketing: Làm việc với CPI, CPA, ROAS, LTV, retention, in-app events… Các chỉ số phản ánh giá trị và hành vi sau khi cài đặt, thường đo theo mốc thời gian như D0, D3, D7... Khác nhau #4: Attribution và công cụ đo lường Digital Marketing: Dễ dàng theo dõi với UTM, pixel, Google Analytics. UA Marketing: Phải làm việc với MMP để xác định chính xác nguồn user, thường dùng tracking link, postback, SKAN. Việc đọc dữ liệu đòi hỏi hiểu sâu về hệ thống đo lường. Đây là phần mình thấy các bạn UA khi mới vào ngành hay loay hoay nhất. Khác nhau #5: Cách test và phân bổ ngân sách Digital Marketing: Có thể test nhỏ với ngân sách thấp, tập trung vào content, landing page. UA Marketing: Thường test creative, targeting, bid strategy ở quy mô lớn hơn. Ngân sách phải gắn liền với chỉ số cụ thể (CPI mục tiêu, ROAS kỳ vọng, thời gian hoàn vốn). Với UA không chỉ test để ra Install mà cần tối ưu LTV, ROAS về lâu dài. Muốn chuyển sang UA: Cần thay đổi tư duy gì? Tư duy app-first : Không còn là tối ưu page view, mà là tối ưu in-app action: open rate, sign-up, purchase... Tư duy số liệu : Mọi thứ đều phải đo được, từ nguồn user, hành vi đến doanh thu tạo ra. Không có \"cảm tính\", khi team giao tiếp với nhau thường phải có “số”, mọi quyết định dựa trên data. Tư duy vòng đời user : Không chỉ kéo về, mà còn phải biết họ có quay lại không, có chi tiền không, họ đang làm gì trong ứng dụng. Tư duy phối hợp : UA không thể làm một mình. Phải làm việc chặt với team Product, Monetization, Data để hiểu rõ hành vi và giá trị user. Việc phối hợp này cũng cần có nhiều kỹ năng, mình sẽ có bài nói chi tiết ở các phần sau. Kết lại Ngành UA Marketing đòi hỏi sự kết hợp giữa tư duy quảng cáo và khả năng phân tích dữ liệu. Nếu bạn từng làm Digital Marketing và đang muốn chuyển ngành, đừng nản nếu thấy khác biệt quá lớn. Thật ra, nền tảng của bạn là một lợi thế, chỉ cần học thêm cách đo lường, cách nhìn chỉ số, và cách làm việc với sản phẩm, bạn sẽ bắt kịp rất nhanh. Hy vọng bài viết này giúp bạn hiểu rõ hơn về sự khác biệt giữa hai ngành, và nếu có góc nhìn nào khác, hãy cùng trao đổi ở phần bình luận nhé. Mình sẽ tiếp tục chia sẻ các bài viết trong chuỗi UA Insider, mọi người cùng đón đọc nhé.",
+  "guide": {
+    "id": 3,
+    "module_id": 1,
+    "difficulty": "Trung bình",
+    "read_minutes": 7,
+    "before_reading": {
+      "overview": "Nếu bạn quen với kiểu đo lường content/YouTube (view, CTR, watch time, like/comment) hoặc Digital Marketing bán hàng qua web/lead, bước sang UA Marketing sẽ cần 'nâng cấp hệ điều hành tư duy'. Bài này bóc tách 5 khác biệt cốt lõi để bạn làm việc tự tin với MMP, dữ liệu cohort và các chiến dịch app-first.",
+      "key_terms": [
+        "Digital Marketing vs UA Marketing",
+        "Pixel / UTM",
+        "Postback",
+        "SKAN",
+        "In-app Event",
+        "Attribution",
+        "D0 / D3 / D7",
+        "Tư duy app-first"
+      ]
+    },
+    "inline_callouts": [
+      {
+        "anchor_text": "Tập trung vào install, retention, ROAS, LTV.",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Từ view/lead sang vòng đời người dùng trong app",
+        "body": "Trên YouTube hay Digital bán lẻ, một lượt click, inbox hoặc đơn hàng gần như khép lại nhiệm vụ quảng cáo. Trong UA Marketing, người dùng bấm cài app mới chỉ là phút mở màn. Là người chịu trách nhiệm ngân sách, bạn phải đo tiếp xem họ có mở app không, có quay lại sau 3–7 ngày không (retention) và tạo ra tổng bao nhiêu doanh thu trong suốt vòng đời (LTV, ROAS)."
+      },
+      {
+        "anchor_text": "không thể kiểm soát toàn bộ hành trình user (từ click → App Store/Play Store → cài → mở app → sử dụng app → quay lại …)",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Ba khái niệm kỹ thuật UA Marketer bắt buộc nắm: in-app event, postback, SKAN",
+        "body": "Trên web, gắn pixel/UTM là lần được hành trình khá trọn vẹn. Trên mobile, user đi qua 'cửa khẩu' App Store/Google Play nên dấu vết đứt đoạn. Vì vậy bạn phải làm việc cùng MMP và Tech để: (1) chọn đúng in-app event quan trọng (mở app, đăng ký, dùng thử, mua gói), (2) kiểm tra postback gửi tín hiệu ngược về Ad Network để thuật toán tối ưu đúng tệp, và (3) hiểu cơ chế quyền riêng tư SKAN của Apple trên iOS để không hoảng hốt khi số liệu iOS có độ trễ hoặc bị gộp."
+      },
+      {
+        "anchor_text": "thường đo theo mốc thời gian như D0, D3, D7...",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Đọc mốc D0, D3, D7 y như đọc retention curve của một video YouTube",
+        "body": "Khi làm YouTube, bạn quen xem còn bao nhiêu % người ở lại ở giây 3, giây 15, phút 1. Trong UA, chữ 'D' là Day kể từ ngày cài app: D0 là ngay trong ngày cài, D3 sau 3 ngày, D7 sau 7 ngày. Nhìn theo cohort ngày giúp bạn quyết định khách quan xem kênh/campaign nào đang kéo user chất lượng gắn bó thật, kênh nào chỉ hút người cài thử rồi xóa."
+      },
+      {
+        "anchor_text": "Mọi thứ đều phải đo được, từ nguồn user, hành vi đến doanh thu tạo ra.",
+        "label": "Góc nhìn UA Marketer",
+        "title": "Quản trị team creative bằng số liệu thay vì cảm tính",
+        "body": "Từng là editor, chắc bạn hiểu cảm giác khó chịu khi nhận feedback kiểu 'em chỉnh lại cho xịn hơn chút'. Giờ đứng ở vai UA Marketer, hãy nói chuyện với team editor bằng số liệu cụ thể: 'Bản A CPI cao hơn 20% nhưng D7 retention gấp đôi bản B — tuần sau mình nhân bản thêm 3 hook từ góc tiếp cận của bản B nhé'. Cách nói chuyện dựa trên data vừa thuyết phục vừa giúp cả team tiến bộ nhanh."
+      }
+    ],
+    "summary_3": [
+      "Digital Marketing và UA giống nhau ở mục tiêu đưa người dùng biết đến sản phẩm, nhưng khác hẳn về môi trường đo lường (web vs app), bộ chỉ số, attribution và nhịp test ngân sách.",
+      "Vì hành trình mobile đứt đoạn qua App Store/Google Play, UA Marketer phải sử dụng MMP và nắm vững tracking link, postback, SKAN, in-app event để đánh giá đúng hiệu quả theo mốc D0, D3, D7...",
+      "4 tư duy cốt lõi để chuyển ngành thành công sang UA là: app-first (tối ưu hành động trong app), data-driven (quyết định bằng số), nhìn vòng đời user (sau install) và phối hợp liên phòng ban (Product, Monetization, Data)."
+    ],
+    "ua_marketer_actions": [
+      "Thiết kế bảng theo dõi KPI theo phễu app-first (Impression → Click → Install → In-app Event → Retention D1/D7 → ROAS/LTV) thay vì chỉ báo cáo lượt xem hay tương tác.",
+      "Làm việc với team Tech/MMP trước khi scale để chắc chắn tracking link, postback sự kiện in-app và thiết lập SKAN (trên iOS) hoạt động chính xác, tránh tối ưu mù.",
+      "Chuẩn hóa cách review và feedback creative với team editor dựa trên dữ liệu thực tế (CPI, retention, ROAS từng bản) thay vì nhận xét thẩm mỹ cảm tính.",
+      "Khi mở rộng sang thị trường Global, nghiên cứu hành vi/ngôn ngữ bản địa và tách riêng báo cáo theo quốc gia để tối ưu ngân sách và brief creative đúng từng vùng."
+    ],
+    "quiz": [
+      {
+        "question": "Điểm giống nhau cốt lõi giữa Digital Marketing và UA Marketing là gì?",
+        "options": [
+          "Cả hai đều là hoạt động đưa người dùng biết đến và sử dụng sản phẩm, dịch vụ",
+          "Cả hai đều chỉ chạy quảng cáo trên website bằng pixel",
+          "Cả hai đều chỉ đo lường bằng giá tin nhắn (Mess) và Lead",
+          "Cả hai đều không cần quan tâm đến hành vi người dùng"
+        ],
+        "answer_index": 0,
+        "explanation": "Về bản chất, cả Digital Marketing và UA Marketing đều nhằm mang người dùng về biết đến và sử dụng sản phẩm qua quảng cáo, nội dung và tối ưu hiển thị."
+      },
+      {
+        "question": "Vì sao UA Marketer KHÔNG thể đo lường user app đơn giản chỉ bằng pixel hay UTM như trên web?",
+        "options": [
+          "Vì người dùng app không bao giờ bấm vào quảng cáo",
+          "Vì Facebook và Google cấm đo lường ứng dụng",
+          "Vì quảng cáo app không có nút kêu gọi hành động",
+          "Vì app có hành trình đứt đoạn qua cửa hàng ứng dụng (click → Store → cài → mở → dùng lại), cần MMP để đo"
+        ],
+        "answer_index": 3,
+        "explanation": "Trên web dễ gắn pixel/tag, còn trên app không kiểm soát trực tiếp toàn bộ hành trình qua App Store/Play Store nên phải dùng MMP kèm tracking link, postback, SKAN."
+      },
+      {
+        "question": "Bộ chỉ số nào đặc trưng cho công việc hằng ngày của UA Marketer hơn là Digital Marketing truyền thống?",
+        "options": [
+          "Bounce rate, traffic web, giá tin nhắn",
+          "Số lượng bài viết SEO mỗi tháng",
+          "CPI, CPA, ROAS, LTV, retention, in-app events (theo mốc D0, D3, D7...)",
+          "Chỉ số lượt thích và bình luận fanpage"
+        ],
+        "answer_index": 2,
+        "explanation": "Digital Marketing thường nhìn giá tin nhắn, lead, bounce rate; còn UA làm việc với CPI, CPA, ROAS, LTV, retention và in-app events theo mốc ngày."
+      },
+      {
+        "question": "Trong 4 thay đổi tư duy khi chuyển sang UA, 'tư duy app-first' nghĩa là gì?",
+        "options": [
+          "Chỉ dùng điện thoại để theo dõi báo cáo quảng cáo",
+          "Tối ưu các hành động diễn ra bên trong app (open rate, sign-up, purchase...) thay vì page view",
+          "Chỉ chạy quảng cáo duy nhất trên App Store",
+          "Luôn đặt logo app kín màn hình quảng cáo"
+        ],
+        "answer_index": 1,
+        "explanation": "Tư duy app-first chuyển trọng tâm từ tối ưu lượt xem trang web (page view) sang hành động thực sự bên trong app như mở app, đăng ký, mua hàng."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 1,
+  "module_id": 1,
+  "difficulty": "Dễ",
+  "read_minutes": 5,
+  "before_reading": {
+    "overview": "Nếu trước đây ở vị trí Video Editor bạn quen nhận brief và dựng video, thì khi bước sang làm UA Marketing bạn đang chuyển lên vai 'người cầm ngân sách và phân phối' — giống như nhà sản xuất quyết định chiếu trailer ở rạp nào và đo xem vé bán có lời không. Bài này vẽ toàn cảnh hệ sinh thái Mobile App để bạn biết tiền chảy đi đâu và vị trí chiến lược của UA.",
+    "key_terms": [
+      "Mobile App Ecosystem",
+      "Developer",
+      "Publisher",
+      "Ad Network",
+      "MMP (Mobile Measurement Partner)",
+      "Platform (Google Play / App Store)",
+      "IAP",
+      "Subscription",
+      "UA (User Acquisition)"
+    ]
+  },
+  "inline_callouts": [
+    {
+      "anchor_text": "Cung cấp traffic (Google Ads, Facebook Ads, TikTok Ads)",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Ad Network là các 'hệ thống rạp chiếu' nơi bạn mua traffic",
+      "body": "Hãy tưởng tượng video quảng cáo như một trailer phim: trước đây bạn lo cắt trailer, còn giờ làm UA Marketer bạn quyết định bỏ tiền chiếu ở 'rạp' nào — Google Ads, Facebook Ads, TikTok Ads hay các mạng trong game như AdMob, Unity Ads. Mỗi kênh có tệp khán giả, thuật toán phân phối và định dạng thắng khác nhau (ví dụ hook 3s nhanh gọn trên TikTok Feed khác với quảng cáo toàn màn hình trong game), nên bạn phải chọn kênh phù hợp và brief đúng format cho team editor."
+    },
+    {
+      "anchor_text": "Đo lường hiệu quả ads. Cho publisher biết user đến từ đâu",
+      "label": "Góc nhìn UA Marketer",
+      "title": "MMP là 'YouTube Studio trung lập' thay vì tin báo cáo từng kênh",
+      "body": "Khi bạn chi ngân sách đồng thời trên Facebook, TikTok lẫn Google, nền tảng nào cũng có xu hướng 'nhận công' là user cài app nhờ mình. MMP (AppsFlyer, Adjust, Singular) đứng giữa như camera VAR: ghi nhận chính xác user đến từ campaign/creative nào, giá bao nhiêu và giữ chân được bao lâu. Nhờ MMP, bạn mới có dữ liệu sạch để phân bổ lại ngân sách và feedback chính xác cho team editor bản nào đang thắng."
+    },
+    {
+      "anchor_text": "hiển thị ads, bán hàng trong app (IAP), thu phí cài đặt, hoặc subscription",
+      "label": "Góc nhìn UA Marketer",
+      "title": "Câu hỏi đầu tiên trước khi lập kế hoạch UA: app kiếm tiền kiểu gì?",
+      "body": "IAP (In-App Purchase) là mua lẻ vật phẩm/tính năng trong app, còn Subscription là thu phí định kỳ theo tháng/năm. Là UA Marketer, bạn bắt buộc nắm rõ mô hình kiếm tiền trước khi chọn kênh, đặt KPI và viết brief: app kiếm tiền từ ads thường cần kéo lượng lớn user dễ tiếp cận, còn app Subscription phải nhắm đúng tệp chịu chi và brief creative nhấn mạnh giá trị thật thay vì gây tò mò cho vui."
+    },
+    {
+      "anchor_text": "Nếu chạy ads tốt – có user chất, cost hợp lý, giá trị cao – thì toàn team được hưởng.",
+      "label": "Góc nhìn UA Marketer",
+      "title": "UA nắm ngay khâu quyết định sống còn của cả doanh nghiệp",
+      "body": "Ad Network, MMP hay Google/Apple đều thu phí khá chắc chắn theo lượt hiển thị, lượt cài/event hoặc % giao dịch. Ngược lại, Developer và Publisher chỉ thực sự có lãi khi người làm UA kéo được user chất lượng với chi phí hợp lý. Bạn không chỉ bấm nút setup camp — bạn là người điều phối ngân sách, dữ liệu và định hướng creative để biến tiền quảng cáo thành doanh thu thật."
+    }
+  ],
+  "summary_3": [
+    "Hệ sinh thái Mobile App gồm 6 vai trò chính: Developer (làm app), Publisher (phát hành & tăng trưởng), Ad Network (bán traffic quảng cáo), MMP (đo lường độc lập), Platform (App Store/Google Play) và User (người dùng).",
+    "Platform, Ad Network và MMP thường có nguồn thu ổn định từ phí giao dịch, ngân sách ads hoặc phí đo lường, còn Developer/Publisher sống khỏe hay không phụ thuộc lớn vào hiệu quả UA.",
+    "UA Marketer là mắt xích chìa khóa tạo doanh thu: tối ưu được user chất, cost hợp lý và giá trị cao thì toàn team hưởng lợi; ngược lại app sẽ đốt tiền."
+  ],
+  "ua_marketer_actions": [
+    "Trước khi nhận dự án mới, xác nhận đủ 3 yếu tố nền tảng: app kiếm tiền theo mô hình nào (Ads/IAP/Paid/Subscription), target thị trường nào và dự kiến phân bổ ngân sách vào các Ad Network nào.",
+    "Phối hợp với team Tech/Product kiểm tra quyền truy cập MMP (AppsFlyer, Adjust, Singular...) và đảm bảo tracking ghi nhận đúng nguồn user trước khi chi tiền thật.",
+    "Thống nhất quy ước đặt tên (naming convention) cho campaign, ad group và mã creative với team editor để khi số đổ về MMP bạn dễ dàng đọc và so sánh hiệu suất từng ý tưởng.",
+    "Chuyển hóa mục tiêu doanh thu thành brief rõ ràng (kênh chạy, đối tượng, mô hình kiếm tiền) thay vì chỉ giao editor làm 'một video thật đẹp'."
+  ],
+  "quiz": [
+    {
+      "question": "Trong hệ sinh thái Mobile App, công cụ/bên nào giúp UA Marketer đo lường độc lập để biết user đến từ kênh nào và chi bao nhiêu?",
+      "options": [
+        "Developer (nhà phát triển)",
+        "Platform (Google Play / App Store)",
+        "User (người dùng cuối)",
+        "MMP (Mobile Measurement Partner) như AppsFlyer, Adjust, Singular"
+      ],
+      "answer_index": 3,
+      "explanation": "MMP (Mobile Measurement Partner) đứng giữa đo lường hiệu quả ads độc lập, cho publisher và UA biết nguồn gốc user, chi phí và mức độ gắn bó với app."
+    },
+    {
+      "question": "Google và Apple (Platform) kiếm tiền trong hệ sinh thái Mobile App chủ yếu bằng cách nào theo bài viết?",
+      "options": [
+        "Chạy hộ chiến dịch quảng cáo trên TikTok",
+        "Bán dữ liệu người dùng cho Developer",
+        "Thu một phần trăm doanh thu từ mỗi giao dịch trong app (IAP, subscription)",
+        "Thu phí cố định mỗi khi UA lên chiến dịch mới"
+      ],
+      "answer_index": 2,
+      "explanation": "Vì sở hữu App Store và Google Play, Google/Apple kiểm duyệt, phân phối app và lấy một % doanh thu từ mỗi giao dịch IAP, subscription."
+    },
+    {
+      "question": "Nhận định nào sau đây phản ánh đúng nhất bài toán kiếm tiền của Developer/Publisher?",
+      "options": [
+        "Họ kiếm tiền bằng IAP, ads, subscription hoặc phí cài đặt, nhưng tỉ lệ thành công phụ thuộc rất lớn vào khâu UA",
+        "Cứ viết app xong đăng lên store là chắc chắn có lãi",
+        "Họ luôn là bên kiếm tiền chắc chắn nhất, cao hơn cả Ad Network",
+        "Họ chỉ thu được tiền từ MMP chứ không thu từ user"
+      ],
+      "answer_index": 0,
+      "explanation": "Bài viết nêu rõ tỉ lệ app kiếm được tiền thường không cao vì còn phụ thuộc vào việc khâu UA có kéo được user chất và user có chi tiêu hay không."
+    },
+    {
+      "question": "Vì sao UA Marketer được xem là 'chìa khóa cho revenue' dù không trực tiếp thu tiền từ user?",
+      "options": [
+        "Vì UA tự lập trình tính năng thanh toán trong app",
+        "Vì UA quyết định việc mang về user chất lượng với chi phí hợp lý và giá trị cao cho toàn team",
+        "Vì UA thu phí theo số lượt cài đặt giống MMP",
+        "Vì UA sở hữu các mạng quảng cáo như Google Ads và Unity Ads"
+      ],
+      "answer_index": 1,
+      "explanation": "UA kết nối sản phẩm với người dùng trả tiền; nếu UA chạy tốt (user chất, cost hợp lý, giá trị cao) thì cả team được hưởng, ngược lại app sẽ đốt tiền."
+    }
+  ]
+}
