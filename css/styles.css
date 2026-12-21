@@ -4741,6 +4741,65 @@ body {
 [data-theme="dark"] .lv-sub-time {
   color: var(--mint);
 }
+/* Polished mobile + desktop fixes from full 39-lesson visual audit */
+.sv-slide-canvas {
+  aspect-ratio: auto;
+  min-height: 393px;
+  height: auto;
+  overflow: visible;
+}
+.sv-slide-canvas:has(.sv-pure-slide) {
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  overflow: hidden;
+  background: #0b1f21;
+}
+.sv-slide-img-wrap {
+  min-height: 280px;
+}
+.sv-pure-slide.sv-pure-redacted {
+  flex-direction: column;
+  background: #ffffff;
+}
+.sv-pure-slide.sv-pure-redacted .sv-float-tag {
+  position: static;
+  align-self: flex-start;
+  margin: 8px 10px 4px;
+  box-shadow: none;
+}
+.sv-pure-slide.sv-pure-redacted img {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.notion-redacted-link {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  display: inline-block;
+  max-width: 100%;
+}
+.lv-action-btn {
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  .sv-slide-canvas:has(.sv-pure-slide) {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+}
+@media (max-width: 520px) {
+  .lv-head-actions {
+    flex-wrap: wrap;
+  }
+  .lv-action-btn {
+    flex: 1 1 auto;
+    white-space: nowrap;
+    justify-content: center;
+  }
+}
+.sh-row-empty td {
+  height: 18px;
+  padding: 2px 8px;
+}
 .sv-pure-slide {
   position: relative;
   width: 100%;

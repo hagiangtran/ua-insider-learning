@@ -18,464 +18,1176 @@
   "sheets": [
     {
       "name": "Google ads",
-      "cols": 5,
+      "native": true,
+      "cols": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
       "col_widths": [
-        20.0,
-        20.0,
-        20.0,
-        20.0,
-        20.0
+        210,
+        210,
+        320,
+        340,
+        220
       ],
       "rows": [
         {
-          "type": "banner",
+          "sheet_row": 1,
           "cells": [
             "",
             "",
             "GOOGLE ADS",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "b": true
+            },
+            {},
+            {
+              "bg": "#00FFFF",
+              "b": true,
+              "al": "center"
+            },
+            {},
+            {}
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 2,
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {},
+            {}
+          ],
+          "empty": true
+        },
+        {
+          "sheet_row": 3,
           "cells": [
             "I. Nhận game mới",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "bg": "#FFFF00",
+              "b": true
+            },
+            {
+              "bg": "#FFFF00",
+              "b": true
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            }
           ]
         },
         {
+          "sheet_row": 4,
           "cells": [
             "Test game + nghiên cứu thị trường",
             "1. Nghiên cứu thị trường",
             "Tìm và test các app đối thủ cùng dòng",
             "UA: \n- Đối thủ đang chạy kênh nào, chạy creative loại gì ( playable ads hay video, fake hay in-game.) chạy concept ads nào \n- Mức độ scale ra sao\n- Đang chạy thị trường nào\n- Xem bộ storekit họ dùng có giống với in-game không",
             ""
+          ],
+          "meta": [
+            {
+              "rs": 7,
+              "b": true,
+              "al": "left"
+            },
+            {
+              "rs": 3,
+              "b": true,
+              "al": "left"
+            },
+            {
+              "rs": 3
+            },
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 5,
           "cells": [
             "",
             "",
             "",
             "Monet: Đối thủ đang gắn ads thế nào?\n- Gắn ads những mạng nào?\n- Format ads nào?\n- Đặt ads ra sao",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "skip": true
+            },
+            {
+              "skip": true
+            },
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 6,
           "cells": [
             "",
             "",
             "",
             "In-game:\n- So sánh tính năng, feature của app họ so với mình\n- Họ có gì hay hơn mình cần học hỏi",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "skip": true
+            },
+            {
+              "skip": true
+            },
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 7,
           "cells": [
             "",
             "2.Test app của mình",
             "- Test tính năng: xem có bị giật/lag k, xem cần bổ sung thêm tính năng gì k\n- Test ads: xem hiện đủ ads chưa, có giống kịch bản quảng cáo đã đưa ra k",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 8,
           "cells": [
             "",
             "3. Liên kết các tài khoản: Firebase, Google, Appsflyer,...",
             "Báo share các tài khoản",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 9,
           "cells": [
             "",
             "4. Báo cấu hình Monetize",
             "Nhận app xong thì báo cấu hình đầy đủ  các mạng quảng cáo ( Meta,...)",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 10,
           "cells": [
             "",
             "5. Chuẩn bị tài nguyên UA",
             "Ít nhất 20 link video youtube để set up 2 campaign test trên GG ads",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 11,
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "meta": [
+            {
+              "b": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
+          ],
+          "empty": true
+        },
+        {
+          "sheet_row": 12,
           "cells": [
             "II. Set campaign test UA (2 weeks)",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "cs": 2,
+              "bg": "#FFFF00",
+              "b": true
+            },
+            {
+              "skip": true
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            }
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 13,
           "cells": [
             "Mục tiêu: làm cho camp spend để có data)",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "bg": "#00FFFF",
+              "b": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 14,
           "cells": [
             "Week 1 ( Budget 150$)\n-Bằng mọi cách phải làm cho camp ROAS spend trong giai đoạn này để có số liệu đánh giá",
             "Set camp CPI, budget 5$",
             "Set campaign để lấy event ad_impression --> Khi camp spend, thường xuyên trên firebase xem đã hiện event chưa --> Khi đã hiện rồi thì off camp CPI luôn ( Tối đa 2 ngày là event đã hiện --> Nếu k hiện, báo lại )",
             "",
             "UA chủ động chạy test, check các chỉ số và báo cáo lạit vào cuối tuần 1\n- Match FAN\n- Match rate, Show rate, CTR các Ad Units"
+          ],
+          "meta": [
+            {
+              "rs": 4,
+              "al": "left"
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "rs": 4
+            }
           ]
         },
         {
+          "sheet_row": 15,
           "cells": [
             "",
             "Set camp ROAS (7 days test)",
             "- Bắt đầu set up với 2 camp test, budget mỗi camp 10$, set camp Global \n(3-5 ngày đầu tiên chỉ giữ tổng camp tiêu ở mốc 20$/day để có dữ liệu đánh giá)\n+ Nên set 1 camp đối thủ nhiều view, 1 camp in-game \nLưu ý: sau 3 ngày k chạy, --> nhân camp, hạ target roas, hạ conversion window",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "skip": true
+            }
           ]
         },
         {
+          "sheet_row": 16,
           "cells": [
             "",
             "Sau khi camp GG đã spend",
             "- Đánh giá sơ bộ các chỉ số\n+ UA: mốc roas nào là thích hợp để camp spend, ROAS trả về thực tế bao nhiêu,CPI, CTR thế nào,.....--> có khả thi để chạy không\n+ Monet: các chỉ số thế nào, đã hiện đủ id ads chưa, các ad source gắn vào có vấn đề gì không\n+ In-game: retention, time chơi, session,crash...",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "skip": true
+            }
           ]
         },
         {
+          "sheet_row": 17,
           "cells": [
             "",
             "Kết thúc phase test cần đưa ra báo cáo",
             "- Đưa ra report và trả lời các câu hỏi\n+Có khả thi để tiếp tục chạy test thêm tuần thứ 2 không?\n+Để chạy test tiếp tuần 2 thì cần phải update thêm gì nữa không ? (Monet, in-game,...)",
             "REPORT CHẠY TEST GAME (có thể bỏ week1)",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "skip": true
+            }
           ]
         },
         {
+          "sheet_row": 18,
           "cells": [
             "Week 2 (Budget 150$)\nOptimize để ROI âm <30%",
             "UA",
             "1. Tối ưu camp:\n- Tăng ngân sách camp hiệu quả \n- Off các camp số tệ\n---> Đánh giá xem dạng creative nào win để tìm ra concept set cho các camp mới\n\n2.Set up camp mới\n- Test thêm dạng creative mới",
             "",
             "-Check in-game\n+ Crash\n+ Time chơi\n+ Retention D1\n+ Session/user\n- UA\n+CPI\n.... \n-Conversion rate"
+          ],
+          "meta": [
+            {
+              "rs": 4,
+              "al": "left"
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "rs": 4
+            }
           ]
         },
         {
+          "sheet_row": 19,
           "cells": [
             "",
             "Monet",
             "Check match fan đã tăng ổn định chưa\nCheck các chỉ số xem có biến động k",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "skip": true
+            }
           ]
         },
         {
+          "sheet_row": 20,
           "cells": [
             "",
             "In-game",
             "Check các chỉ số in-game xem có biến động gì so với week 1 k\nCheck conversion rate trên store",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "skip": true
+            }
           ]
         },
         {
+          "sheet_row": 21,
           "cells": [
             "",
             "Kết thúc phase test cần đưa ra báo cáo",
             "- Đưa ra report để trả lời câu hỏi :\n+ Game có khả năng chạy tiếp để lãi không?",
             "REPORT CHẠY TEST GAME",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {
+              "skip": true
+            }
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 22,
+          "cells": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "meta": [
+            {
+              "b": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
+          ],
+          "empty": true
+        },
+        {
+          "sheet_row": 23,
           "cells": [
             "III. Scale campaign: phase 1",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "cs": 2,
+              "bg": "#FFFF00",
+              "b": true
+            },
+            {
+              "skip": true
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            }
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 24,
           "cells": [
             "Mục tiêu: camp spend và k lỗ",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "bg": "#00FFFF",
+              "b": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 25,
           "cells": [
             "Mục tiêu giai đoạn này phải scale \ncamp lên mức to nhất có thể và không \nlỗ hoặc lỗ nhỏ \nThông thường sẽ scale lên mức\nspend 1k/day (k lỗ). \nNếu cảm thấy có thể đẩy hơn tới mốc \n2k-5k lỗ nhẹ vẫn ok ( ROI âm <10%)",
             "1. Tăng budget các camp trả roas tốt",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "rs": 6,
+              "al": "left"
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 26,
           "cells": [
             "",
             "2. Set camp mới để test thêm creative",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 27,
           "cells": [
             "",
             "3. Nhân bản các camp tốt",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 28,
           "cells": [
             "",
             "4. Set camp localize ( Chọn các nước ROI cao)",
             "- Localize theo ngôn ngữ\n- Localize riêng theo từng country",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 29,
           "cells": [
             "",
             "5. Tối ưu các camp hiện tại",
             "- Thay creative low performance\n- Set thêm ad group\n- Đối với các camp có ROAS kém nhất --> cân nhắc off camp hoặc tăng target ROAS nếu thấy camp vẫn có tiềm năng ( spend hết ngân sách hàng ngày và ROI chưa âm)",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {
+              "b": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 30,
           "cells": [
             "",
             "Chú ý test thêm storekit storekit",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 31,
           "cells": [
             "III. Scale campaign: phase 2 (3-7 days cho tới khi WTF tụt tuỳ vào từng con)",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "cs": 2,
+              "bg": "#FFFF00",
+              "b": true
+            },
+            {
+              "skip": true
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            }
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 32,
           "cells": [
             "Mục tiêu: max scale và ROI to",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "bg": "#00FFFF",
+              "b": true
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 33,
           "cells": [
             "Monet sẽ gắn waterfall --> ecpm có thể \ntăng tới x1,5-2,5 lần trong giai đoạn này\n--> Tận dụng tối đa để scale chiếm top \nthị trường\n--> Khi leo được top sẽ có cơ hội mở \nrộng nguồn user organic\nTóm lại, mục tiêu giai đoạn này phải \nscale volume lớn nhất, có thể nói đây là cơ hội \nđể game có khả năng scale to nhất trong\n cả vòng đời (nếu không có các yếu\n tố bất ngờ nào khác)",
             "- Thường waterfall sẽ gắn vào gần cuối tuần để tận dụng thời \nđiểm game thường tốt vào cuối tuần --> double lợi thế, \nnên cần chuẩn bị sẵn sàng các camp để scale từ trước đó",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "rs": 3
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 34,
           "cells": [
             "",
             "- WTF thường đạt đỉnh thời điểm 2-3 ngày sau khi gắn ( Lưu ý: \ncái này sẽ phụ thuộc vào từng con và từng thời điểm nên phải\ntheo dõi sát theo giờ/ngày). \n- WTF đạt đỉnh là gì?\n + Ecpm cao đỉnh\n + Match rate WTF đạt đỉnh",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 35,
           "cells": [
             "",
             "Cụ thể cách scale\n- T5: gắn WF --> Hiện tại có những con match rate wtf rất nhanh nên đến tối t5 đã match được đáng kể \nNếu thấy match wft kha khá, ecpm WTF cao hơn đáng kể thì có thể tăng budget ngay từ tối t5 hoặc chờ qua 12h tăng để reset lại budget vào ngày t6\n- T6,T7: đây thường là giai đoạn đạt đỉnh của các con \n--> Con nào thấy tiền về tốt, ecpm tăng vọt --> Cân nhắc tình hình và có thể apply budget GG suggest/ hoặc cao hơn nếu số trả về cực tốt\n- CN: có thể có dấu hiệu giảm dần (ecpm giảm/ match rate waterfall giảm)--> Theo dõi sát để giảm kịp thời",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 36,
           "cells": [
             "IV. Duy trì campaign ở trạng thái ổn định và tối ưu ROI",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "cs": 2,
+              "bg": "#FFFF00",
+              "b": true
+            },
+            {
+              "skip": true
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            },
+            {
+              "bg": "#FFFF00"
+            }
           ]
         },
         {
-          "type": "section",
+          "sheet_row": 37,
           "cells": [
             "Mục tiêu ưu tiên là PROFIT",
             "",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "bg": "#00FFFF",
+              "b": true
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 38,
           "cells": [
             "Sau giai đoạn WTF đạt đỉnh thì thường match \nrate WTF, ecpm sẽ giảm về 1 mốc ổn đinh.\n(Nếu k có yếu tố bất ngờ gì khác)\n-->Các con sau khi gắn wtf cần duy trì tối thiểu \nprofit 100$/ngày",
             "- Thường ở giai đoạn này sẽ phải giảm budget về mốc game có thể lãi được ( Kể cả phải giảm 1 nửa ngân sách)\n- Camp nào tệ thì off luôn\n- Thường xuyên review lại camp cũ, set camp mới test creative",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "rs": 2
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 39,
           "cells": [
             "",
             "Ở giai đoạn này cần để ý test storekit thường xuyên --> \nPhải tìm được 1 bộ storekit user có hứng thú hơn nữa để CVR camp tăng => giảm CPI",
             "",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {},
+            {}
           ]
         }
       ]
     },
     {
       "name": "Benchmark",
-      "cols": 4,
+      "native": true,
+      "cols": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "col_widths": [
-        25.0,
-        25.0,
-        25.0,
-        25.0
+        120,
+        380,
+        140,
+        260
       ],
       "rows": [
         {
-          "type": "banner",
+          "sheet_row": 1,
           "cells": [
             "",
             "",
             "",
             "1. Spend ngon"
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 2,
           "cells": [
             "",
             "",
             "",
             "2. CPI rẻ"
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 3,
           "cells": [
             "",
             "",
             "",
             "3. Roas ổn"
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 4,
           "cells": [
             "",
             "",
             "",
             "4. Monet tốt: ecpm, im/AV ổn"
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 5,
+          "cells": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {}
+          ],
+          "empty": true
+        },
+        {
+          "sheet_row": 6,
           "cells": [
             "In-game",
             "Retention D1 >15%",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "rs": 4
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 7,
           "cells": [
             "",
             "Session/user >1.",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 8,
           "cells": [
             "",
             "Time per user > 7 min (tối thiểu)",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 9,
           "cells": [
             "",
             "Crash free >99%",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 10,
+          "cells": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {}
+          ],
+          "empty": true
+        },
+        {
+          "sheet_row": 11,
           "cells": [
             "UA",
             "CPI US <0.7 khi scale dưới 1k$",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "rs": 2
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 12,
           "cells": [
             "",
             "CVR ~3%",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 13,
+          "cells": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "meta": [
+            {},
+            {},
+            {},
+            {}
+          ],
+          "empty": true
+        },
+        {
+          "sheet_row": 14,
           "cells": [
             "Monet",
             "Match fan: native full ~25-30%\n native_open : 40-50%\nnative_collapse: 20%\nnative_banner (game ngang): >40%",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "rs": 3
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 15,
           "cells": [
             "",
             "imp/AV\nnative open: ~ 2.\nnative full: ~4.\nnative_collapse: ~3\nnative_banner: ~10\n\nCTR:\nnative open: ~50%\nnative full: ~40%\nnative_collapse: ~25%\nnative_banner: ~1%\n\nShowrate\nnative open: ~65%\nnative full: ~45%\nnative_collapse: ~40%\nnative_banner: ~90%\n\nnative_mrec ít tiền chỉ cần match và show ads",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {}
           ]
         },
         {
+          "sheet_row": 16,
           "cells": [
             "",
             "Ecpm US: tối thiểu native_inter 30",
             "",
             ""
+          ],
+          "meta": [
+            {
+              "skip": true
+            },
+            {},
+            {},
+            {}
           ]
         }
       ]

@@ -1486,7 +1486,7 @@
               ${ICONS.play}<span>${isResuming ? 'Học tiếp ' + lessonCode(nextLesson) : 'Bắt đầu ' + lessonCode(nextLesson)}</span>${ICONS.arrowRight}
             </button>
             <button type="button" class="btn btn-glass" id="heroVeTrackBtn">${ICONS.target}<span>Chặng lõi #13–#18</span></button>
-            <button type="button" class="btn btn-glass" id="heroGlossaryBtn">${ICONS.book}<span>Từ điển (${GLOSSARY.length})</span></button>
+            <button type="button" class="btn btn-glass" id="heroGlossaryBtn">${ICONS.book}<span>Từ điển (${getVisibleGlossary().length})</span></button>
           </div>
         </div>
 
@@ -2206,26 +2206,62 @@
     function renderGrid() {
       const sh = sheets[activeSheetIdx];
       const q = query.trim().toLowerCase();
-      const colHeads = sh.cols.map((c, ci) =>
-        `<th class="sh-col-hdr" style="min-width:${sh.col_widths[ci] || 180}px;">${c}</th>`
-      ).join('');
+      const cols = Array.isArray(sh.cols)
+        ? sh.cols
+        : Array.from({ length: Number(sh.cols) || (sh.rows && sh.rows[0] ? sh.rows[0].cells.length : 0) }, (_, i) => String.fromCharCode(65 + i));
+      const colWidths = Array.isArray(sh.col_widths) ? sh.col_widths : [];
+      const colHeads = cols.map((c, ci) => {
+        const w = Number(colWidths[ci]);
+        const minW = w >= 80 ? w : 180;
+        return `<th class="sh-col-hdr" style="min-width:${minW}px;">${escapeHtml(c)}</th>`;
+      }).join('');
 
       let bodyRows = '';
-      sh.rows.forEach((r, ri) => {
-        const joined = r.cells.join(' ').toLowerCase();
-        if (q && r.type !== 'banner' && r.type !== 'header' && !joined.includes(q)) return;
-        const rowNum = ri + 1;
+      if (sh.native) {
+        sh.rows.forEach((r, ri) => {
+          const joined = r.cells.join(' ').toLowerCase();
+          if (q && !joined.includes(q)) return;
+          const rowNum = r.sheet_row || (ri + 1);
+          const metaArr = Array.isArray(r.meta) ? r.meta : [];
+          let tds = '';
+          r.cells.forEach((cVal, ci) => {
+            const m = metaArr[ci] || {};
+            if (!q && m.skip) return;
+            const rsAttr = (!q && m.rs && m.rs > 1) ? ` rowspan="${m.rs}"` : '';
+            const csAttr = (!q && m.cs && m.cs > 1) ? ` colspan="${m.cs}"` : '';
+            const styles = [];
+            if (m.bg) {
+              styles.push(`background:${m.bg}`);
+              styles.push('color:#0c1718');
+            }
+            if (m.b) styles.push('font-weight:700');
+            if (m.al) styles.push(`text-align:${m.al}`);
+            if (m.rs && m.rs > 1) styles.push('vertical-align:middle');
+            const stAttr = styles.length ? ` style="${styles.join(';')}"` : '';
+            const colLbl = cols[ci] || String.fromCharCode(65 + ci);
+            const rawAttr = escapeHtml(cVal || '');
+            const cellHtml = cVal ? highlightTermsHtml(escapeHtml(cVal).replace(/\n/g, '<br>')) : '';
+            tds += `<td class="sh-cell sh-native-cell"${rsAttr}${csAttr}${stAttr} data-ref="${colLbl}${rowNum}" data-raw="${rawAttr}">${cellHtml}</td>`;
+          });
+          bodyRows += `<tr class="${r.empty ? 'sh-row-empty' : ''}"><th class="sh-row-hdr">${rowNum}</th>${tds}</tr>`;
+        });
+      } else {
+        sh.rows.forEach((r, ri) => {
+          const joined = r.cells.join(' ').toLowerCase();
+          if (q && r.type !== 'banner' && r.type !== 'header' && !joined.includes(q)) return;
+          const rowNum = ri + 1;
         if (r.type === 'banner' || r.type === 'section' || r.type === 'subsection') {
           const cls = `sh-row-${r.type}`;
-          const cellHtml = r.type === 'banner' ? escapeHtml(r.cells[0]) : highlightTermsHtml(escapeHtml(r.cells[0]));
+          const textVal = r.cells.find(v => String(v || '').trim() !== '') || '';
+          const cellHtml = r.type === 'banner' ? escapeHtml(textVal) : highlightTermsHtml(escapeHtml(textVal));
           bodyRows += `<tr class="${cls}">
             <th class="sh-row-hdr">${rowNum}</th>
-            <td colspan="${sh.cols.length}" class="sh-merged-cell" data-ref="A${rowNum}">${cellHtml}</td>
+            <td colspan="${cols.length}" class="sh-merged-cell" data-ref="A${rowNum}">${cellHtml}</td>
           </tr>`;
         } else {
           const rCls = r.type === 'header' ? 'sh-row-header' : '';
           const tds = r.cells.map((val, ci) => {
-            const ref = `${sh.cols[ci]}${rowNum}`;
+            const ref = `${cols[ci] || String.fromCharCode(65 + ci)}${rowNum}`;
             const rawHtml = escapeHtml(val).replace(/\n/g, '<br>');
             const content = r.type === 'header' ? rawHtml : highlightTermsHtml(rawHtml);
             return `<td data-ref="${ref}" class="sh-cell">${content}</td>`;
@@ -2233,6 +2269,7 @@
           bodyRows += `<tr class="${rCls}"><th class="sh-row-hdr">${rowNum}</th>${tds}</tr>`;
         }
       });
+      }
 
       gridScroll.innerHTML = `
         <table class="sh-table">
@@ -3174,11 +3211,17 @@
     }
   }
 
+  const getVisibleGlossary = () => {
+    if (canViewBonus()) return GLOSSARY;
+    return GLOSSARY.filter(g => !(g.lessons || []).length || g.lessons.some(id => !LESSON_MAP.get(id)?.is_bonus));
+  };
+
   function renderGlossary() {
-    const cats = ['Tất cả', ...Array.from(new Set(GLOSSARY.map(g => g.category)))];
+    const visibleGlossary = getVisibleGlossary();
+    const cats = ['Tất cả', ...Array.from(new Set(visibleGlossary.map(g => g.category)))];
     const renderCards = () => {
       const q = glossaryQuery.trim().toLowerCase();
-      const filtered = GLOSSARY.filter(g => {
+      const filtered = visibleGlossary.filter(g => {
         if (glossaryCategory !== 'Tất cả' && g.category !== glossaryCategory) return false;
         if (!q) return true;
         return (
@@ -3190,7 +3233,7 @@
       });
       const grid = document.getElementById('glossaryGrid');
       const countEl = document.getElementById('glossaryCount');
-      countEl.textContent = `${filtered.length} / ${GLOSSARY.length} thuật ngữ`;
+      countEl.textContent = `${filtered.length} / ${visibleGlossary.length} thuật ngữ`;
       if (!filtered.length) {
         grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;color:var(--text-3);padding:32px;">Không tìm thấy thuật ngữ phù hợp.</div>`;
         return;
@@ -3232,7 +3275,7 @@
         </div>
         <h1 class="lesson-title">Từ điển UA <span class="mx-serif-accent">cho người mới</span></h1>
         <p class="lesson-subtitle">
-          Tổng hợp <strong>${GLOSSARY.length} thuật ngữ</strong> cốt lõi xuất hiện xuyên suốt 33 bài UA Insider —
+          Tổng hợp <strong>${visibleGlossary.length} thuật ngữ</strong> cốt lõi xuất hiện xuyên suốt 33 bài UA Insider —
           giải thích bằng ẩn dụ YouTube/Video quen thuộc, kèm cách dùng thực tế của một <strong>UA Marketer</strong>.
         </p>
       </div>
@@ -3348,7 +3391,7 @@
     const results = [];
 
     // 1. Glossary matches
-    GLOSSARY.forEach(g => {
+    getVisibleGlossary().forEach(g => {
       const hay = `${g.term} ${g.full} ${g.def} ${g.ua || g.ve || ''}`;
       if (hay.toLowerCase().includes(ql)) {
         results.push({
