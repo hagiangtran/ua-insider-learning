@@ -22,8 +22,8 @@
   --bg-soft: #eaf1ee;
   --bg-hover: #dfeae5;
   --text: #07211f;
-  --text-2: #415954;
-  --text-3: #647c77;
+  --text-2: #3b544f;
+  --text-3: #4d6661;
   --border: rgba(7, 33, 31, 0.09);
   --border-strong: rgba(7, 33, 31, 0.2);
 
@@ -1951,4 +1951,236 @@ body.tooltips-off .gl-term {
   background: var(--mint);
   border-color: var(--mint);
   color: var(--mint-ink);
+}
+
+
+/* ============================================================================
+   DESIGN SKILL UPGRADES (frontend-design · better-ui · better-typography ·
+   better-colors · better-layout · better-motion · better-accessibility)
+   ============================================================================ */
+
+/* Root smoothing, scroll offset behind sticky header & WCAG reflow */
+html {
+  scroll-padding-block-start: calc(var(--topbar-h) + 20px);
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 1rem;
+}
+
+/* Branded text selection */
+::selection {
+  background: rgba(0, 247, 169, 0.34);
+  color: #03251d;
+}
+[data-theme="dark"] ::selection {
+  background: rgba(0, 247, 169, 0.28);
+  color: #f2f7f5;
+}
+
+/* Skip to main content link (first focusable stop, WCAG 2.4.1) */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 200;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #061413;
+  color: var(--mint);
+  border: 2px solid var(--mint);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-lg);
+  transition: top 150ms ease-out;
+}
+.skip-link:focus {
+  top: 12px;
+  outline: none;
+}
+
+/* Crisp WCAG 2.4.7 / 1.4.11 focus-visible rings */
+:is(button, a, input, textarea, [tabindex="0"], .lesson-item, .module-card, .term-pill, .gl-term):focus-visible {
+  outline: 2px solid var(--mint-text);
+  outline-offset: 2px;
+}
+.hero-card :is(button, a):focus-visible,
+.ve-section :is(button, a):focus-visible,
+.lightbox :is(button):focus-visible {
+  outline-color: var(--mint);
+}
+.search-box input:focus-visible,
+.glossary-search:focus-visible,
+.notes-textarea:focus-visible {
+  outline: 2px solid var(--mint-text);
+  outline-offset: 0;
+}
+
+/* Better Typography: wrapping, measure, tabular numerals */
+h1, h2, h3, .lesson-title, .mc-title, .cb-title, .hero-title {
+  text-wrap: balance;
+}
+.orig-content p, .hero-desc, .before-box p, .inline-callout p, .gl-card-def, .mc-desc {
+  text-wrap: pretty;
+}
+.orig-content p, .orig-content li {
+  max-width: 72ch;
+}
+.orig-content a {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--mint-text) 45%, transparent);
+}
+.orig-content a:hover {
+  text-decoration-color: var(--mint-text);
+}
+.stat-value, .progress-meta, .mc-progress, .lesson-num, .quiz-score-bar,
+.lb-pct, .manifest-table td, .badge-num, #glossaryCount {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Better UI: concentric radii + neutral pure black/white 1px image outline */
+.orig-figure {
+  border-radius: 16px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+}
+.orig-figure img {
+  border-radius: 8px;
+  outline: 1px solid rgba(0, 0, 0, 0.1);
+  outline-offset: -1px;
+}
+[data-theme="dark"] .orig-figure img {
+  outline: 1px solid rgba(255, 255, 255, 0.1);
+  outline-offset: -1px;
+}
+
+/* Better UI: scroll containment inside scrollable overlays/panels */
+.sidebar-list, .toc-panel, .search-results-panel, .lb-stage {
+  overscroll-behavior: contain;
+}
+
+/* Better UI: flex safety against overflow/squishing */
+.module-header-left, .lesson-item-title, .cb-title, .cb-sub, .sr-title, .sr-snippet {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.sidebar {
+  height: 100dvh;
+}
+
+/* Better UI: hover & tap polish (hover gated for touch devices) */
+button, .lesson-item, .module-card, .term-pill, .gl-term {
+  -webkit-tap-highlight-color: transparent;
+}
+.btn, .icon-btn, .mode-btn, .shortcut-btn, .filter-chip, .pager-btn, .lb-btn, .quiz-opt, .term-pill, .gl-lesson-link {
+  transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out, transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.module-card {
+  border: 1px solid var(--border);
+  transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), box-shadow 180ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms ease-out;
+}
+.lesson-item {
+  transition: background-color 140ms ease-out, border-color 140ms ease-out, box-shadow 140ms ease-out;
+}
+
+/* Exact 0.96 press scale on active non-disabled controls (better-motion) */
+:is(.btn, .icon-btn, .mode-btn, .shortcut-btn, .lb-btn, .gl-lesson-link):not(:disabled):active {
+  transform: scale(0.96);
+}
+
+/* Disable hover lift on touch devices */
+@media (hover: none) {
+  .module-card:hover { transform: none; box-shadow: var(--shadow-md); border-color: var(--border); }
+  .btn-mint:hover { transform: none; }
+  .pager-btn:hover:not(:disabled) { transform: none; }
+  .lesson-item:hover { background: transparent; }
+  .lesson-item.active:hover { background: var(--mint-soft); }
+}
+
+/* Theme switch transition suppression (prevents color smear!) */
+.theme-switching *, .theme-switching *::before, .theme-switching *::after {
+  transition: none !important;
+}
+
+/* Subtle crisp entrance on popups */
+.gl-tooltip.open, .search-results-panel.open {
+  animation: mx-pop-in 150ms ease-out;
+  transform-origin: top center;
+}
+@keyframes mx-pop-in {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Mobile polish: prevent iOS input zoom (16px floor) & tighten table/card */
+@media (max-width: 640px) {
+  .search-box input, .glossary-search, .notes-textarea {
+    font-size: 16px;
+  }
+  .orig-figure {
+    margin: 18px -6px;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+  .lesson-meta-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .lesson-actions {
+    width: 100%;
+  }
+  .lesson-actions .btn, .lesson-actions .icon-btn {
+    flex: 1;
+  }
+}
+
+/* Hero subtle 3-stage career roadmap strip */
+.hero-roadmap-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(242, 247, 245, 0.14);
+  font-size: 12px;
+  color: rgba(242, 247, 245, 0.78);
+  position: relative;
+  z-index: 1;
+}
+.hero-rm-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(242, 247, 245, 0.14);
+  color: #f2f7f5;
+  font-weight: 600;
+}
+.hero-rm-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--mint);
+}
+.hero-rm-dot.rm-sky { background: var(--sky); }
+.hero-rm-dot.rm-red { background: var(--red); }
+
+/* Respect prefers-reduced-motion (WCAG 2.3.3) */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .module-card:hover, .btn-mint:hover, .pager-btn:hover { transform: none !important; }
 }

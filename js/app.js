@@ -310,25 +310,29 @@
         currentLessonId = id;
         state.lastLessonId = id;
         saveState();
-        // Auto-expand module containing this lesson
         const l = LESSON_MAP.get(id);
         collapsedModules.delete(l.module_id);
+        document.title = `${lessonCode(l)} · ${shortTitle(l.title)} | UA Insider`;
         renderLesson(l);
       } else {
         currentView = 'dashboard';
+        document.title = 'UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing';
         renderDashboard();
       }
     } else if (hash === 'glossary') {
       currentView = 'glossary';
       currentLessonId = null;
+      document.title = 'Từ điển UA cho người mới | UA Insider';
       renderGlossary();
     } else if (hash === 'manifest') {
       currentView = 'manifest';
       currentLessonId = null;
+      document.title = 'Báo cáo dữ liệu 33 bài gốc | UA Insider';
       renderManifest();
     } else {
       currentView = 'dashboard';
       currentLessonId = null;
+      document.title = 'UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing';
       renderDashboard();
     }
 
@@ -377,6 +381,13 @@
           </button>
           <button type="button" class="btn btn-glass" id="heroVeTrackBtn">${ICONS.target}<span>Chặng lõi Ads &amp; Creative (#13–#18)</span></button>
           <button type="button" class="btn btn-glass" id="heroGlossaryBtn">${ICONS.book}<span>Từ điển UA (${GLOSSARY.length})</span></button>
+        </div>
+        <div class="hero-roadmap-strip" aria-label="Tóm tắt lộ trình chuyển ngành">
+          <span class="hero-rm-step"><span class="hero-rm-dot rm-sky"></span>Chặng 1–3: Nền tảng, CPI/ROAS &amp; LTV/eCPM</span>
+          <span aria-hidden="true">›</span>
+          <span class="hero-rm-step"><span class="hero-rm-dot rm-red"></span>Chặng 4–5: Ads, AI, Creative &amp; SKAN</span>
+          <span aria-hidden="true">›</span>
+          <span class="hero-rm-step"><span class="hero-rm-dot"></span>Chặng 6–7 + BS1–BS3: Bách khoa &amp; Google Ads thực chiến</span>
         </div>
       </section>
 
@@ -786,7 +797,7 @@
       <section class="notes-section" id="sec-notes">
         <div class="notes-head">
           <h3>${ICONS.note}<span>Ghi chú cá nhân &amp; bài học chuyển ngành UA</span></h3>
-          <span class="notes-saved" id="noteSaved">Đã lưu tự động</span>
+          <span class="notes-saved" id="noteSaved" role="status" aria-live="polite">Đã lưu tự động</span>
         </div>
         <textarea class="notes-textarea" id="noteInput" placeholder="Ghi lại ý tưởng test campaign, cách đọc chỉ số, câu hỏi phỏng vấn UA hoặc ý brief creative từ bài #${lesson.id}...">${escapeHtml(state.notes[lesson.id] || '')}</textarea>
       </section>
@@ -1318,9 +1329,14 @@
   });
 
   els.themeToggle.addEventListener('click', () => {
+    document.documentElement.classList.add('theme-switching');
     state.theme = state.theme === 'dark' ? 'light' : 'dark';
     saveState();
     applyPreferences();
+    void document.documentElement.offsetHeight;
+    requestAnimationFrame(() => {
+      document.documentElement.classList.remove('theme-switching');
+    });
   });
 
   let searchTimer = null;
