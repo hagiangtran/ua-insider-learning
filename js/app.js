@@ -1752,15 +1752,21 @@
     } else if (e.key === 'Escape') {
       closeSearch();
       hideTooltip(true);
-      els.lightbox.classList.remove('open');
+      closeLightbox();
       closeMobileSidebar();
     }
   });
 
-  // Zoomable High-Res Image Lightbox
+  // Zoomable High-Res Image Lightbox (works even when inside Slides Fullscreen!)
   let lbScale = 0; // 0 = fit screen, >0 = native % scale
   const lbStage = document.getElementById('lbStage');
   const lbZoomLabel = document.getElementById('lbZoomLabel');
+  function closeLightbox() {
+    els.lightbox.classList.remove('open');
+    if (els.lightbox.parentElement !== document.body) {
+      document.body.appendChild(els.lightbox);
+    }
+  }
   function applyLbZoom() {
     if (lbScale === 0) {
       lbStage.classList.remove('zoomed');
@@ -1774,6 +1780,13 @@
     }
   }
   function openLightbox(src, alt) {
+    // Ensure lightbox renders above fullscreen element if active
+    const fsEl = document.fullscreenElement;
+    if (fsEl && els.lightbox.parentElement !== fsEl) {
+      fsEl.appendChild(els.lightbox);
+    } else if (!fsEl && els.lightbox.parentElement !== document.body) {
+      document.body.appendChild(els.lightbox);
+    }
     els.lightboxImg.src = src;
     els.lightboxImg.alt = alt || 'Ảnh phóng to';
     lbScale = 0;
@@ -1798,7 +1811,7 @@
   });
   document.getElementById('lbClose').addEventListener('click', e => {
     e.stopPropagation();
-    els.lightbox.classList.remove('open');
+    closeLightbox();
   });
   els.lightboxImg.addEventListener('click', e => {
     e.stopPropagation();
@@ -1806,7 +1819,7 @@
     applyLbZoom();
   });
   lbStage.addEventListener('click', e => {
-    if (e.target === lbStage) els.lightbox.classList.remove('open');
+    if (e.target === lbStage) closeLightbox();
   });
 
   window.addEventListener('hashchange', handleRoute);
