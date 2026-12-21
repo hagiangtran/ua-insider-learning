@@ -4,7 +4,7 @@ Trang web học tập tổng hợp **đầy đủ 33 bài viết `UA Insider #1`
 
 - **Nguồn bài gốc:** https://longphan28blog.substack.com/archive?sort=new
 - **Tác giả gốc:** Long Phan | UA Insider *(mục đích học tập cá nhân, giữ nguyên ghi công và liên kết bài gốc ở từng bài)*
-- **Trạng thái thu thập:** `33 / 33` bài gốc đầy đủ (0 bài paywall, 0 bài thiếu) + **`5` bài bổ sung thực chiến (`BS1`–`BS5`)**, **`123` hình ảnh độ phân giải cao lưu offline** (`90` ảnh bài gốc + `16` ảnh Google Slides `BS2` + `17` ảnh Unity Ads `BS4`, đã ẩn Slide 08 chứa API Secret Key).
+- **Trạng thái thu thập:** `33 / 33` bài gốc đầy đủ (0 bài paywall, 0 bài thiếu) + **`5` bài bổ sung thực chiến (`BS1`–`BS5`)**, **`154` hình ảnh & `28` video mẫu MP4 H.264 lưu offline** (`90` ảnh bài gốc + `16` ảnh Google Slides `BS2` + `17` ảnh Unity Ads `BS4` đã ẩn Slide 08 + `31` ảnh & `28` video gốc từ Notion `BS5`).
 
 ---
 
@@ -47,7 +47,9 @@ Sau đó mở trình duyệt tại `http://localhost:8000`.
 ├── start.bat               # Nút mở nhanh trên Windows
 ├── css/styles.css          # Giao diện Sáng/Tối, responsive, typography tiếng Việt
 ├── js/app.js               # Toàn bộ logic tìm kiếm, tooltip, quiz, tiến độ, ghi chú
-├── assets/images/          # 123 hình ảnh gốc độ phân giải cao (90 bài gốc + 16 BS2 + 17 BS4)
+├── assets/
+│   ├── images/             # 154 ảnh gốc offline (90 bài gốc + 16 BS2 + 17 BS4 + 31 BS5)
+│   └── videos/             # 28 video mẫu MP4 H.264 của BS5 (Seedance 2.0)
 └── data/
     ├── manifest.json       # Báo cáo kiểm soát tính đầy đủ 33 bài gốc & hình ảnh
     ├── glossary.json       # Từ điển 80 thuật ngữ UA & AI cho người chuyển ngành

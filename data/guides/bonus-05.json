@@ -9,7 +9,7 @@
   },
   "inline_callouts": [
     {
-      "anchor_text": "Video Tokens = (Width × Height × Frame Rate × Duration × Video Count) / 1024",
+      "anchor_text": "Video Tokens = (Width × Height × Frame Rate × Duration) / (1024) × Video Count",
       "label": "Góc nhìn UA Marketer",
       "title": "Quản lý ngân sách sản xuất Creative AI như quản lý ngân sách Ads",
       "body": "Là UA Marketer, bạn không chỉ đếm chi phí CPI/CPM chạy ads mà còn quản lý chi phí sản xuất creative (Production Cost). Quy tắc 'Test 720p, Video Count = 1, bật Smart Length' giúp giảm hơn 55% tiền đốt token khi thử concept mới — chỉ render 1080p cho các bản đã được duyệt đi test thật!",
@@ -21,7 +21,7 @@
       }
     },
     {
-      "anchor_text": "sản xuất hàng loạt biến thể test UA cực nhanh",
+      "anchor_text": "CASE 1: VIDEO EDITING",
       "label": "Góc nhìn UA Marketer",
       "title": "Vũ khí tối thượng chống Creative Fatigue & bắt trend TikTok/Reels",
       "body": "Thay vì tốn 3 ngày quay dựng lại 1 trend viral mới, UA Marketer có thể giao brief cho team VEAI giữ nguyên cấu trúc Hook & nhịp máy của video viral gốc (@Video1), chỉ thay nhân vật, outfit hoặc bối cảnh cho hợp sản phẩm — kịp tung đợt test trước khi trend nguội và tiết kiệm mạnh chi phí sản xuất.",

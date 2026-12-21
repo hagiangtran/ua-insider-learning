@@ -12,4 +12,4 @@ __pycache__/
 *.pyc
 
 # Local media / caches
-assets/videos/
+# (assets/videos/ now stores the 28 small BS5 Notion sample MP4s for GitHub Pages)
