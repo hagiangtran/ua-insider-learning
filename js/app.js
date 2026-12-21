@@ -1928,14 +1928,17 @@
     const slides = lesson.slides || [];
     const docLabel = lesson.doc_label || shortTitle(lesson.title);
     const isUnity = lesson.doc_accent === 'unity';
-    const shortCover = isUnity ? 'Unity Ads' : 'GG ads';
+    const imageOnlySlides = lesson.id === 39;
+    const shortCover = isUnity ? 'Unity Ads' : (imageOnlySlides ? 'BS6' : 'GG ads');
     const iconSvg = isUnity
       ? `<svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#1e293b"/><path d="M12 7.2 16.5 9.8v4.4L12 16.8l-4.5-2.6V9.8L12 7.2Z" stroke="#00f7a9" stroke-width="1.7" stroke-linejoin="round"/></svg>`
-      : `<svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#f4b400"/><rect x="6.5" y="8" width="11" height="8" rx="1" fill="#fff"/></svg>`;
+      : (imageOnlySlides
+        ? `<svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#2e8fd8"/><rect x="6.5" y="8" width="11" height="8" rx="1" fill="#fff"/></svg>`
+        : `<svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="#f4b400"/><rect x="6.5" y="8" width="11" height="8" rx="1" fill="#fff"/></svg>`);
     const thumbs = slides.map((s, i) => {
       const isRedacted = /ĐÃ ẨN/i.test(s.title) || /\[ĐÃ ẨN/i.test(s.text || '');
       let thumbBody;
-      if (s.img && s.num > 1) {
+      if (s.img && (imageOnlySlides || s.num > 1)) {
         thumbBody = `<img src="${escapeHtml(s.img)}" alt="Slide ${s.num}" loading="lazy">`;
       } else if (s.num === 1) {
         thumbBody = `<div class="sv-thumb-cover ${isUnity ? 'sv-thumb-unity' : ''}">${escapeHtml(shortCover)}</div>`;
@@ -2010,12 +2013,21 @@
     function showSlide(newIdx) {
       idx = Math.max(0, Math.min(slides.length - 1, newIdx));
       const s = slides[idx];
-      const isRedacted = /ĐÃ ẨN/i.test(s.title) || /\[ĐÃ ẨN/i.test(s.text || '');
+      const isRedacted = /ĐÃ ẨN|che mờ khóa/i.test(s.title) || /\[ĐÃ ẨN|đã che mờ/i.test(s.text || '');
+      const imageOnlySlides = lesson.id === 39;
       counter.textContent = `${String(s.num).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
       prevBtn.disabled = idx === 0;
       nextBtn.disabled = idx === slides.length - 1;
 
-      if (s.num === 1) {
+      if (imageOnlySlides && s.img) {
+        canvas.innerHTML = `
+          <div class="sv-pure-slide">
+            <img src="${escapeHtml(s.img)}" alt="Slide ${s.num}: ${escapeHtml(s.title)}" id="svActiveImg" title="Bấm để phóng to 1:1">
+          </div>
+        `;
+        const activeImg = document.getElementById('svActiveImg');
+        if (activeImg) activeImg.addEventListener('click', () => openLightbox(s.img, `Slide ${s.num}: ${s.title}`));
+      } else if (s.num === 1) {
         canvas.innerHTML = `
           <div class="sv-cover-slide ${isUnity ? 'sv-cover-unity' : ''}">
             <div class="sv-cover-kicker">${escapeHtml(docLabel.toUpperCase())}</div>
@@ -2024,6 +2036,15 @@
             <div class="sv-cover-pill">${slides.length} slide hướng dẫn từng bước →</div>
           </div>
         `;
+      } else if (isRedacted && s.img) {
+        canvas.innerHTML = `
+          <div class="sv-pure-slide sv-pure-redacted">
+            <span class="sv-slide-num-tag sv-tag-redacted sv-float-tag">SLIDE ${String(s.num).padStart(2, '0')} · ĐÃ CHE MỜ BẢO MẬT</span>
+            <img src="${escapeHtml(s.img)}" alt="Slide ${s.num}: ${escapeHtml(s.title)}" id="svActiveImg" title="Bấm để phóng to 1:1">
+          </div>
+        `;
+        const activeImg = document.getElementById('svActiveImg');
+        if (activeImg) activeImg.addEventListener('click', () => openLightbox(s.img, `Slide ${s.num}: ${s.title}`));
       } else if (isRedacted) {
         canvas.innerHTML = `
           <div class="sv-content-slide sv-slide-text-only">
