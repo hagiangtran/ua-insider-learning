@@ -15,208 +15,208 @@
   "images": [
     {
       "index": 1,
-      "local_path": "assets/images/bonus-02-slide-02.png",
+      "local_path": "assets/images/bonus-02-slide-02.png?v=2k",
       "downloaded": true,
       "caption": "Slide 02: Link Google Ads x Firebase (GA4)"
     },
     {
       "index": 2,
-      "local_path": "assets/images/bonus-02-slide-03.png",
+      "local_path": "assets/images/bonus-02-slide-03.png?v=2k",
       "downloaded": true,
       "caption": "Slide 03: Chọn GA app mình chạy"
     },
     {
       "index": 3,
-      "local_path": "assets/images/bonus-02-slide-04.png",
+      "local_path": "assets/images/bonus-02-slide-04.png?v=2k",
       "downloaded": true,
       "caption": "Slide 04: Link Google Ads x MMP (Third-party app analytics)"
     },
     {
       "index": 4,
-      "local_path": "assets/images/bonus-02-slide-05.png",
+      "local_path": "assets/images/bonus-02-slide-05.png?v=2k",
       "downloaded": true,
       "caption": "Slide 05: Bấm Create link ID"
     },
     {
       "index": 5,
-      "local_path": "assets/images/bonus-02-slide-06.png",
+      "local_path": "assets/images/bonus-02-slide-06.png?v=2k",
       "downloaded": true,
       "caption": "Slide 06: Chọn MMP & điền link chợ app"
     },
     {
       "index": 6,
-      "local_path": "assets/images/bonus-02-slide-07.png",
+      "local_path": "assets/images/bonus-02-slide-07.png?v=2k",
       "downloaded": true,
       "caption": "Slide 07: Lấy Link ID gắn lên AppsFlyer"
     },
     {
       "index": 7,
-      "local_path": "assets/images/bonus-02-slide-08.png",
+      "local_path": "assets/images/bonus-02-slide-08.png?v=2k",
       "downloaded": true,
       "caption": "Slide 08: Minh họa màn hình Link ID"
     },
     {
       "index": 8,
-      "local_path": "assets/images/bonus-02-slide-09.png",
+      "local_path": "assets/images/bonus-02-slide-09.png?v=2k",
       "downloaded": true,
       "caption": "Slide 09: Setup trên AppsFlyer (lấy ID từ Google Ads)"
     },
     {
       "index": 9,
-      "local_path": "assets/images/bonus-02-slide-10.png",
+      "local_path": "assets/images/bonus-02-slide-10.png?v=2k",
       "downloaded": true,
       "caption": "Slide 10: Bật in-app event postbacks & Save"
     },
     {
       "index": 10,
-      "local_path": "assets/images/bonus-02-slide-11.png",
+      "local_path": "assets/images/bonus-02-slide-11.png?v=2k",
       "downloaded": true,
       "caption": "Slide 11: Link cost trên AppsFlyer"
     },
     {
       "index": 11,
-      "local_path": "assets/images/bonus-02-slide-12.png",
+      "local_path": "assets/images/bonus-02-slide-12.png?v=2k",
       "downloaded": true,
       "caption": "Slide 12: Mark ad_impression as key event trên Firebase"
     },
     {
       "index": 12,
-      "local_path": "assets/images/bonus-02-slide-13.png",
+      "local_path": "assets/images/bonus-02-slide-13.png?v=2k",
       "downloaded": true,
       "caption": "Slide 13: Import event lên Google Ads"
     },
     {
       "index": 13,
-      "local_path": "assets/images/bonus-02-slide-14.png",
+      "local_path": "assets/images/bonus-02-slide-14.png?v=2k",
       "downloaded": true,
       "caption": "Slide 14: Màn hình Import conversion actions"
     },
     {
       "index": 14,
-      "local_path": "assets/images/bonus-02-slide-15.png",
+      "local_path": "assets/images/bonus-02-slide-15.png?v=2k",
       "downloaded": true,
       "caption": "Slide 15: Chọn session_start, first_open (+ ad_impression)"
     },
     {
       "index": 15,
-      "local_path": "assets/images/bonus-02-slide-16.png",
+      "local_path": "assets/images/bonus-02-slide-16.png?v=2k",
       "downloaded": true,
       "caption": "Slide 16: Chạy camp CPI auto bid hoặc ROAS"
     }
   ],
-  "body_html": "<h3>Tổng quan: Quy trình 4 bước Set up chạy Google Ads (16 slide gốc)</h3>\n<p><em>Nguồn: <a href=\"https://docs.google.com/presentation/d/1YFAB5prHtLd4yibg9eM61CBGZj6tWV-6V_atnTQgWXQ/edit\" target=\"_blank\" rel=\"noopener\">Google Slides: Set up chạy Google Ads</a> (bảo toàn đầy đủ nội dung text và ảnh chụp màn hình từng slide để xem offline).</em></p>\n\n<h3>Bước 1. Link Google Ads × Firebase (Vào MCC Monetize mail Monet)</h3>\n<p><strong>Slide 02:</strong> Chọn App của mình → <strong>Tool</strong> → <strong>Data manager</strong> → Chọn <strong>Google Analytics (GA4)</strong>.</p>\n<p><strong>&lt;!&gt; Điều kiện:</strong> cần được share Firebase và GA vào mail chạy ads.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-02.png\" alt=\"Slide 02: Link Google Ads x Firebase\" loading=\"lazy\"><figcaption>Slide 02 — Link GG × Firebase (Vào MCC Monetize mail Monet)</figcaption></figure>\n<p><strong>Slide 03:</strong> Chọn GA app mình chạy → <strong>Done</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-03.png\" alt=\"Slide 03: Chọn GA app\" loading=\"lazy\"><figcaption>Slide 03 — Chọn GA app mình chạy → Done</figcaption></figure>\n\n<h3>Bước 2. Link Google Ads × MMP (AppsFlyer, Adjust)</h3>\n<p><strong>Slide 04:</strong> (Vào MCC Monetize mail Monet) Vào <strong>Tool</strong> → <strong>Data manager</strong> → Chọn <strong>Third-party app analytics</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-04.png\" alt=\"Slide 04: Link Google Ads x MMP\" loading=\"lazy\"><figcaption>Slide 04 — Chọn Third-party app analytics</figcaption></figure>\n<p><strong>Slide 05:</strong> Bấm <strong>“create link ID”</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-05.png\" alt=\"Slide 05: Create link ID\" loading=\"lazy\"><figcaption>Slide 05 — Bấm create link ID</figcaption></figure>\n<p><strong>Slide 06:</strong> Chọn MMP (AppsFlyer hoặc Adjust) → fill link chợ app.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-06.png\" alt=\"Slide 06: Chọn MMP và điền link store\" loading=\"lazy\"><figcaption>Slide 06 — Chọn MMP (appsflyer hoặc adjust) → fill link chợ app</figcaption></figure>\n<p><strong>Slide 07–08:</strong> Chọn <strong>create link ID</strong> → Lấy ID vừa tạo để gắn lên AppsFlyer.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-07.png\" alt=\"Slide 07: Lấy Link ID\" loading=\"lazy\"><figcaption>Slide 07 — Lấy ID vừa tạo để gắn lên AppsFlyer</figcaption></figure>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-08.png\" alt=\"Slide 08: Giao diện xác nhận Link ID\" loading=\"lazy\"><figcaption>Slide 08 — Ảnh chụp giao diện tạo Link ID (slide chỉ có hình)</figcaption></figure>\n\n<h3>Bước 3. Setup trên AppsFlyer (Dùng tài khoản cá nhân)</h3>\n<p><strong>Slide 09:</strong> Dán Link ID lấy từ Google Ads vào AppsFlyer.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-09.png\" alt=\"Slide 09: Setup trên AppsFlyer\" loading=\"lazy\"><figcaption>Slide 09 — Setup trên AppsFlyer (Lấy Link ID từ Google Ads)</figcaption></figure>\n<p><strong>Slide 10:</strong> Bật <strong>in-app event postbacks</strong>. <strong>Nhớ save!</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-10.png\" alt=\"Slide 10: Bật in-app event postbacks\" loading=\"lazy\"><figcaption>Slide 10 — Bật in-app event postbacks → Nhớ save</figcaption></figure>\n<p><strong>Slide 11:</strong> <strong>Link cost</strong> — Login Acc mình chạy và chọn App.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-11.png\" alt=\"Slide 11: Link cost trên AppsFlyer\" loading=\"lazy\"><figcaption>Slide 11 — Link cost (Login Acc mình chạy và chọn App)</figcaption></figure>\n\n<h3>Chuẩn bị Event trên Firebase &amp; AdMob</h3>\n<p><strong>Slide 12:</strong> Chọn tab <strong>Events</strong> trên Firebase (<em>cần link Firebase × AdMob trước</em>). Tìm event <strong>ad_impression</strong> và click vào dấu ba chấm ở cuối dòng → click <strong>“Mark as key event”</strong> để bật event. Nếu chưa có thì phải chạy camp CPI trước để có data.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-12.png\" alt=\"Slide 12: Mark ad_impression as key event\" loading=\"lazy\"><figcaption>Slide 12 — Set up events GG Ads trên Firebase</figcaption></figure>\n\n<h3>Bước 4. Import event lên Google Ads &amp; Lên camp đầu tiên</h3>\n<p><strong>Slide 13–14:</strong> Import event lên Google Ads.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-13.png\" alt=\"Slide 13: Import event lên Google Ads\" loading=\"lazy\"><figcaption>Slide 13 — Import event lên Google Ads</figcaption></figure>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-14.png\" alt=\"Slide 14: Màn hình Import conversion\" loading=\"lazy\"><figcaption>Slide 14 — Giao diện chọn nguồn event (slide chỉ có hình)</figcaption></figure>\n<p><strong>Slide 15:</strong> Select 2 events của Firebase: <strong>session_start</strong>, <strong>first_open</strong> (+ <strong>ad_impression</strong> nếu đã có sẵn) → <strong>Save and Continue</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-15.png\" alt=\"Slide 15: Chọn events Firebase\" loading=\"lazy\"><figcaption>Slide 15 — Select session_start, first_open (+ ad_impression) → Save and Continue</figcaption></figure>\n<p><strong>Slide 16:</strong> Sau khi hiện đủ 2 events trên thì bắt đầu lên camp <strong>CPI (auto bid)</strong> để có data nhanh nhất cho việc lên camp ROAS. Nếu đã có event <strong>ad_impression</strong> thì có thể chạy camp ROAS luôn.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-16.png\" alt=\"Slide 16: Lên camp CPI hoặc ROAS\" loading=\"lazy\"><figcaption>Slide 16 — Lên camp CPI (auto bid) hoặc ROAS ngay khi có ad_impression</figcaption></figure>",
+  "body_html": "<h3>Tổng quan: Quy trình 4 bước Set up chạy Google Ads (16 slide gốc)</h3>\n<p><em>Nguồn: <a href=\"https://docs.google.com/presentation/d/1YFAB5prHtLd4yibg9eM61CBGZj6tWV-6V_atnTQgWXQ/edit\" target=\"_blank\" rel=\"noopener\">Google Slides: Set up chạy Google Ads</a> (bảo toàn đầy đủ nội dung text và ảnh chụp màn hình từng slide để xem offline).</em></p>\n\n<h3>Bước 1. Link Google Ads × Firebase (Vào MCC Monetize mail Monet)</h3>\n<p><strong>Slide 02:</strong> Chọn App của mình → <strong>Tool</strong> → <strong>Data manager</strong> → Chọn <strong>Google Analytics (GA4)</strong>.</p>\n<p><strong>&lt;!&gt; Điều kiện:</strong> cần được share Firebase và GA vào mail chạy ads.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-02.png?v=2k\" alt=\"Slide 02: Link Google Ads x Firebase\" loading=\"lazy\"><figcaption>Slide 02 — Link GG × Firebase (Vào MCC Monetize mail Monet)</figcaption></figure>\n<p><strong>Slide 03:</strong> Chọn GA app mình chạy → <strong>Done</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-03.png?v=2k\" alt=\"Slide 03: Chọn GA app\" loading=\"lazy\"><figcaption>Slide 03 — Chọn GA app mình chạy → Done</figcaption></figure>\n\n<h3>Bước 2. Link Google Ads × MMP (AppsFlyer, Adjust)</h3>\n<p><strong>Slide 04:</strong> (Vào MCC Monetize mail Monet) Vào <strong>Tool</strong> → <strong>Data manager</strong> → Chọn <strong>Third-party app analytics</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-04.png?v=2k\" alt=\"Slide 04: Link Google Ads x MMP\" loading=\"lazy\"><figcaption>Slide 04 — Chọn Third-party app analytics</figcaption></figure>\n<p><strong>Slide 05:</strong> Bấm <strong>“create link ID”</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-05.png?v=2k\" alt=\"Slide 05: Create link ID\" loading=\"lazy\"><figcaption>Slide 05 — Bấm create link ID</figcaption></figure>\n<p><strong>Slide 06:</strong> Chọn MMP (AppsFlyer hoặc Adjust) → fill link chợ app.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-06.png?v=2k\" alt=\"Slide 06: Chọn MMP và điền link store\" loading=\"lazy\"><figcaption>Slide 06 — Chọn MMP (appsflyer hoặc adjust) → fill link chợ app</figcaption></figure>\n<p><strong>Slide 07–08:</strong> Chọn <strong>create link ID</strong> → Lấy ID vừa tạo để gắn lên AppsFlyer.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-07.png?v=2k\" alt=\"Slide 07: Lấy Link ID\" loading=\"lazy\"><figcaption>Slide 07 — Lấy ID vừa tạo để gắn lên AppsFlyer</figcaption></figure>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-08.png?v=2k\" alt=\"Slide 08: Giao diện xác nhận Link ID\" loading=\"lazy\"><figcaption>Slide 08 — Ảnh chụp giao diện tạo Link ID (slide chỉ có hình)</figcaption></figure>\n\n<h3>Bước 3. Setup trên AppsFlyer (Dùng tài khoản cá nhân)</h3>\n<p><strong>Slide 09:</strong> Dán Link ID lấy từ Google Ads vào AppsFlyer.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-09.png?v=2k\" alt=\"Slide 09: Setup trên AppsFlyer\" loading=\"lazy\"><figcaption>Slide 09 — Setup trên AppsFlyer (Lấy Link ID từ Google Ads)</figcaption></figure>\n<p><strong>Slide 10:</strong> Bật <strong>in-app event postbacks</strong>. <strong>Nhớ save!</strong></p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-10.png?v=2k\" alt=\"Slide 10: Bật in-app event postbacks\" loading=\"lazy\"><figcaption>Slide 10 — Bật in-app event postbacks → Nhớ save</figcaption></figure>\n<p><strong>Slide 11:</strong> <strong>Link cost</strong> — Login Acc mình chạy và chọn App.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-11.png?v=2k\" alt=\"Slide 11: Link cost trên AppsFlyer\" loading=\"lazy\"><figcaption>Slide 11 — Link cost (Login Acc mình chạy và chọn App)</figcaption></figure>\n\n<h3>Chuẩn bị Event trên Firebase &amp; AdMob</h3>\n<p><strong>Slide 12:</strong> Chọn tab <strong>Events</strong> trên Firebase (<em>cần link Firebase × AdMob trước</em>). Tìm event <strong>ad_impression</strong> và click vào dấu ba chấm ở cuối dòng → click <strong>“Mark as key event”</strong> để bật event. Nếu chưa có thì phải chạy camp CPI trước để có data.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-12.png?v=2k\" alt=\"Slide 12: Mark ad_impression as key event\" loading=\"lazy\"><figcaption>Slide 12 — Set up events GG Ads trên Firebase</figcaption></figure>\n\n<h3>Bước 4. Import event lên Google Ads &amp; Lên camp đầu tiên</h3>\n<p><strong>Slide 13–14:</strong> Import event lên Google Ads.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-13.png?v=2k\" alt=\"Slide 13: Import event lên Google Ads\" loading=\"lazy\"><figcaption>Slide 13 — Import event lên Google Ads</figcaption></figure>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-14.png?v=2k\" alt=\"Slide 14: Màn hình Import conversion\" loading=\"lazy\"><figcaption>Slide 14 — Giao diện chọn nguồn event (slide chỉ có hình)</figcaption></figure>\n<p><strong>Slide 15:</strong> Select 2 events của Firebase: <strong>session_start</strong>, <strong>first_open</strong> (+ <strong>ad_impression</strong> nếu đã có sẵn) → <strong>Save and Continue</strong>.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-15.png?v=2k\" alt=\"Slide 15: Chọn events Firebase\" loading=\"lazy\"><figcaption>Slide 15 — Select session_start, first_open (+ ad_impression) → Save and Continue</figcaption></figure>\n<p><strong>Slide 16:</strong> Sau khi hiện đủ 2 events trên thì bắt đầu lên camp <strong>CPI (auto bid)</strong> để có data nhanh nhất cho việc lên camp ROAS. Nếu đã có event <strong>ad_impression</strong> thì có thể chạy camp ROAS luôn.</p>\n<figure class=\"orig-figure\"><img src=\"assets/images/bonus-02-slide-16.png?v=2k\" alt=\"Slide 16: Lên camp CPI hoặc ROAS\" loading=\"lazy\"><figcaption>Slide 16 — Lên camp CPI (auto bid) hoặc ROAS ngay khi có ad_impression</figcaption></figure>",
   "plain_text": "Set up chạy Google Ads (16 slides). 1. Link GG x Firebase (GA4) trong Data manager, điều kiện cần share Firebase và GA vào mail chạy ads. 2. Link GG x MMP (AppsFlyer, Adjust) qua Third-party app analytics, bấm create link ID, điền link chợ app, lấy ID gắn lên AppsFlyer. 3. Setup trên AppsFlyer (tài khoản cá nhân): dán Link ID, bật in-app event postbacks và nhớ Save, bật Link cost login acc mình chạy. 4. Events trên Firebase (cần link Firebase x AdMob trước): đánh dấu ad_impression là Mark as key event. 5. Import event lên Google Ads: chọn session_start, first_open (+ ad_impression nếu có sẵn) rồi Save and Continue. Sau khi đủ 2 events thì chạy camp CPI (auto bid) để lấy data lên camp ROAS; nếu đã có ad_impression thì chạy ROAS luôn.",
   "slides": [
     {
       "num": 1,
       "title": "GG ads",
       "text": "Set up chạy Google Ads — Hướng dẫn từng bước liên kết Firebase, MMP (AppsFlyer/Adjust), bật postback chi phí & import sự kiện để chạy camp CPI / ROAS.",
-      "img": "assets/images/bonus-02-slide-01.png",
+      "img": "assets/images/bonus-02-slide-01.png?v=2k",
       "note": "Tổng quan: Trước khi chi 1 đồng tiền quảng cáo, UA Marketer phải nối thông 3 hệ thống: Google Ads ↔ Firebase/GA4 ↔ MMP (AppsFlyer/Adjust)."
     },
     {
       "num": 2,
       "title": "1. Link GG × Firebase (Vào MCC Monetize mail Monet)",
       "text": "Chọn App của mình → Tool → Data manager → Chọn Google Analytics (GA4).\n<!> Điều kiện: cần được share Firebase và GA vào mail chạy ads.",
-      "img": "assets/images/bonus-02-slide-02.png",
+      "img": "assets/images/bonus-02-slide-02.png?v=2k",
       "note": "Bước kiểm tra ngày 1: luôn xin quyền share Firebase & GA4 vào đúng email chạy ads trước khi set camp."
     },
     {
       "num": 3,
       "title": "Chọn GA app mình chạy → Done",
       "text": "Chọn đúng property Google Analytics (GA4) tương ứng với app đang chạy rồi bấm Done để hoàn tất liên kết.",
-      "img": "assets/images/bonus-02-slide-03.png",
+      "img": "assets/images/bonus-02-slide-03.png?v=2k",
       "note": "Kiểm tra kỹ tên package app (Android/iOS) để không link nhầm giữa các sản phẩm cùng studio."
     },
     {
       "num": 4,
       "title": "2. Link GG × MMP (AppsFlyer, Adjust)",
       "text": "Vào MCC Monetize mail Monet → Tool → Data manager → Chọn Third-party app analytics.",
-      "img": "assets/images/bonus-02-slide-04.png",
+      "img": "assets/images/bonus-02-slide-04.png?v=2k",
       "note": "Third-party app analytics là cửa nối Google Ads với 'trọng tài' đo lường độc lập (MMP)."
     },
     {
       "num": 5,
       "title": "Bấm “create link ID”",
       "text": "Tại giao diện Third-party app analytics, bấm nút Create link ID để tạo mã kết nối mới.",
-      "img": "assets/images/bonus-02-slide-05.png",
+      "img": "assets/images/bonus-02-slide-05.png?v=2k",
       "note": "Link ID là mã định danh duy nhất cho phép Google Ads gửi/nhận tín hiệu cài đặt với AppsFlyer hoặc Adjust."
     },
     {
       "num": 6,
       "title": "Chọn MMP (AppsFlyer / Adjust) → fill link chợ app",
       "text": "Chọn đúng nền tảng MMP đang dùng (AppsFlyer hoặc Adjust), sau đó dán đường dẫn ứng dụng trên Google Play / App Store.",
-      "img": "assets/images/bonus-02-slide-06.png",
+      "img": "assets/images/bonus-02-slide-06.png?v=2k",
       "note": "Đảm bảo link store là bản live chính thức của đúng app cần chạy UA."
     },
     {
       "num": 7,
       "title": "Lấy ID vừa tạo để gắn lên AppsFlyer",
       "text": "Chọn create link ID → Copy dãy Link ID vừa sinh ra để sang AppsFlyer dán vào.",
-      "img": "assets/images/bonus-02-slide-07.png",
+      "img": "assets/images/bonus-02-slide-07.png?v=2k",
       "note": "Lưu lại Link ID vào file quản lý tài khoản của dự án để team dễ tra cứu sau này."
     },
     {
       "num": 8,
       "title": "Xác nhận màn hình Link ID",
       "text": "Giao diện xác nhận hoàn tất tạo Link ID trên Google Ads (slide gốc chỉ chứa ảnh minh họa).",
-      "img": "assets/images/bonus-02-slide-08.png",
+      "img": "assets/images/bonus-02-slide-08.png?v=2k",
       "note": "Bấm vào ảnh để phóng to 1:1 kiểm tra đúng vị trí trạng thái Connected / Copy ID."
     },
     {
       "num": 9,
       "title": "3. Setup trên AppsFlyer (Dùng tài khoản cá nhân)",
       "text": "Mở mục Google Ads trong AppsFlyer Partner Marketplace và dán Link ID vừa lấy từ Google Ads.",
-      "img": "assets/images/bonus-02-slide-09.png",
+      "img": "assets/images/bonus-02-slide-09.png?v=2k",
       "note": "Dùng đúng tài khoản AppsFlyer được phân quyền của dự án; kiểm tra trạng thái Activate Partner đã bật."
     },
     {
       "num": 10,
       "title": "Bật in-app event postbacks (Nhớ Save!)",
       "text": "Chuyển sang cấu hình gửi lại sự kiện trong app (in-app event postbacks) về cho Google Ads và bấm Save để lưu thay đổi.",
-      "img": "assets/images/bonus-02-slide-10.png",
+      "img": "assets/images/bonus-02-slide-10.png?v=2k",
       "note": "Lỗi người mới hay gặp nhất: quên bật postback hoặc quên bấm Save → Google bị mù dữ liệu sự kiện."
     },
     {
       "num": 11,
       "title": "Link cost trên AppsFlyer",
       "text": "Bật kết nối chi phí (Link cost) → Login tài khoản Google Ads đang chạy và chọn đúng App.",
-      "img": "assets/images/bonus-02-slide-11.png",
+      "img": "assets/images/bonus-02-slide-11.png?v=2k",
       "note": "Link cost tự động kéo số tiền đã chi từ Google Ads về AppsFlyer để tính thẳng CPI / ROAS / ROI trên 1 dashboard."
     },
     {
       "num": 12,
       "title": "Set up events trên Firebase (ad_impression)",
       "text": "Chọn tab Events trên Firebase (cần link Firebase × AdMob trước). Tìm event ad_impression → bấm dấu ba chấm cuối dòng → click “Mark as key event”. Nếu chưa có thì phải chạy camp CPI trước để có data.",
-      "img": "assets/images/bonus-02-slide-12.png",
+      "img": "assets/images/bonus-02-slide-12.png?v=2k",
       "note": "ad_impression là chìa khóa vàng mở khóa chiến dịch tROAS cho app kiếm tiền bằng quảng cáo (IAA)."
     },
     {
       "num": 13,
       "title": "4. Import event lên Google Ads",
       "text": "Quay lại Google Ads → Goals / Conversions → Create conversion action → Import từ Google Analytics 4 / Firebase.",
-      "img": "assets/images/bonus-02-slide-13.png",
+      "img": "assets/images/bonus-02-slide-13.png?v=2k",
       "note": "Bước này kéo các sự kiện đã đánh dấu Key Event bên Firebase vào làm mục tiêu tối ưu cho chiến dịch."
     },
     {
       "num": 14,
       "title": "Chọn nguồn sự kiện Import",
       "text": "Màn hình chọn loại chuyển đổi cần import trên Google Ads (slide gốc chỉ chứa ảnh minh họa).",
-      "img": "assets/images/bonus-02-slide-14.png",
+      "img": "assets/images/bonus-02-slide-14.png?v=2k",
       "note": "Bấm phóng to 1:1 nếu muốn xem rõ từng checkbox trong giao diện Google Ads."
     },
     {
       "num": 15,
       "title": "Select events: session_start, first_open (+ ad_impression)",
       "text": "Chọn 2 events của Firebase: session_start, first_open (+ ad_impression nếu đã có sẵn) → bấm Save and Continue.",
-      "img": "assets/images/bonus-02-slide-15.png",
+      "img": "assets/images/bonus-02-slide-15.png?v=2k",
       "note": "Import đủ tối thiểu first_open và session_start để Google đếm chuẩn lượt cài mới & phiên mở app."
     },
     {
       "num": 16,
       "title": "Lên camp CPI (auto bid) hoặc ROAS",
       "text": "Sau khi hiện đủ 2 events trên thì bắt đầu lên camp CPI (auto bid) để có data nhanh nhất cho việc lên camp ROAS. Nếu đã có event ad_impression thì có thể chạy camp ROAS luôn.",
-      "img": "assets/images/bonus-02-slide-16.png",
+      "img": "assets/images/bonus-02-slide-16.png?v=2k",
       "note": "Nguyên tắc thực chiến: Chưa có ad_impression → CPI lấy data nhanh (1–2 ngày) rồi tắt. Có ad_impression → lên thẳng ROAS!"
     }
   ]
