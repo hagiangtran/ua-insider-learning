@@ -1379,8 +1379,8 @@
         });
       });
 
-      // Bind lesson clicks
-      els.sidebarList.querySelectorAll('.lesson-item').forEach(item => {
+      // Bind lesson clicks (only actual lessons with data-lesson!)
+      els.sidebarList.querySelectorAll('.lesson-item[data-lesson]').forEach(item => {
         item.addEventListener('click', () => {
           navigate(`lesson-${item.dataset.lesson}`);
           closeMobileSidebar();
