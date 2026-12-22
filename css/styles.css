@@ -4757,6 +4757,10 @@ body {
   flex-direction: column;
   gap: 10px;
 }
+.exam-filters .asum-search {
+  flex: 0 0 auto;
+  height: 38px;
+}
 .exam-select {
   height: 38px;
   padding: 0 12px;
