@@ -631,6 +631,7 @@
   // Expose minimal read/logout API for integration & console inspection.
   window.UA_AUTH = {
     isAuthenticated: () => Boolean(currentSession),
+    isAdmin: () => Boolean(currentSession && currentSession.username === 'admin' && currentSession.canViewBonus === true),
     canViewBonus: () => Boolean(currentSession && currentSession.canViewBonus === true),
     getUser: () => (currentSession ? Object.assign({}, currentSession) : null),
     logout,

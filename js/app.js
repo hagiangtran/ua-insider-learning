@@ -1357,7 +1357,17 @@
     }
 
     if (els.sidebarFooter) {
-      els.sidebarFooter.innerHTML = `<button type="button" class="sidebar-manifest-btn ${currentView === 'manifest' ? 'active' : ''}" id="navManifestSide">${ICONS.database}<span>Kiểm tra dữ liệu (${MANIFEST.total_fetched}/${MANIFEST.total_expected})</span></button>`;
+      const adminBtnHtml = (window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())
+        ? `<button type="button" class="sidebar-manifest-btn sidebar-summary-btn ${currentView === 'summary' ? 'active' : ''}" id="navAdminSummarySide">${ICONS.sparkles}<span>Tổng hợp 33 bài</span></button>`
+        : '';
+      els.sidebarFooter.innerHTML = `${adminBtnHtml}<button type="button" class="sidebar-manifest-btn ${currentView === 'manifest' ? 'active' : ''}" id="navManifestSide">${ICONS.database}<span>Kiểm tra dữ liệu (${MANIFEST.total_fetched}/${MANIFEST.total_expected})</span></button>`;
+      const sumBtn = document.getElementById('navAdminSummarySide');
+      if (sumBtn) {
+        sumBtn.addEventListener('click', () => {
+          navigate('summary');
+          closeMobileSidebar();
+        });
+      }
       const manBtn = document.getElementById('navManifestSide');
       if (manBtn) {
         manBtn.addEventListener('click', () => {
@@ -1412,6 +1422,20 @@
         currentView = 'dashboard';
         document.title = 'UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing';
         renderDashboard();
+      }
+    } else if (hash === 'summary') {
+      if (!(window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())) {
+        currentView = 'dashboard';
+        currentLessonId = null;
+        try { window.history.replaceState(null, '', '#dashboard'); } catch (_) {}
+        document.title = 'UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing';
+        renderDashboard();
+        showNotice('Trang tổng hợp 33 bài chỉ dành cho tài khoản Quản trị viên.');
+      } else {
+        currentView = 'summary';
+        currentLessonId = null;
+        document.title = 'Tổng hợp kiến thức 33 bài | UA Insider (Admin)';
+        renderAdminSummary();
       }
     } else if (hash === 'glossary') {
       currentView = 'glossary';
@@ -1487,6 +1511,7 @@
             </button>
             <button type="button" class="btn btn-glass" id="heroVeTrackBtn">${ICONS.target}<span>Chặng lõi #13–#18</span></button>
             <button type="button" class="btn btn-glass" id="heroGlossaryBtn">${ICONS.book}<span>Từ điển (${getVisibleGlossary().length})</span></button>
+            ${(window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin()) ? `<button type="button" class="btn btn-glass" id="heroAdminSummaryBtn">${ICONS.sparkles}<span>Tổng hợp 33 bài</span></button>` : ''}
           </div>
         </div>
 
@@ -1687,6 +1712,8 @@
     document.getElementById('continueBtn').addEventListener('click', () => navigate(`lesson-${nextLesson.id}`));
     document.getElementById('heroVeTrackBtn').addEventListener('click', () => navigate('lesson-13'));
     document.getElementById('heroGlossaryBtn').addEventListener('click', () => navigate('glossary'));
+    const heroSumBtn = document.getElementById('heroAdminSummaryBtn');
+    if (heroSumBtn) heroSumBtn.addEventListener('click', () => navigate('summary'));
     document.getElementById('dashManifestBtn').addEventListener('click', () => navigate('manifest'));
     els.mainContent.querySelectorAll('[data-jump-chip]').forEach(chip => {
       chip.addEventListener('click', e => {
@@ -3318,6 +3345,215 @@
   // ==========================================================================
   // MANIFEST / DATA AUDIT VIEW
   // ==========================================================================
+  function renderAdminSummary() {
+    const coreMods = MODULES.filter(m => m.id !== 8);
+    const totalWords = CORE_LESSONS.reduce((a, l) => a + (l.wordcount_extracted || 0), 0);
+    const totalSummaryPts = CORE_LESSONS.reduce((a, l) => a + ((l.guide && l.guide.summary_3) || []).length, 0);
+    const totalActions = CORE_LESSONS.reduce((a, l) => a + ((l.guide && l.guide.ua_marketer_actions) || []).length, 0);
+    const totalFormulas = CORE_LESSONS.reduce((a, l) => a + ((l.guide && l.guide.inline_callouts) || []).filter(c => c.formula && c.formula.expression).length, 0);
+
+    let activeMod = 'all';
+    let activeMode = 'all';
+    let query = '';
+
+    const buildMarkdown = () => {
+      const lines = [
+        '# Tổng hợp kiến thức UA Insider #1–#33',
+        '',
+        `> Chỉ dành cho tài khoản Quản trị viên · Tổng cộng ${CORE_LESSONS.length} bài gốc (${totalWords.toLocaleString('vi-VN')} từ · ${totalSummaryPts} ý cốt lõi · ${totalFormulas} công thức · ${totalActions} việc cần làm).`,
+        '',
+      ];
+      coreMods.forEach(m => {
+        lines.push(`## ${m.title}`);
+        lines.push('');
+        CORE_LESSONS.filter(l => l.module_id === m.id).forEach(l => {
+          const g = l.guide || {};
+          lines.push(`### ${lessonCode(l)} · ${shortTitle(l.title)}`);
+          lines.push(`- Nguồn: ${l.author || 'Long Phan'} (${l.date || ''}) · ${l.url || ''}`);
+          if ((g.summary_3 || []).length) {
+            lines.push('- **Tóm tắt 3 ý cốt lõi:**');
+            g.summary_3.forEach((s, i) => lines.push(`  ${i + 1}. ${s}`));
+          }
+          const forms = (g.inline_callouts || []).filter(c => c.formula && c.formula.expression);
+          if (forms.length) {
+            lines.push('- **Công thức & Benchmark:**');
+            forms.forEach(c => {
+              const f = c.formula;
+              lines.push(`  - \`${f.expression}\` — ${f.meaning || ''}${f.example ? ` (VD: ${f.example})` : ''}${f.benchmark ? ` · Benchmark: ${f.benchmark}` : ''}`);
+            });
+          }
+          if ((g.ua_marketer_actions || []).length) {
+            lines.push('- **Hành động UA Marketer:**');
+            g.ua_marketer_actions.forEach(a => lines.push(`  - [ ] ${a}`));
+          }
+          lines.push('');
+        });
+      });
+      return lines.join('\n');
+    };
+
+    els.mainContent.innerHTML = `
+      <div class="asum-page">
+        <div class="asum-hero">
+          <div class="asum-badge-row">
+            <span class="asum-lock-badge">${ICONS.shield}<span>Chỉ dành cho Admin</span></span>
+            <span class="asum-meta-pill">${CORE_LESSONS.length} bài gốc · 7 chặng</span>
+          </div>
+          <h1 class="asum-title">Tổng hợp kiến thức <em>33 bài viết</em> UA Insider</h1>
+          <p class="asum-sub">Bản tổng hợp hệ thống toàn bộ <strong>ý cốt lõi</strong>, <strong>công thức &amp; benchmark</strong> và <strong>checklist hành động UA Marketer</strong> từ bài #01 đến #33 của tác giả Long Phan — lọc nhanh theo chặng hoặc từ khóa.</p>
+          <div class="asum-stats">
+            <div class="asum-stat"><span class="asum-stat-num">${CORE_LESSONS.length}</span><span class="asum-stat-lbl">Bài gốc</span></div>
+            <div class="asum-stat"><span class="asum-stat-num">${totalWords.toLocaleString('vi-VN')}</span><span class="asum-stat-lbl">Từ nội dung</span></div>
+            <div class="asum-stat"><span class="asum-stat-num">${totalSummaryPts}</span><span class="asum-stat-lbl">Ý cốt lõi</span></div>
+            <div class="asum-stat"><span class="asum-stat-num">${totalFormulas}</span><span class="asum-stat-lbl">Công thức</span></div>
+            <div class="asum-stat"><span class="asum-stat-num">${totalActions}</span><span class="asum-stat-lbl">Checklist UA</span></div>
+          </div>
+          <div class="asum-toolbar">
+            <input type="text" class="asum-search" id="asumSearch" placeholder="Tìm kiến thức, công thức, KPI trong 33 bài..." aria-label="Tìm trong tổng hợp 33 bài">
+            <div class="asum-mode-group" id="asumModeGroup" role="group" aria-label="Chế độ xem">
+              <button type="button" class="asum-chip active" data-mode="all">Tất cả</button>
+              <button type="button" class="asum-chip" data-mode="sum">3 ý cốt lõi</button>
+              <button type="button" class="asum-chip" data-mode="form">Công thức</button>
+              <button type="button" class="asum-chip" data-mode="act">Checklist</button>
+            </div>
+            <button type="button" class="btn btn-primary asum-export-btn" id="asumExportBtn">${ICONS.download}<span>Xuất .md</span></button>
+          </div>
+          <div class="asum-mod-chips" id="asumModChips">
+            <button type="button" class="asum-chip active" data-mod="all">Tất cả (7 chặng)</button>
+            ${coreMods.map(m => `<button type="button" class="asum-chip" data-mod="${m.id}">${escapeHtml(m.short_title || m.title)}</button>`).join('')}
+          </div>
+        </div>
+        <div class="asum-count-bar" id="asumCountBar"></div>
+        <div class="asum-list" id="asumList"></div>
+      </div>
+    `;
+
+    const listEl = document.getElementById('asumList');
+    const countEl = document.getElementById('asumCountBar');
+    const searchEl = document.getElementById('asumSearch');
+
+    const renderList = () => {
+      const q = query.trim().toLowerCase();
+      let shownLessons = 0;
+      const html = coreMods
+        .filter(m => activeMod === 'all' || String(m.id) === activeMod)
+        .map(m => {
+          const cards = CORE_LESSONS.filter(l => l.module_id === m.id).filter(l => {
+            const g = l.guide || {};
+            const forms = (g.inline_callouts || []).filter(c => c.formula && c.formula.expression);
+            if (activeMode === 'form' && !forms.length) return false;
+            if (!q) return true;
+            const hay = [
+              lessonCode(l), l.title,
+              ...(g.summary_3 || []),
+              ...(g.ua_marketer_actions || []),
+              ...forms.map(c => `${c.formula.expression} ${c.formula.meaning || ''} ${c.formula.example || ''} ${c.formula.benchmark || ''}`),
+            ].join(' ').toLowerCase();
+            return hay.includes(q);
+          });
+          if (!cards.length) return '';
+          shownLessons += cards.length;
+          const cardsHtml = cards.map(l => {
+            const g = l.guide || {};
+            const lv = LECTURE_VIDEOS[l.id];
+            const forms = (g.inline_callouts || []).filter(c => c.formula && c.formula.expression);
+            const showSum = activeMode === 'all' || activeMode === 'sum';
+            const showForm = (activeMode === 'all' || activeMode === 'form') && forms.length > 0;
+            const showAct = activeMode === 'all' || activeMode === 'act';
+            return `
+              <article class="asum-card">
+                <div class="asum-card-head">
+                  <div class="asum-card-title-row">
+                    <span class="badge badge-num">${lessonCode(l)}</span>
+                    <button type="button" class="asum-card-title" data-open-lesson="${l.id}">${escapeHtml(shortTitle(l.title))}</button>
+                  </div>
+                  <div class="asum-card-meta">
+                    <span>${(l.wordcount_extracted || 0).toLocaleString('vi-VN')} từ</span>
+                    ${lv ? `<span>· Video ${escapeHtml(lv.duration)}</span>` : ''}
+                    <span class="badge ${diffBadgeClass(g.difficulty || '')}">${escapeHtml(g.difficulty || '')}</span>
+                  </div>
+                </div>
+                ${showSum && (g.summary_3 || []).length ? `
+                  <div class="asum-sec">
+                    <div class="asum-sec-lbl">Tóm tắt 3 ý cốt lõi</div>
+                    <ol class="asum-sum-list">${g.summary_3.map(s => `<li>${highlightTermsHtml(escapeHtml(s))}</li>`).join('')}</ol>
+                  </div>` : ''}
+                ${showForm ? `
+                  <div class="asum-sec">
+                    <div class="asum-sec-lbl">Công thức &amp; Benchmark</div>
+                    <div class="asum-formulas">
+                      ${forms.map(c => {
+                        const f = c.formula;
+                        return `<div class="asum-formula">
+                          <code class="asum-eq">${escapeHtml(f.expression)}</code>
+                          <div class="asum-f-meta">
+                            ${f.meaning ? `<div><strong>Ý nghĩa:</strong> ${escapeHtml(f.meaning)}</div>` : ''}
+                            ${f.example ? `<div><strong>Ví dụ:</strong> ${escapeHtml(f.example)}</div>` : ''}
+                            ${f.benchmark ? `<div><strong>Benchmark:</strong> ${escapeHtml(f.benchmark)}</div>` : ''}
+                          </div>
+                        </div>`;
+                      }).join('')}
+                    </div>
+                  </div>` : ''}
+                ${showAct && (g.ua_marketer_actions || []).length ? `
+                  <div class="asum-sec">
+                    <div class="asum-sec-lbl">Checklist hành động UA Marketer</div>
+                    <ul class="asum-act-list">${g.ua_marketer_actions.map(a => `<li>${highlightTermsHtml(escapeHtml(a))}</li>`).join('')}</ul>
+                  </div>` : ''}
+              </article>
+            `;
+          }).join('');
+          return `
+            <section class="asum-mod-group">
+              <div class="asum-mod-head">
+                <h2>${escapeHtml(m.title)}</h2>
+                <span>${cards.length} bài</span>
+              </div>
+              <div class="asum-cards-grid">${cardsHtml}</div>
+            </section>
+          `;
+        }).join('');
+      countEl.textContent = q || activeMod !== 'all' || activeMode !== 'all'
+        ? `Đang hiển thị ${shownLessons} / ${CORE_LESSONS.length} bài gốc`
+        : `Hiển thị đầy đủ ${CORE_LESSONS.length} / ${CORE_LESSONS.length} bài gốc UA Insider`;
+      listEl.innerHTML = html || `<div class="asum-empty">Không tìm thấy nội dung phù hợp với bộ lọc hiện tại.</div>`;
+      listEl.querySelectorAll('[data-open-lesson]').forEach(btn => {
+        btn.addEventListener('click', () => navigate('lesson-' + btn.dataset.openLesson));
+      });
+      bindGlossaryTermsIn(listEl);
+    };
+
+    searchEl.addEventListener('input', () => { query = searchEl.value; renderList(); });
+    document.querySelectorAll('#asumModeGroup .asum-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeMode = btn.dataset.mode;
+        document.querySelectorAll('#asumModeGroup .asum-chip').forEach(b => b.classList.toggle('active', b === btn));
+        renderList();
+      });
+    });
+    document.querySelectorAll('#asumModChips .asum-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeMod = btn.dataset.mod;
+        document.querySelectorAll('#asumModChips .asum-chip').forEach(b => b.classList.toggle('active', b === btn));
+        renderList();
+      });
+    });
+    document.getElementById('asumExportBtn').addEventListener('click', () => {
+      const md = buildMarkdown();
+      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'UA-Insider-33-bai-tong-hop.md';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+
+    renderList();
+  }
+
   function renderManifest() {
     const rows = MANIFEST.lessons.map(m => `
       <tr>
