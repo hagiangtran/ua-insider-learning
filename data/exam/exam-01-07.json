@@ -1,0 +1,912 @@
+[
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Một app tiện ích chi 20.000 USD chia đều cho Meta, TikTok và Google Ads trong tuần đầu. Khi đối chiếu số liệu, tổng lượt cài đặt do cả 3 nền tảng tự báo cáo là 18.500 install, nhưng MMP (AppsFlyer) chỉ ghi nhận 13.000 install đến từ paid ads. Là UA Marketer, cách xử lý đúng nhất là gì?",
+    "options": [
+      "Lấy trung bình cộng của số liệu 3 Ad Network với MMP để báo cáo nhằm tránh mâu thuẫn với từng kênh.",
+      "Ưu tiên tin báo cáo từ kênh nào có CPI thấp nhất vì kênh đó đang mang lại lượng traffic hiệu quả hơn.",
+      "Tạm dừng toàn bộ chiến dịch ở cả 3 nền tảng để yêu cầu Google Play và App Store xác nhận lại nguồn tải.",
+      "Dùng dữ liệu độc lập từ MMP làm chuẩn phân bổ lại ngân sách và feedback cho team editor bản creative thắng."
+    ],
+    "answer_index": 3,
+    "explanation": "MMP (AppsFlyer, Adjust, Singular) là bên đo lường trung lập giúp chống tình trạng các Ad Network cùng 'nhận công' một lượt cài đặt; UA phải lấy số MMP để phân bổ ngân sách và đánh giá creative. Lấy trung bình cộng sẽ làm nhiễu quyết định, còn Store không thay MMP thực hiện attribution theo từng chiến dịch."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Một studio indie phát triển game xong nhưng ký hợp đồng với một Publisher riêng để đẩy app ra thị trường. Sau 2 tháng chạy UA, game có lượng cài đặt lớn nhưng doanh thu không đủ bù chi phí quảng cáo. Trong cấu trúc hệ sinh thái Mobile App, bên nào đang chịu rủi ro tài chính trực tiếp lớn nhất từ bài toán UA kém hiệu quả này?",
+    "options": [
+      "MMP đo lường vì số lượt event giảm mạnh khi người dùng không thực hiện giao dịch trong ứng dụng.",
+      "Platform (App Store/Google Play) vì họ bị sụt giảm phí kiểm duyệt cố định khi ứng dụng ngừng tăng trưởng.",
+      "Ad Network cung cấp traffic vì họ không nhận được thưởng khi chiến dịch không đạt mục tiêu lợi nhuận.",
+      "Developer/Publisher vì họ phụ thuộc vào việc kéo được user chất lượng và có chi tiêu để thực sự có lãi."
+    ],
+    "answer_index": 3,
+    "explanation": "Ad Network vẫn thu tiền quảng cáo, MMP vẫn thu phí theo lượt cài/event được ghi nhận, và Platform vẫn thu % trên giao dịch phát sinh. Chỉ Developer/Publisher chịu rủi ro lỗ nặng nhất nếu UA không kéo được user chất lượng, khiến app đốt tiền."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Bạn vừa chuyển từ Video Editor sang phụ trách UA cho một app học ngoại ngữ kiếm tiền theo mô hình Subscription. Khi viết brief video quảng cáo đầu tiên cho team editor, điểm khác biệt quan trọng nhất bạn cần chốt trước so với khi làm app miễn phí sống bằng Ads là gì?",
+    "options": [
+      "Chỉ tập trung tối ưu phần nhạc nền và hiệu ứng chuyển cảnh để tăng lượt xem tự nhiên trên TikTok Feed.",
+      "Rút ngắn toàn bộ video xuống dưới 5 giây nhằm tối đa hóa số lượt cài đặt với chi phí thấp nhất có thể.",
+      "Ưu tiên nhắm tệp chịu chi và nhấn mạnh giá trị cốt lõi của sản phẩm thay vì làm hook gây tò mò kéo volume lớn.",
+      "Yêu cầu dựng video theo đúng chuẩn khung hình của AdMob và Unity Ads vì đây là hai nguồn traffic chính."
+    ],
+    "answer_index": 2,
+    "explanation": "Mô hình kiếm tiền quyết định chiến lược UA và nội dung brief: app Subscription phải kéo đúng tệp sẵn sàng chi trả và nhấn mạnh giá trị thật để giữ user. Đáp án gây tò mò kéo volume lớn chỉ phù hợp hơn với app miễn phí kiếm tiền từ Ads."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Công ty chuẩn bị đẩy ngân sách UA từ 5.000 USD lên 80.000 USD/tháng trên một ứng dụng có gắn MMP tính phí theo lượt cài đặt được ghi nhận và số lượng in-app event. Trước khi scale mạnh, rủi ro vận hành nào liên quan đến MMP thường bị UA Marketer mới bỏ qua nhất?",
+    "options": [
+      "Chi phí MMP tăng đều theo quy mô UA và event tracking dù chiến dịch có sinh lời hay đang đốt tiền.",
+      "MMP sẽ ngừng cung cấp báo cáo nguồn user nếu ứng dụng không chạy quảng cáo song song trên cả hai Store.",
+      "MMP chỉ tính phí trên doanh thu IAP phát sinh nên sẽ không ghi nhận dữ liệu cho ứng dụng chạy quảng cáo.",
+      "MMP sẽ tự động khóa tài khoản developer nếu lượng traffic tăng vượt quá ngưỡng 50.000 lượt cài mỗi tháng."
+    ],
+    "answer_index": 0,
+    "explanation": "Trong hệ sinh thái, MMP là một trong những bên 'thu tiền đều' dựa trên số install được ghi nhận hoặc số event trong app; app chạy UA càng lớn thì phí MMP càng tăng bất kể ROAS lãi hay lỗ. Các đáp án khác sai cơ chế hoạt động của MMP."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Một team sản xuất app tiện ích có kỹ thuật rất tốt, gần như không có bug và giao diện mượt, nhưng suốt 6 tháng doanh thu vẫn gần bằng 0. Đối chiếu với bức tranh hệ sinh thái Mobile App, chẩn đoán nào sát thực tế nhất?",
+    "options": [
+      "Do ứng dụng chưa trả phí duy trì hằng tháng cho Google Play và App Store để được ưu tiên phân phối tự nhiên.",
+      "Thiếu khâu UA kéo đúng người dùng tích cực và sẵn sàng chi tiêu khiến sản phẩm tốt vẫn không tạo doanh thu.",
+      "Do team Developer không trực tiếp sở hữu Ad Network riêng nên bị các bên trung gian giữ lại toàn bộ doanh thu.",
+      "Do ứng dụng không dùng MMP để tự động tối ưu thuật toán đề xuất của cửa hàng ứng dụng ngay từ ngày đầu."
+    ],
+    "answer_index": 1,
+    "explanation": "Bài viết nêu rõ tỉ lệ app kiếm được tiền không cao vì phụ thuộc lớn vào khâu UA: có kéo được user hay không và user có chi tiêu hay không. Sản phẩm ít bug nhưng thiếu UA vẫn thất bại; MMP không làm nhiệm vụ đẩy thuật toán store."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Bạn đang lên kế hoạch mua traffic trên cả hai nhóm: mạng xã hội (TikTok Ads, Facebook Ads) và mạng quảng cáo trong app (Unity Ads, AdMob). Vì sao cùng một sản phẩm nhưng bạn không thể gửi duy nhất một brief sáng tạo giống hệt nhau cho team editor để chạy cả hai nhóm kênh?",
+    "options": [
+      "Vì mạng xã hội chỉ chấp nhận định dạng ảnh tĩnh còn mạng trong game chỉ chấp nhận video có lời thoại.",
+      "Vì mỗi Ad Network áp dụng một tỷ lệ thu phí phần trăm doanh thu IAP khác nhau lên người dùng mới cài app.",
+      "Vì các kênh này có tập khách hàng và định dạng quảng cáo đặc trưng khác nhau nên cách dựng hook và nhịp cũng khác.",
+      "Vì TikTok và Facebook không cho phép gắn link đo lường của MMP bên thứ ba vào chiến dịch quảng cáo ứng dụng."
+    ],
+    "answer_index": 2,
+    "explanation": "Mỗi Ad Network có tệp khán giả, thuật toán phân phối và định dạng thắng khác nhau (ví dụ hook 3s nhanh trên TikTok Feed khác với quảng cáo toàn màn hình trong game trên Unity/AdMob). Đáp án thu phí % IAP là vai trò của Platform (Apple/Google), không phải Ad Network."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Sau 3 tuần test 25 video quảng cáo mới, số liệu tổng đổ về MMP cho thấy chiến dịch đang có lãi, nhưng bạn không thể xác định bản video nào thực sự tạo ra doanh thu vì tên file và mã chiến dịch được đặt tùy hứng theo kiểu 'final_v2_sua_lai'. Lỗi quy trình gốc rễ nằm ở khâu nào?",
+    "options": [
+      "Đã chọn sai mô hình kiếm tiền ban đầu khiến MMP không thể phân biệt nguồn user giữa các mạng quảng cáo.",
+      "Ad Network chưa tích hợp chuẩn định dạng xuất file MP4 nên làm mất toàn bộ metadata của video quảng cáo.",
+      "Chưa thống nhất quy ước đặt tên (naming convention) cho campaign, ad group và mã creative trước khi triển khai.",
+      "Team Tech đã quên cấp quyền truy cập báo cáo doanh thu của Apple App Store Connect cho đội ngũ biên tập video."
+    ],
+    "answer_index": 2,
+    "explanation": "Naming convention thống nhất giữa UA Marketer và team editor là điều kiện bắt buộc để khi dữ liệu đổ về MMP có thể bóc tách và so sánh hiệu suất từng ý tưởng creative. MMP không đọc tên file MP4 thô hay phụ thuộc mô hình kiếm tiền để tách mã creative."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Trong cuộc họp lập kế hoạch quý tới, sếp yêu cầu bạn dự báo biên lợi nhuận của mảng IAP và Subscription trước khi duyệt ngân sách UA. Yếu tố nào thuộc quyền lực của Platform (App Store/Google Play) bắt buộc bạn phải trừ vào bài toán doanh thu trước khi tính lãi ròng của UA?",
+    "options": [
+      "Phần trăm doanh thu đáng kể mà Google và Apple thu trên mỗi giao dịch IAP và gói đăng ký Subscription.",
+      "Khoản phí hoa hồng cố định mà Platform trích lại cho MMP sau mỗi lượt tải thành công từ quảng cáo trả phí.",
+      "Chi phí thuê chỗ đặt quảng cáo độc quyền trong mục gợi ý tìm kiếm bắt buộc cho mọi ứng dụng có tính năng trả phí.",
+      "Thuế đo lường traffic phát sinh mỗi khi UA Marketer gửi postback dữ liệu người dùng ngược về cho Ad Network."
+    ],
+    "answer_index": 0,
+    "explanation": "Google và Apple nắm giữ chợ phân phối (Platform) và lấy một % doanh thu không nhỏ từ mỗi giao dịch IAP, Subscription. Nếu UA quên khoản này mà tính ROAS trên doanh thu gộp quá sát ngưỡng hòa vốn, dự án sẽ bị hụt biên lợi nhuận thật."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch UA mới được giao cho bạn triển khai trong 48 giờ gấp. Sếp muốn bật chạy quảng cáo ngay trên TikTok Ads để 'kịp lấy data cuối tuần', dù team Tech báo vẫn đang hoàn thiện quyền truy cập và cấu hình tracking trên MMP. Quyết định chuyên nghiệp nhất là gì?",
+    "options": [
+      "Hoãn chi tiền lớn cho đến khi kiểm tra tracking MMP ghi nhận đúng nguồn user nhằm tránh đốt tiền mà không có dữ liệu sạch.",
+      "Chuyển toàn bộ ngân sách sang Google Play để Google tự động kiểm duyệt và bù lại dữ liệu đo lường bị thiếu cuối tuần.",
+      "Chỉ chạy quảng cáo với các video đã từng có lượt xem tự nhiên cao để đảm bảo chắc chắn có người dùng tải app.",
+      "Cứ bật toàn bộ ngân sách trước rồi dùng số lượt cài đặt trên TikTok làm cơ sở phân bổ lại ngân sách sau khi MMP xong."
+    ],
+    "answer_index": 0,
+    "explanation": "Trước khi chi tiền thật, UA bắt buộc phối hợp Tech/Product kiểm tra quyền truy cập MMP và xác nhận tracking ghi nhận đúng nguồn user. Bật ngân sách khi chưa có MMP đồng nghĩa mất dữ liệu attribution chuẩn, rất dễ tối ưu sai và lãng phí tiền."
+  },
+  {
+    "lesson_id": 1,
+    "difficulty": "Khó",
+    "question": "Xét một ứng dụng vừa chạy chiến dịch mở rộng từ 0 lên 100.000 install trong 1 tháng nhưng giữ chân người dùng cực kém và gần như không phát sinh IAP hay lượt xem quảng cáo. Trật tự nào phản ánh đúng nhất mức độ chắc chắn về nguồn thu của các bên trong hệ sinh thái?",
+    "options": [
+      "Developer/Publisher chắc chắn có lãi nhất, kế đến là MMP, còn Ad Network chịu lỗ nặng nhất vì user kém.",
+      "Ad Network và MMP vẫn có nguồn thu chắc chắn, trong khi Developer/Publisher có nguy cơ đốt tiền và thua lỗ.",
+      "UA Marketer nhận phần trăm doanh thu cố định, Platform hoàn lại phí giao dịch, còn MMP ngừng thu phí sự kiện.",
+      "Cả Ad Network, MMP lẫn Developer/Publisher đều mất toàn bộ doanh thu vì Google Play khóa khả năng kiếm tiền."
+    ],
+    "answer_index": 1,
+    "explanation": "Ad Network kiếm chắc tiền quảng cáo từ ngân sách UA, MMP thu phí đều theo lượt cài/event được ghi nhận, trong khi Developer/Publisher chỉ lãi khi user chất lượng và có chi tiêu. Dù user kém, Ad Network và MMP vẫn thu đủ tiền."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Bạn đang quản lý một chiến dịch Paid Ads kéo về 15.000 install với CPI chỉ 0.20 USD (thấp hơn 50% so với mục tiêu ban đầu). Tuy nhiên, báo cáo tuần cho thấy hầu hết người dùng không mở app lần 2 và gần như không phát sinh doanh thu sau 7 ngày. Chẩn đoán nào đúng nhất về bản chất chiến dịch?",
+    "options": [
+      "Chiến dịch đang thành công ở giai đoạn đầu vì CPI rẻ luôn là điều kiện đủ để app tăng trưởng bền vững về sau.",
+      "Chiến dịch cần tăng gấp đôi ngân sách mua thêm lượt cài đặt để thuật toán tự động chuyển nhóm user cũ thành trả tiền.",
+      "Chiến dịch chỉ gặp lỗi nhỏ ở trang App Store và chỉ cần đổi ảnh chụp màn hình là người dùng cũ sẽ quay lại ngay.",
+      "Chiến dịch đang thất bại vì mục tiêu thật của UA không phải mua install rẻ mà là dòng user có retention và giá trị."
+    ],
+    "answer_index": 3,
+    "explanation": "Bài học nhấn mạnh CPI 0.2 USD nhưng user không mở app lần 2, không nạp tiền/xem ads và không quay lại trong 7 ngày thì app vẫn lỗ. Tăng ngân sách lúc này chỉ khuếch đại tốc độ đốt tiền thay vì cứu được chất lượng dòng user."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Khi kiểm tra dữ liệu cohort sau 2 tuần chạy ads, bạn phát hiện lượng click và install vẫn rất ổn định nhưng có tới 68% người dùng thoát app ngay ở bước 1 của màn hình onboarding trước khi chạm vào tính năng chính. Hành động nào thể hiện đúng vai trò UA Marketer?",
+    "options": [
+      "Ghi nhận điểm rơi funnel và phối hợp phản hồi lại team Product/Dev để tối ưu luồng onboarding ngay ở bước 1.",
+      "Tiếp tục hạ giá thầu CPI trên Facebook và TikTok xuống thấp hơn nữa để bù đắp cho lượng người dùng bị rơi rớt.",
+      "Tăng tần suất hiển thị quảng cáo lên gấp đôi nhằm ép người dùng ghi nhớ thương hiệu và mở lại ứng dụng sau đó.",
+      "Bỏ qua dữ liệu trong app vì nhiệm vụ của UA kết thúc ngay khi người dùng hoàn tất thao tác tải từ cửa hàng."
+    ],
+    "answer_index": 0,
+    "explanation": "UA không chỉ là media buying mà là cầu nối giữa marketing – sản phẩm – tech để tối ưu toàn bộ funnel. Khi phát hiện user drop mạnh ở onboarding, hạ CPI hay tăng tần suất ads không giải quyết được điểm nghẽn bên trong sản phẩm."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Hai dự án cùng chi 3.000 USD chạy Paid Ads trong tháng: App C có CPI = 1.20 USD và tạo ra trung bình 1.80 USD doanh thu/user; App D có CPI = 0.25 USD và tạo ra trung bình 0.20 USD doanh thu/user. Đánh giá và quyết định ngân sách nào chính xác nhất?",
+    "options": [
+      "App C đang bị lỗ nặng vì mức CPI 1.20 USD vượt quá ngưỡng an toàn chung là 1.00 USD cho ứng dụng di động.",
+      "Cả App C và App D đều cần giữ nguyên ngân sách vì chúng chỉ lệch nhau về đơn giá chứ không lệch chất lượng.",
+      "App D hiệu quả hơn vì chi phí mỗi lượt cài đặt rẻ gần gấp 5 lần nên giúp tối ưu tốc độ phủ sóng thị trường.",
+      "App C có ROAS 150% (lãi) nên ưu tiên scale, còn App D có ROAS 80% (lỗ) nên phải dừng hoặc tối ưu lại."
+    ],
+    "answer_index": 3,
+    "explanation": "ROAS App C = (1.80 / 1.20) × 100% = 150% (vượt mốc hòa vốn 100%). ROAS App D = (0.20 / 0.25) × 100% = 80% (lỗ dù CPI rất rẻ). Không có một ngưỡng CPI an toàn cố định nào cho mọi app mà phải so sánh với giá trị user tạo ra."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Team bạn chuẩn bị đổ 50.000 USD vào chiến dịch Paid Ads cho một ứng dụng mới, nhưng khi rà soát trang App Store và Google Play bạn thấy icon mờ, screenshot lỗi thời và mô tả sơ sài. Nếu giữ nguyên trang store này mà chạy ads, hệ quả trực tiếp nào dễ xảy ra nhất?",
+    "options": [
+      "MMP sẽ ngừng ghi nhận các sự kiện sau cài đặt khiến bạn không thể theo dõi được chỉ số Retention D7 của user.",
+      "Tỉ lệ chuyển đổi từ lượt vào store sang lượt cài đặt bị rò rỉ, làm lãng phí một phần lớn ngân sách Paid Ads đã chi.",
+      "Ad Network sẽ từ chối phân phối quảng cáo vì trang cửa hàng không đạt chuẩn thiết kế video do nền tảng quy định.",
+      "Chi phí quảng cáo sẽ tự động giảm xuống để bù trừ cho chất lượng hình ảnh kém trên trang giới thiệu sản phẩm."
+    ],
+    "answer_index": 1,
+    "explanation": "ASO giống như tối ưu mặt tiền kênh/SEO cho cửa hàng: nếu trang store sơ sài, khách do Paid Ads kéo vào sẽ bỏ đi mà không tải, gây rò rỉ chuyển đổi và đội chi phí mua user. Ad Network vẫn phân phối và MMP vẫn ghi nhận các install thành công."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch chạy quảng cáo app đang có nguồn thu chính là Paid Ads. Tuần này bạn muốn kiểm nghiệm xem góc mở đầu (hook) nào giữ được người dùng tốt nhất mà vẫn ra quyết định khách quan được bằng số liệu. Cách đặt brief A/B test nào cho team editor là chuẩn nhất?",
+    "options": [
+      "Chỉ dựng duy nhất 1 bản video thật công phu rồi chạy trên nhiều quốc gia khác nhau để đánh giá hiệu quả sáng tạo.",
+      "Giữ nguyên phần thân video (body) và chỉ thay đổi 3–4 biến thể hook đầu kèm giả thuyết đo lường rõ ràng trước khi chạy.",
+      "Yêu cầu editor đổi đồng thời cả hook 3 giây đầu, phần thân video, nhạc nền lẫn lời kêu gọi CTA ở 4 bản khác nhau.",
+      "Để editor tự chọn chủ đề theo xu hướng giải trí mới nhất mà không cần gắn với tệp user mục tiêu hay chỉ số KPI nào."
+    ],
+    "answer_index": 1,
+    "explanation": "Test creative có cấu trúc đòi hỏi cô lập biến số (giữ nguyên body, chỉ test 3–4 hook khác nhau) kèm giả thuyết rõ ràng. Đổi tất cả yếu tố cùng lúc khiến bạn không biết thành phần nào thật sự tạo ra sự khác biệt về CPI hay retention."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Ứng dụng của bạn đang có một tệp lớn user cũ từng tải app cách đây 2 tháng nhưng chưa hoàn tất đăng ký gói trả phí. Trong các hoạt động UA được nêu trong bài học, hướng tiếp cận nào phù hợp nhất với nhóm đối tượng này?",
+    "options": [
+      "Triển khai Retargeting nhắm đúng vào nhóm user cũ hoặc nhóm chưa convert để thúc đẩy họ quay lại chuyển đổi.",
+      "Chỉ tập trung chỉnh sửa từ khóa mô tả trên ASO để chờ người dùng cũ tình cờ tìm kiếm lại tên ứng dụng.",
+      "Chạy chiến dịch mở rộng tệp mới hoàn toàn trên các mạng quảng cáo game nhằm kéo thêm lượng cài đặt rẻ.",
+      "Tạm dừng toàn bộ ngân sách Paid Ads và chuyển sang hợp tác với các KOL để đánh bóng lại nhận diện ban đầu."
+    ],
+    "answer_index": 0,
+    "explanation": "Trong 4 nhóm hoạt động UA (Paid Ads cho user mới, ASO organic, Cross-promotion/referral/KOL, và Retargeting), Retargeting được thiết kế riêng cho user cũ hoặc chưa convert. ASO hay chạy tệp mới đều kém trực tiếp hơn."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Là cựu Video Editor vừa lên làm UA Marketer, bạn thấy một video đối thủ dùng hook giật gân cực mạnh giúp CTR tăng vọt. Khi bàn chiến lược cho app của mình, phép so sánh nào phản ánh chính xác nhất rủi ro của cách làm này?",
+    "options": [
+      "Giống như làm video tài liệu dài trên YouTube: người xem ít bấm vào ban đầu nhưng luôn xem đến tận phút cuối cùng.",
+      "Giống như tối ưu SEO từ khóa cho kênh YouTube: lượt tải tự nhiên sẽ tăng bền vững mà không tốn bất kỳ chi phí ads nào.",
+      "Giống như gắn tiêu đề/thumbnail clickbait trên YouTube: người xem bấm vào nhiều nhưng rời đi ở giây 4 làm gãy retention.",
+      "Giống như chạy quảng cáo ngoài trời: rất khó đo lường lượt xem nhưng luôn mang lại tệp khách hàng trung thành nhất."
+    ],
+    "answer_index": 2,
+    "explanation": "Mua install rẻ từ hook giật gân không chất lượng giống hệt clickbait YouTube: CTR cao nhưng người xem/người dùng thoát ngay lập tức, làm gãy đường cong retention và gây lỗ cho ngân sách."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Một sếp điều hành thắc mắc: 'Sao công ty không tập trung toàn bộ nguồn lực để chạy CPI thật thấp ở mọi chiến dịch cho an toàn?'. Câu trả lời nào thể hiện đúng nhất tư duy cân bằng của một UA Marketer dày dặn kinh nghiệm?",
+    "options": [
+      "Vì mọi chiến dịch có CPI cao trên thị trường đều tự động sở hữu tệp người dùng giàu có và có tỉ lệ giữ chân rất cao.",
+      "Vì các nền tảng quảng cáo hiện nay đã loại bỏ hoàn toàn chỉ số CPI khỏi bảng báo cáo nên không thể theo dõi được nữa.",
+      "Vì CPI thấp thường làm giảm tốc độ tải ứng dụng trên App Store và khiến điểm xếp hạng ASO của công ty bị kéo tụt.",
+      "Vì CPI chỉ giúp kiểm tra tốc độ tiêu tiền còn hiệu quả thật phải cân bằng giữa chi phí đầu vào và giá trị user tạo ra (ROAS, LTV)."
+    ],
+    "answer_index": 3,
+    "explanation": "UA là bài toán cân bằng giữa chi phí và giá trị. Có những app chấp nhận CPI cao vẫn ngon vì doanh thu/user lớn (ROAS tốt), trong khi CPI quá rẻ nhưng không có retention/LTV lại gây lỗ. Không có quy luật 'CPI cao mặc định user giàu'."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Trong bảng theo dõi cohort, bạn nhận thấy Batch user tuần 1 có ROAS D3 đạt 65%, D7 đạt 95% và D30 đạt 140%; trong khi Batch user tuần 2 (đổi sang nguồn traffic rẻ hơn) có CPI giảm 30% nhưng ROAS D3 chỉ 40%, D7 đạt 50% và D30 chỉ 60%. Quyết định hành động hợp lý nhất dựa trên các chỉ số nền tảng là gì?",
+    "options": [
+      "Chờ đến mốc D90 của cả hai batch rồi mới quyết định vì chỉ số ROAS D30 chưa đủ đại diện cho bất kỳ xu hướng nào.",
+      "Tạm dừng hoặc cắt giảm sớm nguồn traffic tuần 2 và tập trung phân tích, mở rộng quy mô từ đặc điểm của Batch tuần 1.",
+      "Duy trì cả hai nguồn với tỷ lệ ngân sách bằng nhau vì Batch tuần 2 giúp kéo giảm mức CPI trung bình của toàn dự án.",
+      "Giảm ngân sách của Batch tuần 1 do chi phí mua mỗi lượt cài đặt cao hơn 30% so với mặt bằng mới ở tuần thứ hai."
+    ],
+    "answer_index": 1,
+    "explanation": "4 chỉ số cốt lõi (CPI, ROAS, LTV, Retention) giúp biết khi nào nên scale và khi nào phải dừng kênh đốt tiền sớm. Batch tuần 2 tuy CPI rẻ hơn 30% nhưng ROAS D30 chỉ 60% (lỗ), trong khi Batch tuần 1 đã có lãi 140% ở D30."
+  },
+  {
+    "lesson_id": 2,
+    "difficulty": "Khó",
+    "question": "Giữa 3 kênh quảng cáo đang chạy cho cùng một app, kênh X có Retention D1/D7 thấp nhưng CTR rất cao; kênh Y có ROAS D7 đạt mục tiêu nhưng tốc độ tiêu tiền chậm; kênh Z có lượt cài rẻ nhất nhưng không phát sinh tín hiệu active. Để cải thiện toàn diện, bộ ba trụ cột nào cần được UA kết hợp đồng thời?",
+    "options": [
+      "Coding – Fix bug – Thiết kế icon để tập trung giải quyết các vấn đề kỹ thuật thay vì quản trị ngân sách.",
+      "Livestream – KOL – Giảm giá nhằm đẩy nhanh lượng người dùng tò mò cài thử trong các đợt khuyến mãi ngắn.",
+      "Data – Creative – Chiến lược để đọc đúng giá trị cohort, điều chỉnh ý tưởng test và phân bổ lại ngân sách.",
+      "SEO – Landing Page – Chatbot nhằm thay thế hoàn toàn sự phụ thuộc vào các mạng quảng cáo trả tiền."
+    ],
+    "answer_index": 2,
+    "explanation": "Bài viết chốt lại bản chất nghề UA nằm ở giao điểm 3 chữ: data – creative – chiến lược. Chỉ dựa vào thủ thuật giảm giá hay chỉ fix kỹ thuật không giúp UA xử lý đồng bộ cả bài toán kênh, sáng tạo và ngân sách."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Một cựu Facebook Ads Marketer (quen chạy Lead/Inbox) mới chuyển sang làm UA. Sau 10 ngày chạy app trên Ad Network, anh ta thấy MMP vẫn ghi nhận đều đặn 3.000 lượt cài đặt nhưng thuật toán của Ad Network mãi không tối ưu được về nhóm người mua gói trong app. Nguyên nhân kỹ thuật nào có khả năng cao nhất?",
+    "options": [
+      "Ngân sách chạy quảng cáo ở giai đoạn đầu chưa đủ lớn để mở khóa tính năng hiển thị báo cáo lượt cài đặt tự nhiên.",
+      "Tỷ lệ thoát trang (bounce rate) trên trang giới thiệu ứng dụng đang quá cao nên nền tảng ngừng phân phối quảng cáo.",
+      "Trang App Store chưa được gắn mã Google Analytics và thẻ UTM chuẩn giống như cách theo dõi đơn hàng trên website.",
+      "Chưa cấu hình hoặc gửi postback các in-app event quan trọng (như đăng ký, mua gói) từ MMP ngược về cho Ad Network."
+    ],
+    "answer_index": 3,
+    "explanation": "Trên mobile, hành trình user đi qua Store nên đứt đoạn; muốn thuật toán Ad Network tối ưu đúng tệp có giá trị, MMP phải gửi tín hiệu postback của các in-app event (sign-up, purchase...) ngược về Ad Network. Pixel/UTM hay bounce rate là khái niệm web."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Tuần đầu tiên chạy chiến dịch iOS, một marketer mới chuyển ngành hoảng hốt đòi tắt ngay campaign vì dữ liệu báo về rất chậm, thiếu chi tiết và dường như bị gộp nhóm so với báo cáo real-time trên web trước đây. Cách giải thích và xử lý nào chính xác nhất?",
+    "options": [
+      "Do người dùng iOS thường xuyên cài ứng dụng rồi gỡ bỏ trong vài giây khiến hệ thống đo lường tự động xóa lịch sử tải.",
+      "Do tài khoản quảng cáo đã bị giới hạn hiển thị tạm thời nên cần tạo ngay một chiến dịch mới để lấy lại tốc độ cập nhật.",
+      "Do team Product đã quên gắn mã pixel Facebook vào màn hình thanh toán chính của ứng dụng phiên bản chạy trên iOS.",
+      "Do cơ chế quyền riêng tư SKAN của Apple trên iOS gây độ trễ và gộp số liệu, cần hiểu đúng trước khi vội tắt chiến dịch."
+    ],
+    "answer_index": 3,
+    "explanation": "SKAN là cơ chế đo lường bảo vệ quyền riêng tư của Apple trên iOS, khiến dữ liệu bị trễ và gộp nhóm so với web real-time. Tắt vội campaign vì không hiểu đặc thù SKAN là sai lầm kinh điển của người mới từ Digital Marketing sang UA."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Sau 6 tháng chỉ chạy thị trường Việt Nam và Indonesia, bạn được giao mở rộng cùng ứng dụng đó sang thị trường Global (Mỹ, Anh, Đức, Brazil). Khi đọc báo cáo tuần đầu, bạn thấy CPI trung bình tăng vọt nhưng lại gộp chung tất cả quốc gia thành một dòng KPI duy nhất. Sai lầm phương pháp ở đây là gì?",
+    "options": [
+      "Không đổi ngôn ngữ của phần mềm đo lường MMP sang tiếng Việt để các chỉ số tự động quy đổi về mặt bằng Việt Nam.",
+      "Không dồn toàn bộ ngân sách Global vào duy nhất một quốc gia có lượng cài đặt lớn nhất ngay từ ngày đầu tiên.",
+      "Không tách riêng báo cáo theo từng quốc gia để phản ánh đúng hành vi và hiệu quả từng vùng khi chạy Global.",
+      "Không dùng chung một bộ thông điệp tiếng Anh và cùng mức giá thầu cho toàn bộ các khu vực châu Á lẫn Âu Mỹ."
+    ],
+    "answer_index": 2,
+    "explanation": "Mỗi quốc gia có hành vi người dùng, ngôn ngữ và mặt bằng chỉ số rất khác nhau. Khi mở rộng sang Global, UA phải nghiên cứu bản địa hóa và tách riêng báo cáo theo từng quốc gia để phân bổ ngân sách chính xác, không gộp chung gây méo số."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Khi bàn kế hoạch test ngân sách với sếp mới, một nhân sự xuất thân từ Content/SEO đề xuất 'cứ trích một khoản nhỏ chạy vài bài nội dung xem lượt click và traffic web đổ về Store có tốt không'. Nhận định nào chỉ ra đúng khoảng cách giữa cách test của Digital Marketing và UA Marketing?",
+    "options": [
+      "UA Marketing thường test creative, targeting, bid strategy ở quy mô lớn hơn và gắn chặt với CPI, ROAS và thời gian hoàn vốn.",
+      "Digital Marketing đòi hỏi ngân sách ban đầu cao hơn gấp nhiều lần so với UA vì chi phí tối ưu landing page rất đắt đỏ.",
+      "UA Marketing không bao giờ được phép thay đổi nội dung creative mà chỉ tập trung đấu thầu giá từ khóa trên cửa hàng.",
+      "UA Marketing chỉ chấp nhận đo lường thành công bằng số lượng lượt truy cập vào trang giới thiệu ứng dụng trên trình duyệt."
+    ],
+    "answer_index": 0,
+    "explanation": "Khác biệt #5 nêu rõ: Digital có thể test nhỏ tập trung vào content/landing page, còn UA thường test creative, targeting, bid strategy ở quy mô lớn hơn, gắn liền với mục tiêu cụ thể (CPI mục tiêu, ROAS kỳ vọng, thời gian hoàn vốn) và tối ưu LTV."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Trong buổi review video hàng tuần với team editor, dữ liệu cho thấy Creative A có CPI cao hơn 20% so với Creative B nhưng chỉ số D7 retention lại cao gấp đôi. Câu phản hồi nào thể hiện đúng nhất 'tư duy số liệu' (data-driven) của một UA Marketer?",
+    "options": [
+      "Bản B đang có CPI rẻ hơn 20% nên tuần sau em bỏ hẳn bản A và làm thêm 5 video có mở đầu giống bản B nhé.",
+      "Bản A CPI cao hơn 20% nhưng D7 retention gấp đôi bản B; tuần tới mình nhân bản thêm 3 hook từ góc tiếp cận của bản A.",
+      "Em thấy bản B dựng màu sắc chưa bắt mắt lắm, tuần sau mình chỉnh lại font chữ cho sang hơn xem sao.",
+      "Cả hai bản đều có hiệu suất chưa hoàn hảo nên tuần tới team cứ tự do sáng tạo một phong cách hoàn toàn mới không cần theo số."
+    ],
+    "answer_index": 1,
+    "explanation": "Tư duy số liệu yêu cầu giao tiếp với team editor bằng con số cụ thể thay vì nhận xét thẩm mỹ cảm tính. Chọn nhân bản góc tiếp cận của bản A (CPI cao hơn nhưng retention D7 gấp đôi) mới tối ưu được chất lượng vòng đời user."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Một sếp chuyên về bán hàng qua web thắc mắc vì sao đo lường trên app lại phức tạp và tốn nhiều công phối hợp kỹ thuật hơn so với gắn pixel trên landing page. Chuỗi hành trình nào mô tả đúng nguyên nhân gây đứt đoạn dữ liệu trong UA Marketing?",
+    "options": [
+      "Lướt video tự nhiên → Bình luận hỏi giá → Nhân viên chốt đơn → Giao hàng thành công → Đánh giá năm sao trên web.",
+      "Click → Trang chủ web → Đọc blog SEO → Điền form để lại số điện thoại → Nhận tin nhắn tư vấn qua fanpage.",
+      "Impression → Click → App Store/Google Play → Cài đặt → Mở app → Sử dụng và quay lại theo các mốc D0, D3, D7.",
+      "Tìm kiếm từ khóa → Click vào banner → Đọc chính sách bảo mật → Tắt trình duyệt → Quay lại vào ngày hôm sau."
+    ],
+    "answer_index": 2,
+    "explanation": "Hành trình trên app phải đi qua 'cửa khẩu' App Store/Google Play nên UA không thể kiểm soát trực tiếp xuyên suốt bằng pixel như web. Vì thế phải dùng MMP, tracking link, postback và SKAN để nối lại dữ liệu."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Bạn nhận thấy một chiến dịch có CPI rất ổn, lượt mở app (open rate) cao nhưng sau ngày cài đặt hầu hết người dùng không thực hiện hành động đăng ký (sign-up) hay mua gói. Áp dụng đồng thời 'tư duy app-first' và 'tư duy vòng đời user', bước ưu tiên của bạn là gì?",
+    "options": [
+      "Phân tích hành động in-app và độ rơi ở mốc D0, D3, D7 xem user đang dừng ở đâu thay vì chỉ nhìn lượt cài hay click.",
+      "Khẳng định lỗi hoàn toàn do video quảng cáo dài dòng rồi yêu cầu editor cắt lại toàn bộ mà không xem dữ liệu trong app.",
+      "Kết thúc đánh giá chiến dịch tại bước cài đặt vì quảng cáo đã hoàn thành việc đưa người dùng đến với sản phẩm.",
+      "Chuyển mục tiêu báo cáo về lại lượt xem trang giới thiệu (page view) để số liệu trông ổn định hơn với ban lãnh đạo."
+    ],
+    "answer_index": 0,
+    "explanation": "Tư duy app-first tối ưu hành động bên trong app (open rate, sign-up, purchase...) thay vì page view; kết hợp tư duy vòng đời user đòi hỏi kiểm tra họ có quay lại và làm gì ở các mốc D0, D3, D7 thay vì dừng lại ở lượt install."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Khi xem xét ứng viên từ mảng Digital Marketing chuyển sang UA, dấu hiệu nào cho thấy người đó đang thiếu 'tư duy app-first' rõ rệt nhất?",
+    "options": [
+      "Thường xuyên theo dõi hiệu quả từng creative theo cohort ngày D0, D3 và D7 trên dashboard của công cụ MMP.",
+      "Đánh giá thành công chủ yếu qua giá tin nhắn, CTR, CPC và lượt truy cập trang mà không kiểm tra hành vi sau cài đặt.",
+      "Đề xuất tách riêng ngân sách thử nghiệm để so sánh các chiến lược đặt giá thầu và nhắm mục tiêu ở từng thị trường.",
+      "Chủ động trao đổi với team Product và Monetization khi thấy tỉ lệ chuyển đổi sang gói trả phí sụt giảm bất thường."
+    ],
+    "answer_index": 1,
+    "explanation": "Đo lường bằng CTR, CPC, giá tin nhắn hay lượt truy cập mà bỏ quên các hành động in-app (sign-up, purchase, retention) là biểu hiện điển hình của người vẫn giữ nguyên hệ quy chiếu web/Digital khi bước sang UA."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Trong bảng KPI hàng tuần, bạn trình bày các chỉ số CPI, CPA, ROAS, LTV, retention và in-app events. Một đồng nghiệp cũ bên mảng Content đề nghị thay thế chúng bằng CTR, CPC, bounce rate và số bài viết SEO để 'dễ đọc và dễ so sánh hơn'. Vì sao bạn phải từ chối?",
+    "options": [
+      "Vì Google Play và App Store cấm nhà phát triển xuất báo cáo chứa bất kỳ thông tin nào về tỷ lệ nhấp chuột quảng cáo.",
+      "Vì các công cụ đo lường như AppsFlyer và Adjust hoàn toàn không hỗ trợ tính toán các chỉ số liên quan đến chi phí.",
+      "Vì bộ chỉ số của Digital Marketing chỉ được phép sử dụng cho các ứng dụng giải trí miễn phí không có thanh toán trong app.",
+      "Vì trong môi trường app, CTR hay bounce rate không phản ánh được hành vi sử dụng và giá trị doanh thu sau khi cài đặt."
+    ],
+    "answer_index": 3,
+    "explanation": "Digital Marketing nhìn CTR, CPC, bounce rate, lead; còn UA làm việc với CPI, CPA, ROAS, LTV, retention, in-app events theo mốc D0/D3/D7 vì chỉ những chỉ số này mới phản ánh hành vi và giá trị thực sau khi cài đặt app."
+  },
+  {
+    "lesson_id": 3,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch UA vẫn kéo đều lượt cài đặt chất lượng nhưng doanh thu D7 bất ngờ lao dốc 35% so với tuần trước. Thể hiện đúng 'tư duy phối hợp' trong UA Marketing, cách xử lý chuẩn nhất là gì?",
+    "options": [
+      "Tự mình chỉnh sửa toàn bộ giá thầu và thay thế hàng loạt đối tượng mục tiêu trên kênh ads mà không thông báo cho ai.",
+      "Chờ đến hết tháng tài chính rồi gửi email báo cáo một lượt cho các phòng ban liên quan để giữ đúng quy trình hành chính.",
+      "Phối hợp ngay với team Product, Monetization và Data để rà soát đồng bộ hành vi trong app, doanh thu và dữ liệu đo lường.",
+      "Tạm dừng toàn bộ kế hoạch sản xuất video của team editor vì mặc định creative tuần này là nguyên nhân duy nhất gây tụt số."
+    ],
+    "answer_index": 2,
+    "explanation": "UA không thể làm việc độc lập một mình: bài viết nhấn mạnh phải phối hợp chặt chẽ với team Product, Monetization và Data để hiểu rõ hành vi và giá trị user. Tự chỉnh bid mù quáng hoặc đổ lỗi riêng cho creative dễ bỏ sót nguyên nhân gốc."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Bạn đang chạy UA cho một game giải đố miễn phí kiếm tiền 100% từ Ads. Tuần này CPI và lượng install giữ nguyên, thời gian chơi của user không giảm, nhưng ROAS đột ngột rơi từ 125% xuống còn 78%. Bộ 3 chỉ số nào từ team Monetization bạn phải kiểm tra đầu tiên?",
+    "options": [
+      "Match rate (tỉ lệ trả quảng cáo), show rate (tỉ lệ hiển thị được) và eCPM (doanh thu trên 1.000 lượt hiển thị).",
+      "Tỉ lệ chuyển đổi sau dùng thử (trial conversion), tỉ lệ hủy gói (churn rate) và số lượng người đăng ký gói năm.",
+      "Tốc độ tải trang giới thiệu trên cửa hàng, số lượng bài viết SEO và tỉ lệ nhấp chuột vào liên kết từ mạng xã hội.",
+      "Giá trị đơn hàng trung bình của vật phẩm ảo, tỉ lệ mua lại lần hai và số lượng tài khoản thanh toán bị từ chối."
+    ],
+    "answer_index": 0,
+    "explanation": "Với mô hình kiếm tiền bằng Ads, doanh thu phụ thuộc trực tiếp vào match rate, show rate và eCPM của ad network. Nếu một trong ba tụt mạnh, doanh thu/user giảm dù CPI không đổi. Trial/churn rate là của Subscription."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Team bạn chuẩn bị mua vị trí hiển thị (inventory) dạng Rewarded Video và Interstitial trên một mạng quảng cáo trong game để kéo user mới. Khi viết brief video cho team editor, yêu cầu cấu trúc nào phù hợp nhất với đặc điểm hiển thị của hai vị trí này?",
+    "options": [
+      "Trình bày dài dòng dạng bài đánh giá học thuật hơn 2 phút để người xem tự tìm hiểu thông tin trên trang cửa hàng.",
+      "Loại bỏ hoàn toàn phần endcard và CTA cuối video để hòa trộn tự nhiên giống như một mục tin tức trong ứng dụng.",
+      "Thiết kế dải hình ảnh nhỏ gọn đặt sát mép dưới màn hình để không làm gián đoạn thao tác chơi của người dùng.",
+      "Xây dựng nhịp dựng rõ ràng cho khung hình toàn màn hình và bố trí endcard có lời kêu gọi hành động (CTA) sắc nét."
+    ],
+    "answer_index": 3,
+    "explanation": "Rewarded Video và Interstitial chiếm toàn màn hình với mức độ tập trung cao của người dùng; brief phải nhấn mạnh thông điệp cốt lõi, nhịp nhanh và endcard có CTA rõ. Dải nhỏ là Banner, còn hòa vào giao diện là Native Ads."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Công ty vận hành song song hai sản phẩm: App X kiếm tiền bằng Ads (game nhẹ) và App Y kiếm tiền bằng Subscription (app AI chỉnh sửa ảnh). Nếu ghép cặp nhầm bộ chỉ số trọng tâm để báo cáo, cặp nào dưới đây là CHÍNH XÁC nhất cho từng app?",
+    "options": [
+      "App X theo dõi trial-to-paid và churn rate; App Y theo dõi match rate, show rate và số lần hiển thị Banner mỗi phiên.",
+      "App X theo dõi tỉ lệ mua vật phẩm lẻ trong cửa hàng; App Y theo dõi eCPM của các video nhận thưởng miễn phí.",
+      "App X theo dõi impressions/user, ARPU, eCPM, LTV, CPI; App Y theo dõi conversion sau trial, churn rate và LTV.",
+      "Cả App X lẫn App Y đều chỉ cần theo dõi duy nhất CPI và số lượt cài đặt tự nhiên hằng ngày trên báo cáo tổng."
+    ],
+    "answer_index": 2,
+    "explanation": "Mỗi mô hình monetization đòi hỏi bộ chỉ số UA riêng: Ads tập trung vào impressions/user, ARPU, eCPM, LTV, CPI; Subscription tập trung vào conversion sau trial, churn rate, chất lượng giữ chân và LTV dài hạn."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch cho app học tập (Subscription) sử dụng creative phóng đại rằng 'chỉ cần 3 ngày là nói tiếng Anh lưu loát như người bản xứ'. Số lượt cài đặt và bắt đầu dùng thử (trial) tăng vọt trong 2 ngày đầu nhưng ROAS D30 sụp đổ hoàn toàn. Cơ chế lỗi nào đã xảy ra?",
+    "options": [
+      "Lời hứa quá đà khiến user thất vọng ở màn onboarding và hủy gói hàng loạt, đẩy churn rate tăng vọt và phá ROAS dài hạn.",
+      "Chi phí đo lường của MMP tăng đột biến theo lượt dùng thử khiến toàn bộ lợi nhuận của gói đăng ký tháng bị trừ hết.",
+      "Tính năng miễn phí của ứng dụng được mở rộng quá hào phóng khiến người dùng không cần phải nâng cấp lên bản trả phí.",
+      "Quảng cáo đạt lượt cài đặt quá cao làm mạng quảng cáo giảm eCPM hiển thị xuống mức thấp hơn chi phí mua traffic."
+    ],
+    "answer_index": 0,
+    "explanation": "Mô hình Subscription đòi hỏi chất lượng app và onboarding tốt; nếu creative 'nổ' xa thực tế, user tải về xong thấy khác quảng cáo sẽ hủy gói ngay khi trải nghiệm, đẩy churn rate vọt lên và phá hỏng LTV/ROAS dài hạn."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Khi chạy UA cho một game nhập vai có mô hình IAP (In-App Purchase), vì sao việc tối ưu để gom thật nhiều lượt cài đặt giá rẻ từ tệp người dùng ít chi tiêu thường nhanh chóng đẩy dự án vào cảnh thua lỗ?",
+    "options": [
+      "Vì phần lớn người dùng không mua hàng trong app nên doanh thu phụ thuộc nặng vào tỉ lệ conversion và tệp sẵn sàng chi tiêu.",
+      "Vì Google Play và App Store không cho phép các ứng dụng có tính năng IAP chạy quảng cáo kéo lượt cài đặt trả tiền.",
+      "Vì mô hình IAP luôn có mức giá gói cố định giống hệt nhau nên hoàn toàn không thể linh hoạt điều chỉnh thiết kế gói bán.",
+      "Vì mô hình IAP chỉ cho phép ứng dụng kiếm doanh thu gián tiếp thông qua các mạng quảng cáo trung gian như AdMob."
+    ],
+    "answer_index": 0,
+    "explanation": "Bài viết nêu nhược điểm cốt lõi của IAP là phần lớn user không mua và phụ thuộc nhiều vào tỉ lệ conversion. Vì vậy UA không được gom volume bừa bãi mà phải đánh giá sát LTV/ROI và tìm đúng nguồn user có xu hướng chi tiêu cao."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Một ứng dụng chỉnh sửa video theo mô hình Freemium thu hút được lượng cài đặt rất lớn và dữ liệu A/B testing dồi dào, nhưng doanh thu gói Pro gần như giậm chân tại chỗ trong 3 tháng liên tiếp. Nguyên nhân gốc rễ nào UA Marketer cần trao đổi ngay với team Product?",
+    "options": [
+      "Ứng dụng nên chuyển ngay sang thu phí tải trước trên cửa hàng vì mô hình Freemium vốn không phù hợp để làm A/B test.",
+      "Gói miễn phí có thể đang mở khóa các tính năng quá tốt khiến người dùng thấy đủ dùng và không còn động lực nâng cấp trả phí.",
+      "Do số lượng lượt cài đặt ban đầu chưa đạt ngưỡng tối thiểu nên thuật toán onboarding chưa thể thu thập dữ liệu hành vi.",
+      "Do các mạng hiển thị quảng cáo trong app bị giảm match rate khiến doanh thu từ nhóm người dùng miễn phí không được tính."
+    ],
+    "answer_index": 1,
+    "explanation": "Nhược điểm đặc trưng của Freemium là nếu tính năng free quá tốt, user sẽ không mua gói nâng cấp dù lượt cài rất cao. UA phải theo dõi free-to-paid conversion và phối hợp Product chỉnh lại ranh giới giữa bản free và bản trả phí."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Bạn đang viết brief creative cho một app quản lý công việc theo mô hình Freemium. Cách tiếp cận nội dung nào giúp tối ưu đồng thời khả năng kéo user lẫn tỉ lệ chuyển đổi từ free lên pay user?",
+    "options": [
+      "Chỉ khoe toàn bộ tính năng miễn phí hoàn toàn không giới hạn để kéo CPI xuống mức thấp nhất ở mọi thị trường.",
+      "Tập trung làm nổi bật đúng tính năng trả phí giải quyết nỗi đau thực sự để thu hút nhóm user có nhu cầu nâng cấp.",
+      "Ẩn đi công dụng chính của phần mềm và dùng tình huống hài hước không liên quan nhằm tăng tối đa lượt chia sẻ video.",
+      "Thông báo rằng toàn bộ tính năng ứng dụng chỉ có thể xem sau khi người dùng đã hoàn tất thanh toán gói đăng ký năm."
+    ],
+    "answer_index": 1,
+    "explanation": "Với Freemium, creative cần lọc đúng người dùng có nhu cầu thực sự bằng cách nhấn mạnh nỗi đau mà tính năng trả phí giải quyết. Khoe hết free sẽ hút tệp không bao giờ nâng cấp; còn ép trả tiền ngay lại phá mất bản chất 'dùng thử trước' của Freemium."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Trong phép ẩn dụ 'đi câu cá' của bài học, bạn được giao hai dự án: Dự án 1 là game siêu nhẹ kiếm tiền bằng Ads (nhắm 'cá bé tầng nông cắn mồi nhanh'), Dự án 2 là app AI làm việc chuyên sâu thu Subscription (nhắm 'cá to tầng thấp cần chờ lâu'). Điều chỉnh chiến lược UA nào phản ánh đúng sự khác biệt này?",
+    "options": [
+      "Cả hai dự án đều phải đặt cùng một mục tiêu hoàn vốn ở D1 và cùng nhắm vào một nhóm thị trường giá rẻ giống hệt nhau.",
+      "Dự án 1 ưu tiên tối ưu volume và tần suất xem ads; Dự án 2 chấp nhận chi phí đầu vào cao hơn và theo dõi giữ chân dài hạn.",
+      "Dự án 1 nên chạy hoàn toàn bằng hợp tác KOL; Dự án 2 chỉ nên gắn quảng cáo Banner toàn màn hình để tăng thêm nguồn thu.",
+      "Dự án 2 nên hạ thấp tiêu chuẩn chất lượng sản phẩm vì nhóm người dùng trả phí định kỳ thường ít quan tâm đến onboarding."
+    ],
+    "answer_index": 1,
+    "explanation": "Tùy loại sản phẩm và mô hình kiếm tiền mà chọn 'mồi' (creative) và 'cần câu' (kênh/KPI): Ads cần lượng lớn user có thói quen xem ads; Subscription đòi hỏi chất lượng app cao, nhắm đúng tệp chịu chi và chờ chu kỳ hoàn vốn dài hơn."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Hai app đều bị sụt giảm mạnh ROAS D30 trong cùng tháng. App 1 (kiếm tiền Ads) bị tụt eCPM và show rate dù lượng user giữ nguyên; App 2 (Subscription) vẫn giữ nguyên giá gói nhưng churn rate tăng gấp đôi ngay sau màn hướng dẫn mới. Hướng hành động đúng nhất của UA Marketer cho từng app là gì?",
+    "options": [
+      "Đợi hết quý báo cáo mới điều chỉnh vì cả eCPM lẫn churn rate đều là những biến số nằm ngoài khả năng phối hợp của UA.",
+      "Cả hai app đều lập tức tăng ngân sách thêm 50% để lấy lại quy mô hiển thị và kéo giảm chi phí mua người dùng mới.",
+      "App 1 chủ động hạ bid hoặc rà soát lại thị trường cùng team Monetization; App 2 rà lại độ khớp creative với onboarding cùng Product.",
+      "App 1 yêu cầu team editor đổi sang phong cách phóng đại tính năng; App 2 tạm gỡ toàn bộ gói trả phí để chuyển sang miễn phí."
+    ],
+    "answer_index": 2,
+    "explanation": "Với app Ads khi eCPM/show rate tụt mạnh, doanh thu/user giảm dù CPI không đổi nên UA phải chủ động hạ bid/rà lại geo cùng Monetization. Với Subscription khi churn vọt sau onboarding, cần rà độ khớp creative–onboarding và phối hợp Product."
+  },
+  {
+    "lesson_id": 4,
+    "difficulty": "Khó",
+    "question": "Khi bắt đầu lập một bản kế hoạch UA cho ứng dụng tiện ích mới sắp ra mắt, vì sao mô hình kiếm tiền (Ads/IAP/Subscription/Freemium) bắt buộc phải được ghi rõ ngay ở dòng đầu tiên của bản kế hoạch?",
+    "options": [
+      "Vì mô hình kiếm tiền luôn quy định cố định mức giá thầu CPI giống nhau trên toàn cầu cho mọi ứng dụng cùng danh mục.",
+      "Vì công cụ MMP chỉ mở khóa tính năng theo dõi nguồn cài đặt khi marketer đã chọn cố định một mô hình kiếm tiền duy nhất.",
+      "Vì các cửa hàng ứng dụng yêu cầu nộp bản kế hoạch UA chi tiết trước khi cho phép nhà phát triển đăng tải phiên bản đầu tiên.",
+      "Vì nó định hình trực tiếp ưu tiên KPI, đối tượng mục tiêu, cách viết brief creative và mốc tính điểm hòa vốn ROAS."
+    ],
+    "answer_index": 3,
+    "explanation": "Bài viết kết luận không có mô hình nào tốt nhất tuyệt đối, nhưng hiểu rõ monetization giúp UA lên đúng chiến lược, đặt KPI chuẩn, viết brief sát sản phẩm và tính được ROAS mục tiêu/điểm scale. Store hay MMP không áp đặt điều đó."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Một agency đối tác báo cáo hoàn thành xuất sắc KPI quý khi kéo về 120.000 lượt cài đặt với CPI chỉ 0.03 USD (thấp hơn nhiều so với mức cam kết 0.08 USD). Tuy nhiên, báo cáo tài chính cho thấy chiến dịch bị âm nặng vì người dùng không mở app lần 2 và LTV gần như bằng 0. Vấn đề gốc rễ nằm ở đâu?",
+    "options": [
+      "Đã lấy CPI làm KPI đích duy nhất cho agency mà bỏ quên các chỉ số chất lượng user như retention, ROAS và LTV.",
+      "Agency đã chạy nhầm vào nhóm người dùng trả phí cao khiến họ nhanh chóng chán ứng dụng sau vài phút trải nghiệm.",
+      "Do nền tảng quảng cáo không hiển thị chỉ số CPI mặc định nên agency buộc phải ước lượng chi phí theo cảm tính cá nhân.",
+      "Mức ngân sách giao cho agency chưa đủ lớn nên chi phí cố định của MMP đã bào mòn toàn bộ phần doanh thu đáng có."
+    ],
+    "answer_index": 0,
+    "explanation": "CPI dễ đọc và thường được giao cho agency làm KPI ban đầu, nhưng nếu chỉ tối ưu CPI thấp (0.02–0.03 USD từ quốc gia rẻ/click dễ) mà không kèm chất lượng user (retention, LTV, ROAS), dự án sẽ lỗ dài hạn."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Để chọn ra video thắng trong tuần, bạn so sánh hai creative: Video X (chạy tại thị trường Mỹ trong tuần lễ sale, CPI = 1.40 USD) và Video Y (chạy tại thị trường Brazil vào tuần thường, CPI = 0.18 USD), rồi kết luận Video Y hấp dẫn gấp gần 8 lần Video X. Lỗi phân tích ở đây là gì?",
+    "options": [
+      "Chưa nhân đôi giá trị CPI của Video Y để quy đổi ngang bằng sang múi giờ làm việc tại thị trường Bắc Mỹ.",
+      "So sánh CPI không cùng điều kiện (lệch quốc gia, lệch mốc thời gian) nên không thể kết luận creative nào làm tốt hơn.",
+      "Đã sử dụng số liệu hiển thị của nền tảng quảng cáo thay vì tự đếm thủ công từng lượt tải trên Google Play.",
+      "Video X luôn mặc định tốt hơn vì mọi chiến dịch có CPI trên 1 USD đều sở hữu tệp người dùng chất lượng cao hơn."
+    ],
+    "answer_index": 1,
+    "explanation": "Khi A/B test để so sánh CPI giữa các creative hoặc kênh, UA phải giữ điều kiện công bằng (cùng quốc gia, cùng nhóm user mục tiêu, cùng mốc thời gian). So Mỹ tuần sale với Brazil tuần thường làm sai lệch hoàn toàn kết luận."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Trong một thử nghiệm A/B app chỉnh ảnh tại thị trường mới với ngân sách 600 USD mỗi bản: Creative M đạt CPI = 0.06 USD và ROAS D7 = 85%; Creative N đạt CPI = 0.15 USD và ROAS D7 = 135%. Nếu xét cả lượng install lẫn lợi nhuận ròng tại D7, nhận định nào chính xác nhất?",
+    "options": [
+      "Creative M hiệu quả hơn vì thu được nhiều hơn 6.000 lượt cài đặt mới giúp mở rộng độ phủ thương hiệu trong nước.",
+      "Creative N quá đắt đỏ (CPI gấp 2,5 lần) nên nên giữ M và chỉ tăng giá thầu nhẹ cho Creative N vào tháng sau.",
+      "Creative M tạo ra 10.000 install nhưng lỗ 90 USD ở D7; Creative N tạo 4.000 install nhưng lãi 210 USD ở D7 nên cần scale N.",
+      "Cả hai bản đều thất bại ở mốc D7 vì chi phí quảng cáo 600 USD không thể nào tạo ra được dòng tiền dương nhanh như vậy."
+    ],
+    "answer_index": 2,
+    "explanation": "Với 600 USD: M có 600/0.06 = 10.000 install, doanh thu D7 = 600 × 85% = 510 USD (lỗ 90 USD). N có 600/0.15 = 4.000 install, doanh thu D7 = 600 × 135% = 810 USD (lãi 210 USD). UA giỏi chọn N vì tối ưu giá trị user và lợi nhuận."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Nếu không dùng CPI để quyết định cuối cùng việc sống còn hay lợi nhuận của app, đâu là tình huống ĐÚNG NHẤT để UA Marketer khai thác giá trị của chỉ số CPI?",
+    "options": [
+      "Đo lường chính xác phần trăm người dùng quyết định hủy gói đăng ký Subscription sau khi hết thời gian dùng thử.",
+      "Thay thế hoàn toàn chỉ số ROAS và LTV khi báo cáo hiệu quả tài chính dài hạn cho hội đồng quản trị công ty.",
+      "Khẳng định chắc chắn một nhóm người dùng sẽ có tỷ lệ quay lại cao ở ngày thứ 30 chỉ dựa vào giá mua lượt cài.",
+      "Sàng lọc nhanh chi phí đầu vào khi test creative mới, kênh traffic mới hoặc so sánh mặt bằng giữa các thị trường."
+    ],
+    "answer_index": 3,
+    "explanation": "CPI không vô dụng: nó giúp kiểm soát chi phí ban đầu và rất tiện khi sàng lọc vòng đầu (test creative mới, kênh traffic mới, so sánh giữa các quốc gia/nhóm user), sau đó mới chấm tiếp bằng retention và ROAS."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Sau đợt test tương tự case study Mexico, bạn phát hiện một video quay màn hình thật (CPI cao hơn gấp 2 lần nhưng ROAS D7 đạt 140%) lại thắng áp đảo video giật gân (CPI siêu rẻ nhưng ROAS D7 chỉ 90%). Bạn nên ghi brief thế nào cho team editor vào tuần tới?",
+    "options": [
+      "Ngừng sản xuất hoàn toàn thể loại quay màn hình thật vì chi phí cài đặt đang cao hơn mức trung bình của thị trường.",
+      "Yêu cầu editor ghép thêm nhiều cảnh giật gân hơn vào đầu video quay màn hình thật để kéo giảm CPI xuống một nửa.",
+      "Phân tích vì sao góc quay thật lọc đúng user chất lượng và đặt brief nhân bản thêm biến thể từ hướng tiếp cận đó.",
+      "Giữ nguyên duy nhất file video cũ chạy tiếp 3 tháng mà không cần sản xuất thêm bất kỳ biến thể sáng tạo mới nào."
+    ],
+    "answer_index": 2,
+    "explanation": "Với các creative thắng về ROAS dù CPI cao hơn, UA cần ghi nhận insight vì sao nó lọc đúng user chất và brief team editor làm biến thể mở rộng từ góc nội dung đó. Nhồi thêm yếu tố giật gân dễ làm hỏng chất lượng tệp user."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Team editor vừa gửi bản nháp video với 3 giây hook cường điệu hóa một tính năng mà app chưa hề có. Dữ liệu test sớm ngày đầu tiên cho thấy CPI tụt giảm mạnh tới 40% so với mặt bằng cũ. Nếu bạn duyệt scale ngay bản này, kịch bản nào dễ xảy ra nhất trong 7 ngày tiếp theo?",
+    "options": [
+      "Tỉ lệ giữ chân ngày 1 và ngày 7 tăng mạnh vì sự tò mò ban đầu sẽ giúp người dùng chủ động khám phá tính năng khác.",
+      "Tệp user tải vì tò mò sẽ mở app rồi xóa ngay, không mua gói/không xem ads khiến ROAS và retention tụt thê thảm.",
+      "Chi phí quảng cáo sẽ tiếp tục duy trì ở mức cực thấp và tự động kéo doanh thu gói Subscription tăng gấp đôi.",
+      "App Store sẽ tự động xếp hạng video quảng cáo này vào nhóm sáng tạo tiêu biểu và cấp thêm lượt hiển thị miễn phí."
+    ],
+    "answer_index": 1,
+    "explanation": "Hook phóng đại quá mức kéo CPI đẹp giả tạo trong ngày đầu giống clickbait YouTube, nhưng khi vào app không đúng kỳ vọng, user rời đi ngay lập tức, làm gãy retention và kéo ROAS tụt mạnh."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Công ty chạy cùng một app trên 2 thị trường: Quốc gia P có CPI trung bình 0.80 USD và Quốc gia Q có CPI trung bình 0.10 USD. Dữ liệu nào còn thiếu khiến bạn TUYỆT ĐỐI chưa được phép kết luận Quốc gia Q tốt hơn Quốc gia P?",
+    "options": [
+      "Số lượng bài viết PR đã được xuất bản về ứng dụng trên các trang báo công nghệ của từng quốc gia.",
+      "Số lượng phiên bản độ phân giải video mà team editor đã xuất ra cho từng chiến dịch chạy ở hai nước.",
+      "Tổng số lượt nhấn thích và bình luận cảm xúc của người xem bên dưới mỗi bài quảng cáo trên TikTok.",
+      "LTV trung bình, retention và doanh thu thực tế mà mỗi user ở từng thị trường tạo ra để đối chiếu với CPI."
+    ],
+    "answer_index": 3,
+    "explanation": "Người làm UA giỏi không tìm CPI thấp nhất mà hiểu CPI bao nhiêu là hợp lý với từng thị trường khi đặt cạnh LTV trung bình và retention. Chênh lệch CPI giữa 2 nước không nói lên gì nếu thiếu giá trị user tạo ra."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch cho app tiện ích có CPI rất đẹp (0.04 USD) nhưng tỉ lệ người dùng mở app lần thứ 2 rơi xuống gần bằng 0. So với cách nhìn bề mặt, bạn nên đặt câu hỏi tiếp nối nào đúng với tinh thần bài học về CPI?",
+    "options": [
+      "Dòng user giá rẻ này có đang thực sự mở app, quay lại và tạo ra bất kỳ giá trị nào cho sản phẩm hay không?",
+      "Làm sao để chuyển đổi định dạng tệp cài đặt để công cụ đo lường ghi nhận gộp cả lượt nhấp chuột thành lượt tải?",
+      "Tại sao đối thủ cùng ngành lại chấp nhận bỏ ra chi phí gấp 5 lần để mua cùng số lượng lượt cài đặt như mình?",
+      "Làm thế nào để cắt giảm thêm chi phí 0.04 USD xuống còn 0.02 USD nhằm tăng gấp đôi số lượt cài đặt hiện có?"
+    ],
+    "answer_index": 0,
+    "explanation": "Bài viết chốt lại: UA không được dừng lại ở câu hỏi 'Install bao nhiêu tiền?' mà bắt buộc hỏi tiếp 'User đó có mang lại giá trị gì không?'. Đáp án còn lại chỉ đào sâu vào chi phí bề mặt hoặc sai lệch đo lường."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Giả sử bạn có tổng ngân sách 1.000 USD và chỉ được chọn 1 trong 2 phương án để chạy trong 7 ngày tới: Phương án 1 có CPI = 0.05 USD (20.000 install) nhưng mỗi user chỉ thu về 0.045 USD ở D7; Phương án 2 có CPI = 0.125 USD (8.000 install) và mỗi user thu về 0.175 USD ở D7. Chênh lệch doanh thu giữa phương án tốt hơn và kém hơn là bao nhiêu?",
+    "options": [
+      "Phương án 2 tạo ra nhiều hơn 500 USD doanh thu (1.400 USD so với 900 USD) dù ít hơn 12.000 install.",
+      "Phương án 2 chỉ tạo ra ít hơn 150 USD nhưng nên chọn vì chi phí đo lường trên MMP sẽ thấp hơn nhiều.",
+      "Phương án 1 tạo thêm 200 USD doanh thu nhờ sở hữu số lượng lượt cài đặt nhiều hơn gấp 2,5 lần.",
+      "Hai phương án tạo ra mức doanh thu hoàn toàn bằng nhau do cùng tiêu chung một ngân sách 1.000 USD."
+    ],
+    "answer_index": 0,
+    "explanation": "Phương án 1: 20.000 × 0.045 = 900 USD (lỗ 100 USD). Phương án 2: 8.000 × 0.175 = 1.400 USD (lãi 400 USD). Chênh lệch doanh thu là 1.400 - 900 = 500 USD. Đây là minh họa toán học cho nguyên lý giá trị user quan trọng hơn CPI."
+  },
+  {
+    "lesson_id": 5,
+    "difficulty": "Khó",
+    "question": "Vì sao người mới làm UA rất dễ bị 'cuốn' vào cái bẫy tối ưu CPI thấp nhất khi thao tác hằng ngày trên Google Ads, Meta Ads hoặc TikTok Ads?",
+    "options": [
+      "Vì chỉ số CPI thấp luôn tỷ lệ thuận tuyệt đối với mức lợi nhuận ròng cuối cùng mà doanh nghiệp nhận được.",
+      "Vì CPI là chỉ số cơ bản dễ nhìn, luôn được nền tảng hiển thị mặc định nên tạo cảm giác giả về hiệu suất tốt.",
+      "Vì ba nền tảng này tự động khóa tài khoản quảng cáo nếu UA Marketer cố gắng theo dõi thêm chỉ số ROAS.",
+      "Vì hầu hết các chiến dịch tại Việt Nam và quốc tế đều chỉ được phép chạy theo mục tiêu tối ưu hóa CPI."
+    ],
+    "answer_index": 1,
+    "explanation": "CPI là thứ đầu tiên được giao, dễ đọc và luôn được Google, Meta, TikTok hiển thị mặc định. Điều này tạo ảo giác an toàn cho người mới khi quên mất CPI chỉ là chi phí bề mặt đầu vào, không phải mục tiêu lợi nhuận cuối cùng."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Một app Subscription (chu kỳ hoàn vốn mục tiêu là D30) vừa chạy chiến dịch mới trong 3 ngày đầu và ghi nhận ROAS D3 đạt 68%. Thực tập sinh UA đề xuất tắt ngay chiến dịch vì 'ROAS chưa vượt 100% nên đang lỗ'. Cách đánh giá nào chính xác nhất?",
+    "options": [
+      "Giữ nguyên nhưng phải gỡ toàn bộ các video hiện tại để thay bằng hình ảnh tĩnh nhằm tiết kiệm chi phí.",
+      "Báo cáo lại sếp rằng chiến dịch đã bị lỗi attribution window nên không thể sử dụng con số ROAS D3.",
+      "Đồng ý tắt ngay lập tức vì mọi chiến dịch không đạt hòa vốn 100% trong 3 ngày đầu đều không thể có lãi.",
+      "Chưa nên tắt vội vì ROAS 50–80% ở D1/D3 vẫn có thể scale nếu cohort dự kiến hòa vốn tốt ở mốc D30."
+    ],
+    "answer_index": 3,
+    "explanation": "Bài viết nêu rõ mốc tham khảo: ROAS 50–80% ở D1 hoặc D3 vẫn có thể scale nếu app hòa vốn ở D30 (thậm chí một số app hòa vốn D60 vẫn ổn). Đánh giá app Subscription dài hạn chỉ qua ROAS D1/D3 là một sai lầm kinh điển."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Ngày bạn bật một chiến dịch quảng cáo mới chi 2.000 USD, dashboard doanh thu tổng của app vọt lên 3.600 USD khiến cả team mừng rỡ báo cáo 'ROAS = 180%'. Tuy nhiên, khi kiểm tra sâu, phát hiện 2.400 USD đến từ các user cũ gia hạn gói tháng trước. Lỗi đọc số này là gì?",
+    "options": [
+      "Đã không tách bạch doanh thu giữa nhóm user cũ/gói cũ quay lại và cohort user mới thực sự đến từ quảng cáo.",
+      "Đã đặt thời gian ghi nhận (attribution window) quá dài khiến hệ thống tính trùng dữ liệu của đối thủ cạnh tranh.",
+      "Chưa cộng thêm chi phí duy trì máy chủ và phí nhân sự vận hành vào phần mẫu số của công thức tính ROAS.",
+      "Đã dùng công thức tính CPI thay vì công thức tính ROAS chuẩn dẫn tới con số bị nhân lên gấp nhiều lần."
+    ],
+    "answer_index": 0,
+    "explanation": "Một trong 3 sai lầm lớn khi đọc ROAS là không phân biệt doanh thu đến từ đâu. Phải tách rạch ròi gói cũ/user cũ quay lại và user mới từ ads; ở đây nếu doanh thu mới chỉ là 1.200 USD thì ROAS thật chỉ đạt 60% chứ không phải 180%."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Kênh quảng cáo video của bạn nhắm vào tệp người dùng có thói quen cân nhắc 4–5 ngày mới cài và mua gói. Tuy nhiên, bạn lỡ cấu hình attribution window trên MMP quá ngắn (chỉ 24 giờ sau khi xem/click). Hậu quả thực tế nào sẽ xảy ra trên báo cáo ROAS?",
+    "options": [
+      "Lượt cài đặt vẫn hiển thị đầy đủ trên cả hai cửa hàng nhưng người dùng sẽ không thể thực hiện thanh toán trong app.",
+      "ROAS của kênh đó sẽ tự động tăng vọt lên mức 200% nhờ MMP chuyển toàn bộ doanh thu trễ sang chiến dịch chính.",
+      "ROAS của kênh đó bị báo cáo thấp oan do không ghi nhận được các giao dịch đến muộn, dễ dẫn tới tắt nhầm kênh ngon.",
+      "Chi phí quảng cáo sẽ tự động được nền tảng hoàn lại một nửa do thời gian ghi nhận chưa đủ chu kỳ tiêu chuẩn."
+    ],
+    "answer_index": 2,
+    "explanation": "Dùng attribution window quá ngắn khiến các kênh tạo nhận thức tốt nhưng user ra quyết định chậm bị mất công ghi nhận doanh thu, dẫn đến ROAS bị báo thấp oan và UA cắt nhầm nguồn traffic đang sinh lời."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch trên TikTok đạt ROAS D7 chỉ 24% (dưới xa ngưỡng 30%), dù bạn đã thử thay đổi giá thầu liên tục suốt 1 tuần mà vẫn không cải thiện. Theo khung chẩn đoán 3 chân kiềng trong bài học, cách xử lý đúng nhất là gì?",
+    "options": [
+      "Giữ nguyên chiến dịch nhưng yêu cầu team editor tăng độ phân giải video từ 1080p lên 4K để cải thiện doanh thu.",
+      "Xóa sạch dữ liệu lịch sử trên MMP để ép chiến dịch quay trở về trạng thái phân phối mặc định ban đầu.",
+      "Ngừng chỉnh bid mù quáng và rà soát đủ 3 trục: targeting/creative (UA), retention/onboarding (Product), conversion/eCPM (Monetization).",
+      "Tiếp tục tăng giảm giá thầu mỗi ngày theo giờ cao điểm cho đến khi thuật toán của nền tảng tự ổn định lại."
+    ],
+    "answer_index": 2,
+    "explanation": "ROAS là kết quả cộng hưởng của tam giác UA – Product – Monetization (cùng chất lượng creative). Khi ROAS tụt dưới ngưỡng hành động (<30% sau D7), phải kiểm tra xem khâu nào trong 3 chân kiềng đang yếu thay vì chỉ đổi bid."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch chi 10.000 USD thu về 10.600 USD (ROAS = 106%). Sếp hỏi liệu công ty đã chắc chắn có lãi ròng chưa. Câu trả lời thận trọng và chuẩn xác nhất của UA Marketer là gì?",
+    "options": [
+      "Chưa chắc đã lãi nếu ứng dụng có thêm chi phí vận hành, nhân sự hay hoa hồng nền tảng ngoài chi phí ads thuần.",
+      "Cần nhân thêm 100% nữa để ra con số chuẩn là 206% thì mới phản ánh đúng hiệu quả tài chính của dự án.",
+      "Chắc chắn đã có lãi ròng 6% vì chỉ cần ROAS vượt mốc 100% là toàn bộ chi phí doanh nghiệp đã được thanh toán đủ.",
+      "Đang lỗ nặng 6% vì công thức tính ROAS tiêu chuẩn bắt buộc phải chia chi phí quảng cáo cho doanh thu cộng dồn."
+    ],
+    "answer_index": 0,
+    "explanation": "Mốc ROAS = 100% chỉ là hòa vốn chi phí quảng cáo thuần. Bài viết lưu ý ROAS > 100% có lãi hay không còn tùy app có chi phí vận hành khác không — với 106%, biên quá mỏng để khẳng định chắc chắn đã lãi ròng."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Bạn quản lý 3 chiến dịch với dữ liệu D7 như sau: Camp 1 (chi 2.000 USD, thu 500 USD); Camp 2 (chi 1.500 USD, thu 2.250 USD); Camp 3 (chi 1.000 USD, thu 700 USD trên app có payback D30). Phương án điều phối ngân sách nào hợp lý nhất?",
+    "options": [
+      "Dồn toàn bộ tiền sang Camp 1 để cứu doanh thu; giữ nguyên Camp 2 và tạm ngưng Camp 3 để chờ số liệu D60.",
+      "Dừng/tối ưu lại Camp 1 (25%), scale mạnh Camp 2 (150%), theo dõi tiếp Camp 3 (70%) theo lộ trình hòa vốn D30.",
+      "Chia đều ngân sách lại cho cả 3 chiến dịch nhằm phân tán rủi ro và chờ thêm đủ 90 ngày mới đánh giá tiếp.",
+      "Tắt cả 3 chiến dịch vì tổng doanh thu D7 của cả nhóm (3.450 USD) vẫn đang thấp hơn tổng chi phí (4.500 USD)."
+    ],
+    "answer_index": 1,
+    "explanation": "ROAS D7: Camp 1 = 25% (<30% → dừng/tối ưu lại); Camp 2 = 150% (>100% → scale); Camp 3 = 70% (nằm vùng 50–80%, app có payback D30 nên theo dõi tiếp quỹ đạo). Không bao giờ gộp chung 3 camp rồi tắt tất cả."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Bạn tìm ra một concept video quảng cáo đạt ROAS D7 lên tới 165% và quyết định chuẩn bị tăng ngân sách gấp 3 lần trong 2 tuần tới. Hoạt động song song nào bắt buộc phải lên kế hoạch ngay với team editor?",
+    "options": [
+      "Yêu cầu đổi sang hoàn toàn những chủ đề không liên quan nhằm thử vận may xem có thêm nhánh nội dung khác không.",
+      "Tạm dừng giao việc mới cho team editor trong 1 tháng để tiết kiệm chi phí vì đã tìm được một video chạy tốt.",
+      "Xóa bỏ mã định danh creative khỏi tên chiến dịch để giữ bí mật cấu trúc video trên bảng báo cáo nội bộ.",
+      "Brief sản xuất nhanh các biến thể (hook, pacing, CTA, text) từ concept thắng để chống mỏi creative khi scale."
+    ],
+    "answer_index": 3,
+    "explanation": "Khi phát hiện concept thắng đạt ROAS tốt, scale ngân sách nhanh rất dễ gây mỏi creative (creative fatigue). UA cần song song brief team editor nhân bản nhanh các biến thể hook, pacing, CTA, text để duy trì đà hiệu quả."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Bạn lấy nguyên một ứng dụng và bộ creative đang đạt ROAS D7 = 140% tại thị trường Việt Nam rồi mang sang chạy tại Nhật Bản mà không điều chỉnh gì, kết quả ROAS D7 chỉ còn 42%. Nguyên nhân bản chất nào giải thích rõ nhất hiện tượng này?",
+    "options": [
+      "MMP không hỗ trợ quy đổi tỷ giá doanh thu từ đồng Yên sang USD khi tính chỉ số ROAS trong 7 ngày đầu tiên.",
+      "Công thức tính ROAS tại Nhật Bản sử dụng đơn vị tính theo tuần còn Việt Nam sử dụng đơn vị tính theo ngày.",
+      "Các mạng quảng cáo quốc tế tự động áp dụng hệ số phạt cho những video không được sản xuất tại bản địa.",
+      "Mỗi thị trường có hành vi người dùng rất khác nhau nên ROAS biến động khác nhau dù cùng app và cùng creative."
+    ],
+    "answer_index": 3,
+    "explanation": "Bài viết chỉ rõ: cùng một app và cùng một creative, mỗi thị trường có hành vi người dùng khác nhau nên ROAS lên xuống rất khác. Do đó UA không thể copy-paste kỳ vọng ROAS từ nước này sang nước khác."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Chiến dịch Alpha và Beta đều đang đạt đúng ROAS D3 = 85%. Tuy nhiên, đường cong retention của Alpha rơi tự do từ ngày 2 và gần như không có thêm doanh thu sau D3; còn Beta giữ chân đều đặn và tiếp tục phát sinh giao dịch mỗi ngày. Quyết định đúng là gì?",
+    "options": [
+      "Ưu tiên dừng sớm Beta để giảm rủi ro và dồn hết ngân sách cho Alpha nhằm tận dụng tốc độ thu hồi ban đầu.",
+      "Đợi đến khi cả hai chiến dịch chạm đúng mốc 300% thì mới bắt đầu phân tích sự khác biệt về chỉ số giữ chân.",
+      "Ưu tiên scale và theo dõi sâu Beta vì ROAS phải đọc cùng retention và LTV trong đúng ngữ cảnh vòng đời user.",
+      "Đánh giá cả hai chiến dịch có tiềm năng y hệt nhau và chia đôi ngân sách scale vì đều đạt cùng mức ROAS D3."
+    ],
+    "answer_index": 2,
+    "explanation": "Bài viết nhấn mạnh ROAS phải được đọc kết hợp cùng retention và LTV. Cùng 85% ở D3, nhưng user của Beta còn ở lại và tiếp tục tạo doanh thu nên có khả năng vượt hòa vốn cao hơn hẳn Alpha."
+  },
+  {
+    "lesson_id": 6,
+    "difficulty": "Khó",
+    "question": "Chiều thứ Hai, sếp nhắn hỏi câu quen thuộc trong nghề UA: 'Hôm nay tiêu 10 về mấy?'. Cách trả lời nào thể hiện bạn hiểu đúng bản chất ROAS theo cohort thay vì đánh tráo khái niệm?",
+    "options": [
+      "Nhân giá trị một lượt mua gói cao nhất trong ngày với tổng lượt click quảng cáo để dự báo mức doanh thu về.",
+      "Báo rõ ROAS theo từng mốc cohort (D1, D3, D7, D30) của user mua từ ads vì dòng tiền về chậm và không đồng đều.",
+      "Chỉ lấy số lượt cài đặt hôm nay chia cho chi phí hôm nay rồi đổi sang phần trăm để trả lời nhanh cho sếp.",
+      "Lấy tổng doanh thu cả công ty hôm nay chia cho chi phí ads hôm nay rồi báo cáo con số đó là ROAS chính xác."
+    ],
+    "answer_index": 1,
+    "explanation": "Câu cửa miệng 'tiêu 10 về mấy' chính là hỏi ROAS, nhưng dòng tiền từ user có thể chậm, nhỏ giọt và không đồng đều. Báo cáo phải tách theo cohort ngày (D1/D3/D7/D30) thay vì lấy tổng doanh thu cả công ty chia cho spend hôm nay."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Một app tiện ích đang chạy ổn định với ngân sách UA 3.000 USD/ngày đột nhiên nhận email từ Google Play báo trạng thái 'Removed' do dùng tên thương hiệu nổi tiếng trong ảnh chụp màn hình. Hành động ĐẦU TIÊN mà UA Marketer cần thực hiện ngay lập tức là gì?",
+    "options": [
+      "Tăng gấp đôi ngân sách quảng cáo sang TikTok để cố gắng vớt thêm lượt tải trước khi link cửa hàng biến mất hẳn.",
+      "Tạo ngay một tài khoản developer mới rồi đăng tải lại nguyên bản app cũ nhằm không làm gián đoạn dòng tiền.",
+      "Bỏ qua thông báo vì trạng thái Removed là lỗi kỹ thuật tự động của store và ứng dụng sẽ tự xuất hiện lại sau 24 giờ.",
+      "Tạm dừng hoặc điều tiết các chiến dịch ads đang trỏ vào app để tránh đốt tiền, rồi phối hợp PO/Dev sửa để resubmit."
+    ],
+    "answer_index": 3,
+    "explanation": "Removed là 'thẻ vàng' khi app đang live bị gỡ xuống (còn cứu được). Việc đầu tiên của UA là tạm dừng/điều tiết ngân sách để không đốt tiền vô ích vào link hỏng, sau đó phối hợp PO/Dev xử lý vi phạm và resubmit."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Cùng khiến ứng dụng tạm thời biến mất khỏi cửa hàng ứng dụng nhưng bản chất khác nhau hoàn toàn: tình huống nào dưới đây được phân loại là 'Unpublished' thay vì 'Removed'?",
+    "options": [
+      "App đang chạy ngon bị gỡ vì chứa logo và nội dung vi phạm bản quyền thương hiệu của một mạng xã hội lớn.",
+      "Toàn bộ tài khoản developer bị khóa cùng lúc kéo theo hàng loạt ứng dụng khác đang hoạt động bình thường bị xóa.",
+      "Team ASO chủ động tạm gỡ app xuống để chỉnh sửa giao diện hoặc bổ sung privacy policy bị thiếu mà không ảnh hưởng account.",
+      "App bị xóa vĩnh viễn không thể khôi phục do chứa quảng cáo ép người dùng bắt buộc nhấp vào mới dùng được tính năng."
+    ],
+    "answer_index": 2,
+    "explanation": "Unpublished là mức nhẹ nhất (thường do team tự gỡ để test/sửa hoặc store yêu cầu lỗi nhỏ như thiếu privacy policy, sai guideline screenshot); sửa xong publish lại bình thường, không ảnh hưởng account. Các trường hợp khác lần lượt là Removed, Suspended, Terminated."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Đội ngũ vừa gửi bản cập nhật lớn của app lên App Store để kịp chiến dịch chạy Tết, nhưng bị Apple trả về trạng thái 'Rejected' vì screenshot không phản ánh đúng chức năng và app bị crash ngay khi reviewer mở thử. Đánh giá nào đúng về tình huống này?",
+    "options": [
+      "Tài khoản developer đã bị đánh dấu vi phạm vĩnh viễn và toàn bộ ngân sách UA đã chuẩn bị buộc phải hủy bỏ hoàn toàn.",
+      "Đây là lỗi trước khi live nên vẫn cứu được: sửa đúng feedback của Apple về metadata và lỗi crash rồi submit lại.",
+      "Đây là trạng thái chỉ xảy ra trên Google Play nên đội ngũ chỉ cần bỏ qua bước sửa lỗi và đẩy trực tiếp bản build khác.",
+      "App đã từng bị gỡ vì bản quyền trước đó nên Apple tự động khóa khả năng phát hành bản cập nhật mới trong 6 tháng."
+    ],
+    "answer_index": 1,
+    "explanation": "Rejected xảy ra ngay khi submit app mới hoặc bản update (chưa kịp live), đặc biệt hay gặp với Apple vì review khắt khe. Apple/Google sẽ nêu rõ lý do; team chỉ cần fix đúng feedback (metadata, crash, permissions...) rồi submit lại."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Một game đã từng nhận cảnh báo 'Removed' tháng trước do hiển thị interstitial ads quá dày và che mất nút bấm. Tuy nhiên, do áp lực doanh thu quý, team vẫn tiếp tục để quảng cáo lạm dụng bắt buộc click mới cho chơi tiếp. Nguy cơ trực tiếp nhất hiện tại là gì?",
+    "options": [
+      "Nền tảng sẽ chỉ gửi thêm một email nhắc nhở tự động mà không bao giờ áp dụng biện pháp mạnh với app đang có doanh thu.",
+      "Store sẽ chuyển sang hoàn trả phần trăm doanh thu IAP thấp hơn thay vì can thiệp vào quyền hiển thị của ứng dụng.",
+      "App sẽ tự động được chuyển về trạng thái Unpublished an toàn để đội ngũ có thêm thời gian tối ưu hóa giao diện.",
+      "Từ tái phạm thẻ vàng Removed rất dễ bị đẩy thẳng lên mức Suspended — đình chỉ vĩnh viễn và mất hoàn toàn app."
+    ],
+    "answer_index": 3,
+    "explanation": "Removed là 'thẻ vàng', nếu tái phạm nhiều lần hoặc nâng mức sang quảng cáo lạm dụng bắt buộc click, app cực dễ bị Suspended ('thẻ đỏ' — đình chỉ vĩnh viễn, tỷ lệ kháng nghị thành công cực thấp)."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Một công ty để chung 6 ứng dụng (4 app rác clone để test thị trường và 2 app chủ lực đang lãi lớn) trong cùng một tài khoản developer. Khi 3 app clone liên tiếp bị 'Suspended' vì spam, hậu quả dây chuyền nguy hiểm nhất có thể ập xuống 2 app chủ lực là gì?",
+    "options": [
+      "Cửa hàng sẽ tự động tách 2 app chủ lực sang một tài khoản riêng biệt để bảo vệ trải nghiệm cho người dùng đã mua gói.",
+      "Cả tài khoản có nguy cơ bị Terminated, xóa sổ toàn bộ 6 ứng dụng bao gồm cả 2 app chủ lực đang sinh lời tốt.",
+      "MMP sẽ ngừng ghi nhận dữ liệu cho 3 app clone nhưng vẫn đảm bảo chuyển toàn bộ dữ liệu sang cho 2 app chủ lực.",
+      "Hai app chủ lực vẫn hoạt động bình thường nhưng bị giảm tốc độ hiển thị quảng cáo AdMob trong khoảng 7 ngày đầu."
+    ],
+    "answer_index": 1,
+    "explanation": "Bài viết cảnh báo rõ: nếu nhiều app trong cùng một account bị Suspended hoặc Removed, toàn bộ developer account đối mặt nguy cơ Terminated — mất trắng cả tài khoản và toàn bộ app đi kèm, gần như không cứu được."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Do thiếu volume cuối tháng, một UA Marketer định mua nhanh 30.000 install giá rẻ từ một nguồn traffic không rõ uy tín chuyên chạy incentive install và traffic giả. Ngoài việc đốt ngân sách vô ích, rủi ro cửa hàng nghiêm trọng nhất mà hành vi này gây ra là gì?",
+    "options": [
+      "Dính lỗi Fraud (gian lận traffic giả/incentive sai chính sách), dễ khiến app bị Suspended vĩnh viễn mất trắng lịch sử UA.",
+      "App chỉ bị tự động chuyển sang chế độ riêng tư Unpublished trong vòng 24 giờ để nhân viên hỗ trợ rà soát dữ liệu.",
+      "Chỉ bị cảnh báo nhẹ trạng thái Rejected đối với bản cập nhật kế tiếp và hoàn toàn không ảnh hưởng đến app đang chạy.",
+      "Đơn thuần làm tăng chỉ số eCPM hiển thị trong ngắn hạn mà không để lại bất kỳ dấu vết nào trên tài khoản developer."
+    ],
+    "answer_index": 0,
+    "explanation": "Trong mục Suspended, bài viết liệt kê rõ Fraud (traffic giả, incentive install không đúng chính sách) là nguyên nhân đẩy app tới đình chỉ vĩnh viễn. Quản trị nguồn traffic sạch và theo dõi fraud trên MMP là trách nhiệm sống còn của UA."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Bạn đang duyệt một bản video quảng cáo và ảnh store cho app tải video. Editor đề xuất chèn thẳng logo YouTube và TikTok kèm tên gọi kiểu 'Clone TikTok Pro' để người dùng dễ nhận ra và tăng CTR. Phán quyết chuẩn của UA Marketer dựa trên bài học Policy là gì?",
+    "options": [
+      "Giữ nguyên tên gọi thương hiệu trong mô tả store nhưng xóa bỏ khỏi video quảng cáo để tối ưu chuyển đổi tự nhiên.",
+      "Từ chối ngay vì vi phạm bản quyền/trademark thương hiệu khác, rất dễ đẩy app đang live rơi vào trạng thái Removed.",
+      "Chấp thuận dùng logo nhưng giảm kích thước xuống dưới 20% diện tích màn hình để tránh bị người dùng phát hiện lỗi.",
+      "Chỉ cho phép sử dụng logo khi chạy tại các thị trường đang phát triển vì Store ít kiểm duyệt nội dung ở khu vực đó."
+    ],
+    "answer_index": 1,
+    "explanation": "Dùng logo, tên, nội dung liên quan thương hiệu khác (ví dụ clone TikTok, YouTube downloader) là nguyên nhân kinh điển dẫn tới trạng thái Removed, và tái phạm sẽ leo thang lên Suspended."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Hành vi nào dưới đây bị xem là mức độ vi phạm cực kỳ nghiêm trọng — đặc biệt Google rất nhạy cảm — có thể kéo cả tài khoản developer rơi thẳng xuống đáy 'Terminated'?",
+    "options": [
+      "Quên cập nhật màu sắc ảnh chụp màn hình trên trang giới thiệu ứng dụng cho phù hợp với chủ đề lễ hội cuối năm.",
+      "Tạm ẩn ứng dụng trong hai tuần để đội ngũ kỹ thuật tối ưu lại tốc độ phản hồi và vá các lỗi giao diện nhỏ.",
+      "Gian lận, bypass billing (lách thanh toán) và cố tình chạy content ads misleading (quảng cáo gây hiểu lầm).",
+      "Sử dụng công cụ MMP của bên thứ ba như AppsFlyer hoặc Adjust để đo lường độc lập hiệu quả của các kênh quảng cáo."
+    ],
+    "answer_index": 2,
+    "explanation": "Bài viết nêu rõ các nguyên nhân dẫn tới Terminated gồm liên tục vi phạm policy, nhiều app bị suspended/removed, gian lận, bypass billing và chạy content ads misleading (nhấn mạnh Google đặc biệt nhạy cảm với lỗi này)."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Từ góc nhìn dài hạn của người làm sản phẩm và UA trong hệ sinh thái app, việc Google và Apple liên tục siết chặt policy kiểm duyệt nên được nhìn nhận như thế nào?",
+    "options": [
+      "Đây là xu hướng tất yếu giúp thanh lọc app rác/clone ăn xổi, tạo lợi thế công bằng hơn cho các team làm sản phẩm tử tế.",
+      "Đây chỉ là quy định tạm thời theo từng quý nên các team làm app ăn xổi vẫn có thể chờ đợt nới lỏng để spam trở lại.",
+      "Đây là chiến thuật nhằm buộc tất cả các nhà phát triển phải từ bỏ hoàn toàn việc chạy UA trên các Ad Network ngoài.",
+      "Đây là rào cản cố tình khiến mọi studio mới đều phải bỏ cuộc vì không còn cơ hội nào cho ứng dụng chất lượng cao."
+    ],
+    "answer_index": 0,
+    "explanation": "Bài viết kết luận rõ: 'Luật chơi ngày càng khó, nhưng cũng công bằng hơn cho những người làm tử tế.' Siết policy bảo vệ người dùng, loại bỏ đối thủ rác/clone và tạo lợi thế dài hạn cho sản phẩm mang lại giá trị thật."
+  },
+  {
+    "lesson_id": 7,
+    "difficulty": "Khó",
+    "question": "Để phòng ngừa tối đa rủi ro từ Unpublished đến Terminated trước mỗi đợt launch campaign lớn, checklist phối hợp liên phòng ban nào là toàn diện và đúng với tinh thần bài học nhất?",
+    "options": [
+      "Cấm logo/thương hiệu chưa xin phép và ads phóng đại (UA/Editor); khớp metadata với tính năng (ASO/PO); lọc traffic sạch/fraud (UA/MMP).",
+      "Tập trung làm lại giao diện website công ty và mua thêm tài khoản dự phòng để sẵn sàng thay thế ngay khi app bị khóa.",
+      "Chỉ cần kiểm tra giá thầu CPI trên các Ad Network và bỏ qua khâu rà soát metadata hay nguồn traffic đầu vào.",
+      "Chờ đến khi app thực sự nhận được email cảnh báo từ cửa hàng rồi mới bắt đầu xây dựng quy trình kiểm duyệt nội bộ."
+    ],
+    "answer_index": 0,
+    "explanation": "Quản trị rủi ro Store là công việc chủ động từ trước khi launch: chặn misleading ads & vi phạm trademark khi duyệt creative, khớp metadata/screenshot với tính năng thật cùng ASO/PO, và chọn nguồn traffic sạch theo dõi fraud trên MMP."
+  }
+]

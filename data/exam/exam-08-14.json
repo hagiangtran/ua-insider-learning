@@ -1,0 +1,912 @@
+[
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch app chỉnh ảnh AI chạy tại Indonesia đạt 50.000 impressions, 1.500 clicks (CTR = 3%), nhưng chỉ về 75 installs (CTI = 5%). Khi mở trang Store, bạn thấy mô tả và screenshot vẫn dùng tiếng Anh, còn quảng cáo nhấn mạnh tính năng “phục chế ảnh cũ” nhưng screenshot đầu lại toàn filter vintage. Nguyên nhân gốc rễ nào giải thích chính xác nhất tình huống này?",
+    "options": [
+      "Lỗi lệch Creative–Store kết hợp thiếu bản địa hóa tiếng Indonesia khiến user rời ngay tại Store",
+      "Lỗi hook 1–2 giây đầu của video chưa đủ mạnh nên không giữ được người xem quan tâm",
+      "Lỗi kỹ thuật MMP/redirect chưa gắn tracking link khiến hệ thống không ghi nhận đủ install",
+      "Lỗi paywall xuất hiện quá sớm sau khi cài đặt khiến user không tạo được giá trị đầu tiên"
+    ],
+    "answer_index": 0,
+    "explanation": "CTR 3% chứng tỏ hook và creative đã hút click tốt, nhưng CTI chỉ 5% phản ánh điểm rơi nằm ở khâu Store: thông điệp quảng cáo lệch với screenshot và chưa localize tiếng Indonesia (dễ mất 30–40% install). Lỗi MMP/redirect thường làm mất install đột ngột về 0 chứ không giải thích sự mâu thuẫn nội dung trên trang Store."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "App học ngoại ngữ của bạn vừa ra mắt bản cập nhật có dung lượng tăng từ 85MB lên 215MB. Sau 3 ngày chạy song song ở Mỹ (Wi-Fi phổ biến) và thị trường tier 3 (nhiều user dùng 3G), CPI ở tier 3 tăng gấp đôi còn CTI tụt mạnh, trong khi chỉ số tại Mỹ vẫn ổn định. Bạn nên ưu tiên kiểm tra hạng mục nào đầu tiên?",
+    "options": [
+      "Giảm ngay tần suất quảng cáo in-app để cải thiện trải nghiệm và Retention D1 tại tier 3",
+      "Kiểm tra dung lượng file APK/IPA và tốc độ tải ở vùng mạng yếu cùng đội Dev/PO",
+      "Thay đổi toàn bộ hook 1–2 giây đầu của video ads vì tệp user tier 3 đã bị bão hòa",
+      "Dời vị trí paywall ra sau bài test hội thoại đầu tiên để tăng tỷ lệ mở app lần đầu"
+    ],
+    "answer_index": 1,
+    "explanation": "Sự sụt giảm chỉ xảy ra ở thị trường mạng yếu ngay sau bản build nặng 215MB là dấu hiệu điển hình của điểm rơi ở bước Install (user bỏ tải giữa chừng khi dùng 3G). Giảm tần suất ads hay dời paywall chỉ tác động sau khi cài app xong, không cứu được CTI tụt trước lúc hoàn tất tải."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Bạn rà soát phễu UA của 4 campaign cùng ngân sách $500 và CPI ngang nhau ($0.50/install). Campaign nào sau đây cảnh báo rõ rệt nhất rằng quảng cáo đang “câu nhầm người” thay vì mang về tệp user phù hợp?",
+    "options": [
+      "Campaign A: CTR 1.8%, CTI 25%, Open Rate 72%, Retention D1 đạt 34%",
+      "Campaign B: CTR 2.1%, CTI 22%, Open Rate 68%, Retention D1 đạt 30%",
+      "Campaign C: CTR 4.9%, CTI 8%, Open Rate 41%, Retention D1 đạt 12%",
+      "Campaign D: CTR 1.5%, CTI 28%, Open Rate 75%, Retention D1 đạt 38%"
+    ],
+    "answer_index": 2,
+    "explanation": "Campaign C có CTR cao bất thường (4.9%) nhưng CTI tụt sâu (8%) kèm Open Rate và D1 rất thấp — đúng triệu chứng creative giật tò mò “câu nhầm người”, khiến user bấm vào nhưng thất vọng khi thấy Store và app thật. Ba campaign còn lại tuy CTR vừa phải nhưng giữ chân và chuyển đổi khỏe hơn."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Đội Product vừa thêm bước bắt buộc xin quyền truy cập camera, vị trí và thông báo ngay màn hình chào mừng trước khi user được thử bất kỳ filter nào. Sau 1 tuần, báo cáo UA ghi nhận CTR và CTI ổn định, CPI vẫn đẹp, nhưng Open Rate và Retention D1 giảm mạnh kéo ROAS đi xuống. Chẩn đoán nào chính xác nhất?",
+    "options": [
+      "Đội editor cần làm lại 3 screenshot đầu tiên vì thông điệp trên Store chưa đúng mạch",
+      "Campaign đang bị lỗi deep link và region lock làm thất thoát lượt cài đặt hợp lệ",
+      "Tần suất quảng cáo in-app quá thấp khiến doanh thu ở bước Value không bù nổi chi phí",
+      "Điểm rơi nằm ở First Open & Onboarding do chặn xin quyền sớm làm chậm Time to Value"
+    ],
+    "answer_index": 3,
+    "explanation": "CTR và CTI không đổi chứng tỏ Store, tracking và bước Install hoạt động bình thường. Việc user thoát ngay khi mở app đến từ pop-up xin quyền quá sớm khiến họ không thấy giá trị thật trong 30 giây đầu (Time to Value). Chỉnh screenshot Store không giải quyết được rò rỉ sau khi đã tải app."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Bạn vừa chạy thử một campaign mới ở thị trường tier 1. Trong 2 giờ đầu, campaign tiêu $32 với 12.000 impressions và 240 clicks nhưng MMP ghi nhận đúng 0 lượt install. Bạn tự mở link Store trên điện thoại ở Việt Nam vẫn thấy bình thường. Hành động đúng nhất lúc này là gì?",
+    "options": [
+      "Dừng tăng ngân sách, kiểm tra lại tracking link, deep link region và setup MMP cùng Dev/PO",
+      "Yêu cầu đội editor dựng gấp 5 biến thể hook mới vì tỷ lệ chuyển đổi đang quá thấp",
+      "Đợi thêm đến khi campaign tiêu đủ $100 để thuật toán có dữ liệu tối ưu lượt cài đặt",
+      "Tối ưu lại mô tả ngắn và đổi thứ tự 3 screenshot đầu trên Store theo mạch Vấn đề–Giải pháp"
+    ],
+    "answer_index": 0,
+    "explanation": "Theo bài #08, tiêu $20 (tier 3) hoặc $30 (tier 1) mà 0 install chắc chắn là lỗi setup kỹ thuật (nền tảng UA, dev, MMP hoặc deep link lỗi region) chứ chưa phải bài toán tối ưu creative hay ASO. Test ở Việt Nam không loại trừ được lỗi region lock/redirect ở tier 1."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch app chỉnh ảnh có 20.000 impressions, 500 clicks và 100 installs với chi phí $80. Tuần sau, nhờ ASO bản địa hóa lại Store và kể đúng mạch 3 screenshot đầu, số impressions và clicks giữ nguyên nhưng installs tăng lên 160 với cùng chi phí $80. Mức thay đổi của CTI và CPI lần lượt là gì?",
+    "options": [
+      "CTI tăng từ 20% lên 32%, CPI tăng từ $0.50 lên $0.80 mỗi lượt cài đặt",
+      "CTI tăng từ 20% lên 32%, CPI giảm từ $0.80 xuống $0.50 mỗi lượt cài đặt",
+      "CTI tăng từ 2.5% lên 4.0%, CPI giảm từ $0.80 xuống $0.50 mỗi lượt cài đặt",
+      "CTI tăng từ 16% lên 25%, CPI giảm từ $0.64 xuống $0.50 mỗi lượt cài đặt"
+    ],
+    "answer_index": 1,
+    "explanation": "Trước tối ưu: CTI = 100/500 = 20%, CPI = $80/100 = $0.80. Sau tối ưu: CTI = 160/500 = 32%, CPI = $80/160 = $0.50. Phương án 2.5%→4.0% là nhầm sang tỷ lệ Install/Impression thay vì Click-to-Install (Install/Click)."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Một app game có chiến dịch UA đạt CPI thấp hơn mục tiêu 30%, lượng install và Retention D1 đều vượt chuẩn, nhưng ROAS D7 và D30 vẫn âm sâu. Là người làm UA phối hợp với team Product và Monetization, câu hỏi phân tích nào bạn nên ưu tiên đặt ra trước tiên?",
+    "options": [
+      "Vì sao hook 1–2 giây đầu của video quảng cáo không kéo được CTR cao hơn mức trung bình?",
+      "Tại sao dung lượng file APK/IPA ở thị trường tier 3 lại làm rớt install khi user dùng 3G?",
+      "User đang chơi đến level bao nhiêu thì rời đi hoặc gặp ma sát trước khi chịu trả tiền?",
+      "Có phải link tracking trên nền tảng quảng cáo bị lỗi redirect làm mất toàn bộ lượt click?"
+    ],
+    "answer_index": 2,
+    "explanation": "CPI thấp, install nhiều và D1 tốt chứng tỏ các chặng Impression → First Open đều vận hành ổn. Điểm tắc nằm ở chặng cuối cùng (Value): user không tạo hành vi doanh thu. Với game, bài #08 nhấn mạnh cần phân tích funnel in-app xem user chơi bao nhiêu level trước khi trả tiền."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Bạn viết brief cho team ASO thiết kế 3 screenshot đầu tiên của app học tiếng Anh giao tiếp. Cách sắp xếp nào bám sát nhất nguyên tắc kể chuyện để tối ưu tỷ lệ chuyển đổi tại trang Store?",
+    "options": [
+      "Ảnh 1: Huy hiệu giải thưởng → Ảnh 2: Giá gói ưu đãi năm → Ảnh 3: Đánh giá 5 sao của user",
+      "Ảnh 1: Kết quả nói lưu loát → Ảnh 2: Đội ngũ giáo viên → Ảnh 3: Chính sách hoàn tiền",
+      "Ảnh 1: Logo thương hiệu lớn → Ảnh 2: Danh sách 50 bài học → Ảnh 3: Nút kêu gọi tải xuống",
+      "Ảnh 1: Cảnh ngập ngừng khó nói → Ảnh 2: Luyện hội thoại với AI → Ảnh 3: Tự tin phản xạ"
+    ],
+    "answer_index": 3,
+    "explanation": "Bài #08 quy định rõ mạch kể chuyện của 3 screenshot đầu là: (1) Vấn đề user đang gặp → (2) Cách app giải quyết → (3) Kết quả user nhận được. Các phương án còn lại đảo ngược trình tự hoặc chỉ khoe giải thưởng, giá và logo."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Sếp đề xuất dùng câu mở đầu video “Ứng dụng chỉnh sửa ảnh chuyên nghiệp hàng đầu” để chạy đại chúng. Dựa trên logic bước Impression (quyết định ~70% kết quả UA), vì sao bạn nên phản biện và sửa lại brief này?",
+    "options": [
+      "Vì câu này mang tính giật tít câu nhầm người nên CTR sẽ vọt cao nhưng làm sập CTI",
+      "Vì câu này quá chung chung, thiếu vấn đề cụ thể và yếu tố bất ngờ nên dễ làm tụt CTR",
+      "Vì từ “chuyên nghiệp” thường vi phạm chính sách quảng cáo tại các thị trường tier 1",
+      "Vì bước Impression chỉ đóng góp khoảng 10% kết quả nên không đáng tốn công sửa hook"
+    ],
+    "answer_index": 1,
+    "explanation": "Ở bước Impression, bài #08 lấy đúng ví dụ không nên nói chung chung “App chỉnh sửa chuyên nghiệp” mà phải nêu lợi ích thực tế và bất ngờ kiểu “Biến ảnh mờ thành nét trong 1 giây”. Câu gốc gây yếu hook (giảm CTR), không phải clickbait kéo CTR ảo."
+  },
+  {
+    "lesson_id": 8,
+    "difficulty": "Khó",
+    "question": "Một app tiện ích chạy A/B test hai luồng paywall từ cùng một nguồn traffic: Bản A hiện paywall ngay giây thứ 5 khi mở app; Bản B cho user tạo thử 1 kết quả miễn phí trong 20 giây đầu rồi mới hiện paywall. Nhận định nào hợp lý nhất về trade-off hành trình user?",
+    "options": [
+      "Bản A sẽ kéo CTR của quảng cáo lên cao hơn vì user thấy rõ mức giá ngay từ giây đầu tiên",
+      "Bản A giúp cải thiện Open Rate và Retention D1 vì lọc nhanh nhóm user không có ý định trả tiền",
+      "Bản B tối ưu Time to Value tốt hơn, giúp user tin giá trị thật trước khi trả tiền ở bước Value",
+      "Bản B dễ làm CTI giảm xuống vì thời gian dùng thử miễn phí dài khiến user ngại tải ứng dụng"
+    ],
+    "answer_index": 2,
+    "explanation": "Bài #08 nhấn mạnh nguyên tắc “trải nghiệm trước – trả tiền sau” để đạt Time to Value trong 30 giây đầu, vì user chỉ trả tiền khi tin app có giá trị. Bản A hay B đều diễn ra sau khi mở app nên không tác động ngược lại CTR hay CTI."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Một app tài chính cá nhân có quảng cáo bị Google từ chối vì dùng nút “Check Eligibility” vẽ giả dạng popup hệ thống kèm dòng “FREE!!! Download NOW!!??”. Phân loại nào sau đây đúng nhất theo 4 nhóm chính sách của Google Ads?",
+    "options": [
+      "Toàn bộ lỗi đều thuộc Prohibited Content nên tài khoản sẽ bị khóa vĩnh viễn ngay lập tức",
+      "Chỉ dấu chấm than lặp lại mới bị cấm, còn nút popup giả vẫn hợp lệ nếu có câu CTA bên cạnh",
+      "Popup giả nằm trong Restricted Content nên chỉ cần bổ sung giấy phép tài chính là được duyệt",
+      "Tài chính thuộc Restricted Content; lỗi trước mắt thuộc Prohibited Practices và Editorial & Technical"
+    ],
+    "answer_index": 3,
+    "explanation": "Theo bài #09, tài chính thuộc Restricted Content (được chạy có giới hạn), còn hành vi lừa user click/nút giả thuộc Misrepresentation (Prohibited Practices/Editorial) và spam ký tự “!!!” thuộc Editorial & Technical. Không phải lỗi Prohibited Content cấm tuyệt đối như hack tool hay vũ khí."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Một app chạy chiến dịch toàn cầu bị Google báo “Destination Not Working” dù bạn mở trang đích tại văn phòng vẫn bình thường và không thấy mã lỗi 404. Tình huống kỹ thuật nào dễ gây ra lỗi này nhất theo bài #09?",
+    "options": [
+      "File robots.txt chặn crawler của Google hoặc trang đích không truy cập được ở một số quốc gia khác",
+      "Tên thương hiệu trong app được viết in hoa toàn bộ nhưng chưa đồng nhất với mô tả trên Store",
+      "Video quảng cáo sử dụng quá nhiều hiệu ứng chuyển cảnh khiến tốc độ khung hình không ổn định",
+      "Khung hình cuối của creative chưa gắn kèm dòng chữ “Available on Google Play / App Store”"
+    ],
+    "answer_index": 0,
+    "explanation": "Google dùng crawler toàn cầu kiểm tra trang đích: lỗi 403/404/500, site không truy cập được ở vùng khác, redirect nhiều lớp hoặc file robots.txt chặn crawl (Destination not crawlable) đều gây từ chối. Các phương án còn lại thuộc lỗi hình thức chữ, chất lượng video hoặc Unidentified Business."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Khi rà soát Headline trước khi bật chiến dịch Google App Campaigns cho một app chỉnh ảnh mới, câu text nào sau đây có khả năng cao VƯỢT QUA vòng kiểm duyệt Editorial & Technical mà không bị từ chối?",
+    "options": [
+      "BEST PHOTO APP EVER!!! Download NOW!!??",
+      "Edit photos 24/7 with CAPCUT — Buy 1 Get 1",
+      "Biến ảnh đẹp như iPhone chỉ trong 1 giây",
+      "Làm đẹp <3 tại nhà với công nghệ f1owers AI"
+    ],
+    "answer_index": 1,
+    "explanation": "Bài #09 nêu rõ ngoại lệ hợp lệ gồm tên brand chính thức viết hoa nhất quán (CAPCUT, SNAPCHAT), cụm số quen thuộc (24/7, Buy 1 Get 1) và từ viết tắt phổ biến (ASAP, USA). Ba câu còn lại dính spam chấm than/viết hoa, mượn trademark “iPhone” hoặc ký tự thay chữ (<3, f1owers)."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Team editor gửi bạn 2 bản video cho app game đố vui IQ. Bản 1 có màn hình giả thông báo pin yếu 5% kèm nút “X” giả ở góc phải trên. Bản 2 dùng câu text “Play Now” đặt dưới cảnh gameplay thật. Khi duyệt policy trước khi upload, quyết định nào đúng nhất?",
+    "options": [
+      "Chấp nhận cả hai bản vì game giải đố IQ được miễn trừ kiểm duyệt đối với yếu tố nút đóng giả",
+      "Loại ngay Bản 2 vì cụm từ “Play Now” luôn bị Google xếp vào hành vi dụ click giả mạo UI",
+      "Loại Bản 1 vì lỗi Misleading Ad Design; chấp nhận Bản 2 nếu có đủ endcard nhận diện app",
+      "Chỉ cần cắt bỏ thông báo pin yếu ở Bản 1 và giữ nguyên nút “X” giả để tăng CTR mở đầu"
+    ],
+    "answer_index": 2,
+    "explanation": "Bài #09 cấm cả thông báo hệ thống giả lẫn nút “X” giả (Misleading Ad Design / Misrepresentation). Ngược lại, dùng text “Play Now” hoặc “Download app now” như CTA bình thường không mô phỏng UI bấm được thì hoàn toàn hợp lệ."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Một creative của app bạn bị từ chối vì chứa hình ảnh before–after cận mặt gây sốc kèm dòng chữ “You won’t believe what happened…”. Bạn xử lý đúng bằng cách thay hình nhẹ nhàng hơn, nhưng sau đó vẫn còn 10 ad cũ kiểu này nằm rải rác ở các adgroup khác. Rủi ro lớn nhất nếu bạn để mặc chúng chạy là gì?",
+    "options": [
+      "Hệ thống tự động nâng trần giá bid của toàn bộ campaign lên gấp đôi để bù trừ lượt hiển thị",
+      "Google tự động đổi tên ứng dụng trên CH Play sang tên ngẫu nhiên để bảo vệ trải nghiệm user",
+      "Các video đã duyệt trước đó sẽ tự động bị chuyển sang chế độ Private trên kênh YouTube",
+      "Google đánh giảm ad account reputation do lặp lại nhiều quảng cáo Clickbait/Shocking"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục 4 bài #09 chỉ rõ ảnh before–after gây sốc và câu giật tít thuộc nhóm Shocking Content/Clickbait; tưởng lỗi nhỏ nhưng nếu spam hàng loạt sẽ đánh tụt ad account reputation và dễ dẫn tới phạt nặng hơn. Các hậu quả như tự nâng bid hay đổi tên app không tồn tại."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch Google Ads vừa bị Disapproved với lỗi rõ ràng là mượn icon của TikTok trong video so sánh tính năng. Nhân viên mới trong team đề xuất xóa ad đó đi rồi nhân bản sang 3 adgroup mới để “mong bot lọt”. Dựa trên bài #09, hệ quả nào dễ xảy ra nhất?",
+    "options": [
+      "Tăng nguy cơ ăn Strike và bị khóa tài khoản vĩnh viễn nếu tích lũy đủ 3 Strike trong vòng 90 ngày",
+      "Thuật toán sẽ tự động cấp quyền sử dụng nhãn hiệu tạm thời sau lần nhân bản thứ hai liên tiếp",
+      "Chỉ giảm nhẹ CTR ở adgroup mới nhưng hoàn toàn không ảnh hưởng đến độ uy tín tài khoản gốc",
+      "Hệ thống chỉ gửi nhắc nhở bằng email và sẽ tự động xóa lịch sử vi phạm sau đúng 7 ngày chạy"
+    ],
+    "answer_index": 0,
+    "explanation": "Bài #09 nhấn mạnh Google theo dõi tần suất vi phạm; cố tình tạo adgroup mới để lách lỗi là thiếu minh bạch, làm giảm hiệu quả performance và dẫn tới Strike — 3 Strike trong 90 ngày có nguy cơ khóa tài khoản vĩnh viễn."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Bạn chắc chắn 100% một creative hợp lệ nhưng vẫn bị bot của Google Ads từ chối nhầm. Bạn đã bấm Appeal trong tài khoản đủ 3 lần nhưng vẫn nhận kết quả từ chối tự động. Quy trình xử lý đúng tiếp theo theo bài #09 là gì?",
+    "options": [
+      "Tạo một tài khoản quảng cáo mới hoàn toàn bằng thẻ thanh toán khác để đăng lại đúng video đó",
+      "Kiểm tra lại xem mình đúng thật chưa, tiếp tục kháng cáo và nhắn trực tiếp Google Team Support",
+      "Cắt ngắn video đi 2 giây và đổi thumbnail trên YouTube để hệ thống tưởng là file mới hợp lệ",
+      "Chờ đủ 90 ngày cho hết chu kỳ lưu log rồi upload lại đúng ad cũ mà không chỉnh sửa gì thêm"
+    ],
+    "answer_index": 1,
+    "explanation": "Mục Phần 4 bài #09 nêu rõ: đúng thì Appeal ngay; Appeal 3 lần vẫn lỗi thì kiểm tra lại mình đúng thật chưa, tiếp tục kháng và liên hệ thêm Google Team Support. Lách bằng tài khoản mới hoặc sửa lắt nhắt chỉ làm tăng rủi ro khóa tài khoản."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Để chạy hợp lệ cho app có thương hiệu chính thức tên viết hoa toàn bộ là “SNAPCHAT” hoặc thương hiệu riêng của công ty bạn, điều kiện bắt buộc nào cần đảm bảo để không bị lỗi Capitalization?",
+    "options": [
+      "Chỉ cần đặt tên file video xuất ra bằng chữ in hoa là bot của Google sẽ tự động miễn trừ",
+      "Phải kèm ít nhất hai dấu chấm than phía sau tên thương hiệu ở phần Headline của quảng cáo",
+      "Tên thương hiệu bắt buộc phải thể hiện viết hoa nhất quán ở cả trong app lẫn trên landing page",
+      "Bắt buộc viết hoa toàn bộ mọi từ trong mô tả ngắn để tạo sự đồng bộ thị giác với tên app"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục 3 bài #09 lưu ý ngoại lệ viết hoa brand name chỉ được chấp nhận nếu brand thực sự viết hoa toàn bộ và thể hiện nhất quán trong app + landing page. Viết hoa tràn lan cả câu mô tả hay thêm chấm than vẫn bị reject."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer tải lên video giới thiệu app có hiệu suất khá ổn. Hai ngày sau, thấy ảnh đại diện chưa bắt mắt, bạn ấy vào kênh YouTube đổi thumbnail và cắt bớt 3 giây intro của video đang gắn trong camp. Hậu quả kỹ thuật nào sẽ xảy ra?",
+    "options": [
+      "Hệ thống chỉ cập nhật lại ảnh hiển thị mới mà vẫn giữ nguyên toàn bộ lịch sử máy học cũ",
+      "Video bị tự động gắn nhãn Unidentified Business vì độ dài ngắn hơn chuẩn tối thiểu 15 giây",
+      "Google tự động khóa tính năng kháng cáo của chiến dịch đó trong suốt 30 ngày tiếp theo",
+      "Google coi đó là một asset hoàn toàn khác và re-scan lại toàn bộ, làm gián đoạn phân phối hiện tại"
+    ],
+    "answer_index": 3,
+    "explanation": "Tip ở mục 7 bài #09 cảnh báo: đừng sửa thumbnail hoặc đổi độ dài video sau khi đã upload lên Google Ads vì hệ thống sẽ coi đó là asset khác và re-scan toàn bộ. Điều này làm gián đoạn hiệu suất thay vì giữ nguyên lịch sử máy học."
+  },
+  {
+    "lesson_id": 9,
+    "difficulty": "Khó",
+    "question": "Bạn kiểm tra một landing page quảng cáo app trước khi lên camp Google Ads. Bộ yếu tố nào sau đây có nguy cơ cao khiến camp đồng thời dính cả lỗi Destination Not Working lẫn Unidentified Business?",
+    "options": [
+      "Trang có countdown chặn truy cập kèm redirect nhiều lớp và không hiện rõ tên app hay logo tải",
+      "Trang dùng domain sạch có SSL, tải nhanh dưới 2 giây và gắn logo app ở đầu trang đích",
+      "Trang hiển thị rõ badge Google Play/App Store và nêu đầy đủ tên sản phẩm ở màn hình chính",
+      "Trang cho phép crawler của Google truy cập toàn bộ nội dung không bị chặn bởi file robots.txt"
+    ],
+    "answer_index": 0,
+    "explanation": "Popup chặn, countdown trước khi truy cập và redirect nhiều lớp thuộc lỗi Destination Not Working (mục 2), còn không nêu tên sản phẩm/app/logo/nguồn tải thuộc lỗi Unidentified Business (mục 6). Ba phương án còn lại đều là thực hành đúng chuẩn."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Một ad trên Meta (Facebook/Instagram) đang chạy ổn định nhưng bị từ chối đột ngột. Nhân viên mới định xóa ngay ad đó và lên ad mới y hệt để tiết kiệm thời gian. Vì sao cách làm này cực kỳ nguy hiểm và bạn phải làm gì thay thế?",
+    "options": [
+      "Xóa ad sẽ làm mất sạch dữ liệu trong MMP Adjust; cần tạm dừng cả tài khoản quảng cáo trong 48 giờ",
+      "Xóa rồi đăng lại nội dung lỗi dễ dính Strikes; đúng thì giữ nguyên và gửi Appeal ở Account Overview",
+      "Đăng lại ad mới sẽ buộc Meta chạy xét duyệt thủ công mất 14 ngày; nên đổi tên chiến dịch trước khi up",
+      "Xóa ad làm reset toàn bộ Pixel của ứng dụng; phải tạo lại App ID mới trên Facebook Developer dashboard"
+    ],
+    "answer_index": 1,
+    "explanation": "Bài #10 dặn rõ: tuyệt đối không xóa và tạo ad mới với cùng nội dung vi phạm vì Meta coi là vi phạm lặp lại (Strikes), có thể khóa tài khoản ngay không báo trước. Nếu chắc chắn hợp lệ thì giữ nguyên và Appeal qua tab Account Overview (duyệt thủ công tối đa 48 giờ)."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch đã lên lịch chạy trên Meta đang chờ duyệt mượt mà. Trước giờ G, UA Marketer thực hiện hàng loạt thao tác khác nhau. Nhóm thay đổi nào sau đây chắc chắn sẽ kích hoạt lại quá trình xét duyệt quảng cáo (re-review)?",
+    "options": [
+      "Xem báo cáo trong tab Events Manager và xuất file CSV dữ liệu chi tiêu của tháng trước",
+      "Sử dụng Bid Multipliers để đặt giá thầu khác nhau theo độ tuổi trong cùng một ad set",
+      "Chỉnh sửa nhắm mục tiêu (Targeting), Creative, Optimisation hoặc các sự kiện thanh toán",
+      "Tạo thêm một Custom Product Page mới trên App Store nhưng chưa thay đổi link đích của ads"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục I.2 bài #10 liệt kê chính xác 4 thay đổi kích hoạt xét duyệt lại: Targeting, Creative, Optimisation và Billing Events. Ngược lại, Bid Multipliers không làm máy học lại và không nằm trong danh sách kích hoạt re-review ở mục này."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Bạn duyệt video creative cho app chỉnh ảnh AI/làm đẹp chuẩn bị chạy trên Meta. Video không hề khỏa thân hay hở hang quá mức, nhưng có cảnh cô gái mặc đồ ngủ ngồi trên giường, nghịch tóc và bĩu môi nhìn camera. Quyết định đúng nhất là gì?",
+    "options": [
+      "Chấp thuận chạy ngay vì Meta chỉ cấm hình ảnh khỏa thân hoàn toàn hoặc nội dung khiêu dâm trực diện",
+      "Giữ nguyên cảnh quay nhưng đổi tỷ lệ video sang 4:5 để hệ thống giảm mức độ quét khung hình nhạy cảm",
+      "Chạy thẳng trong Advantage+ App Campaigns vì định dạng tự động này được nới lỏng kiểm duyệt hơn",
+      "Yêu cầu loại bỏ vì đồ ngủ, giường và cử chỉ nghịch tóc, bĩu môi rất dễ dính Adult Content"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục II.2 bài #10 nêu rất cụ thể: ngoài hở da thịt diện rộng, cả đồ ngủ, tư thế ngủ, giường lẫn các hành động nhỏ như cắn môi, nghịch tóc, bĩu môi đều có thể bị Meta xếp vào Adult Content và từ chối."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Đội Dev vừa tích hợp xong Facebook SDK để gửi trực tiếp sự kiện App Install và Purchase về Meta. Sau đó, bạn định bật thêm tính năng chuyển tiếp đúng hai sự kiện này từ MMP (Adjust) sang Meta cho “chắc ăn”. Rủi ro kỹ thuật nào sẽ xảy ra?",
+    "options": [
+      "Gây trùng lặp dữ liệu (Duplicated Events) làm nhiễu loạn hoàn toàn tín hiệu tối ưu của máy học Meta",
+      "Meta sẽ tự động tắt tài khoản quảng cáo vĩnh viễn vì vi phạm chính sách bảo mật dữ liệu người dùng",
+      "Ngân sách chiến dịch sẽ bị chia đôi giữa hai luồng tracking khiến chi phí CPM tăng đúng gấp đôi",
+      "Hệ thống iOS sẽ chặn toàn bộ quảng cáo vì vượt quá giới hạn tối đa 18 campaign trên mỗi ứng dụng"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục III.1 bài #10 cảnh báo rõ: nếu sự kiện đã được tracking bằng Facebook SDK thì KHÔNG nên gửi lại chính events đó từ Adjust/MMP qua Meta để tránh Duplicated Events gây nhiễu thuật toán."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Bạn đang setup tối ưu hóa Value Optimization (VO) cho một app game Hybrid (có cả IAP và IAA). Cách cấu hình dữ liệu doanh thu nào sau đây bám đúng hướng dẫn kỹ thuật của bài #10?",
+    "options": [
+      "Chỉ gửi dữ liệu IAP về Meta và bỏ qua toàn bộ IAA để thuật toán tập trung vào nhóm user nạp tiền",
+      "Bật revenue forwarding cho IAP (fb_mobile_purchase) và chuyển tiếp thêm dữ liệu ad revenue",
+      "Tắt hoàn toàn chuyển tiếp doanh thu ở MMP và chỉ tối ưu theo sự kiện mở app lần đầu (First Open)",
+      "Gửi đồng thời cả Facebook SDK lẫn Adjust cho cùng một sự kiện mua hàng để tăng khối lượng tín hiệu"
+    ],
+    "answer_index": 1,
+    "explanation": "Để chạy VO/tối ưu ROAS cho app Hybrid trên Meta, cần bật in-app revenue forwarding cho IAP (map fb_mobile_purchase) và chuyển tiếp cả ad revenue (hiển thị dưới fb_mobile_purchase hoặc AdImpression trên Android). Bỏ qua IAA sẽ định giá sai user."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Một UA Manager quản lý ứng dụng chạy đồng thời cả iOS 14.5+ lẫn Android trên Meta. Khi thiết lập hạ tầng đo lường tối ưu theo từng hệ điều hành, cặp giải pháp và giới hạn nào sau đây đúng với bài #10?",
+    "options": [
+      "iOS thiết lập Meta Install Referrer (MIR) để giảm unattributed; Android giới hạn tối đa 18 campaign",
+      "iOS và Android đều bắt buộc dùng chung một Custom Product Page duy nhất để tránh phân mảnh dữ liệu",
+      "iOS dùng AEM (tối đa 18 campaign/app) kết hợp CPP riêng; Android cài đặt Meta Install Referrer",
+      "iOS dùng tối đa 50 campaign AEM mỗi ứng dụng; Android bắt buộc tắt toàn bộ SDK của bên thứ ba"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục III.3 bài #10 phân biệt rõ: iOS 14.5+ dùng Aggregated Event Measurement (AEM) với tối đa 18 campaign/app và nên tạo Custom Product Page (CPP) riêng; còn Android thiết lập Meta Install Referrer (MIR) để giảm lượt cài không phân bổ được."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Bạn chạy chiến dịch Advantage+ App Campaigns (A+AC) tối ưu cho lượt mua hàng (Purchase) với chi phí trung bình $10/lượt mua. Theo logic ngân sách thoát Learning Phase (50 sự kiện/7 ngày) trong bài #10, mức ngân sách tối thiểu trong 7 ngày và trung bình mỗi ngày hợp lý nhất là bao nhiêu?",
+    "options": [
+      "Khoảng $100 trong 7 ngày (tương đương tối thiểu ~$14/ngày cho một ad set)",
+      "Khoảng $250 trong 7 ngày (tương đương tối thiểu ~$36/ngày cho một ad set)",
+      "Khoảng $1.400 trong 7 ngày (tương đương tối thiểu ~$200/ngày cho một ad set)",
+      "Khoảng $500 trong 7 ngày (tương đương tối thiểu ~$71/ngày cho một ad set)"
+    ],
+    "answer_index": 3,
+    "explanation": "Ngân sách thoát Learning Phase cần khoảng 50 sự kiện tối ưu trong 7 ngày: 50 × $10 = $500/7 ngày ≈ $71/ngày. Các mức $100 hay $250 sẽ không mua nổi đủ 50 sự kiện khiến ad set kẹt Learning Limited."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Bạn đang quản lý một ad set Meta vừa thoát Learning Phase và cần đặt giá thầu cao hơn cho nhóm thiết bị cao cấp mà không muốn chia nhỏ đối tượng hoặc làm máy học lại từ đầu. Giải pháp nâng cao nào được bài #10 khuyến nghị?",
+    "options": [
+      "Dùng Bid Multipliers trong cùng một ad set để phân tầng giá thầu mà không gây reset máy học",
+      "Tách riêng thành 4 ad set nhỏ theo từng dòng máy và độ tuổi rồi chia đều ngân sách hiện tại",
+      "Tạm dừng ad set hiện tại trong 7 ngày để hệ thống làm mới lại tệp đối tượng trên 5 triệu người",
+      "Thêm lẻ 2 creative mới mỗi ngày vào thẳng ad set đang chạy để thuật toán tự lọc người dùng giàu"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục IV.3 bài #10 chỉ rõ Bid Multipliers cho phép đặt giá thầu khác nhau cho từng nhóm đối tượng (thiết bị, độ tuổi...) trong cùng một ad set giúp gom tín hiệu và QUAN TRỌNG là không làm máy học lại. Tách nhỏ, tạm dừng 7 ngày hay thêm ads lẻ đều gây phân mảnh hoặc reset."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Về cấu trúc tệp đối tượng và quốc gia khi chạy app trên Meta, phương án nào sau đây bám đúng best practice để giúp chiến dịch thoát giai đoạn máy học sớm hơn và chạy ổn định?",
+    "options": [
+      "Thu hẹp tệp đối tượng xuống dưới 500.000 người/ad set để nhắm chính xác nhất người có tiền nạp",
+      "Gộp chung cả Mỹ (Tier 1), Việt Nam (Tier 3) và Ấn Độ (Tier 3) vào một ad set để tận dụng volume",
+      "Giữ quy mô đối tượng trên 5 triệu người/ad set và gộp các nước có LTV tương đương (theo Tier)",
+      "Tách mỗi quốc gia Tier 3 nhỏ thành một campaign riêng biệt dù ngân sách ngày chỉ đạt khoảng $10"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục IV.3 bài #10 khuyến nghị audience size > 5 triệu người/ad set và gộp các nước có LTV tương tự nhau (Tier 1, Tier 2, Tier 3) trong cùng campaign để đơn giản cấu trúc và thoát Learning Phase nhanh. Gộp Tier 1 với Tier 3 sẽ làm thuật toán dồn hết tiền sang nước rẻ."
+  },
+  {
+    "lesson_id": 10,
+    "difficulty": "Khó",
+    "question": "Bạn định chạy một concept video thắng trên A+AC của Meta trong vòng 1 tháng mà không muốn phải cập nhật gì thêm để giữ nguyên trạng thái. Rủi ro lớn nhất nếu bỏ qua lịch refresh và đa dạng định dạng creative là gì?",
+    "options": [
+      "Hệ thống sẽ tự động xóa chiến dịch sau 14 ngày nếu người chạy không nạp thêm video mới vào slot",
+      "Meta sẽ chuyển toàn bộ ngân sách A+AC sang quảng cáo tìm kiếm vì thiếu nội dung hiển thị mới",
+      "Tài khoản quảng cáo bị đánh một gậy Strike vì giữ nguyên creative quá lâu",
+      "Dễ bị bão hòa quảng cáo và hụt vị trí hiển thị vì không phủ đủ 4 tỷ lệ khung hình chuẩn"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục IV.1 bài #10 khuyến nghị A+AC cần tối thiểu 20 ads (tối đa 50 slot), test đủ 4 tỷ lệ khung hình (1:1, 4:5, 9:16, 16:9) cho mỗi concept và refresh khoảng 1 lần mỗi 1–2 tuần để tránh bão hòa. Không refresh không gây Strike hay tự xóa camp nhưng làm tụt hiệu suất."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Một game Hybrid có hai nhóm user: Nhóm A không nạp tiền (IAP = $0) nhưng xem 60 video thưởng (Rewarded Video) mang về $1.80 doanh thu IAA trong 3 tháng; Nhóm B nạp gói $0.99 (IAP) rồi xóa app ngay ngày hôm sau và xem quảng cáo mang về $0.10. Nếu hệ thống đo lường của bạn chỉ tracking IAP mà bỏ qua IAA, sai lầm vận hành nào sẽ xảy ra?",
+    "options": [
+      "Định giá thấp Nhóm A (undervalue), dẫn tới bid thấp, thua đấu giá và khó scale volume",
+      "Tự động tắt chiến dịch thu hút Nhóm B vì tỷ lệ giữ chân D30 của nhóm này không đạt kỳ vọng",
+      "Đẩy thời gian hoàn vốn (Payback Period) của toàn bộ game về đúng 0 ngày nhờ khoản nạp $0.99 sớm",
+      "Tính dư LTV của cả hai nhóm lên gấp 3 lần do công thức IAP tự động cộng thêm phí sàn 15–30%"
+    ],
+    "answer_index": 0,
+    "explanation": "Total LTV = IAP + IAA + Subscription. Thực tế Nhóm A ($1.80) có giá trị cao hơn Nhóm B ($1.09). Nếu chỉ nhìn IAP, bạn tưởng Nhóm A bằng $0 nên bid thấp, thua auction và không scale được."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Một công ty phát triển app Fitness dạng Subscription mất CAC = $18 để có 1 user. Trung bình mỗi tháng 1 user tạo ra ARPU = $4.50, nhưng sau khi trừ phí sàn và vận hành họ chỉ dám chấp nhận thời gian hoàn vốn tối đa 3 tháng. Đánh giá nào sau đây chính xác nhất về mặt tài chính?",
+    "options": [
+      "Thời gian hoàn vốn thực tế là 2.5 tháng (dưới ngưỡng 3 tháng), có thể mạnh tay tăng gấp đôi ngân sách",
+      "Thời gian hoàn vốn thực tế là 4 tháng nhưng vẫn đạt tỷ lệ vàng LTV:CAC = 3:1 ngay từ tháng thứ hai",
+      "Thời gian hoàn vốn là 4 tháng (vượt mức 3 tháng); cần tăng ARPU hoặc hạ CAC trước khi scale",
+      "Công thức đúng phải là ARPU / CAC nên chỉ cần đúng 0.25 tháng là dự án hoàn vốn chi phí media"
+    ],
+    "answer_index": 2,
+    "explanation": "Thời gian hoàn vốn (tháng) = CAC / ARPU = $18 / $4.50 = 4 tháng. Vì 4 tháng dài hơn mức chịu đựng dòng tiền 3 tháng của công ty, scale ngay sẽ gây áp lực dòng tiền âm vượt ngưỡng."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Cùng một app có ARPU trung bình = $3/tháng. Trước đợt cập nhật nhồi thêm quá nhiều quảng cáo xen kẽ (Interstitial), tỷ lệ rời bỏ (Churn Rate) hàng tháng của user là 20% (0.20). Sau cập nhật, ARPU tăng lên $3.60/tháng nhưng Churn Rate nhảy vọt lên 45% (0.45). Tác động thực tế lên LTV theo công thức xấp xỉ LTV ≈ ARPU / Churn Rate là gì?",
+    "options": [
+      "LTV tăng từ $15.00 lên $18.00 nhờ chiến thuật tối ưu doanh thu quảng cáo ngắn hạn hiệu quả hơn",
+      "LTV giảm mạnh từ $15.00 xuống còn $8.00 vì tốc độ rời bỏ tăng nhanh hơn tốc độ tăng ARPU",
+      "LTV giữ nguyên quanh mức $15.00 vì mức tăng ARPU 20% đã bù đắp hoàn toàn cho lượng user rời đi",
+      "LTV giảm nhẹ từ $12.00 xuống $10.50 nhưng hoàn toàn có thể gỡ lại bằng cách tăng giá gói nạp lẻ"
+    ],
+    "answer_index": 1,
+    "explanation": "Trước: LTV ≈ 3 / 0.20 = $15.00. Sau: LTV ≈ 3.60 / 0.45 = $8.00 (mất gần một nửa giá trị trọn đời!). Đây là minh họa trực tiếp cho cảnh báo ở mục 8 bài #11: vắt sữa user tăng ARPU ngắn hạn sẽ giết chết Retention và sập LTV."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Bạn chạy quảng cáo cho một app Subscription có CAC = $4/user. Nếu doanh nghiệp hướng tới “tỷ lệ vàng” LTV:CAC = 3:1 để đảm bảo biên lợi nhuận khỏe mạnh, mức LTV mục tiêu phải đạt bao nhiêu và cơ cấu phân bổ 3 phần theo bài #11 là gì?",
+    "options": [
+      "LTV = $4: $2 trả tiền ads, $1 trả phí sàn Apple/Google và $1 dùng để tái đầu tư quảng cáo",
+      "LTV = $8: $4 trả tiền ads (CAC) và $4 là lợi nhuận ròng sau khi trừ toàn bộ thuế và lương team",
+      "LTV = $12: $8 trả chi phí media (CAC), $2 trả server hạ tầng và $2 trả phí bản quyền phần mềm",
+      "LTV = $12: $4 trả tiền ads, $4 chi phí vận hành/sản phẩm và $4 lợi nhuận ròng"
+    ],
+    "answer_index": 3,
+    "explanation": "Tỷ lệ vàng 3:1 với CAC = $4 yêu cầu LTV = $12 (ROAS = 300%). Bài #11 giải thích 3 phần gồm: 1 phần trả ads (CAC), 1 phần trả vận hành & phát triển sản phẩm (server, lương, thuế, phí sàn 15–30%), và 1 phần là lợi nhuận ròng."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Hai sản phẩm cùng chạy chiến dịch UA trên thị trường quốc tế: Sản phẩm X là app tiện ích quét mã QR dùng một lần (Retention gần 0); Sản phẩm Y là game Mid-core RPG (Retention cao, vòng đời 6–12 tháng). Cả hai đều ghi nhận ROAS D0 = 65% trong tuần đầu. Cách ra quyết định đúng nhất cho từng sản phẩm là gì?",
+    "options": [
+      "Cắt lỗ/giảm bid ngay với X; tiếp tục theo dõi Cohort và pLTV với Y trước khi chốt",
+      "Giữ nguyên ngân sách cả hai trong 90 ngày để đợi đường cong LTV tích lũy tự động vượt qua mức CPI",
+      "Tắt ngay cả X lẫn Y vì ROAS D0 dưới 100% luôn chứng tỏ hai sản phẩm đều đang đốt tiền vô ích",
+      "Tăng ngân sách gấp đôi cho X để mua thêm volume rẻ, còn cắt giảm Y vì chi phí CPI ban đầu quá đắt"
+    ],
+    "answer_index": 0,
+    "explanation": "Với app dùng 1 lần/Hyper-casual (Retention ≈ 0), LTV thực chất là doanh thu D0–D1 nên ROAS D0 < 100% là gần như lỗ chắc. Ngược lại, game Mid-core/Subscription có vòng đời dài, chấp nhận lỗ D0 và cần dựa vào Cohort/pLTV để theo dõi lộ trình hoàn vốn."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Một báo cáo cohort mới nhất cho thấy ứng dụng giáo dục của bạn có chỉ số Retention như sau: D1 = 46% (rất tốt), D7 = 28% (tốt), nhưng D30 tụt xuống chỉ còn 1.5%. Sai lầm hoạch định tài chính nguy hiểm nhất mà team có thể mắc phải lúc này là gì?",
+    "options": [
+      "Kết luận ngay rằng creative quảng cáo đang “treo đầu dê bán thịt chó” khiến user thất vọng ngay ngày đầu",
+      "Chuyển sang tối ưu riêng chỉ số ROAS D0 vì ứng dụng có độ giữ chân ban đầu tương đương Hyper-casual",
+      "Đổ lỗi cho lỗi kỹ thuật crash/lag lúc khởi động màn hình chào mừng làm hỏng ấn tượng Onboarding",
+      "Giả định “Lifetime” của app dài 12–24 tháng để tính LTV trong khi user thực tế rời đi trước D30"
+    ],
+    "answer_index": 3,
+    "explanation": "D1 = 46% và D7 = 28% chứng tỏ creative đúng kỳ vọng, onboarding không crash và user có hình thành thói quen ngắn hạn. Vấn đề nằm ở D30 (Product-Market Fit) thấp kỷ lục — nếu vẫn ảo tưởng Lifetime 12–24 tháng thì bài toán tài chính sẽ vỡ trận."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Trong một cuộc họp duyệt ngân sách, sếp hỏi: “Chờ 180 ngày mới biết LTV thực tế thì quá muộn, làm sao em biết chiến dịch tuần này có đáng giữ lại hay phải cắt lỗ ngay?”. Phương pháp nào trong bài #11 giải quyết trực tiếp bài toán này?",
+    "options": [
+      "Chỉ lấy doanh thu ngày đầu (Revenue D0) nhân tuyến tính với 180 ngày để ước lượng LTV trọn đời",
+      "Đợi chiến dịch tiêu đủ 3 lần CAC mỗi user rồi mới bắt đầu tính lại chỉ số ROAS trung bình tháng",
+      "Dùng pLTV dựa trên dữ liệu hành vi 24–72 giờ đầu và đối chiếu cohort D7/D30 với mốc hoàn vốn",
+      "Bỏ qua chỉ số Retention D7 và D30, chỉ cần so sánh xem CPI tuần này có rẻ hơn tuần trước không"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục 6 bài #11 giới thiệu phân tích Cohort (kiểm tra D7, D30 có đi đúng lộ trình hòa vốn D90 không) và Predictive LTV (pLTV) — dùng hành vi 24–72 giờ đầu để dự đoán LTV D180 và cắt lỗ sớm nếu pLTV < CAC."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Với một ứng dụng thuần bán gói IAP (chỉ có khoảng 5% người dùng trả tiền), bài #11 lưu ý điều chỉnh công thức nào khi bạn muốn tính thời gian hoàn vốn riêng trên nhóm người dùng trả phí (Paying Users)?",
+    "options": [
+      "Nhân thêm hệ số Churn Rate vào tử số của công thức thành (CAC × Churn Rate) / ARPU",
+      "Thay ARPU bằng ARPPU (doanh thu trung bình mỗi user trả phí) trong công thức tính CAC / ARPPU",
+      "Chia đôi giá trị CAC để loại bỏ 50% lượng người dùng không phát sinh giao dịch mua gói",
+      "Dùng công thức (IAP Revenue / Tổng số lượt tải) thay cho CAC ở mẫu số tính thời gian"
+    ],
+    "answer_index": 1,
+    "explanation": "Mục 4 bài #11 ghi rõ: Thời gian hoàn vốn chung = CAC / ARPU (mỗi tháng); riêng với app IAP muốn tính dựa trên người dùng trả phí (Paying Users) thì dùng công thức CAC / ARPPU."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Bạn chạy thử nghiệm một campaign mới kéo về được CPI rẻ hơn 40% so với trung bình tài khoản, nhưng khi mở báo cáo sản phẩm lại thấy Retention D1 chỉ đạt 14% (thấp hơn hẳn mức 20–30%). Hai nhóm nguyên nhân đầu tiên bạn phải nghi ngờ và phối hợp kiểm tra ngay là gì?",
+    "options": [
+      "App gặp lỗi kỹ thuật (crash/lag) hoặc creative “treo đầu dê bán thịt chó” gây hụt hẫng khi mở app",
+      "Lỗi đấu giá eCPM giữa các mạng quảng cáo hoặc giá sàn Floor Price đang đặt quá cao ở nước đó",
+      "Tần suất gửi Push Notification chưa tối ưu theo múi giờ nên user quên quay lại vào ngày thứ 30",
+      "Cấu trúc tài khoản chưa gộp các quốc gia có LTV tương đương lại chung trong một chiến dịch lớn"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục 7 bài #11 nhấn mạnh Retention D1 < 20–30% phản ánh ấn tượng ban đầu (Onboarding): thường do app lỗi kỹ thuật (crash/lag) hoặc quảng cáo gây hiểu lầm khiến user thất vọng ngay sau khi cài. Push notification hay Floor Price không phải nguyên nhân gốc khi D1 sập."
+  },
+  {
+    "lesson_id": 11,
+    "difficulty": "Khó",
+    "question": "Nếu so sánh hai kênh mua user cho cùng một app Subscription: Kênh A có CPI = $2.00 và LTV = $3.50; Kênh B có CPI = $4.00 và LTV = $10.00. Nhận định đầu tư nào chuẩn xác nhất theo tư duy “nhà đầu tư UA”?",
+    "options": [
+      "Kênh A hiệu quả hơn vì giá vé vào cửa (CPI) rẻ bằng một nửa giúp mua được gấp đôi lượng user",
+      "Kênh B hiệu quả hơn vì ROAS đạt 250% (cao hơn 175% của Kênh A) và dư địa biên lợi nhuận tốt hơn",
+      "Cả hai kênh đều ngang nhau vì phần chênh lệch tuyệt đối giữa LTV và CPI đều mang lại dòng tiền dương",
+      "Nên tắt Kênh B ngay lập tức vì CPI $4.00 vượt quá mức trung bình an toàn của các chiến dịch app"
+    ],
+    "answer_index": 1,
+    "explanation": "ROAS Kênh A = (3.5/2.0)×100% = 175% (tỷ lệ 1.75:1, dễ bị âm sau khi trừ vận hành và phí sàn 15–30%). ROAS Kênh B = (10.0/4.0)×100% = 250% (2.5:1, tiến gần tỷ lệ vàng 3:1). Người làm UA giỏi nhìn LTV/ROAS thay vì sợ CPI cao."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Trong mô hình đấu giá thời gian thực, ứng dụng của bạn là bên hiển thị quảng cáo (Publisher) với 150.000 lượt hiển thị trong ngày: 50.000 lượt bán được $0.002/lượt và 100.000 lượt bán được $0.005/lượt. Vì sao dùng eCPM hiệu quả hơn CPM cố định và giá trị eCPM ngày hôm nay của bạn là bao nhiêu?",
+    "options": [
+      "eCPM chỉ đo chi phí nhà quảng cáo phải trả cho mỗi lượt click thành công; eCPM = $6.00",
+      "eCPM luôn lấy giá thầu cao nhất trong ngày thay vì tính trung bình; eCPM = $5.00",
+      "eCPM tự động trừ 30% phí sàn trước khi trả về dashboard của chủ app; eCPM = $2.80",
+      "Đo doanh thu trung bình trên mỗi 1.000 lượt hiển thị có mức giá khác nhau; eCPM đạt đúng $4.00"
+    ],
+    "answer_index": 3,
+    "explanation": "Tổng doanh thu = 50.000 × $0.002 + 100.000 × $0.005 = $100 + $500 = $600. eCPM = ($600 / 150.000) × 1.000 = $4.00. Khác với CPM cố định, eCPM lấy trung bình cộng mọi mức giá hiển thị biến động trong bidding hiện đại."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Theo nguyên lý “Tam giác quyền lực: CPI – eCPM – Creative” trong bài #12, khi đội editor tạo ra một bộ creative có CTR và CVR cao vượt trội, chuỗi tác động nào xảy ra đồng thời trên hệ sinh thái đấu giá?",
+    "options": [
+      "Advertiser phải tăng gấp đôi CPI để tranh suất hiển thị, còn Publisher bị ép hạ eCPM xuống thấp hơn",
+      "Advertiser có thể giảm CPI dù bid thấp hơn, còn Publisher hiển thị quảng cáo nhận eCPM cao hơn",
+      "Chỉ có CPI của Advertiser giảm xuống, còn eCPM của Publisher hoàn toàn phụ thuộc vào yếu tố địa lý",
+      "Cả CPI lẫn eCPM đều giảm đồng loạt do hệ thống quảng cáo muốn giữ giá click rẻ nhất cho thị trường"
+    ],
+    "answer_index": 1,
+    "explanation": "Các ad network sống bằng chênh lệch và ưu tiên ad tạo nhiều click/chuyển đổi. Vì vậy creative tốt giúp Advertiser thắng thầu với giá rẻ hơn (CPI thấp), đồng thời mang lại doanh thu tốt hơn cho vị trí đặt ad của Publisher (eCPM cao)."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Một user trong vòng đời chơi app xem trung bình 250 lượt quảng cáo. Ban đầu eCPM ở thị trường mục tiêu là $4.00; sau khi tối ưu Mediation và vị trí Rewarded, eCPM tăng lên $6.00. Doanh thu ads (IAA LTV) của mỗi user thay đổi ra sao và điều này mở ra lợi thế gì cho UA?",
+    "options": [
+      "IAA LTV tăng từ $1.00 lên $1.50 (+50%), giúp UA có dư địa nâng trần bid CPI để thắng thầu và scale",
+      "IAA LTV tăng từ $0.60 lên $0.90 (+50%), buộc UA phải giảm CPI xuống để giữ nguyên tỷ lệ ROAS",
+      "IAA LTV giảm từ $1.50 xuống $1.00 (-33%), cảnh báo đội Monetization đang đặt giá sàn quá cao",
+      "IAA LTV giữ nguyên ở mức $1.00 vì số lượt xem quảng cáo của mỗi người dùng không hề thay đổi"
+    ],
+    "answer_index": 0,
+    "explanation": "Ở eCPM $4: (250/1.000) × $4 = $1.00. Ở eCPM $6: (250/1.000) × $6 = $1.50 (+50% doanh thu ads). eCPM tăng kéo LTV tăng, cho phép UA tự tin nâng trần bid CPI để lấy thêm volume từ đối thủ."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Bạn mở dashboard sáng thứ Ba và thấy eCPM toàn app tụt 45%. Khi bóc tách theo quốc gia, chỉ riêng Brazil sụt giảm mạnh trong khi Mỹ, Anh và Ấn Độ bình thường; không có thông báo Ad Limit nào từ AdMob/Meta. Bước chẩn đoán và hành động xử lý chuẩn nhất là gì?",
+    "options": [
+      "Tắt toàn bộ chiến dịch ở mọi quốc gia ngay lập tức để ngăn hệ thống tự động trừ tiền do lỗi kỹ thuật",
+      "Tăng ngân sách gấp đôi tại Brazil để ép lượng impressions đẩy ngược eCPM trở về mức trung bình cũ",
+      "Giảm ngân sách/bid tại Brazil nhưng nuôi cầm chừng giữ máy học, đồng thời báo PO/MO và hỏi AM",
+      "Yêu cầu đội editor xóa hết video đang chạy tại Brazil vì đây chắc chắn là dấu hiệu của creative fatigue"
+    ],
+    "answer_index": 2,
+    "explanation": "eCPM chỉ giảm ở 1 quốc gia và không dính Policy (vẫn có doanh thu) thường do lễ hội, sự kiện địa phương hoặc advertiser lớn rút tiền. Bài #12 dặn: giảm chi tiêu/bid ở nước bị ảnh hưởng nhưng giữ ngân sách nhỏ nuôi camp để không reset máy học, báo PO/MO và ping AM."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Đội Monetization muốn đẩy eCPM vị trí Interstitial lên cao bằng cách đặt Floor Price (Giá sàn) trong nền tảng Mediation từ $3.00 vọt lên $12.00 tại thị trường Tier 3. Rủi ro kỹ thuật trực tiếp nào cần theo dõi sát nhất sau thay đổi này?",
+    "options": [
+      "Hệ thống tự động tắt chức năng Frequency Capping khiến user bị spam quảng cáo dày đặc hơn trước",
+      "Tất cả quảng cáo Interstitial sẽ tự động chuyển đổi sang định dạng Banner có doanh thu thấp hơn nhiều",
+      "Nền tảng Mediation sẽ khóa tài khoản ứng dụng trong 90 ngày vì vi phạm chính sách đấu giá công bằng",
+      "Fill Rate (Match Rate) có thể sụt giảm mạnh do nhiều mạng quảng cáo không đạt nổi mức giá sàn $12"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục 7 bài #12 giải thích Floor Price ép các mạng trả giá cao hơn để đẩy eCPM trung bình lên, nhưng nếu set quá cao sẽ làm giảm Fill Rate (Match Rate) — nhiều request không có mạng nào đủ điều kiện hiển thị."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Một app Hybrid có cả nhóm User VIP (nạp nhiều gói IAP đều đặn) và nhóm User Free (không nạp tiền). Cách phân khúc tối ưu eCPM và giữ LTV tổng thể hợp lý nhất theo bài #12 là gì?",
+    "options": [
+      "Tăng tần suất Interstitial tối đa cho cả User VIP lẫn User Free để cộng dồn thêm doanh thu ngắn hạn",
+      "Tắt quảng cáo cho User VIP để bảo vệ nguồn thu IAP, và tối ưu tối đa eCPM trên nhóm User Free",
+      "Tắt quảng cáo ở nhóm User Free để kéo Retention D30 và chỉ hiển thị Rewarded Video cho User VIP",
+      "Hiển thị cùng một quảng cáo lặp lại liên tục cho User Free vì tăng số lần nhìn luôn kéo tăng CTR"
+    ],
+    "answer_index": 1,
+    "explanation": "Trong chiến lược Hybrid (mục 7 bài #12), LTV của User VIP đến từ IAP nên cần tắt ads để không làm họ khó chịu rời đi; ngược lại User Free cần tối ưu eCPM tốt nhất (kèm Frequency Capping hợp lý)."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Bạn chạy UA song song trên hai kênh cho một app tiện ích mới ra mắt (cần 30–60 ngày để LTV định hình hoàn toàn): Kênh TikTok có CPI = $1.00 nhưng eCPM D0 rất cao; Kênh Facebook có CPI = $0.50 nhưng eCPM D0 rất thấp. Nếu phải chọn kênh để ưu tiên dồn tiền scale sớm, quyết định nào đúng nhất?",
+    "options": [
+      "Ưu tiên dồn tiền sang TikTok vì eCPM D0 cao là tín hiệu sớm cho thấy user tương tác ads tốt và LTV sẽ cao",
+      "Ưu tiên dồn tiền sang Facebook vì CPI $0.50 rẻ bằng một nửa giúp mua được gấp đôi lượng người dùng",
+      "Dừng cả hai kênh đúng 60 ngày không chạy thêm gì để chờ doanh thu cohort định hình rõ mới quyết định",
+      "Tăng tần suất Banner gấp 5 lần cho tệp user Facebook để ép eCPM D0 tăng bằng với tệp user TikTok"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục 8 bài #12 nhấn mạnh eCPM là tín hiệu thành công nhìn thấy được ngay D0. User đắt hơn ($1.0) nhưng xem nhiều ads giá trị (eCPM cao) có khả năng lãi cao hơn hẳn user giá $0.5 nhưng không tương tác ads."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Đội UA đang chạy thủ công nhắm vào người dùng tại Mỹ và muốn tối ưu ROAS theo chu kỳ 24 giờ. Dựa trên đặc điểm “khung giờ vàng” eCPM trong bài #12, chiến thuật phân bổ ngân sách nào thông minh nhất?",
+    "options": [
+      "Đẩy ngân sách và bid giá cao nhất vào 22h–5h sáng giờ Mỹ vì lúc đó ít đối thủ cạnh tranh trong đấu giá",
+      "Giữ mức bid tối đa vào khung 18h–7h sáng vì người dùng rảnh rỗi buổi tối luôn tạo ra eCPM cao nhất",
+      "Tập trung ngân sách và bid cạnh tranh hơn vào 7h–18h giờ địa phương của user; hạn chế đẩy cao vào ban đêm",
+      "Đặt khung giờ vàng theo giờ hành chính tại Việt Nam bất kể người dùng mục tiêu đang sống ở múi giờ nào"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục 5 bài #12 chỉ ra khung giờ vàng tính theo giờ địa phương của user: 7h sáng – 6h tối là lúc user active nhiều và advertiser bid giá cao nên eCPM đạt đỉnh; 6h tối – 7h sáng là vùng trũng, tăng bid quá cao lúc này dễ kéo tụt ROAS."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "So sánh hiệu quả hai mạng quảng cáo trong bài #12 khi chọn nguồn doanh thu cho app: Facebook Audience Network (FAN) so với Google AdMob có đặc điểm nổi bật nào khác biệt nhau?",
+    "options": [
+      "FAN cho eCPM cao và ổn định nhờ target sâu; AdMob có Fill Rate cao nhưng eCPM biến động hơn",
+      "AdMob luôn đảm bảo eCPM cao hơn FAN gấp nhiều lần ở mọi nước nhưng bị hạn chế mạnh về độ phủ Fill Rate",
+      "FAN chỉ hỗ trợ duy nhất định dạng Banner giá rẻ, còn AdMob độc quyền cung cấp toàn bộ Rewarded Video",
+      "Cả FAN lẫn AdMob đều áp dụng mức CPM cố định hàng tháng nên không bao giờ bị biến động theo đấu giá"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục 5 bài #12 mô tả rõ: FAN thường có eCPM cao và ổn định nhờ dữ liệu target sâu của hệ sinh thái Meta; Google AdMob mạnh về độ phủ rộng (Fill rate cao) nhưng eCPM có thể biến động hơn."
+  },
+  {
+    "lesson_id": 12,
+    "difficulty": "Khó",
+    "question": "Khi bàn bạc với team Monetization về chiến lược tối ưu UX để không tự làm tụt eCPM theo thời gian, quy tắc sắp xếp vị trí và tần suất nào phản ánh đúng nguyên lý bài #12?",
+    "options": [
+      "Loại bỏ giới hạn tần suất để tăng tối đa số lượt hiển thị trên mỗi phiên vì impressions nhiều luôn tăng eCPM",
+      "Chỉ đặt quảng cáo Rewarded Video ngay màn hình mở app trước khi user kịp chơi level đầu tiên hoặc hết mạng",
+      "Thay toàn bộ Interstitial và Rewarded Video bằng Banner để giữ trải nghiệm sạch mà không ảnh hưởng doanh thu",
+      "Đặt Frequency Capping hợp lý tránh lờ ads; đặt Rewarded đúng lúc user cần và Native hòa nhập giao diện"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục 7 bài #12 giải thích: hiện 1 quảng cáo quá nhiều lần khiến user lờ đi → CTR giảm → eCPM giảm. Vì vậy cần Frequency Capping, đưa Native hòa nhập giao diện và đặt Rewarded đúng lúc user cần (hết mạng, cần gợi ý, gen ảnh nâng cao)."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Bạn vừa bật một chiến dịch Google App Campaigns chạy Target ROAS. Mới sau 36 giờ, báo cáo hiện ngân sách tiêu nhanh, CPI cao gấp 3 lần bình thường và lợi nhuận âm sâu. Theo bài #13, phản ứng nào dưới đây giúp bảo vệ đúng hiệu suất dài hạn của chiến dịch?",
+    "options": [
+      "Hạ ngay 50% ngân sách ngày để kìm tốc độ đốt tiền cho tới khi CPI tự động hạ về mức trung bình",
+      "Tắt chiến dịch cũ và nhân bản sang một chiến dịch mới có mức Target ROAS cao hơn để ép AI tối ưu",
+      "Kiểm tra nhanh tracking MMP rồi giữ nguyên budget, target và video để AI tự hoàn thành học",
+      "Xóa các video chưa mang lại lượt cài trong 36 giờ đầu và nạp gấp một loạt biến thể video mới toanh"
+    ],
+    "answer_index": 2,
+    "explanation": "Trên Google Ads, 24–72 giờ đầu chi phí cao gấp 2–3 lần là “học phí bắt buộc trả cho AI” trong Learning Phase. Việc cắt 50% ngân sách, đổi target hay thay máu video đều làm ném chiến dịch về vạch xuất phát."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Bạn có hai chiến dịch Google Ads vừa chạy được 5 ngày: Camp A tối ưu sự kiện Install (đã thu 62 installs); Camp B tối ưu sự kiện sâu Purchase (mới thu 9 purchases vì đặt Target ROAS rất cao và ngân sách hẹp). Đánh giá nào chính xác nhất về trạng thái “tốt nghiệp” Learning Phase?",
+    "options": [
+      "Camp A đã đủ dữ liệu để ổn định, còn Camp B dễ kẹt Learning Phase mãi do đói dữ liệu sự kiện",
+      "Cả hai chiến dịch đều chắc chắn tốt nghiệp sau đúng 7 ngày chạy bất kể số lượng sự kiện thu được",
+      "Camp B học nhanh hơn Camp A vì hệ thống chỉ cần tối đa 5 sự kiện Purchase là đủ vẽ mô hình AI",
+      "Camp A cần kéo dài thêm ít nhất 14–30 ngày nữa mới được phép điều chỉnh bất kỳ thông số ngân sách nào"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục 2 bài #13 nhấn mạnh hệ thống KHÔNG đếm bằng ngày mà bằng dữ liệu chuyển đổi (~15–50 sự kiện trong thời gian ngắn). Sự kiện sâu (Purchase/Subscription) thường mất 14–30 ngày; đặt target quá gắt và ngân sách thấp khiến Camp B đói dữ liệu và kẹt học."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch Google Ads đã hoạt động được 10 ngày (chưa đủ 14 ngày) và cần thực hiện đồng thời 3 việc: điều chỉnh ngân sách, cập nhật mục tiêu giá thầu và thay nhóm creative mới. Theo Nguyên tắc 2 trong bài #13, cách thao tác nào ít làm tổn hại máy học nhất?",
+    "options": [
+      "Chia lẻ mỗi ngày sửa một thông số khác nhau để thuật toán không bị quá tải bởi quá nhiều biến số",
+      "Thay máu toàn bộ video cũ trước, sau đó đợi thêm đúng 2 ngày rồi mới đổi ngân sách và mục tiêu giá thầu",
+      "Cắt giảm 50% ngân sách hôm nay rồi ngày mai tăng gấp đôi lại để hệ thống tự cân bằng dữ liệu mới",
+      "Gom cả 3 thay đổi và thực hiện cùng một lúc để hệ thống chỉ phải khởi động lại máy học một lần duy nhất"
+    ],
+    "answer_index": 3,
+    "explanation": "Nguyên tắc 2 bài #13 nêu rõ: nếu bắt buộc phải điều chỉnh nhiều thứ (ngân sách, creative, giá thầu), hãy gom lại thực hiện MỘT lần để AI chỉ reset một chu kỳ thay vì bị chọc ngoáy liên tục mỗi ngày."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Trong lúc kiểm tra buổi sáng, bạn phát hiện MMP (Adjust) bị lỗi đứt kết nối postback từ chiều hôm qua khiến Google Ads không nhận được tín hiệu sự kiện Purchase nào dù trong app vẫn có người nạp tiền bình thường. Hậu quả nghiêm trọng nhất lên Learning Phase là gì?",
+    "options": [
+      "Hệ thống Google Ads tự động tạm dừng chiến dịch và hoàn lại 100% chi phí đã tiêu trong ngày hôm trước",
+      "AI bị “mù thông tin” do mất tín hiệu chuyển đổi trả về, dẫn đến học sai hướng hoàn toàn khi phân phối",
+      "Thuật toán sẽ tự chuyển sang tối ưu bằng dữ liệu của Facebook Ads để duy trì tốc độ máy học ổn định",
+      "Tình trạng này chỉ ảnh hưởng đến báo cáo doanh thu kế toán chứ không tác động gì tới quyết định đấu giá"
+    ],
+    "answer_index": 1,
+    "explanation": "Mục 3 bài #13 xếp lỗi tracking MMP vào nhóm lỗi kỹ thuật chí mạng: AI không nhận được tín hiệu chuyển đổi sẽ bị mù thông tin và học sai hướng. Không giống biến động số 2 ngày đầu cần ngồi im, đây là lúc PHẢI can thiệp sửa lỗi ngay."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Một UA Manager đang chạy Google Ads với mục tiêu Target ROAS = 100% đã ổn định sau Learning Phase. Sếp yêu cầu đẩy nhanh hiệu quả lên Target ROAS = 180% trong tuần này. Kế hoạch điều chỉnh nào bám sát kỷ luật của bài #13?",
+    "options": [
+      "Chỉnh thẳng Target ROAS từ 100% lên 180% ngay trong đêm nay để tiết kiệm thời gian thử nghiệm của AI",
+      "Giữ nguyên Target ROAS = 100% nhưng đồng thời cắt ngay 50% ngân sách ngày để ép chi phí tự hạ xuống",
+      "Tăng dần mục tiêu theo từng nấc 10%–20% mỗi lần, chờ vài ngày cho hệ thống ổn định rồi mới tăng tiếp",
+      "Xóa toàn bộ nhóm quảng cáo hiện tại và lập lại chiến dịch mới chạy thẳng Target ROAS = 180% từ ngày đầu"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục 3 bài #13 lấy đúng ví dụ nhảy từ ROAS 100% lên 180% là lỗi thay đổi giá thầu quá lớn khiến AI không thích ứng kịp. Nguyên tắc 1 quy định chỉ điều chỉnh tăng dần 10%–20% mỗi lần rồi chờ vài ngày mới can thiệp tiếp."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Khi bạn chuẩn bị brief tài nguyên cho team editor để khởi chạy một chiến dịch Google App Campaigns mới hoàn toàn, cách đặt hàng nào tuân thủ tốt nhất Nguyên tắc 3 giúp AI “tốt nghiệp” Learning Phase nhanh và hạ CPI?",
+    "options": [
+      "Đặt đủ bộ tỉ lệ (9:16, 1:1, 16:9) cùng nhiều biến thể hook, tiêu đề và mô tả ngay từ ngày launch",
+      "Chỉ nộp trước 1 video dọc 9:16 đẹp nhất để test thị trường, sau 10 ngày mới đặt thêm bản 16:9",
+      "Mỗi ngày nhờ editor đổi nhạc nộp lẻ thêm 1 biến thể để nạp dần vào chiến dịch đang trong máy học",
+      "Chỉ dùng duy nhất hình ảnh tĩnh trong 14 ngày đầu rồi mới thay máu bằng toàn bộ video ở tuần thứ ba"
+    ],
+    "answer_index": 0,
+    "explanation": "Nguyên tắc 3 bài #13 nhấn mạnh phải cung cấp đa dạng nguyên liệu ngay từ đầu (tiêu đề, mô tả, hình ảnh, nhiều định dạng/tỉ lệ video) để thuật toán có nhiều tổ hợp thử nghiệm và sớm tìm ra phương án thắng mà không phải chọc ngoáy giữa chừng."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Tại sao ở những giờ và ngày đầu tiên của Learning Phase, AI của Google Ads lại sẵn sàng trả giá thầu rất cao cho những lượt nhấp đầu tiên dù chưa biết chắc user có nạp tiền hay không?",
+    "options": [
+      "Vì thuật toán cố tình giải ngân hết ngân sách năm của tài khoản trước khi đối thủ kịp vào phiên đấu giá",
+      "Vì các chiến lược Target CPA và Target ROAS không cho phép hệ thống đặt giá thầu thấp hơn mức trung bình",
+      "Vì tài khoản quảng cáo mới luôn bị cộng thêm phụ phí kỹ thuật gấp 3 lần trong suốt 7 ngày đầu tiên",
+      "Để mua dữ liệu hành vi thực tế sau cài đặt, từ đó thử nghiệm tổ hợp tệp đối tượng và creative tốt nhất"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục 1 bài #13 giải thích AI không phải nhà tiên tri: nó sẵn sàng trả giá cao ở các lượt nhấp đầu để thu thập dữ liệu hành vi sau cài đặt, thử nghiệm chéo tệp đối tượng, vị trí, tiêu đề, mô tả, ảnh và video nhằm vẽ mô hình phân phối chuẩn."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Sếp giao bạn quản lý ngân sách dự kiến $1.000/ngày cho một chiến dịch Google App Campaigns mới. Dựa trên Nguyên tắc 1 trong bài #13, chiến thuật khởi chạy nào an toàn hơn thay vì đổ 100% ngân sách ngay ngày đầu?",
+    "options": [
+      "Đổ thẳng $2.000/ngày trong 2 ngày đầu để mua gấp số sự kiện rồi cắt giảm đột ngột 75% ở ngày thứ ba",
+      "Bắt đầu bằng ngân sách vừa đủ và giá thầu an toàn để AI học, rồi nâng dần 10%–20% sau khi ổn định",
+      "Bắt đầu ở mức $10/ngày với Target ROAS cao gấp đôi mục tiêu để tránh rủi ro tiêu tiền trong lúc học",
+      "Chia đều $1.000 vào 100 chiến dịch nhỏ giống hệt nhau để mỗi chiến dịch có $10 tự học độc lập"
+    ],
+    "answer_index": 1,
+    "explanation": "Nguyên tắc 1 bài #13 khuyên không nên ném 100% ngân sách dự kiến ngay ngày đầu mà bắt đầu với ngân sách vừa đủ + giá thầu an toàn; khi ổn định mới nâng 10%–20% mỗi nhịp. Chia quá nhỏ hoặc đặt target quá khó sẽ khiến camp kẹt đói dữ liệu."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "Một câu khẳng định quan trọng trong phần đầu bài #13 giới hạn phạm vi áp dụng của chiến thuật kiên nhẫn “trả học phí bắt buộc cho AI” khi CPI cao gấp 3 lần và lỗ nặng là dành riêng cho kênh nào?",
+    "options": [
+      "Chỉ áp dụng cho các chiến dịch Spark Ads chạy trên TikTok",
+      "Chỉ áp dụng cho kênh Google Ads trong bài phân tích này",
+      "Chỉ áp dụng cho các chiến dịch thủ công của mạng Unity Ads",
+      "Áp dụng đồng nhất không khác biệt cho mọi mạng banner tĩnh"
+    ],
+    "answer_index": 1,
+    "explanation": "Phần mở đầu bài #13 ghi chú rất rõ: “(Chỉ áp dụng cho kênh Google Ads)”. Trên các kênh khác như Meta hay TikTok, cấu trúc máy học, ngưỡng chuyển đổi và chiến thuật phản ứng có những đặc thù riêng (đã nêu ở bài #10 và #14)."
+  },
+  {
+    "lesson_id": 13,
+    "difficulty": "Khó",
+    "question": "So sánh hai tình huống trong tuần đầu chạy Google App Campaigns: (1) CPI cao gấp 2.5 lần, ROAS âm nhưng MMP vẫn ghi nhận đều 12 purchase/ngày; (2) CPI tăng vọt, 0 purchase được ghi nhận trên Google Ads dù backend app báo 40 đơn. Đâu là quyết định chuẩn xác của UA Manager?",
+    "options": [
+      "Tắt ngay cả hai chiến dịch để tránh lỗ nặng và bắt đội editor dựng lại toàn bộ bộ video giới thiệu",
+      "Ngồi im chờ hết 14 ngày ở cả hai tình huống vì mọi bất thường dưới 2 tuần đều là chi phí máy học",
+      "Ngồi im để AI tiếp tục học ở tình huống (1); can thiệp sửa lỗi tracking MMP ngay ở tình huống (2)",
+      "Tăng gấp đôi ngân sách ở tình huống (2) để kích thích hệ thống nhanh chóng phát hiện thêm đơn hàng mới"
+    ],
+    "answer_index": 2,
+    "explanation": "Kết luận bài #13 đúc kết năng lực cốt lõi của UA Manager: biết khi nào cần can thiệp sửa lỗi (như tình huống 2 đứt tracking làm AI mù) và biết khi nào cần ngồi im để AI làm việc (tình huống 1 dữ liệu vẫn về bình thường)."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Bạn tìm thấy một creative thắng cực lớn trên Facebook Ads với CPI rất rẻ và ROAS vượt trội. Bạn lập tức tăng ngân sách chiến dịch cũ đó lên gấp 3 lần sau một đêm thì hôm sau CPI vọt gấp 3 và lợi nhuận âm. Cơ chế nào giải thích hiện tượng này và hướng scale đúng trên Facebook là gì?",
+    "options": [
+      "Meta phạt tự động vì tăng ngân sách quá 5%; chỉ được phép giữ nguyên 1 chiến dịch duy nhất suốt quý",
+      "Tệp user cốt lõi cạn nhanh; cần mở rộng ngang bằng đa cấu trúc chiến dịch và nhân bản có kiểm soát",
+      "Creative chắc chắn đã lỗi kỹ thuật mã hóa; cần xóa sạch chiến dịch và đổi sang chạy ảnh tĩnh 1:1",
+      "Facebook bắt buộc phải tắt toàn bộ chiến dịch Advantage+ và chuyển hết sang Manual Campaign mới scale được"
+    ],
+    "answer_index": 1,
+    "explanation": "Mục 1 bài #14 giải thích: mở rộng dọc (nhồi tiền vào 1 camp duy nhất) khiến thuật toán cạn tệp cốt lõi và phải đẩy ads sang user kém chất lượng. Hướng đúng là mở rộng ngang: đa dạng cấu trúc (Manual, AAC ≥20 video, đa mục tiêu IAA/IAP/ROAS) và nhân bản có kiểm soát."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Trên Facebook Ads, bạn đang áp dụng chiến thuật nhân bản các chiến dịch thắng (có CPI và ROAS tốt) để bao phủ thị trường. Tín hiệu quan trọng nào cho biết đã đến “điểm dừng” phải ngừng nhân bản và chuyển trọng tâm?",
+    "options": [
+      "Tài khoản quảng cáo vừa tiêu tròn mốc $10.000 trong tháng mà không phân biệt hiệu suất CPI hay ROAS",
+      "Số lượng video trong chiến dịch Manual vượt quá 20 video khiến thuật toán không thể nhân bản thêm nữa",
+      "Tỷ lệ xem hoàn thành video (VCR) trên các chiến dịch Advantage+ tăng nhẹ lên cao hơn mức tuần trước",
+      "CPI bắt đầu đắt lên — dấu hiệu tệp người dùng đã bão hòa, cần tập trung tìm kiếm creative mới"
+    ],
+    "answer_index": 3,
+    "explanation": "Hành động 2 mục 1 bài #14 lưu ý mấu chốt nằm ở điểm dừng: theo dõi sát và ngừng nhân bản ngay khi CPI bắt đầu đắt lên (tệp bão hòa), lúc đó phải tìm creative mới thay vì cố scale thêm."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Đội UA của bạn muốn mở rộng quy mô tối đa trên TikTok Ads tại thị trường Mỹ/Châu Âu. Dữ liệu thực chiến trong bài #14 khuyến nghị cách kết hợp cấu trúc chiến dịch Smart+ nào để vừa bứt phá volume vừa giữ ROAS ổn định?",
+    "options": [
+      "Phối hợp song song Smart+ Highest Value và Smart+ tROAS để bù trừ điểm mạnh và điểm yếu cho nhau",
+      "Chỉ chọn duy nhất Smart+ Highest Value và tắt toàn bộ tROAS vì tROAS không bao giờ hòa vốn ngày đầu",
+      "Chỉ chọn duy nhất Smart+ tROAS và tăng ngân sách gấp 3 lần mỗi đêm để ép hệ thống giải ngân nhanh hơn",
+      "Dùng Smart+ Highest Value cho thị trường tier 3 yếu và tắt hoàn toàn chiến dịch Smart+ tại Mỹ/Châu Âu"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục 3 bài #14 nhấn mạnh PHẢI phối hợp đồng thời hai loại Smart+: Highest Value tiêu sạch ngân sách và cạnh tranh tốt (thậm chí hòa vốn ngày đầu ở Mỹ/Âu) nhưng kém ổn định; tROAS ổn định lợi nhuận nhưng tiêu tiền dè dặt nên khó bứt volume."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Khi viết brief sản xuất creative TikTok cho đợt scale quý tới, bạn đưa ra hai định hướng: chạy Spark Ads dưới tài khoản creator và dùng video UGC quay bằng điện thoại thay vì video đồ họa bóng bẩy từ studio. Hai con số thực chiến nào trong bài #14 bảo vệ thuyết phục nhất cho đề xuất này?",
+    "options": [
+      "Spark Ads giúp tăng eCPM tới 19%, còn video UGC có thời gian sản xuất dài gấp 2.3 lần studio",
+      "Spark Ads giúp giảm CPI tới 50%, còn video UGC có tỷ lệ chuyển đổi mua hàng thấp hơn video studio",
+      "Spark Ads giúp giảm CPI tới 19%, còn video UGC có tỷ lệ xem hết (VCR) cao gấp 2.3 lần video studio",
+      "Spark Ads giúp loại bỏ hoàn toàn Learning Phase, còn video UGC giảm tỷ lệ xem hết đúng 2.3 lần"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục 3 bài #14 nêu rõ hai con số: Spark Ads (hiển thị dưới danh nghĩa creator) giảm CPI tới 19%; video UGC chân thực có VCR cao gấp 2.3 lần video đồ họa studio (và hơn 50% user dừng xem vì âm nhạc/giọng nói)."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Một video TikTok đạt 25.000 lượt bắt đầu phát và có 5.500 người xem hết 100% video. Dựa trên công thức VCR và insight âm thanh trong bài #14, đánh giá nào chính xác nhất về hiệu suất video và yếu tố cần ưu tiên khi tối ưu tiếp?",
+    "options": [
+      "VCR = 45%; cần tắt hoàn toàn voiceover và nhạc nền để người dùng tập trung đọc chữ trên màn hình",
+      "VCR = 22%; cần chú trọng âm nhạc và giọng nói vì hơn 50% user TikTok dừng xem nhờ yếu tố âm thanh",
+      "VCR = 2.2%; cần chuyển toàn bộ sang video đồ họa 3D bóng bẩy từ studio để giữ chân người xem lâu hơn",
+      "VCR = 22%; cần chèn logo thương hiệu cỡ lớn ở giây đầu tiên để tránh lỗi quảng cáo thiếu nhận diện"
+    ],
+    "answer_index": 1,
+    "explanation": "VCR = (5.500 / 25.000) × 100% = 22%. Ngoài ra bài #14 lưu ý hơn 50% người dùng TikTok cho biết âm nhạc và giọng nói là lý do khiến họ dừng lại xem quảng cáo, nên brief TikTok bắt buộc phải chăm chút lớp audio."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Chiến dịch Google Ads của bạn đang ổn định ở mức Target ROAS = 110% với ngân sách $500/ngày. Bạn muốn đẩy mục tiêu lên 150% mà không làm sốc thuật toán. Phương án điều chỉnh theo đúng nhịp độ “marathon” trong bài #14 là gì?",
+    "options": [
+      "Kéo thẳng Target ROAS từ 110% lên 150% ngay sau một đêm rồi tăng gấp đôi ngân sách lên $1.000/ngày",
+      "Giảm ngân sách xuống còn $100/ngày trước khi đẩy thẳng Target ROAS lên 150% để tránh mất tiền khi sốc",
+      "Nhân bản chiến dịch hiện tại ra 10 bản sao giống hệt nhau để bao phủ thị trường giống cách làm Facebook",
+      "Tăng từng nấc 10%–20% (ví dụ ~125%–130%), chờ vài ngày cho hệ thống ổn định rồi mới tăng nấc kế tiếp"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục 2 bài #14 lấy đúng ví dụ đẩy ROAS 110% → 150%: nếu chỉnh thẳng trong một đêm, AI bị sốc và rơi lại vào máy học rủi ro. Đúng chuẩn là tăng dần 10%–20% mỗi lần và chờ vài ngày để thuật toán tự điều chỉnh."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Bạn có 3 tình huống bất thường cùng lúc trên báo cáo sáng nay: (A) CPI thực tế vượt xa bid làm lợi nhuận ngày sụt mạnh; (B) CPI ổn định nhưng ROAS giảm sâu ở 2 nước do eCPM gãy; (C) App bị cảnh báo vi phạm chính sách khiến khả năng kiếm tiền bị chặn hoàn toàn. Cách “phanh” đúng mức độ cho từng tình huống là gì?",
+    "options": [
+      "A: hạ ngân sách để AI tự hiệu chỉnh; B: giữ 1 camp nhỏ theo dõi trend; C: cắt triệt để ngay lập tức",
+      "A: cắt sạch toàn bộ ngay; B: giữ nguyên ngân sách để không sốc AI; C: hạ nhẹ 10% và chờ hết tuần",
+      "A: tăng ngân sách 20% để bù volume; B: yêu cầu editor thay video gấp; C: nhân bản thêm 3 camp mới",
+      "Cả A, B và C đều chỉ cần giảm ngân sách 10%–20% mỗi ngày theo nhịp marathon để giữ ổn định thuật toán"
+    ],
+    "answer_index": 0,
+    "explanation": "Mục 4 bài #14 phân định rõ 3 cấp độ phanh gấp: (1) Lợi nhuận ngày suy giảm do CPI vượt bid → hạ ngân sách để hệ thống tự hiệu chỉnh; (2) eCPM gãy → giảm chi tiêu tối đa, giữ 1 camp nhỏ theo dõi trend; (3) Cảnh báo policy chặn kiếm tiền → cắt triệt để ngay không ngoại lệ."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Trong chiến lược mở rộng ngang trên Facebook Ads, bạn tạo thêm một chiến dịch Advantage+ App Campaigns (AAC) mới nhưng chỉ nạp vào 4 video thắng cũ nhất. Vì sao việc scale như vậy vẫn rất dễ khiến CPI bay nóc khi tăng tiền?",
+    "options": [
+      "Vì Facebook cấm sử dụng lại các video đã chạy thắng ở chiến dịch Manual trong bất kỳ camp AAC nào",
+      "Vì AAC chỉ cho phép chạy tối đa đúng 1 video dài dưới 15 giây cho mỗi chiến dịch trên toàn tài khoản",
+      "Vì AAC cần kho tài nguyên lớn (lý tưởng tối thiểu 20 video) để AI tự ghép cặp với nhiều nhóm user",
+      "Vì AAC không hỗ trợ tối ưu lượt cài đặt hay ROAS mà chỉ phân phối được ở định dạng quảng cáo Banner"
+    ],
+    "answer_index": 2,
+    "explanation": "Mục 1 bài #14 lưu ý rõ Advantage+ App Campaigns không giới hạn số lượng chiến dịch nhưng cần nguồn tài nguyên lớn — lý tưởng nhất là tối thiểu 20 video cho mỗi chiến dịch AAC để thuật toán đủ nguyên liệu scale."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "Sếp giao nhiệm vụ scale mạnh trên Facebook Ads nhưng lại muốn thử nghiệm cả cách tải video trực tiếp lên thư viện quảng cáo lẫn dùng ID bài viết Fanpage đang có tương tác tốt. Phương án thiết lập nào thuộc đúng hướng dẫn “Đa dạng hóa cấu trúc” của bài #14?",
+    "options": [
+      "Gom toàn bộ cả video mới lẫn ID bài viết cũ nhét chung vào một chiến dịch Google Target ROAS duy nhất",
+      "Chuyển toàn bộ ngân sách sang Smart+ tROAS để tận dụng khả năng phân phối bằng tài khoản nhà sáng tạo",
+      "Xóa các bài viết Fanpage cũ để tránh thuật toán Facebook đánh dấu trùng lặp tài sản hình ảnh (Strike)",
+      "Đưa thử nghiệm tải video trực tiếp và ID bài viết Fanpage vào nhánh Chiến dịch thủ công (Manual)"
+    ],
+    "answer_index": 3,
+    "explanation": "Mục 1 bài #14 chỉ rõ Chiến dịch thủ công (Manual Campaign) là nơi thử nghiệm các thiết lập khác biệt như tải video trực tiếp lên thư viện quảng cáo hoặc dùng ID bài viết Fanpage để chạy ads."
+  },
+  {
+    "lesson_id": 14,
+    "difficulty": "Khó",
+    "question": "So sánh bản chất hai kênh Facebook Ads và Google Ads khi một chiến dịch đã có creative thắng và bắt đầu mở rộng quy mô (scale), cặp nguyên tắc nào mô tả chuẩn xác nhất sự khác biệt trong bài #14?",
+    "options": [
+      "Facebook mở rộng ngang bằng đa cấu trúc và nhân bản có kiểm soát; Google tăng chậm 10%–20% mỗi lần",
+      "Facebook chỉ cho phép tăng dọc 10% mỗi tuần; Google khuyến khích nhân bản liên tục 10 chiến dịch mỗi ngày",
+      "Cả Facebook lẫn Google đều chịu được việc tăng ngân sách gấp 3 lần mỗi đêm miễn là giữ nguyên một video duy nhất",
+      "Facebook bắt buộc chạy song song Highest Value và tROAS; Google bắt buộc sử dụng Spark Ads để giảm giá CPI"
+    ],
+    "answer_index": 0,
+    "explanation": "Kết luận bài #14 tóm gọn chuẩn xác: Facebook → đa dạng cấu trúc, mở rộng ngang; Google → nhịp độ an toàn 10%–20%, kiên nhẫn marathon; TikTok → phối hợp Highest Value + tROAS cùng nội dung chân thực UGC/Spark Ads."
+  }
+]

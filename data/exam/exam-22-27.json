@@ -1,0 +1,782 @@
+[
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Một app tiện ích chạy chiến dịch mới với CAC = 2,50$, báo cáo Cohort cho thấy doanh thu lũy kế mỗi user đạt 1,80$ ở D1 (ROAS D1 = 72%), 2,45$ ở D14 (ROAS D14 = 98%) và 3,75$ ở D30 (ROAS D30 = 150%). Quyết định vận hành nào phản ánh đúng tư duy đầu tư UA dài hạn?",
+    "options": [
+      "Tắt ngay chiến dịch vì ROAS D1 dưới 100% và D14 vẫn chưa chạm điểm hòa vốn",
+      "Giữ nguyên ngân sách ở D1 và nhân đôi giá thầu ở D14 để ép nhanh tỷ lệ hồi vốn",
+      "Duy trì theo dõi đến mốc D30 vì lợi nhuận ròng dự kiến đạt 1,25$ trên mỗi user",
+      "Chuyển toàn bộ ngân sách sang video giật tít để kéo giảm CAC xuống dưới mức 1,80$"
+    ],
+    "answer_index": 2,
+    "explanation": "Lợi nhuận ròng = LTV - CAC = 3,75$ - 2,50$ = 1,25$/user (tỷ lệ LTV/CAC = 1,5), nên việc kiên nhẫn qua vùng âm tạm thời ở D1 và D14 để thu lãi ở D30 đúng với bản chất đầu tư vòng đời. Phương án cắt ở D14 sai vì bỏ lỡ giai đoạn người dùng tích lũy nốt phần doanh thu còn lại từ xem ads hoặc chuyển đổi sau dùng thử."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Bạn quản lý hai app có cùng CAC = 2,00$: App A đạt ROAS D1 = 92% nhưng đến D30 chỉ dừng ở 105%; App B đạt ROAS D1 = 68% nhưng dữ liệu lịch sử ổn định cho thấy D30 đạt 155%. Nếu công ty đủ dòng tiền chịu tải 30 ngày, đánh giá nào sát nhất?",
+    "options": [
+      "App B có chất lượng đầu tư vượt trội hơn vì biên lợi nhuận ròng D30 gấp 11 lần App A",
+      "App A an toàn hơn để dồn toàn bộ ngân sách vì điểm hòa vốn sớm luôn tạo lãi lớn hơn",
+      "Hai app tương đương nhau về hiệu quả tài chính vì cả hai đều đã vượt hòa vốn ở D30",
+      "Nên dừng cả hai app ngay vì mức ROAS D1 dưới 100% cho thấy phễu kiếm tiền bị lỗi"
+    ],
+    "answer_index": 0,
+    "explanation": "App B tạo lãi ròng 1,10$/user ở D30 (3,10$ - 2,00$), gấp 11 lần so với mức 0,10$/user của App A (2,10$ - 2,00$), nên khi đủ dòng tiền chờ payback thì App B đáng đầu tư hơn hẳn. Phương án chọn App A nhầm lẫn tốc độ hòa vốn ngắn hạn với tổng lợi nhuận vòng đời."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Sau 5 ngày thử nghiệm Giai đoạn 1 ở Ấn Độ với 1.000 user/ngày và ghi nhận CPI rất rẻ, sếp yêu cầu chuyển thẳng sang Giai đoạn 3 để bơm ngân sách tối đa toàn cầu. Bước kiểm chứng cốt lõi nào đang bị bỏ sót?",
+    "options": [
+      "Chưa thay đổi toàn bộ màu nền biểu tượng ứng dụng sang tông màu nóng nổi bật hơn",
+      "Chưa đẩy video phóng đại tính năng để kiểm tra trần CTR tối đa trên từng thị trường",
+      "Chưa cắt hết vị trí hiển thị quảng cáo trong app để bảo vệ đánh giá sao tuyệt đối",
+      "Chưa chạy Giai đoạn 2 để thử đa kênh, đa format creative và tối ưu mạng ads nội bộ"
+    ],
+    "answer_index": 3,
+    "explanation": "Theo lộ trình 4 giai đoạn, giữa đánh giá sẵn sàng sản phẩm (Giai đoạn 1) và tăng trưởng quy mô tối đa (Giai đoạn 3) bắt buộc phải có Giai đoạn 2 để thử đa kênh, tìm định dạng creative thắng, xác định thị trường có lãi và tối ưu mạng quảng cáo nội bộ. Phương án cắt hết vị trí ads sai vì trái với mục tiêu gia tăng doanh thu trên mỗi lượt hiển thị."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch ở Giai đoạn 3 (Scale) vẫn giữ nguyên thị trường mục tiêu, cách đấu thầu và cơ cấu ngân sách, nhưng sau 2 tuần CPI tăng dần và biên ROAS tụt mạnh. Nguyên nhân và hướng xử lý đúng trọng tâm nhất là gì?",
+    "options": [
+      "Quay lại Giai đoạn 1 tại Tier 3 để đo lại lỗi văng app và tắt toàn bộ quảng cáo nội bộ",
+      "Creative bị bão hòa khi chi tiêu lớn nên cần nạp liên tục biến thể hook, góc quay và CTA",
+      "Chuyển toàn bộ ngân sách sang mua traffic giá rẻ bất kể Retention để kéo hạ nhiệt CPI",
+      "Tạm dừng cập nhật nội dung mới trong 30 ngày để khán giả cũ tự quên quảng cáo trước đó"
+    ],
+    "answer_index": 1,
+    "explanation": "Ở Giai đoạn 3, chi tiêu lớn khiến creative thắng bị mệt (fatigue) rất nhanh, làm đội CPI và bào mòn ROAS; do đó phải liên tục sản xuất vòng biến thể (hook, góc quay, nhạc, CTA, endcard). Phương án tạm dừng 30 ngày khiến mất đà phân phối mà không giải quyết tận gốc nguồn cung creative mới."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Điểm khác biệt chiến lược rõ rệt nhất giữa Giai đoạn 2 (Tối ưu hóa kênh UA) và Giai đoạn 3 (Tăng trưởng quy mô tối đa) trong vòng đời phát triển app là gì?",
+    "options": [
+      "Giai đoạn 2 tập trung sửa lỗi văng app, còn Giai đoạn 3 bắt đầu thử nghiệm thị trường Tier 3",
+      "Giai đoạn 2 ngừng hẳn việc tối ưu kiếm tiền nội bộ, còn Giai đoạn 3 mới gắn mạng quảng cáo",
+      "Giai đoạn 2 dò tìm format và thị trường có lãi, còn Giai đoạn 3 dồn lực giữ ROAS và hạ CPI",
+      "Giai đoạn 2 chỉ khai thác tệp user cũ, còn Giai đoạn 3 mới mở rộng thử nghiệm đa kênh mới"
+    ],
+    "answer_index": 2,
+    "explanation": "Giai đoạn 2 dùng ngân sách cao hơn Giai đoạn 1 để test đa kênh, đa format và tìm thị trường có khả năng sinh lời thực tế song song với tối ưu ads nội bộ; Giai đoạn 3 mới đẩy ngân sách tối đa trên công thức đã thắng để duy trì ROAS và hạ nhiệt CPI. Phương án đầu nhầm Giai đoạn 2 với chức năng của Giai đoạn 1."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Trong Giai đoạn 1, team chuyển từ video demo thật sang một video phóng đại tính năng. Kết quả 48 giờ: CTR tăng gấp 3, CPI giảm 60%, nhưng lượt xóa app ngay sau khi mở tăng đột biến và tỷ lệ giữ chân sụp đổ. Chẩn đoán chuẩn nhất là gì?",
+    "options": [
+      "Bẫy clickbait tạo chỉ số bề mặt rẻ ảo, đe dọa cả phễu doanh thu lẫn uy tín trên Store",
+      "Thuật toán Google Play chưa kịp học tệp mới nên cần bơm thêm gấp đôi ngân sách Tier 3",
+      "Lỗi nằm hoàn toàn ở vị trí đặt quảng cáo nội bộ quá dày nên cần xóa toàn bộ vị trí ads",
+      "Người dùng Tier 3 luôn có hành vi xóa app tự nhiên nên chỉ cần dời sang Mỹ sẽ hết lỗi"
+    ],
+    "answer_index": 0,
+    "explanation": "CTR cao kèm CPI rẻ nhưng người dùng mở app rồi xóa ngay là dấu hiệu điển hình của clickbait phóng đại — không chỉ làm sập doanh thu mà còn dễ khiến Google Play/App Store hạ xếp hạng hoặc khóa tài khoản vĩnh viễn. Đổ thêm tiền hoặc đổi thị trường sang Mỹ chỉ làm tăng tốc thiệt hại và rủi ro vi phạm chính sách."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Một founder xuất thân bán hàng vật lý yêu cầu app subscription dùng thử 3 ngày phải \"bơm tiền buổi sáng, có lãi ngay buổi tối\" và hối thúc đóng dự án nếu ROAS D0 dưới 100%. Lập luận chuyên môn nào phù hợp nhất với bài học?",
+    "options": [
+      "Đồng ý tắt chiến dịch vì mọi mô hình app hiện đại đều phải thu hồi đủ vốn trong ngày đầu",
+      "Giữ nguyên mục tiêu lãi buổi tối nhưng chuyển sang chạy video giật tít để giảm nhanh CPI",
+      "Đề xuất khóa miễn phí mọi tính năng và bỏ dùng thử 3 ngày để không phải chờ người dùng trả tiền",
+      "Giải thích người dùng app cần thời gian tích lũy LTV nên phải quản trị theo payback D14–D30"
+    ],
+    "answer_index": 3,
+    "explanation": "Với app có quảng cáo tích lũy hàng ngày hoặc gói dùng thử 3 ngày, CAC trả trước nhưng LTV đến chậm theo thời gian nên phải tính toán điểm hòa vốn theo chu kỳ (D14/D30) thay vì đòi lãi ngay buổi tối. Phương án chuyển sang giật tít sẽ phá hủy cả phễu doanh thu lẫn tài khoản Store."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Một app đã qua thời kỳ tăng trưởng nóng: thị trường bão hòa, giá mua người dùng mới ở Tier 1 vượt quá ngưỡng LTV lịch sử dù đã tối ưu nhiều vòng creative. Quyết định nào đúng tinh thần Giai đoạn 4?",
+    "options": [
+      "Tiếp tục tăng ngân sách mua user mới mạnh hơn để ép nền tảng giảm giá thầu tự nhiên",
+      "Phối hợp product thêm tính năng mới, tăng thời gian dùng và tối đa doanh thu tệp cũ",
+      "Chuyển toàn bộ ngân sách sang mua user Tier 3 số lượng lớn để bù đắp chỉ số tăng trưởng",
+      "Ngừng cập nhật phiên bản mới nhằm tiết kiệm chi phí phát triển và thu hồi vốn còn lại"
+    ],
+    "answer_index": 1,
+    "explanation": "Ở Giai đoạn 4 (bão hòa), mua mới quá đắt nên lợi nhuận chủ yếu đến từ khai thác dài hạn tệp user cũ bằng cách cập nhật tính năng mới, kéo dài thời gian sử dụng và tối ưu kiếm tiền. Phương án tiếp tục ép ngân sách mua mới sẽ bào mòn lợi nhuận trực tiếp."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Team Creative đề xuất giữ một video quảng cáo hơi sai lệch tính năng chạy thử đúng 48 giờ ở Giai đoạn 1 để \"đo nhanh sức hút hook rồi sẽ tắt\". Quan điểm kiểm soát của UA Marketer chuẩn mực là gì?",
+    "options": [
+      "Từ chối tuyệt đối trước khi launch vì mọi creative sai sự thật đều đe dọa tài khoản Store",
+      "Cho phép chạy nếu chi tiêu giới hạn dưới 1.000 user/ngày tại thị trường giá rẻ Tier 3",
+      "Chấp nhận chạy trên iOS trước vì cơ chế xét duyệt chính sách của Apple thoáng hơn Android",
+      "Duyệt chạy cuối tuần nhưng đổi sang dùng ảnh tĩnh để hạn chế người dùng nhận ra khác biệt"
+    ],
+    "answer_index": 0,
+    "explanation": "Cần đặt chốt kiểm duyệt tính trung thực cho 100% creative trước khi launch và tuyệt đối nói không với clickbait ở mọi giai đoạn. Ngay cả khi chạy thử nhỏ ở Tier 3, tỷ lệ gỡ cài đặt cao vẫn làm hỏng dữ liệu kiểm thử Giai đoạn 1 và tạo rủi ro bị đánh giá app rác."
+  },
+  {
+    "lesson_id": 22,
+    "difficulty": "Khó",
+    "question": "Một đội ngũ vừa lập trình xong app mới và chuẩn bị ra mắt theo chuẩn chuyên nghiệp. Kế hoạch phân bổ Giai đoạn 1 nào đáp ứng đúng đầy đủ tiêu chí kiểm định?",
+    "options": [
+      "Dồn ngân sách lớn tại Mỹ trong 3 ngày đầu để lấy nhanh dữ liệu khả năng chi trả của thị trường",
+      "Chạy đa kênh đồng thời cả Google, Meta, TikTok với 20 format video để tìm ngay kênh sinh lời",
+      "Chạy ngân sách nhỏ kéo khoảng 1.000 user/ngày ở Tier 3 để test crash, ads placement và Retention",
+      "Chờ app đạt 100.000 lượt tải tự nhiên hoàn toàn miễn phí rồi mới bắt đầu gắn vị trí quảng cáo"
+    ],
+    "answer_index": 2,
+    "explanation": "Giai đoạn 1 dùng chi phí thấp ở Tier 3 (Ấn Độ, Brazil, Mexico) với lưu lượng khoảng 1.000 user/ngày để kiểm tra lỗi văng app, hoạt động của các vị trí ads và chỉ số Retention trước khi tính đến lợi nhuận hay mở rộng đa kênh. Phương án chạy đa kênh ngân sách lớn thuộc Giai đoạn 2, làm sớm dễ đốt tiền trên sản phẩm chưa ổn định."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Báo cáo cohort của một app lai (IAA + IAP) cho thấy 1.000 user mới tạo tổng doanh thu 2.500$, trong đó 20 user (2%) mua gói năm và vật phẩm với tổng giá trị 2.450$; 980 user còn lại mang về 50$ từ xem ads. Chiến lược tối ưu đúng nhất là gì?",
+    "options": [
+      "Giữ mục tiêu tối đa lượt cài giá rẻ vì 980 user xem ads mới chiếm đa số quy mô tệp khách hàng",
+      "Chuyển sang tối ưu theo giá trị doanh thu để săn hồ sơ giống 20 user đóng góp 98% doanh thu",
+      "Cắt bỏ hoàn toàn tính năng xem quảng cáo để ép cả 980 người dùng miễn phí chuyển sang gói năm",
+      "Phân bổ ngân sách đều cho mọi quốc gia có CPI thấp nhất nhằm nhanh chóng tăng tổng số lượt tải"
+    ],
+    "answer_index": 1,
+    "explanation": "Nhóm 2% (20 user) đóng góp 2.450/2.500 = 98% tổng doanh thu — đúng quy luật Cá Voi 98/2, nên chiến dịch phải chuyển sang value-based bidding để săn tệp có hành vi chi trả tương tự. Phương án tối đa lượt cài rẻ sẽ dồn tiền vào nhóm 98% chỉ tạo 2% doanh thu."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Khi bật Target ROAS trên Google Ads cho hai nhóm người dùng tiềm năng: Hồ sơ X có CPA dự kiến 1$ nhưng mang lại doanh thu 3$, còn Hồ sơ Y có CPA dự kiến 2$ nhưng mang lại doanh thu 30$. Thuật toán máy học sẽ ưu tiên thế nào?",
+    "options": [
+      "Chọn Hồ sơ X vì mức CPA 1$ giúp mua được gấp đôi số lượng khách hàng với cùng ngân sách",
+      "Phân phối đều 50/50 giữa X và Y nhằm đảm bảo đa dạng hóa tệp người dùng trên chiến dịch",
+      "Ngừng phân phối cho cả hai hồ sơ để tìm kiếm nhóm có giá thầu đấu giá dưới mức 0,50$",
+      "Dồn ngân sách cho Hồ sơ Y vì ROAS đạt 15 lần, cao gấp 5 lần so với mức 3 lần của Hồ sơ X"
+    ],
+    "answer_index": 3,
+    "explanation": "Target ROAS tối ưu theo doanh thu trên mỗi đô la chi tiêu: Hồ sơ Y đạt ROAS = 30/2 = 15 (1.500%), vượt xa Hồ sơ X đạt ROAS = 3/1 = 3 (300%). Nếu dùng tối ưu CPA thông thường thì thuật toán mới thiên về Hồ sơ X có chi phí rẻ hơn."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer chạy Google Target ROAS mới được 2 ngày (chưa hết giai đoạn học). Thấy tiền tiêu chậm, anh lập tức hạ mục tiêu ROAS từ 160% xuống 80% trong một lần chỉnh để ép scale. Đánh giá nào chỉ đúng sai phạm kép?",
+    "options": [
+      "Can thiệp quá sớm khi chưa qua learning phase và nới mục tiêu gấp 2,5 lần vượt ngưỡng 5%–20%",
+      "Hạ mục tiêu còn quá nhẹ nên lẽ ra phải đưa về 0% ngay trong ngày đầu để tăng tốc tiêu tiền",
+      "Thao tác đúng về thời điểm nhưng sai vì đáng lẽ phải tăng mục tiêu ROAS lên mức 300%",
+      "Chiến dịch không bị ảnh hưởng vì Google Ads cho phép thay đổi Target ROAS tự do mỗi giờ"
+    ],
+    "answer_index": 0,
+    "explanation": "Bài học nêu rõ hai nguyên tắc kỷ luật: (1) phải đợi giai đoạn tìm hiểu ban đầu trôi qua hoàn toàn và (2) chỉ nới lỏng mục tiêu từng nấc 5%–10%–20% rồi chờ vài ngày ổn định. Hạ thẳng từ 160% xuống 80% (giảm 50%) phá vỡ learning phase của thuật toán."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Cùng chạy chiến dịch Highest Value (Smart+ IAA) cho một app, CPI tại Mỹ/EU cao gấp 4 lần Đông Nam Á nhưng báo cáo ROAS D0 tại Mỹ/EU lại vượt trội rõ rệt. Cách lý giải và điều phối ngân sách nào chính xác?",
+    "options": [
+      "Báo cáo Mỹ/EU đang bị lỗi đo lường nên cần chuyển toàn bộ ngân sách sang vùng CPI thấp hơn",
+      "Thị trường Đông Nam Á luôn đạt trần hiệu suất cao hơn nên cần kiên trì giữ tiền lâu dài ở đó",
+      "Sức mua cao tại US/EU nâng trần ROAS D0 dù CPI đắt, nên ưu tiên phân bổ ngân sách tại đây",
+      "Chiến dịch Highest Value chỉ hoạt động được ở Mỹ/EU nên bắt buộc phải tắt toàn bộ nước khác"
+    ],
+    "answer_index": 2,
+    "explanation": "Dữ liệu thực chiến chỉ ra các thị trường phát triển như US và EU có khả năng đạt mục tiêu ROAS D0 cao hơn hẳn nhờ sức mua lớn, bù đắp xứng đáng cho CPI cao. Phương án dồn sang nơi CPI thấp bỏ qua chênh lệch trần giá trị (revenue ceiling) giữa các vùng."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Bạn đang viết creative brief săn nhóm khách trả gói năm 50$/năm cho một app chỉnh sửa ảnh chuyên nghiệp. So với cách làm cũ hút lượng tải đại trà, bộ chỉ dẫn nào dưới đây giúp Video Editor dựng đúng mồi câu Cá Voi?",
+    "options": [
+      "Mở đầu bằng chữ neon lớn nhấn mạnh \"Miễn phí 100%\", nhạc giật gân và che bớt giao diện thật",
+      "Demo UI thật mượt mà, hook xoáy vào bài toán nâng cao mà chỉ phiên bản trả phí giải quyết được",
+      "Tập trung quay reaction hài hước không liên quan sản phẩm để đẩy thật cao tỷ lệ nhấp CTR",
+      "Làm video ảnh tĩnh trình bày danh sách tính năng cơ bản kèm lời mời tải nhanh không giới hạn"
+    ],
+    "answer_index": 1,
+    "explanation": "Cá Voi đòi hỏi sự chuyên nghiệp và đồng nhất giữa quảng cáo với trải nghiệm app: cần demo UI thực tế mượt mà và mở đầu bằng nhu cầu nâng cao của bản trả phí. Chữ neon và thông điệp \"miễn phí 100%\" sẽ kéo tệp ham hàng free và làm vỡ tỷ lệ chuyển đổi."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch săn Cá Voi tại Mỹ dùng đấu thầu Highest Value tăng ngân sách gấp đôi trong 3 tuần nhưng ROAS giảm liên tục dù cấu trúc chiến dịch và giá thầu không đổi. Điểm nghẽn trực tiếp nhất nằm ở đâu?",
+    "options": [
+      "Mức ngân sách gấp đôi đã vượt giới hạn thuật toán nên nền tảng ngừng hỗ trợ tìm người trả tiền",
+      "Việc giữ nguyên chiến lược Highest Value là sai lầm, cần hạ ngay về mục tiêu tối đa lượt cài",
+      "Lịch nghỉ cuối tuần ở Mỹ làm hệ thống tự động hạ điểm ưu tiên cho các chiến dịch trả phí cao",
+      "Độ mới của nội dung sáng tạo suy giảm, giới hạn trực tiếp khả năng duy trì ROAS ổn định"
+    ],
+    "answer_index": 3,
+    "explanation": "Dữ liệu đo lường quy mô lớn khẳng định khả năng duy trì ROAS ổn định bị giới hạn trực tiếp bởi độ mới của creative (creative freshness), không phải do chiến lược đấu thầu hay cách phân bổ ngân sách. Đưa mục tiêu về tối đa lượt cài sẽ càng làm chất lượng tệp tệ đi."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Giả sử bạn có ngân sách 100$: Phương án A mua được 100 user đại trà giá 1$/install nhưng chỉ 1% trả gói 5$ (và ads thu tổng 10$); Phương án B mua 4 user giá 25$/install nhưng 2 người mua gói năm 50$. Kết luận tài chính đúng là gì?",
+    "options": [
+      "Phương án B đạt ROAS 100% (hòa vốn) và vượt trội xa so với ROAS 15% của Phương án A",
+      "Phương án A tốt hơn hẳn vì mang về lượng người dùng gấp 25 lần để làm đẹp báo cáo tăng trưởng",
+      "Cả hai phương án đều lỗ nặng như nhau vì chi phí mua 1 user trên 10$ luôn là đốt tiền",
+      "Phương án B rủi ro hơn nên chỉ nên áp dụng khi giá mua mỗi user giảm xuống bằng Phương án A"
+    ],
+    "answer_index": 0,
+    "explanation": "Phương án A thu về 5$ + 10$ = 15$ trên 100$ chi tiêu (ROAS = 15%, lỗ 85$). Phương án B thu về 2 × 50$ = 100$ trên 100$ chi tiêu (ROAS = 100%, hòa vốn). Chi phí mua khách cao cấp đắt hơn nhiều lần nhưng mang lại ROAS thực tế lớn hơn hẳn."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Khi chạy thử nghiệm song song chiến dịch Smart+ IAA (Highest Value) ở cả US/EU và các nước đang phát triển, dấu hiệu vận hành nào phản ánh đúng bản chất của chiến lược đấu thầu theo giá trị cao nhất?",
+    "options": [
+      "Chiến dịch tiêu ngân sách cực chậm nhưng luôn duy trì giá CPI thấp ngang ngửa mức Tier 3",
+      "Chiến dịch chỉ chạy tốt với quảng cáo ảnh tĩnh và tự động giảm tốc khi tải lên video dọc",
+      "Chiến dịch tiêu ngân sách tốt để dễ mở rộng quy mô, nhưng trần hiệu suất lệch mạnh theo quốc gia",
+      "Chiến dịch tự động cân bằng ROAS D0 bằng nhau tuyệt đối giữa US, EU và các nước đang phát triển"
+    ],
+    "answer_index": 2,
+    "explanation": "Đấu thầu Highest Value trên Meta/TikTok (Smart+ IAA) có ưu điểm tiêu hao ngân sách tốt hỗ trợ scale, nhưng trần hiệu suất chênh lệch lớn giữa các quốc gia (US/EU vượt trội rõ rệt). Phương án nói ROAS D0 cân bằng bằng nhau giữa mọi nước trái với dữ liệu thực tế."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch nhắm Cá Voi chạy đúng giá thầu ROAS tại US và đạt CTR rất cao nhờ hook mô phỏng tính năng miễn phí vui mắt, nhưng khi mở app đến màn paywall 50$/năm thì tỷ lệ thanh toán gần như bằng 0. Sai lệch nằm ở khâu nào?",
+    "options": [
+      "Mức giá 50$/năm quá rẻ khiến nhóm khách hàng doanh nhân Mỹ nghi ngờ chất lượng ứng dụng",
+      "Google/Meta đã tự động khóa tệp Cá Voi vì thấy tỷ lệ nhấp chuột CTR của video quá cao",
+      "Thuật toán Value-based Bidding chỉ hỗ trợ ứng dụng giải trí miễn phí mà không hợp app trả phí",
+      "Thông điệp quảng cáo không đồng nhất với trải nghiệm trả phí trong app nên lọc sai đối tượng"
+    ],
+    "answer_index": 3,
+    "explanation": "Thuật toán có thể tìm ra vùng biển có cá lớn, nhưng việc cá có cắn mồi và trả tiền hay không phụ thuộc vào độ khớp giữa thông điệp quảng cáo và giá trị thực tế trong app. Hook miễn phí vui mắt hút tệp sai kỳ vọng thay vì người sẵn sàng trả 50$/năm."
+  },
+  {
+    "lesson_id": 23,
+    "difficulty": "Khó",
+    "question": "Một team UA mới chuyển đổi từ chạy CPA sang Target ROAS cho ứng dụng hybrid IAP + IAA. Để hệ thống máy học vận hành chính xác nhất khi săn tệp giá trị cao, bước kỷ luật nền tảng bắt buộc là gì?",
+    "options": [
+      "Ngừng thu thập dữ liệu sự kiện thanh toán vì Target ROAS chỉ cần số lượng lượt nhấp quảng cáo",
+      "Tối ưu theo giá trị doanh thu thay vì chi phí cài đặt, kết hợp nuôi dưỡng lịch refresh creative",
+      "Đổi mục tiêu ROAS lên xuống mỗi 24 giờ trong tuần đầu để thuật toán nhanh tìm thấy giá tối ưu",
+      "Gom chung ngân sách của mọi quốc gia Tier 1 và Tier 3 vào cùng một bộ từ khóa đấu thầu rẻ"
+    ],
+    "answer_index": 1,
+    "explanation": "Chuyển sang săn Cá Voi đòi hỏi rời bỏ tư duy CPA để tối ưu theo giá trị doanh thu (ROAS) và liên tục duy trì độ mới của creative để giữ trần ROAS khi scale. Việc đổi mục tiêu ROAS mỗi 24 giờ sẽ phá hỏng learning phase."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Đội Product đề xuất gán 80 mã sự kiện chi tiết khác nhau (mỗi cấp độ, mỗi gói nạp 1$–2$–5$... riêng lẻ) vào hệ thống Conversion Value của Apple SKAdNetwork. Phản biện kỹ thuật chính xác nhất từ UA Marketer là gì?",
+    "options": [
+      "SKAN dùng dải 6 bit nên chỉ có tối đa 64 giá trị (0–63), buộc phải nén và ưu tiên tín hiệu sớm",
+      "SKAN cho phép 128 giá trị nhưng Apple chỉ mở đủ nếu app chạy ngân sách trên 50.000$/ngày",
+      "SKAN chỉ hỗ trợ đo đúng 1 sự kiện duy nhất là lượt cài đặt nên 79 mã còn lại sẽ bị xóa sạch",
+      "Số lượng mã không bị giới hạn nhưng gán trên 64 sự kiện sẽ làm tăng độ trễ dữ liệu lên 30 ngày"
+    ],
+    "answer_index": 0,
+    "explanation": "SKAN nén dữ liệu hành vi sau cài đặt vào một dải 6 bit nhị phân duy nhất (2^6 = 64 giá trị, đánh số từ 0 đến 63). Do đó không thể gán 80 sự kiện độc lập; cần phối hợp Data/MMP gom nhóm và chọn những hành vi tín hiệu mạnh nhất trong 24 giờ đầu."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Chiến dịch iOS vừa chạy được 18 giờ, chi hết 1.200$. Trên dashboard MMP chưa ghi nhận bất kỳ lượt mua hàng nào dù trên Android cùng creative đã có đơn từ giờ thứ 2. Quyết định vận hành nào đúng kỷ luật SKAN?",
+    "options": [
+      "Tắt ngay chiến dịch iOS để tránh mất trắng thêm ngân sách vì tệp iOS không tương thích video",
+      "Chuyển ngay toàn bộ chiến dịch iOS sang tối ưu lượt cài giá rẻ để kích thích hệ thống nhả số",
+      "Giữ bình tĩnh chờ đủ cửa sổ trễ postback 24–72 giờ sau hành động cuối trước khi kết luận",
+      "Nhân bản chiến dịch thành 5 bản giống hệt nhau để ép Apple gửi gói dữ liệu nhanh hơn bình thường"
+    ],
+    "answer_index": 2,
+    "explanation": "Do cơ chế đếm lùi tĩnh của SKAN, gói postback chỉ gửi về MMP sau 24 đến 72 giờ kể từ khi hành động cuối cùng kết thúc. Tắt nóng ở giờ thứ 18 là mắc bẫy đọc bức tranh quá khứ chưa hoàn chỉnh; nhân bản chiến dịch cũng không rút ngắn được độ trễ của Apple."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Sau 3 ngày, SKAN trả về báo cáo cho Chiến dịch A gồm 5 nhóm quảng cáo, chạy ở 3 quốc gia và nhiều độ tuổi: tổng cộng 50 lượt tải và 5 lượt mua hàng. Vì sao bạn không thể biết chính xác nhóm nào tạo ra 5 lượt mua đó?",
+    "options": [
+      "Do tài khoản quảng cáo chưa nâng cấp lên gói doanh nghiệp để mở khóa bộ lọc chi tiết tuổi",
+      "Do mã định danh IDFA bị ẩn nên SKAN chỉ trả dữ liệu tổng hợp ở cấp độ chiến dịch (Campaign)",
+      "Do MMP chỉ hỗ trợ chia nhỏ theo độ tuổi và quốc gia nếu chiến dịch đạt tối thiểu 500 lượt tải",
+      "Do Apple tự động xóa sạch thông tin nhóm quảng cáo nếu tỷ lệ chuyển đổi mua hàng dưới mức 20%"
+    ],
+    "answer_index": 1,
+    "explanation": "Khi hơn 70% người dùng iOS từ chối theo dõi qua ATT, IDFA bị ẩn khiến SKAN cắt bỏ hành trình cá nhân hóa và chỉ trả báo cáo tổng hợp ở cấp Campaign. Vì thế mọi nỗ lực target vi mô hay đọc sâu cấp Ad Set/tuổi/quốc gia đều không khả thi."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Khi thiết kế sơ đồ Conversion Value Mapping (64 giá trị) cho một game di động trên iOS, cặp sự kiện nào nên được ưu tiên mã hóa hơn cả để giúp thuật toán học nhanh chân dung người có tiềm năng nạp tiền?",
+    "options": [
+      "Đạt cấp độ 50 sau 2 tuần và hoàn thành chuỗi nhiệm vụ điểm danh liên tục trong 14 ngày đầu",
+      "Chia sẻ link app cho 10 người bạn và đổi ảnh đại diện nhân vật chính 5 lần trong tháng đầu",
+      "Mở trang điều khoản bảo mật và điều chỉnh lại âm lượng nhạc nền ở phần cài đặt trò chơi",
+      "Hoàn thành màn chơi đầu trong 5 phút và nhấp vào cửa hàng vật phẩm 3 lần trong 24 giờ đầu"
+    ],
+    "answer_index": 3,
+    "explanation": "Vì cửa sổ đo lường SKAN ngắn và chỉ có 64 ô, phải ưu tiên các hành vi tín hiệu sớm trong 24 giờ đầu có tương quan cao với khả năng nạp tiền (xong màn 1 nhanh, vào shop 3 lần). Cấp độ 50 mất nhiều ngày nên vượt quá cửa sổ đo sớm của SKAN."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Một UA Manager mang nguyên quy trình tối ưu theo giờ của Android (thấy ROAS tụt trưa là hạ bid, thấy tăng chiều là nâng ngân sách) áp thẳng sang iOS sau iOS 14. Hệ quả tất yếu nào sẽ xảy ra?",
+    "options": [
+      "Ra quyết định sai trên dữ liệu quá khứ bị trễ 24–72h, gây dao động mạnh và làm hỏng đà tối ưu",
+      "Giúp tăng tốc độ gửi postback từ Apple về MMP nhờ tần suất cập nhật chiến dịch liên tục hơn",
+      "Nâng tỷ lệ đồng ý cho phép theo dõi ATT của người dùng Apple vượt lên trên ngưỡng 70% tự nhiên",
+      "Chiến dịch iOS sẽ ổn định giống Android vì thuật toán nền tảng tự bù trừ phần dữ liệu bị trễ"
+    ],
+    "answer_index": 0,
+    "explanation": "Android cung cấp tín hiệu ROAS gần như real-time, còn iOS qua SKAN bị trễ 24–72 giờ và hơn 70% user từ chối ATT. Điều chỉnh ngân sách/bid nóng theo giờ trên iOS nghĩa là liên tục phản ứng với số liệu quá khứ, làm lệch hoàn toàn quá trình ổn định của chiến dịch."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Để đánh giá chính xác hiệu quả của 3 concept video hoàn toàn khác nhau (văn phòng doanh nhân, sinh viên ôn thi, freelancer làm việc tự do) trên nền tảng iOS, cách tổ chức cấu trúc campaign tối ưu nhất là gì?",
+    "options": [
+      "Gom cả 3 concept vào 1 chiến dịch lớn rồi xem báo cáo SKAN theo từng dòng thiết bị để tách",
+      "Đưa cả 3 concept vào cùng 1 nhóm quảng cáo để thuật toán tự phân loại dựa trên IDFA người dùng",
+      "Tách riêng từng chiến dịch theo mỗi concept creative để đọc rõ số liệu cấp Campaign của SKAN",
+      "Chạy toàn bộ bằng ảnh tĩnh cùng 1 chiến dịch vì SKAN không hỗ trợ phân tách theo định dạng video"
+    ],
+    "answer_index": 2,
+    "explanation": "Vì SKAN chỉ trả số liệu ở cấp Campaign và IDFA đã bị ẩn, tách campaign iOS rõ ràng theo từng concept sáng tạo là cách duy nhất để đọc được concept nào mang lại chuyển đổi tốt nhất. Gom chung sẽ khiến kết quả bị hòa lẫn không thể phân tích."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Trên iOS khi thuật toán thiếu dữ liệu cá nhân, UA Marketer muốn nhắm trúng tệp doanh nhân thu nhập cao thay vì học sinh/sinh viên. Hướng viết visual brief cho 3 giây đầu nào phát huy đúng vai trò \"phễu lọc\"?",
+    "options": [
+      "Dùng màu nền trung tính và chữ \"Ứng dụng đa năng cho mọi người\" để tiếp cận tối đa lượt xem",
+      "Chạy hiệu ứng logo xoay 3D thật bắt mắt để tăng độ nhận diện thương hiệu trước khi vào nội dung",
+      "Chèn thật nhiều biểu tượng cảm xúc vui nhộn để thuật toán Apple tự nhận biết tệp cao cấp hơn",
+      "Đặt hình ảnh người mặc vest trong bối cảnh văn phòng ngay 0–3s để tự sàng lọc đúng khách hàng"
+    ],
+    "answer_index": 3,
+    "explanation": "Khi target thủ công và ML đều bị mù trên iOS, nội dung hình ảnh 3 giây đầu trở thành audience signal mạnh nhất. Đưa thẳng bối cảnh văn phòng/người mặc vest ngay 0–3s giúp lọc tự nhiên nhóm doanh nhân; thông điệp \"cho mọi người\" lại làm loãng tệp."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Hệ thống dữ liệu nội bộ sử dụng mô hình Predictive LTV để dự báo Predicted ROAS D30 từ tín hiệu SKAN 24h đầu. Khi quyết định tăng hay giảm ngân sách iOS, nhận định nào chuẩn xác nhất?",
+    "options": [
+      "Cần xem con số là dự phóng đối chiếu lịch sử để đọc xu hướng vĩ mô, không phải số tuyệt đối",
+      "Phải tạm dừng mọi quyết định ngân sách trong đúng 30 ngày cho đến khi nhận đủ hóa đơn thực tế",
+      "Con số Predicted ROAS luôn chính xác 100% như dữ liệu Android real-time nên có thể scale tự do",
+      "Chỉ nên dùng dữ liệu Predictive LTV cho mảng bán hàng vật lý, không phù hợp với app di động"
+    ],
+    "answer_index": 0,
+    "explanation": "Chờ 30 ngày là bất khả thi khi scale iOS, nên AI phải dựa vào tín hiệu 24h đầu đối chiếu lịch sử để dự phóng ROAS D30. Tuy nhiên UA Marketer phải hiểu đây là con số dự đoán tương đối để đọc xu hướng vĩ mô, không phải con số tuyệt đối chính xác 100% như báo cáo real-time."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Thấy SKAN quá phức tạp và thiếu dữ liệu, một team quyết định từ bỏ hoàn toàn chiến dịch tối ưu chuyển đổi sâu trên iOS để chỉ chạy tối đa lượt tải bề mặt. Tác động chiến lược lớn nhất của quyết định này là gì?",
+    "options": [
+      "Giúp tăng gấp đôi lợi nhuận ròng nhờ cắt giảm toàn bộ chi phí xây dựng mô hình dự đoán LTV",
+      "Không gây hại nhiều vì doanh thu người dùng Android luôn cao vượt trội so với người dùng iOS",
+      "Bỏ lỡ miếng bánh lợi nhuận lớn nhất vì người dùng iOS vốn là tệp sẵn sàng chi trả cao nhất",
+      "Khiến Apple tự động mở lại mã IDFA như một phần thưởng cho các chiến dịch tối ưu lượt tải"
+    ],
+    "answer_index": 2,
+    "explanation": "Dù dữ liệu iOS khó đo hơn nhiều, user iOS lại là nhóm khách hàng sẵn sàng chi trả cao nhất trong ngành app; từ bỏ chuyển đổi sâu đồng nghĩa bỏ qua nguồn lợi nhuận cốt lõi nhất. Chạy lượt tải bề mặt không thể mở khóa lại IDFA hay tối ưu được doanh thu."
+  },
+  {
+    "lesson_id": 24,
+    "difficulty": "Khó",
+    "question": "Khi triển khai vận hành iOS quy mô lớn trong trạng thái SKAN hạn chế dữ liệu, yếu tố tổ chức nào quyết định năng lực sinh tồn vượt trội hơn các đội ngũ làm ăn xổi?",
+    "options": [
+      "Thuê thêm nhiều cộng tác viên chỉnh tay nhóm quảng cáo theo tuổi và giới tính mỗi buổi tối",
+      "Phối hợp chặt chẽ giữa UA, Product và Data để map CV, dự đoán LTV và làm mới biến thể creative",
+      "Ngừng kết nối MMP bên thứ ba để giảm thời gian xử lý dữ liệu và tránh bị Apple kiểm tra sâu",
+      "Chuyển toàn bộ ngân sách sáng tạo sang 1 video duy nhất chạy bền bỉ suốt cả năm không đổi mới"
+    ],
+    "answer_index": 1,
+    "explanation": "iOS thời kỳ SKAN là bài toán liên phòng ban đòi hỏi UA, Product và Data gắn kết chặt chẽ (thiết kế 64 giá trị CV, mô hình Predictive LTV, tách campaign theo concept và sản xuất biến thể creative liên tục). Chỉnh tay target tuổi/giới tính không còn tác dụng khi mất IDFA."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Sáng thứ Hai, báo cáo của một ad network mới chi 5.000$ cho thấy 50.000 lượt tải tại Mỹ (CPI = 0,10$), CTR rất cao. Nhưng trên MMP, First Open chỉ đạt 5%, Retention D1 = 0% và không có lượt xem ads hay thanh toán nào. Kết luận đúng nhất là gì?",
+    "options": [
+      "Chiến dịch thắng lớn về thu hút nhưng lỗi nằm hoàn toàn ở giao diện onboarding của ứng dụng",
+      "Kênh mới có chất lượng tốt ở khâu video nhưng cần thêm 14 ngày nữa để người dùng quay lại",
+      "Chi phí CPI quá rẻ khiến thuật toán của mạng quảng cáo tạm thời ẩn dữ liệu thanh toán thực",
+      "Đây là dấu hiệu rõ ràng của Mobile Fraud: đốt sạch 5.000$ để mua lượng người dùng không tồn tại"
+    ],
+    "answer_index": 3,
+    "explanation": "CPI 0,10$ tại Mỹ kèm First Open 5%, D1 = 0% và không phát sinh bất kỳ hành động/doanh thu nào là kịch bản kinh điển của Mobile Fraud (bot ảo), không phải lỗi onboarding hay độ trễ thống kê. Nếu đổ thêm ngân sách chỉ khiến mất tiền và đầu độc máy học."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Khi kiểm tra biểu đồ CTIT trên MMP của hai nguồn traffic nghi ngờ: Nguồn A có cột đột biến chiếm 35% lượt tải ở mốc dưới 10 giây; Nguồn B trải thành đường thẳng nằm ngang đều đặn suốt từ 1 giờ đến 24 giờ sau click. Chẩn đoán cặp nguồn nào đúng?",
+    "options": [
+      "Nguồn A là hành vi tải wifi siêu nhanh bình thường, Nguồn B nghi ngờ do lỗi Device Farms",
+      "Nguồn A nghi Click Injection, Nguồn B nghi Click Spamming do click giả rải chờ tải tự nhiên",
+      "Nguồn A nghi SDK Spoofing qua botnet, Nguồn B là phân phối chuông chuẩn của người dùng thật",
+      "Cả Nguồn A và Nguồn B đều là Click Spamming nhưng khác nhau về độ trễ mạng viễn thông Mỹ"
+    ],
+    "answer_index": 1,
+    "explanation": "Người thật tuân theo phân phối chuông ở mốc 1–5 phút. Đột biến dưới 10 giây (không người nào click, tải 50MB và mở app kịp) là dấu hiệu của Click Injection; còn đường thẳng phẳng 1–24 giờ là Click Spamming rải click diện rộng để cướp công Organic."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Báo cáo hai nguồn khác nhau cho thấy: Nguồn X có 100 click nhưng mang về 98 lượt tải (CVR = 98%); Nguồn Y có đường cong Retention rơi thẳng đứng như vách đá từ Ngày 0 (100%) xuống Ngày 1 (0,5%) dù dùng thiết bị thật. Cặp nghi vấn chính xác là gì?",
+    "options": [
+      "Nguồn X là creative xuất sắc hiếm có, Nguồn Y là dấu hiệu người dùng bị chán app ở màn đầu",
+      "Nguồn X nghi Click Spamming rải lưới, Nguồn Y nghi Click Injection lợi dụng Broadcast Receiver",
+      "Nguồn X nghi Click Injection (chỉ bắn click khi tải xong), Nguồn Y nghi Device Farms cài–gỡ liên tục",
+      "Cả Nguồn X và Nguồn Y đều do SDK Spoofing tạo dữ liệu ảo trực tiếp vào máy chủ của MMP"
+    ],
+    "answer_index": 2,
+    "explanation": "CVR 98% là phi lý vì người thật luôn rơi rụng ở bước mở Store, điển hình cho Click Injection. Retention rơi thẳng đứng D0 100% -> D1 0–1% là đặc trưng Device Farms vì máy thật sau khi mở ghi nhận install sẽ bị xóa trắng, đổi Device ID/IP để lặp vòng gian lận."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Trên hệ điều hành Android, kỹ thuật Click Injection tận dụng cơ chế cụ thể nào để đánh bại cả các chiến dịch Google hoặc Meta chân chính dưới luật Last-click attribution?",
+    "options": [
+      "Mã độc trong app rác lắng nghe Broadcast Receiver, bắn click giả lúc app vừa tải xong 100%",
+      "Hệ thống server tự động dò mật khẩu tài khoản Google Ads để đổi thẳng đường dẫn chuyển hướng",
+      "Nhân công thuê ngoài dùng hàng trăm máy thật mở VPN sang Mỹ rồi tải app và gỡ cài đặt liên tục",
+      "Kẻ gian dịch ngược mã nguồn SDK đo lường rồi gửi gói tin thanh toán giả trực tiếp vào MMP"
+    ],
+    "answer_index": 0,
+    "explanation": "Click Injection lợi dụng Broadcast Receiver trên Android: ngay khi app tải xong 100% nhưng chưa mở, mã độc ẩn trong app rác sẽ bắn một click giả để chiếm vị trí nhấp chuột cuối cùng (Last-click). Phương án VPN/máy thật là Device Farms; dịch ngược SDK là SDK Spoofing."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Tình huống nào mô tả đúng nhất cơ chế thiệt hại tài chính mà Click Spamming (Click Flooding) gây ra cho một ứng dụng đã có lượng tìm kiếm tự nhiên (ASO) ổn định?",
+    "options": [
+      "Làm sập máy chủ ứng dụng vì hàng ngàn điện thoại thật đồng loạt đăng nhập ở cùng một khung giờ",
+      "Khiến người dùng bị khóa tài khoản Google Play do nhấp nhầm quá nhiều banner đè nút thao tác",
+      "Ghi nhận sai giao dịch mua gói năm giả làm công ty phải nộp thêm thuế cho bên cổng thanh toán",
+      "Phát click ngầm hàng loạt để cướp công lượt tải Organic, khiến bạn trả tiền cho user miễn phí"
+    ],
+    "answer_index": 3,
+    "explanation": "Click Spamming nhúng mã độc vào app tiện ích rác (đèn pin, la bàn...) để rải hàng triệu click ngầm (cookie stuffing / device ID matching). Vài ngày sau khi user tự tìm tải app qua ASO, MMP gán nhầm cho nguồn gian lận khiến bạn trả tiền oan cho lượt tải Organic."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Bảng điều khiển quảng cáo và MMP đều xanh mượt với hàng trăm lượt hoàn thành màn chơi, xem ads và thậm chí giao dịch nạp tiền lớn cho ROAS khổng lồ. Tuy nhiên khi đối soát tài khoản ngân hàng thực tế lại bằng 0 đồng. Hình thức nào khớp nhất?",
+    "options": [
+      "Click Injection lợi dụng thời điểm ngay trước khi mở app để cướp công quảng cáo Facebook",
+      "SDK Spoofing / Botnet dịch ngược mã SDK rồi bắn thẳng gói sự kiện và doanh thu giả vào MMP",
+      "Click Spamming rải click diện rộng từ các ứng dụng đèn pin để chiếm công lượng tải tự nhiên",
+      "Device Farms thuê nhân công bấm tải thủ công vì công nhân thật không bao giờ tạo sự kiện sâu"
+    ],
+    "answer_index": 1,
+    "explanation": "SDK Spoofing (Botnet) là trùm cuối: bẻ khóa SDK bằng Reverse Engineering và bắn thẳng gói tin giả mạo cả lượt tải lẫn sự kiện sâu/mua hàng lên máy chủ MMP, nên báo cáo rất đẹp nhưng tài khoản ngân hàng không nhận được đồng nào."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Khi kiểm tra dữ liệu không gian – thời gian của một chiến dịch nhắm nhân viên văn phòng tại Mỹ, bạn thấy lượt tải tăng vọt lúc 3:00 sáng giờ New York và tập trung ở các dải Data Center IP. Dấu hiệu này nói lên điều gì?",
+    "options": [
+      "Các hệ thống giả lập hoặc bot gian lận quên chỉnh múi giờ và dùng IP trung tâm dữ liệu thay mạng",
+      "Nhân viên văn phòng Mỹ có thói quen lướt quảng cáo tập trung vào khung giờ khuya để giảm căng thẳng",
+      "Các nhà mạng viễn thông Mỹ thường chuyển đổi lưu lượng 4G sang Data Center IP vào mỗi buổi sáng",
+      "Nền tảng quảng cáo đang thử nghiệm tính năng mở rộng tệp sang thị trường châu Á ngoài dự kiến"
+    ],
+    "answer_index": 0,
+    "explanation": "Traffic người thật đến từ IP nhà mạng viễn thông và khớp nhịp sinh hoạt giờ New York; đỉnh tải 3h sáng từ Data Center IP là chỉ báo rõ ràng của hệ thống giả lập/bot chưa điều chỉnh múi giờ và IP."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Khi chạy qua các Ad Network trung gian phân phối trên hàng nghìn ứng dụng con (sub-publishers), quy tắc tự động Tầng 2 (Blacklisting & Site ID Blocking) nào giúp chặn rò rỉ ngân sách hiệu quả nhất?",
+    "options": [
+      "Tăng gấp đôi ngân sách cho những Site ID có tỷ lệ nhấp CTR cao nhất bất chấp hành vi trong app",
+      "Chỉ kiểm tra thủ công địa chỉ IP vào cuối mỗi tháng rồi mới gửi danh sách tắt toàn bộ mạng",
+      "Thiết lập luật tự động chặn Site ID nếu tiêu quá ngưỡng (VD: 20$) mà không có hành động trong app",
+      "Loại bỏ hoàn toàn thông số Site ID khỏi báo cáo nhằm giúp bảng điều khiển gọn nhẹ và dễ đọc hơn"
+    ],
+    "answer_index": 2,
+    "explanation": "Chặn theo Site ID giúp vô hiệu hóa ngay tại nguồn các sub-publisher rác; đặt luật tự động (VD: tiêu quá 20$ không có sự kiện trong app thì ngừng phân phối) giúp làm sạch dữ liệu máy học nhanh hơn hẳn kiểm tra thủ công cuối tháng."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Vai trò bảo vệ quan trọng nhất của các gói khiên chắn MMP Fraud Shield (như Protect360 của AppsFlyer hay Fraud Prevention Suite của Adjust) đối với thuật toán Google/Meta là gì?",
+    "options": [
+      "Tự động tạo lại toàn bộ video quảng cáo bị người dùng báo cáo là nhàm chán hoặc lặp lại",
+      "Từ chối ghi nhận lượt tải rác ngay khi phát hiện, chặn không gửi Postback giả sang Google/Meta",
+      "Ghi nhận mọi lượt tải vào báo cáo trước nhưng đổi tên kênh thành Organic để dễ so sánh chi phí",
+      "Tự động trừ tiền trực tiếp trong tài khoản ngân hàng của mạng quảng cáo gian lận mỗi cuối tuần"
+    ],
+    "answer_index": 1,
+    "explanation": "Khi MMP từ chối (Reject) lượt tải rác dựa trên IP đám mây, CTIT và dấu hiệu can thiệp thiết bị, nó đồng thời không bắn Postback thành công về Google/Meta — giúp bảo vệ AI khỏi bị đầu độc đi săn bot."
+  },
+  {
+    "lesson_id": 25,
+    "difficulty": "Khó",
+    "question": "Khi phát hiện hàng rào phòng thủ đã bị xuyên thủng và bạn đã mất tiền thật cho một ad network đáng ngờ, thứ tự xử lý chuẩn của Quy trình hoàn tiền (Refund Protocol) gồm 3 bước nào?",
+    "options": [
+      "Giữ nguyên chiến dịch chạy thêm 1 tuần, đổi video quảng cáo mới rồi mới mở ticket hỏi lý do",
+      "Xóa ngay tài khoản MMP hiện tại, chuyển sang nhà đo lường mới rồi chờ hoàn tiền tự động về",
+      "Gửi thư phàn nàn chung chung không kèm số liệu trước khi quyết định có tạm dừng chiến dịch không",
+      "Tạm dừng ngay chiến dịch, export dữ liệu thô MMP bất thường và gửi bằng chứng đối soát đòi hoàn tiền"
+    ],
+    "answer_index": 3,
+    "explanation": "Phải hành động ngay để cầm máu: (1) tạm dừng chiến dịch bảo toàn ngân sách, (2) export raw data từ MMP (device ID, thời gian click/install, bất thường CTIT), (3) gửi bằng chứng rõ ràng cho Account Manager để đối soát và đòi hoàn tiền."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "App A nhận 10.000 lượt tải trong 2 ngày (Install Velocity = 5.000/ngày), còn App B nhận 10.000 lượt tải trong 30 ngày (~333/ngày). Tuy nhiên sau tuần đầu, App A gặp lỗi crash cao và nhiều người gỡ ngay sau khi tải. Thuật toán Store sẽ đánh giá ra sao?",
+    "options": [
+      "App A vẫn giữ vững hạng top 1 mãi mãi vì tổng số lượt tải tích lũy ngang bằng với App B",
+      "Vận tốc tải giúp App A bứt phá ban đầu, nhưng Retention kém và Crash Rate sẽ đánh tụt hạng mạnh",
+      "App B bị ẩn khỏi kết quả tìm kiếm ngay lập tức vì không thể đạt tối thiểu 5.000 tải mỗi ngày",
+      "Hai ứng dụng nhận thứ hạng hoàn toàn bằng nhau do tổng lượng tải 10.000 người dùng giống hệt"
+    ],
+    "answer_index": 1,
+    "explanation": "Install Velocity cao tạo lợi thế ban đầu cực lớn, nhưng thuật toán hộp đen còn chấm sát Retention và Crash Rate — ứng dụng hay văng hoặc bị gỡ ngay sẽ bị trừng phạt tụt hạng hoặc ẩn khỏi tìm kiếm bất chấp vận tốc tải hay bộ từ khóa."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Một app giải toán mới ra mắt đang chọn từ khóa hạt giống cho tiêu đề: từ khóa \"math\" có Volume 60 và Difficulty 48; từ khóa \"math word problem solver\" có Volume 29 và Difficulty thấp. Chiến lược chọn từ khóa khôn ngoan nhất là gì?",
+    "options": [
+      "Ưu tiên từ khóa đuôi dài \"math word problem solver\" để đứng top, gom uy tín rồi leo lên từ khó",
+      "Dồn toàn bộ trọng số tiêu đề cho từ khóa \"math\" vì Volume 60 luôn mang lại gấp đôi lượt cài đặt",
+      "Ghép ngẫu nhiên 10 từ khóa Volume cao nhất vào tiêu đề bất chấp độ khó và tính mạch lạc câu chữ",
+      "Bỏ qua cả hai từ khóa tiếng Anh trên để chỉ tối ưu bằng những từ khóa không có lượt tìm kiếm"
+    ],
+    "answer_index": 0,
+    "explanation": "Chiến lược lấy nông thôn bao vây thành thị trong ASO: app mới không thể đọ sức ngay với gã khổng lồ ở từ khóa ngắn Volume cao/Difficulty gắt (math). Đánh cụm từ đuôi dài cụ thể ít cạnh tranh giúp lên top 1, chuyển đổi cao và lan tỏa uy tín dần lên từ khó."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Ứng dụng đang có thứ hạng tốt nhờ từ khóa A trên Google Play. Sau một bản cập nhật mới, lượt tải vẫn đều nhưng lượng người gỡ cài đặt ngay sau khi mở tăng vọt và ứng dụng hay bị văng (giật lag). Điều gì sẽ xảy ra với thứ hạng ASO?",
+    "options": [
+      "Google chỉ hạ thứ hạng nếu số lượng người tải giảm đi, còn lỗi văng app không ảnh hưởng ASO",
+      "Thứ hạng từ khóa A tự động tăng lên vì thuật toán thấy ứng dụng có nhiều lượt tải mới mỗi ngày",
+      "Google sẽ tụt hạng ứng dụng khỏi từ khóa A và có thể ẩn khỏi kết quả tìm kiếm vì lỗi kỹ thuật",
+      "Ảnh hưởng chỉ xảy ra khi người dùng đồng loạt gửi email khiếu nại trực tiếp tới trụ sở Google"
+    ],
+    "answer_index": 2,
+    "explanation": "Retention kém theo từ khóa cụ thể khiến Google đánh giá app không khớp nhu cầu của từ khóa A và tụt hạng không thương tiếc; thêm Crash Rate cao sẽ bị thuật toán ẩn khỏi kết quả tìm kiếm bất chấp bộ metadata đẹp đến đâu."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Trong quy trình 4 bước xây dựng bộ từ khóa chuẩn chuyên nghiệp, vì sao bạn phải mổ xẻ đối thủ dẫn đầu (như CamScanner hay Genius Scan) trên AppTweak/SensorTower thay vì chỉ liệt kê từ khóa tính năng nội bộ?",
+    "options": [
+      "Vì công cụ thị trường bắt buộc phải sao chép y nguyên toàn bộ tiêu đề của ứng dụng top 1 mới chạy",
+      "Vì đối thủ luôn chỉ dùng một từ khóa chính duy nhất nên rất dễ đoán ra toàn bộ ngân sách Ads",
+      "Vì việc kiểm tra đối thủ giúp tự động giảm dung lượng file cài đặt APK/AAB xuống mức thấp nhất",
+      "Để tìm ra các từ khóa mở rộng (như sign pdf, ocr, picture to text) và lỗ hổng mà họ đang bỏ sót"
+    ],
+    "answer_index": 3,
+    "explanation": "Phân tích đối thủ top 1 giúp mở rộng ra hệ sinh thái từ khóa liên quan (không chỉ \"scan\" mà còn \"sign pdf\", \"ocr\", \"picture to text\") và phát hiện khoảng trống chưa được khai thác để cơ cấu theo tính năng, Volume và quốc gia (VD: Mỹ vs Bồ Đào Nha)."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Khi gõ từ khóa chính cho app dọn rác điện thoại, bạn thấy 9/10 đối thủ trên trang kết quả đều dùng icon màu xanh dương. Quyết định thiết kế App Icon nào tối ưu nhất cho tỷ lệ chuyển đổi (CRO)?",
+    "options": [
+      "Thiết kế biểu tượng rõ nghĩa (cây chổi/tia chớp) nhưng đổi sang màu cam hoặc đỏ để tạo tương phản",
+      "Giữ nguyên màu xanh dương quen thuộc như đối thủ để người dùng cảm thấy giống các app uy tín cũ",
+      "Vẽ biểu tượng trừu tượng thật nghệ thuật bằng màu đỏ để tạo cảm giác khác biệt hoàn toàn với họ",
+      "Chỉ đặt duy nhất chữ cái đầu tên thương hiệu màu trắng trên nền đen cho tối giản và sang trọng"
+    ],
+    "answer_index": 0,
+    "explanation": "Icon cần đồng thời đạt hai tiêu chí: rõ chức năng cốt lõi (cây chổi/tia chớp cho app dọn rác) và nổi bật tương phản giữa bầy đàn (màu cam/đỏ khi 9/10 đối thủ đều xanh dương). Biểu tượng quá phá cách/trừu tượng làm user không hiểu app làm gì nên tụt CVR."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Trên Google Play, đâu là cách kết hợp Title và Short Description (80 ký tự) chuẩn mực nhất cho một ứng dụng giải bài tập toán bằng AI?",
+    "options": [
+      "Title nhồi dày đặc 10 từ khóa không có tên thương hiệu; Short Description dùng để gửi lời chào",
+      "Title chỉ để mỗi tên thương hiệu sáng tạo; Short Description liệt kê phiên bản hệ điều hành hỗ trợ",
+      "Title chỉ ghi tên công ty mẹ sản xuất app; Short Description dán đường dẫn mạng xã hội chính thức",
+      "Title ghép Brand + từ khóa chính; Short Description đưa ngay lời hứa giá trị ngắn gọn trong 1 giây"
+    ],
+    "answer_index": 3,
+    "explanation": "Title có trọng số thuật toán cao nhất nên chuẩn mực phải là Tên thương hiệu + Từ khóa chức năng chính (VD: \"Easy Math: AI Homework Helper\"). Short Description 80 ký tự trên Google Play phải nêu ngay lời hứa giá trị lớn nhất thay vì chào hỏi hay thông tin thừa."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Một app chạy tốt ở Mỹ nhưng khi mang sang Indonesia lại bị mất 35% lượt cài đặt dù đã bỏ tiền mua traffic đều. Đồng thời, thiết kế sặc sỡ của Nhật Bản cũng thất bại tại Châu Âu. Nguyên nhân gốc rễ nào khớp nhất?",
+    "options": [
+      "Lỗi thiếu bản địa hóa ngôn ngữ và văn hóa thị giác (không khớp người mẫu, phong cách từng vùng)",
+      "Thị trường Indonesia và Châu Âu đều từ chối mọi ứng dụng có nguồn gốc phát triển từ thị trường Mỹ",
+      "Ứng dụng chưa chạy đủ số lượng từ khóa đuôi dài trên công cụ Google Dịch khi triển khai ra ngoài",
+      "Tỷ lệ giữ chân D1 ở Indonesia và Châu Âu luôn thấp hơn Mỹ 35% bất kể thiết kế giao diện ra sao"
+    ],
+    "answer_index": 0,
+    "explanation": "Bản địa hóa văn hóa khác xa dịch máy: để mô tả tiếng Anh ở Indonesia có thể làm mất 30–40% lượt cài đặt, và mang phong cách sặc sỡ Nhật Bản sang Châu Âu chuộng tối giản (hoặc sai nét đặc trưng người mẫu Trung Đông) làm sụp đổ chuyển đổi Store."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Một app công cụ chạy chiến dịch tại Ấn Độ, Brazil và Châu Phi có CTR quảng cáo cao, trang Store đã bản địa hóa chuẩn xác, nhưng tỷ lệ hoàn tất cài đặt lại thấp bất ngờ vì nhiều người hủy tải giữa chừng. Yếu tố kỹ thuật bị bỏ quên là gì?",
+    "options": [
+      "Tiêu đề ứng dụng quá ngắn nên không tạo được sự tin tưởng cho người dùng tại thị trường Tier 3",
+      "Dung lượng file cài đặt (APK/AAB) quá nặng (VD: 200MB) trong bối cảnh mạng yếu và cước 3G/4G đắt",
+      "Video Preview trên cửa hàng dài 20 giây thay vì kéo dài đủ 60 giây để thuyết phục người xem tải",
+      "Màu sắc của các nút thao tác trên ảnh screenshot chưa sử dụng đủ hiệu ứng đồ họa 3D phức tạp"
+    ],
+    "answer_index": 1,
+    "explanation": "Tại Tier 3 (Ấn Độ, Brazil, Châu Phi), mạng không ổn định và dữ liệu 3G/4G đắt đỏ khiến App Size là rào cản thầm lặng cực lớn — một app tiện ích nặng 200MB dễ bị hủy tải giữa chừng. Cần phối hợp dev nén ảnh, tối ưu code để giữ APK/AAB gọn nhẹ nhất."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Chiến dịch Paid UA mua 100 cú click đổ về trang Store với tổng chi phí 30$. Ban đầu chỉ có 10 người cài đặt (CVR Store = 10%). Sau khi team ASO tối ưu lại Icon và 3 ảnh Screenshot, CVR Store tăng lên 30%. CPI thực tế thay đổi thế nào?",
+    "options": [
+      "CPI thực tế tăng nhẹ do trang cửa hàng mới thu hút nhiều người dùng tò mò nhưng không có nhu cầu",
+      "CPI thực tế giảm 20% vì tỷ lệ chuyển đổi cửa hàng tăng thêm đúng 20 điểm phần trăm so với trước",
+      "CPI thực tế không đổi ở mức 3,00$/install nhưng doanh thu tự động tăng lên gấp 3 lần ngay ngày đầu",
+      "CPI thực tế giảm 3 lần, từ 3,00$/install xuống còn 1,00$/install trên cùng ngân sách 30$ ban đầu"
+    ],
+    "answer_index": 3,
+    "explanation": "Ban đầu: 30$ / 10 install = 3,00$/install. Sau tối ưu: 100 click × 30% = 30 install, nên CPI = 30$ / 30 install = 1,00$/install (giảm còn 1/3, tức giảm 3 lần). Trang Store tốt biến Paid UA hiệu quả hơn gấp bội thay vì rò rỉ như chiếc thùng thủng đáy."
+  },
+  {
+    "lesson_id": 26,
+    "difficulty": "Khó",
+    "question": "Nguồn lực đội ngũ thiết kế có hạn nhưng cần test nhanh bộ ảnh Screenshot trên 10 quốc gia. Cách vận hành quy trình Order Creative và tái chế chuẩn xác nhất theo bài học là gì?",
+    "options": [
+      "Nhắn yêu cầu chung chung qua chat rồi để designer tự chọn từ khóa và vẽ mới 10 bộ hoàn toàn riêng",
+      "Bỏ qua việc đính kèm ảnh tham khảo của đối thủ để đảm bảo 10 bộ ảnh sáng tạo không bị trùng lặp",
+      "Lên brief đủ 4 mục cho 1 bộ Master tiếng Anh chuẩn, sau đó tái chế ngôn ngữ nhanh sang 9 thị trường",
+      "Dùng ảnh chụp nguyên xi giao diện thô không phóng to nút bấm nhằm tiết kiệm thời gian cho designer"
+    ],
+    "answer_index": 2,
+    "explanation": "Một lệnh Order Screenshot chuẩn phải gồm đủ 4 mục (Mã Order/Quốc gia, Title-Hook tối đa 5 từ, Subtitle 7–8 từ, Style/Ref đối thủ). Để tối ưu nguồn lực hữu hạn, hãy làm mới 1 bộ Master tiếng Anh tách layer rồi tái chế bản địa hóa sang 9 quốc gia còn lại (có thể tận dụng AI phác ý tưởng thô)."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Trong cùng một ngày, thị trường Mỹ ghi nhận 40.000 lượt hiển thị quảng cáo và thu về 800$ IAA; thị trường B ghi nhận 100.000 lượt hiển thị và thu về 500$ IAA. So sánh chỉ số eCPM giữa hai thị trường cho kết quả nào?",
+    "options": [
+      "Thị trường B có eCPM cao hơn (20$) nhờ lượng hiển thị lớn hơn gấp 2,5 lần so với thị trường Mỹ",
+      "Hai thị trường có cùng eCPM vì tổng doanh thu kết hợp đạt mức ổn định trên 1.000$ mỗi ngày",
+      "Thị trường Mỹ có eCPM đạt 20$, cao gấp 4 lần so với mức eCPM 5$ của thị trường B trong ngày đó",
+      "Không thể tính được eCPM nếu chưa biết chính xác tỷ lệ giữ chân D1 và giá gói đăng ký năm"
+    ],
+    "answer_index": 2,
+    "explanation": "Công thức eCPM = (Doanh thu ads / Impressions) × 1.000. Mỹ: (800 / 40.000) × 1.000 = 20$. Thị trường B: (500 / 100.000) × 1.000 = 5$. Như vậy eCPM tại Mỹ cao gấp 4 lần thị trường B dù ít lượt hiển thị hơn — đây là căn cứ cốt lõi khi UA phân bổ ngân sách theo quốc gia."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Một app đạt 100.000 DAU và báo cáo tăng trưởng màu xanh, thu 12.000$/ngày từ IAA và 18.000$/ngày từ IAP, nhưng chi phí UA để duy trì lượng người dùng đó lên tới 0,45$/user/ngày. Chỉ số ARPDAU chỉ ra thực trạng gì?",
+    "options": [
+      "ARPDAU đạt 0,45$ nên dự án đang hòa vốn chính xác, chỉ cần tăng nhẹ Fill Rate để sinh lời",
+      "ARPDAU đạt 0,30$, thấp hơn chi phí duy trì 0,45$ nên càng scale lớn theo đà cũ sẽ càng lỗ",
+      "ARPDAU đạt 0,18$ vì chỉ được phép tính doanh thu từ IAP khi đánh giá sức khỏe kiếm tiền tổng",
+      "ARPDAU đạt 0,12$ nên bắt buộc phải bỏ hoàn toàn mô hình IAP để dồn toàn lực vào Banner Ads"
+    ],
+    "answer_index": 1,
+    "explanation": "ARPDAU = Tổng doanh thu trong ngày (IAA + IAP) / DAU = (12.000 + 18.000) / 100.000 = 0,30$/user/ngày. Do kiếm được 0,30$ thấp hơn mức chi 0,45$, dự án bị lỗ 0,15$/user/ngày — giỏi UA nhưng phễu Monetization yếu khiến tài khoản ngân hàng âm cuối tháng."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Sau khi tăng mật độ Interstitial Ads để kéo doanh thu ngắn hạn, app hứng bão đánh giá 1 sao và tỷ lệ xóa app tăng vọt vì quảng cáo nhảy ra giữa lúc người dùng đang chỉnh sửa dở tệp PDF, đôi khi tới 5 lần/10 phút. Cách sửa chuẩn là gì?",
+    "options": [
+      "Chỉ hiện ở điểm dừng logic tự nhiên (như lưu xong PDF) và giới hạn tối đa 3 lần trong 10 phút",
+      "Chuyển toàn bộ Interstitial lên ngay khoảnh khắc người dùng vừa bấm mở biểu tượng ứng dụng",
+      "Ẩn hoàn toàn nút đóng quảng cáo (Skip/Close) để người dùng xem lâu hơn và kéo tăng eCPM",
+      "Giữ nguyên tần suất 5 lần/10 phút nhưng thu nhỏ kích thước Banner che lên các nút thao tác chính"
+    ],
+    "answer_index": 0,
+    "explanation": "Interstitial là nguồn thu mạnh nhưng gây ức chế số một; bắt buộc tuân thủ quy tắc Điểm dừng logic tự nhiên (chơi xong ván, lưu xong PDF) và giới hạn tần suất không quá 3 quảng cáo trong 10 phút để giữ cân bằng động giữa trải nghiệm và doanh thu."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Một product manager đề xuất đặt sát dải Banner Ads đè nhẹ lên nút thao tác chính để \"tăng lượt nhấp vô tình cho có thêm doanh thu\". Dưới góc độ hệ sinh thái quảng cáo, hệ lụy dài hạn thực sự là gì?",
+    "options": [
+      "eCPM tăng đột biến do tỷ lệ click cao và nền tảng luôn ưu tiên phân phối cho vị trí đó",
+      "Các mạng quảng cáo đánh giá vị trí là rác do bấm nhầm nhiều và tiến hành hạ giá eCPM",
+      "Người dùng tự nguyện bấm xem tiếp Rewarded Video dài 30 giây vì đã quen mắt với Banner",
+      "Fill Rate đạt tuyệt đối 100% ở mọi quốc gia do số lượng yêu cầu quảng cáo tăng nhanh"
+    ],
+    "answer_index": 1,
+    "explanation": "Banner vốn có eCPM thấp nhất và chỉ nên lấp khoảng trống không quan trọng. Đè lên nút thao tác chính tạo bấm nhầm khiến các ad network đánh giá chất lượng vị trí là rác và hạ giá eCPM, phản tác dụng cả về doanh thu lẫn trải nghiệm."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Vì sao các hệ thống Monetization hiện đại ưu tiên tích hợp Đấu thầu trong ứng dụng (In-App Bidding / Mediation qua AppLovin MAX hay IronSource) thay vì chỉ gắn duy nhất Google AdMob?",
+    "options": [
+      "Để ẩn hoàn toàn dữ liệu doanh thu khỏi các nền tảng đo lường bên thứ ba như MMP hay Tenjin",
+      "Để miễn phí hoàn toàn chi phí quảng cáo khi chạy các chiến dịch tìm kiếm người dùng trả phí",
+      "Mở đấu giá chớp nhoáng giữa nhiều mạng ads, chọn mạng trả eCPM cao nhất cho từng lượt hiện",
+      "Vì Google AdMob không hỗ trợ hiển thị định dạng Rewarded Video trên hệ điều hành Android"
+    ],
+    "answer_index": 2,
+    "explanation": "Chỉ dùng một mạng duy nhất sẽ bỏ lỡ nhiều tiền trên bàn. Mediation/In-App Bidding gọi đồng thời nhiều mạng (Meta Audience Network, Mintegral, Unity Ads, AdMob...) đấu giá theo thời gian thực để tối đa hóa eCPM trên từng lượt hiển thị đơn lẻ."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Một Paywall đặt 3 mức giá: gói 1 tuần = 5$, gói 1 tháng = 15$, gói 1 năm = 30$ (kèm nhãn Tiết kiệm 80% và Free Trial 3 ngày). Cơ chế tâm lý nào khiến đa số người dùng nghiêng về gói 1 năm thay vì gói 1 tuần hay 1 tháng?",
+    "options": [
+      "Gói 1 tháng đóng vai trò chim mồi làm gói 1 năm quá hời, kết hợp Free Trial giúp dễ bắt đầu",
+      "Mức giá 5$/tuần quá thấp khiến người dùng nghi ngờ tính năng bảo mật của gói thanh toán ngắn",
+      "Hệ thống Apple và Google mặc định ẩn đi gói 1 tuần nếu nhà phát triển cung cấp gói 1 năm",
+      "Người dùng di động luôn ưu tiên trả tiền 1 năm trước để tránh phải nhìn thấy quảng cáo Banner"
+    ],
+    "answer_index": 0,
+    "explanation": "Đây là Hiệu ứng chim mồi (Decoy Pricing): gói 1 tháng 15$ làm gói 1 năm 30$ trở thành món hời rõ rệt, giúp thu hồi vốn UA ngay lập tức. Kết hợp Free Trial 3 ngày hạ rào cản tâm lý ban đầu (tạo thói quen sử dụng và ngại quay lại bản miễn phí nhiều ads)."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Event Mapping của phễu IAP ghi nhận trong tuần qua: Paywall_View = 10.000, Trial_Start = 50 (0,5%), Trial_Converted = 15 (30% trên số bắt đầu dùng thử). Điểm nghẽn nghiêm trọng nhất cần xử lý ngay nằm ở đâu?",
+    "options": [
+      "Khâu giữ chân trong 3 ngày dùng thử bị lỗi vì chỉ có 15 người trong số 50 người chịu trả tiền",
+      "Gần như toàn bộ người dùng tắt màn hình ngay trước khi bấm hủy gói đăng ký Trial_Canceled",
+      "Quảng cáo chưa đủ ngân sách nên cần tăng gấp đôi lượng người đổ vào Paywall_View giữ nguyên giá",
+      "Tỷ lệ Trial_Start/Paywall_View quá thấp (0,5%): cần A/B test giá, Paywall và rà lệch kỳ vọng ads"
+    ],
+    "answer_index": 3,
+    "explanation": "Tỷ lệ chuyển đổi từ dùng thử sang trả tiền (15/50 = 30%) khá khỏe; điểm gãy chí mạng nằm ở bước Paywall_View -> Trial_Start (50/10.000 = 0,5%). Điều này chứng tỏ giá quá đắt, thiết kế Paywall kém thuyết phục hoặc quảng cáo UA hứa hẹn sai lệch kỳ vọng."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Trong mô hình Hybrid Monetization, sau 3 ngày sử dụng, hệ thống phát hiện một người dùng liên tục bấm tắt Paywall và không hề có ý định bắt đầu gói dùng thử. Cách xử lý chuẩn để bảo toàn hiệu quả kinh tế là gì?",
+    "options": [
+      "Tiếp tục ẩn toàn bộ quảng cáo vĩnh viễn để hy vọng họ sẽ tự động mua gói năm sau vài tháng nữa",
+      "Hạ cấp sang nhóm Minnows, kích hoạt Banner và Interstitial để vắt giá trị hiển thị bù chi phí UA",
+      "Khóa cứng mọi tính năng cơ bản và chặn hoàn toàn quyền mở ứng dụng của người dùng đó lại ngay",
+      "Tự động đăng ký gói dùng thử 3 ngày miễn phí cho họ mà không cần bước xác nhận trên màn hình"
+    ],
+    "answer_index": 1,
+    "explanation": "Bản chất của Hybrid là không đối xử cào bằng mọi user: Whales được ẩn ads ngày đầu để chốt Premium, còn Minnows (tắt Paywall liên tục sau 3 ngày) sẽ được bật luồng IAA (Banner, Interstitial) nhằm thu hồi lại chi phí đã bỏ ra mua họ."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Trên iOS bị hạn chế bởi SKAN, một ứng dụng Hybrid không thể đợi 30 ngày để cộng dồn cả doanh thu IAA lẫn IAP của một người dùng. Giải pháp dữ liệu hiện đại nào (như trên Tenjin) giải quyết bài toán này?",
+    "options": [
+      "Chỉ tính riêng doanh thu từ quảng cáo Banner ngày đầu và bỏ qua hoàn toàn xác suất mua IAP",
+      "Bắt buộc người dùng iOS đăng nhập tài khoản ngân hàng ngay tại màn hình đầu tiên khi mở app",
+      "Dùng Predictive LTV (pLTV) dựa trên hành vi 24h (xem 5 Rewarded, xem Paywall lâu) dự báo xác suất mua",
+      "Nhân giá trị doanh thu ngày đầu tiên lên đúng 30 lần để làm căn cứ chốt ngân sách cả tháng"
+    ],
+    "answer_index": 2,
+    "explanation": "Predictive Hybrid LTV (pLTV) dùng AI phân tích hành vi hỗn hợp trong 24 giờ đầu (như xem 5 Rewarded Video + ở lại màn Paywall 2 lần trên 10 giây) để dự đoán xác suất mua gói trả phí (VD: 60% mua gói 10$), làm căn cứ tăng/giảm ngân sách kịp thời."
+  },
+  {
+    "lesson_id": 27,
+    "difficulty": "Khó",
+    "question": "Ban đầu ứng dụng chỉ đạt ARPDAU = 0,50$ nên UA không thể đấu thầu CPA = 1,00$. Sau khi team Monetization tối ưu Paywall và Mediation nâng ARPDAU lên 2,00$, bước phối hợp tối ưu nhất tiếp theo của UA là gì?",
+    "options": [
+      "Tiếp tục giữ nguyên giá thầu CPA thật thấp dưới 0,40$ và ngừng đẩy tín hiệu doanh thu về MMP",
+      "Giảm ngân sách quảng cáo về tối thiểu vì sản phẩm kiếm tiền tốt thì không cần mua user nữa",
+      "Chuyển toàn bộ ngân sách sang các chiến dịch tối đa hóa lượt tải giá rẻ nhất trên toàn cầu",
+      "Tự tin nâng giá thầu (VD: 1,50$) để thắng đấu giá, đồng thời bắn Postback doanh thu nuôi tROAS/VBO"
+    ],
+    "answer_index": 3,
+    "explanation": "Theo luật \"LTV dictates CAC\", khi ARPDAU tăng từ 0,50$ lên 2,00$, trần giá thầu được nới rộng lên VD 1,50$ giúp đè bẹp đối thủ ở các phiên đấu giá để lấy user chất lượng cao. Song song đó, MMP bắn Postback doanh thu thực tế để thuật toán tROAS (Google) và Smart+ IAA VBO (Meta/TikTok) tối ưu chính xác hơn."
+  }
+]

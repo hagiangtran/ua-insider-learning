@@ -1,0 +1,912 @@
+[
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch video trên Meta ghi nhận 100.000 impressions trên 80.000 reach (Frequency = 1.25), nhưng CPM vẫn tăng 40% và CTR tụt mạnh so với tuần đầu. Cách chẩn đoán nào đúng nhất?",
+    "options": [
+      "Video đã cạn tệp dễ chuyển đổi và không hút được nhóm mới, khiến thuật toán phạt tăng CPM.",
+      "Frequency dưới 1.5 chứng tỏ chưa bão hòa nội dung, cần tăng giá thầu để giành lại phân phối ưu tiên.",
+      "Reach quá rộng làm phân tán tín hiệu máy học, cần thu hẹp sở thích để kéo Frequency vượt ngưỡng 3.0.",
+      "Thuật toán Meta đang bị lỗi đấu giá cục bộ, cần nhân bản chiến dịch mới giữ nguyên video và ngân sách."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì Creative Fatigue không chỉ do Frequency cao mà xảy ra khi nội dung không còn chinh phục được tệp người mới khó tính hơn nên CTR rớt và CPM bị đẩy lên. Đáp án B sai vì dựa máy móc vào Frequency thấp để phủ nhận bão hòa."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Chiến dịch A đang chạy ổn định ở mức 500$/ngày với CPI 1.2$. Khi UA tăng ngân sách lên 1.000$/ngày và nhân bản thêm một chiến dịch y hệt, CPI lập tức vọt lên 2.5$ và không bình ổn lại. Nguyên nhân cốt lõi là gì?",
+    "options": [
+      "Mức tăng ngân sách vượt 100% làm lỗi hệ thống thanh toán và tạm khóa phân phối ưu tiên.",
+      "Nội dung hiện tại đã kháng cự tăng quy mô vì tệp mới đã nhờn thông điệp cũ.",
+      "Chiến dịch nhân bản tự đấu giá triệt tiêu giá thầu nên cần hạ ngân sách về 250$/ngày.",
+      "Thuật toán đang cần thêm 7 ngày giữ nguyên cài đặt cũ để tự đưa CPI quay về mức 1.2$."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì bài học chỉ rõ hiện tượng kháng cự với việc tăng ngân sách từ 500$ lên 1.000$ khiến CPI vọt không hồi phục là dấu hiệu sớm tệp đối tượng đã nhờn với nội dung hiện tại. Đáp án C dễ gây nhầm nhưng không phải nguyên nhân gốc được mô tả khi cả việc đẩy ngân sách trực tiếp cũng làm CPI mất ổn định."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Tuần này, video chủ lực đạt 10.000 impressions, 300 clicks (CTR = 3.0%) và 45 installs; tuần trước cùng lượng impressions đạt 280 clicks (CTR = 2.8%) và 70 installs. UA Marketer nên ưu tiên kiểm tra gì trước?",
+    "options": [
+      "Đặt ngay concept mới Level 2 vì lượt cài đặt giảm 35% là dấu hiệu video đã chết lâm sàng.",
+      "Giảm ngân sách một nửa và thay đổi hook 3 giây đầu để cải thiện lại tỷ lệ nhấp chuột.",
+      "Rà soát độ khớp giữa thông điệp video ads và ảnh chụp, mô tả trên trang Store vì CVR rớt mạnh.",
+      "Tăng giá thầu CPM lên 20% để giành lại nhóm người dùng có tỷ lệ chuyển đổi cao như tuần trước."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì CTR thực tế tăng (2.8% → 3.0%) nhưng CVR tụt từ 25% (70/280) xuống 15% (45/300) và IPM giảm từ 7.0 xuống 4.5, báo hiệu lệch pha kỳ vọng giữa ads và Store. Đáp án B sai vì hook 3s không yếu khi CTR vẫn đang tăng."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Theo bảng theo dõi fatigue 4 ngày qua của một video top spend trên TikTok: ROAS vẫn dương 115%, Frequency = 2.1, CPM tăng nhẹ 8%, nhưng CTR giảm đều 2.6% → 2.3% → 2.0% → 1.7%. Hành động tối ưu nhất lúc này là gì?",
+    "options": [
+      "Tắt ngay chiến dịch đang chạy để bảo toàn lợi nhuận dương 115% trước khi sang ngày tiếp theo.",
+      "Giữ nguyên tài nguyên hiện tại và chỉ tăng giảm nhẹ giá thầu cho tới khi ROAS xuống dưới 100%.",
+      "Gửi order làm mới toàn bộ concept Level 2 có VFX phức tạp và tạm ngưng thử nghiệm biến thể cũ.",
+      "Bật cảnh báo sớm và đặt ngay lô biến thể Level 1 thay hook 3 giây đầu để kịp nối sóng phân phối."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì CTR giảm liên tục 3+ ngày liền là tín hiệu cảnh báo sớm nhất dù camp chưa lỗ, nên cần đặt lô Level 1 (nhanh, tiết kiệm) để kịp thay thế. Đáp án A sai vì vội tắt camp đang còn lãi thay vì gối đầu creative mới."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Một studio game mobile có video thắng cuộc đã được thay hook 3 giây, đổi outro, đổi nhạc nền và reskin nhân vật qua 2 tuần nhưng CPI vẫn tăng đều ở mọi thị trường. Bước xử lý tiếp theo đúng phác đồ là gì?",
+    "options": [
+      "Chuyển sang Cấp độ 2: tạo concept mới từ gameplay thực tế, VFX hoặc kịch bản mới.",
+      "Tiếp tục đẩy mạnh Cấp độ 1 bằng cách xuất lại cùng video ở thêm 3 tỷ lệ khung hình mới.",
+      "Cắt đôi ngân sách chiến dịch và giữ nguyên bộ video đã reskin để chờ thuật toán tự làm mới.",
+      "Chuyển toàn bộ ngân sách sang mục tiêu tăng lượng hiển thị để kéo giảm CPM trung bình."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì khi các biện pháp tái chế Cấp độ 1 không còn hiệu quả, phác đồ yêu cầu nâng lên Cấp độ 2 (phát triển concept hoàn toàn mới, nâng VFX/motion tracking hoặc kịch bản mới). Đáp án B sai vì lặp lại Cấp độ 1 đã cạn tác dụng."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Hai video chạy trên cùng tài khoản có số liệu sau: Video X (120.000 impressions, 50.000 reach, 360 installs); Video Y (80.000 impressions, 40.000 reach, 400 installs). Nhận định nào đúng khi đối chiếu Frequency và IPM?",
+    "options": [
+      "Video X có Frequency cao hơn và IPM tốt hơn nên ưu tiên scale mạnh Video X trước.",
+      "Video X có Frequency cao hơn (2.4 vs 2.0) nhưng IPM thấp hơn hẳn (3.0 vs 5.0).",
+      "Cả hai video đều có Frequency dưới 2.5 nên IPM chênh lệch chủ yếu do lỗi đo lường.",
+      "Video Y có Frequency cao hơn nên đang có nguy cơ bão hòa nội dung sớm hơn Video X."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B: Frequency(X)=120.000/50.000=2.4 > Frequency(Y)=80.000/40.000=2.0; trong khi IPM(X)=(360/120.000)×1.000=3.0 thấp hơn IPM(Y)=(400/80.000)×1.000=5.0. Đáp án A sai khi kết luận ngược cả chỉ số IPM."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Đội UA muốn test nhanh xem một tính năng mới chưa kịp lập trình vào app liệu có hút người dùng hay không trước khi giao cho team Dev tốn hàng tháng phát triển. Cách xử lý nào phù hợp nhất với Cấp độ 2?",
+    "options": [
+      "Chỉ đổi văn bản tiêu đề trên video tính năng cũ để ước lượng nhu cầu của tính năng mới.",
+      "Dùng Generative AI mở rộng nền ảnh cũ để suy ra mức độ quan tâm của tệp khách hàng.",
+      "Xây kịch bản mới mô phỏng tính năng đó trong video ads để đo phản ứng thị trường.",
+      "Tăng ngân sách vào video hiện tại để hỏi trực tiếp nhu cầu qua phần bình luận quảng cáo."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì Cấp độ 2 nêu rõ việc chủ động xây kịch bản mới, thậm chí mô phỏng các tính năng chưa có trong ứng dụng để kiểm tra phản ứng thị trường. Đáp án A sai vì chỉ đổi text trên tính năng cũ không kiểm chứng được sức hút của tính năng chưa xây."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Một team chạy Meta Advantage+ đang bị hụt nguồn creative nghiêm trọng vì tốc độ đốt nội dung của AI nhanh hơn tốc độ dựng thủ công. Vai trò hợp lý nhất của Cấp độ 3 (Generative AI) trong quy trình là gì?",
+    "options": [
+      "Thay thế hoàn toàn bước theo dõi Frequency và CPM hằng ngày bằng báo cáo tự động của AI.",
+      "Chỉ dùng AI để cắt giảm chi phí mua bản quyền nhạc nền, giữ nguyên quy trình vẽ tay hình ảnh.",
+      "Tự động nhân bản lại cùng một tệp video gốc nhiều lần mà không đổi bối cảnh hay ngôn ngữ.",
+      "Dùng AI mở rộng bối cảnh, đa dạng tỷ lệ và bản địa hóa video sang nhiều ngôn ngữ."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì bài nhấn mạnh dùng Generative AI (ChatGPT, Gemini, Veo3, Higgsfield...) để mở rộng bối cảnh ảnh, đa dạng hóa thiết kế/tỷ lệ, làm video ý tưởng và bản địa hóa nhanh nhằm bắt kịp tốc độ tiêu thụ của Advantage+. Đáp án C sai vì nhân bản nguyên xi không giải quyết bão hòa."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer chi 600$ thu về 150.000 impressions, 1.500 clicks và 300 installs. So với mức chuẩn tuần trước (CPM 3.0$, CTR 1.5%, CVR 20%), chỉ số nào thực sự đang kéo hiệu suất đi xuống?",
+    "options": [
+      "CPM tăng lên 4.0$ và CTR giảm còn 1.0%, trong khi CVR vẫn giữ nguyên mức 20%.",
+      "CVR giảm mạnh từ 20% xuống dưới 15%, còn CPM và CTR không thay đổi đáng kể.",
+      "Cả ba chỉ số CPM, CTR và CVR đều sụt giảm đồng thời khoảng 30% so với tuần trước.",
+      "Chỉ riêng CPM tăng lên 4.0$ là xấu đi, còn CTR thực tế đang cải thiện tốt hơn tuần trước."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A: CPM=(600/150.000)×1.000=4.0$ (tăng từ 3.0$), CTR=1.500/150.000=1.0% (giảm từ 1.5%), còn CVR=300/1.500=20% (giữ nguyên). Đáp án B sai vì đổ lỗi cho CVR dù khâu Store không hề rớt."
+  },
+  {
+    "lesson_id": 15,
+    "difficulty": "Khó",
+    "question": "Khi chiến dịch đã bước vào giai đoạn bão hòa nặng (CPM tăng gấp đôi, CTR lao dốc, ROAS âm), phản xạ nào của UA Marketer sẽ gây lãng phí ngân sách nhất thay vì chữa đúng bệnh?",
+    "options": [
+      "Tạm giảm nguồn lực cho bản cũ và đẩy nhanh brief Level 1 để kiểm tra hook mở đầu mới.",
+      "Liên tục tinh chỉnh tăng giảm giá thầu thủ công nhưng vẫn giữ nguyên bộ video đã cạn tệp.",
+      "Kiểm tra chéo Frequency, CPM, CTR và IPM để phân tách lỗi bão hòa nội dung với lỗi Store.",
+      "Đưa thêm biến thể đổi ngôn ngữ, outro và nhạc nền nhằm kích thích thuật toán quét tệp mới."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì khi quảng cáo đã 'chết lâm sàng', tăng giảm giá thầu không còn ý nghĩa mà chỉ đốt thêm tiền; phương thuốc duy nhất là thay máu nội dung. Đáp án A và D đều là hướng xử lý cấp cứu hợp lệ ở Cấp độ 1."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Một cựu chuyên viên Facebook Ads chuyển sang chạy app iOS liền tách 10 ad set riêng cho 10 sở thích hẹp trong cùng một quốc gia, với tổng ngân sách 500$/ngày (50$/ad set). Hệ quả kỹ thuật dễ xảy ra nhất là gì?",
+    "options": [
+      "Mỗi ad set nhanh chóng hoàn tất Learning Phase nhờ tệp đối tượng được lọc cực kỳ tinh gọn.",
+      "Apple ATT sẽ tự động cấp lại dữ liệu hành vi cá nhân cho những nhóm quảng cáo có sở thích hẹp.",
+      "Dữ liệu chuyển đổi bị phân tán mỏng, máy học không đủ nguyên liệu để vượt qua Learning Phase.",
+      "Chiến dịch tự chuyển thành cấu trúc Broad nên chi phí trên mỗi lượt cài đặt sẽ giảm ngay."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì chia nhỏ 10 nhóm quảng cáo theo 10 sở thích sẽ làm phân tán dữ liệu, khiến thuật toán không gom đủ tín hiệu để thoát Learning Phase. Đáp án A sai vì tệp hẹp và ngân sách chia nhỏ làm chậm máy học chứ không tăng tốc."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Trong Google App Campaigns, nhà quảng cáo không còn được chọn tuổi, giới tính hay sở thích của người dùng. Bốn tham số thiết lập cốt lõi còn lại được bài viết liệt kê là gì?",
+    "options": [
+      "Độ tuổi, giới tính, thiết bị sử dụng và khung giờ hiển thị quảng cáo trong ngày.",
+      "Vị trí địa lý, sở thích người dùng, loại điện thoại và lịch sử mua hàng gần nhất.",
+      "Ngôn ngữ, loại trừ hành vi rác, danh sách đối thủ cạnh tranh và màu sắc nút CTA.",
+      "Vị trí địa lý, ngôn ngữ, ngân sách và giá thầu để định hướng khung phân phối cho AI."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì bài nêu rõ khi lập chiến dịch app trên Google hiện nay, bạn chỉ thiết lập được vị trí địa lý, ngôn ngữ, ngân sách và giá thầu. Đáp án B sai vì sở thích và thiết bị không còn là nút target cốt lõi đó."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Một app tiện ích chạy cùng một chiến dịch Broad tại Mỹ với video A (nhân viên văn phòng ký hợp đồng PDF tại sân bay) nhưng CPI quá cao và sai tệp người dùng mục tiêu là sinh viên. Quyết định điều chỉnh nào đúng nhất?",
+    "options": [
+      "Tạo concept mới với bối cảnh, nhân vật và nỗi đau của sinh viên thay vì đổi màu nút.",
+      "Giữ nguyên video sân bay nhưng yêu cầu đội Editor đổi màu nút Download và thêm nhạc sôi động hơn.",
+      "Tách thêm 5 ad set nhắm mục tiêu theo từng độ tuổi sinh viên và loại trừ nhóm doanh nhân.",
+      "Tăng ngân sách gấp đôi để ép thuật toán Advantage+ tự chuyển hướng sang tệp sinh viên."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì trên chiến dịch Broad, chính kịch bản, nhân vật và bối cảnh video là công cụ sàng lọc người dùng; đổi màu nút bấm không thay đổi tệp đối tượng. Đáp án B sai vì chỉnh sửa vụn vặt chỉ phù hợp làm Iteration cho video đã thắng."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Trong case Document Scan chạy Broad tại Mỹ, hai video A (nội trợ quét hóa đơn siêu thị) và B (nhân viên văn phòng ký hợp đồng PDF sân bay) mang về hai tệp người dùng khác nhau. Cơ chế nào giải thích điều này?",
+    "options": [
+      "Hệ thống ngẫu nhiên gán hai độ tuổi cố định khác nhau cho mỗi video ngay từ lúc tải lên.",
+      "Thuật toán thấy nhóm nào tương tác với kịch bản nào sẽ đẩy mạnh phân phối vào tệp đó.",
+      "Video B có độ dài ngắn hơn nên tự động được ưu tiên hiển thị cho nhóm doanh nhân thu nhập cao.",
+      "Apple ATT cung cấp dữ liệu nghề nghiệp chi tiết cho AI ngay khi video có chứa từ khóa hợp đồng."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì khi thả vào tệp rộng, thuật toán quan sát nhóm nào phản hồi/tương tác với nội dung nào (tone ấm hóa đơn gia đình vs sân bay hợp đồng) rồi khuếch đại phân phối vào tệp đó. Đáp án D sai vì ATT làm mờ dữ liệu cá nhân chứ không cấp nghề nghiệp."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Khi áp dụng quy tắc phân biệt giữa Concept Test và Iteration cho một chiến dịch mới chạy, ma trận hành động nào sau đây thể hiện đúng tư duy của UA Lead?",
+    "options": [
+      "Video thua thì làm Iteration đổi nhạc/màu nút; video thắng thì dừng hẳn để mở Concept mới.",
+      "Mọi video đều chỉ làm Iteration đổi tiêu đề nhỏ để giữ đồng nhất nhận diện thương hiệu.",
+      "Video chưa thắng thì mở Concept mới; video đã thắng thì giao Iteration để vắt kiệt.",
+      "Chỉ chạy duy nhất một Concept trong suốt quý và chia nhiều ad set để thử từng độ tuổi."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì bài nhấn mạnh nguyên tắc rõ ràng: FAIL → mở Concept mới (đổi hẳn tình huống, persona, góc kể); WIN → làm Iteration (nhân bản nhẹ hook, màu, nhạc, nút) để vắt kiệt hiệu suất. Đáp án A đảo ngược hoàn toàn logic này."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Hai team UA cùng chạy một app tại Mỹ trên Meta Advantage+ với cùng ngân sách 2.000$/ngày. Team 1 dùng 1 concept duy nhất nhân ra 10 bản đổi màu nền; Team 2 dùng 3 persona × 2 format (6 concept khác nhau). Dự đoán hợp lý nhất là gì?",
+    "options": [
+      "Team 1 thắng vì thuật toán dễ gom 100% tín hiệu cho một thông điệp đồng nhất hơn.",
+      "Cả hai team có kết quả tương đương vì chạy chung nền tảng AI và cùng mức ngân sách.",
+      "Team 1 có CPI rẻ hơn nhưng Team 2 chỉ phù hợp khi muốn thu hẹp độ tuổi mục tiêu.",
+      "Team 2 có cơ hội mở khóa nhiều tệp người dùng giá trị hơn nhờ màng lọc nội dung đa dạng."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì trong kỷ nguyên AI, nội dung là chiếc phễu lọc đối tượng; 6 concept phủ đa persona/format giúp tiếp cận những 'mỏ vàng' khác nhau thay vì lặp đi lặp lại cùng 1 thông điệp như Team 1. Đáp án A nhầm giữa gom cấu trúc ad set với việc thu hẹp đa dạng creative."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "UA Marketer muốn giao brief một video mới cho đội Editor để chạy chiến dịch Broad hướng đến tệp người trẻ mới đi làm. Dòng thông tin nào ở đầu brief giúp Editor chuyển hóa đúng 'Creative is the new Targeting'?",
+    "options": [
+      "Ghi rõ chân dung tệp mục tiêu, bối cảnh thực tế, nỗi đau cụ thể, casting và giọng điệu phù hợp.",
+      "Chỉ liệt kê cấu hình kỹ thuật độ phân giải, bitrate xuất file và đường dẫn nút bấm trên trình quản lý.",
+      "Ghi chung chung yêu cầu video bắt mắt nhất có thể rồi tự tay chỉnh tuổi và sở thích trên Meta.",
+      "Đưa danh sách 15 sở thích trên Facebook Ads để Editor tự chọn phong cách đồ họa theo từng sở thích."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì guide khuyến nghị ghi rõ 1 dòng tệp khách hàng mục tiêu & bối cảnh ở đầu brief để Editor hiểu rõ casting, ánh sáng, tone màu, nhịp cắt và ngôn ngữ nhằm gửi đúng tín hiệu cho AI. Đáp án C sai vì phó mặc target tay không còn hiệu quả trên Broad."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Vì sao triết lý 'tối ưu quảng cáo thủ công đã thoái trào' vẫn cần sự dẫn dắt của UA Marketer thay vì phó mặc 100% cho AI nền tảng?",
+    "options": [
+      "Vì AI nền tảng chưa biết cách tự điều chỉnh ngân sách theo thời gian thực khi đấu giá biến động.",
+      "Vì thuật toán giống nhau ở mọi nhà quảng cáo, lợi thế thắng thua nằm ở chiến lược và chất lượng creative.",
+      "Vì người dùng hiện nay chỉ tải ứng dụng từ các quảng cáo có thiết lập target thủ công theo sở thích.",
+      "Vì quy định bảo mật bắt buộc con người phải chọn tay từng hành vi thiết bị trước khi phân phối."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì khi mọi nhà quảng cáo dùng chung tệp rộng và thuật toán tương tự nhau, yếu tố tạo khác biệt là năng lực kết hợp phân tích dữ liệu với đạo diễn nội dung sáng tạo. Đáp án A sai vì bài khẳng định AI đã tối ưu thời gian thực vượt trội con người."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer nhận thấy khi tăng ngân sách ở chiến dịch Broad, số lượng creative hiện có bị tiêu thụ quá nhanh và không phủ đủ các phân khúc người dùng. Giải pháp mở rộng nào sát tinh thần bài #16 nhất?",
+    "options": [
+      "Chia lại chiến dịch Broad thành nhiều nhóm nhỏ để hãm tốc độ phân phối của thuật toán.",
+      "Ngừng sản xuất video mới và tập trung điều chỉnh giá thầu từng xu mỗi ngày để giữ chi phí.",
+      "Dùng Generative AI mở rộng bối cảnh, tạo hàng chục biến thể để bao phủ thị trường.",
+      "Chỉ giữ lại đúng 1 ảnh tĩnh có CTR cao nhất từ trước tới nay để chạy xuyên suốt cả quý."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì bài khuyến nghị dùng Generative AI để tăng quy mô sản xuất biến thể/bối cảnh khi creative đóng vai trò màng lọc đối tượng trên tệp rộng. Đáp án A sai vì chia nhỏ nhóm chỉ làm suy yếu máy học."
+  },
+  {
+    "lesson_id": 16,
+    "difficulty": "Khó",
+    "question": "Sau khi Apple tung ATT và Google thắt chặt cookie, nhận định nào phản ánh chính xác nhất lý do tệp Broad lại có chi phí chuyển đổi rẻ hơn so với việc con người tự bó hẹp tệp?",
+    "options": [
+      "Bó hẹp tệp giúp thuật toán tăng gấp đôi lượng dữ liệu cá nhân thu thập được từ thiết bị di động.",
+      "Tệp Broad không bị tính phí hiển thị đối với những người dùng từ chối chia sẻ dữ liệu theo dõi.",
+      "Tệp Broad ép buộc mọi người dùng nhìn thấy quảng cáo phải tải ứng dụng trước khi tiếp tục lướt.",
+      "Dữ liệu cá nhân mờ làm target tay kém chuẩn, còn AI tối ưu tệp rộng hiệu quả hơn."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì hai nguyên nhân chính khiến target thủ công sụp đổ là quyền riêng tư (ATT/cookie) làm mờ dữ liệu cá nhân và sự tiến hóa của AI thời gian thực giúp tệp rộng rẻ hơn con người võ đoán. Đáp án B sai hoàn toàn về cơ chế tính phí quảng cáo."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Một video quảng cáo app có 20.000 impressions, 3.600 lượt xem đạt ít nhất 3 giây và 1.440 lượt xem đạt 15 giây (ThruPlay). Khi đọc cặp chỉ số Hook Rate × Hold Rate, kết luận chẩn đoán nào đúng nhất?",
+    "options": [
+      "Hook Rate và Hold Rate đều ở mức thấp nên phải hủy toàn bộ project để quay lại bối cảnh mới.",
+      "Hook Rate thấp (18%) nhưng Hold Rate tốt (40%), cần ưu tiên thay 3 giây đầu và giữ nguyên thân video.",
+      "Hook Rate đạt chuẩn tốt (36%) nhưng Hold Rate yếu (18%), cần siết nhịp phần thân và đẩy demo lên sớm.",
+      "Cả hai chỉ số đều vượt ngưỡng chuẩn nên vấn đề duy nhất nằm ở lỗi liên kết theo dõi trên Store."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B: Hook Rate = 3.600/20.000 = 18% (thấp hơn ngưỡng ổn 25–30%), còn Hold Rate = 1.440/3.600 = 40% (rất tốt). Do đó chỉ cần khoanh sửa khung 0–3s thay vì đập bỏ cả video. Đáp án C nhầm lẫn công thức mẫu số của hai chỉ số."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Một video khác có 10.000 impressions, 3.800 lượt xem qua 3 giây (Hook Rate = 38%) nhưng chỉ 380 người xem đến giây 15 (Hold Rate = 10%). Nguyên nhân khả dĩ nhất và hướng feedback cho Editor là gì?",
+    "options": [
+      "Hook quá yếu nên người dùng lướt đi ngay từ giây 2; cần chèn logo xoay ở frame đầu cho dễ nhớ.",
+      "Phụ đề quá lớn làm che khuất hình ảnh; cần thu nhỏ chữ và dùng thông điệp giới thiệu công ty.",
+      "Hook cuốn nhưng thân video lê thê hoặc lệch hứa; siết nhịp và đẩy demo lên sớm.",
+      "Thuật toán phân phối sai quốc gia; cần giữ nguyên video và tăng giá thầu để kéo Hold Rate lên."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì Hook Rate 38% là rất khỏe nhưng Hold Rate tụt còn 10%, dấu hiệu kinh điển của 'treo đầu dê bán thịt chó' hoặc thân video nhàm chán — cần siết nhịp cắt, đưa demo sớm và làm rõ phụ đề. Đáp án A sai vì Hook đang rất mạnh."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Bản nháp video quảng cáo app quét tài liệu từ Editor có cấu trúc: giây 0–2 logo thương hiệu xoay 3D trên nền đen, giây 2–4 người mẫu cười cầm điện thoại, giây 5 mới hiện tính năng. Hậu quả nào dễ xảy ra nhất nếu giữ nguyên?",
+    "options": [
+      "Hold Rate sẽ giảm nhẹ nhưng CTR vẫn tăng mạnh nhờ độ nhận diện thương hiệu ở 2 giây đầu.",
+      "Người xem sẽ kiên nhẫn chờ tới giây 5 để xem tính năng nếu màu sắc logo đủ nổi bật.",
+      "Thuật toán chỉ bắt đầu tính Hook Rate từ giây thứ 5 khi giao diện app xuất hiện trên màn hình.",
+      "Người dùng lướt qua từ giây thứ 2 nên thuật toán ghi nhận hiệu suất kém và đẩy CTR chạm đáy."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì tư duy làm phim doanh nghiệp với logo intro 2 giây khiến người xem lướt qua ngay giây thứ 2 trước khi kịp thấy app làm gì, kéo CTR chạm đáy. Đáp án C sai vì 3 giây đầu (0–3s) đã định đoạt việc người xem ở lại hay thoát."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "UA Marketer muốn đặt hàng test cho một ứng dụng chỉnh sửa ảnh mờ bằng công thức Hook 3 giây. Cặp mở đầu nào thể hiện đúng đủ cả 3 yếu tố: đánh thẳng nỗi đau, tương phản thị giác và tiêu đề gợi tò mò?",
+    "options": [
+      "Split-screen ảnh mờ thành nét căng ngay giây 0 kèm chữ lớn 'Cách tôi cứu ảnh hỏng chỉ với 1 chạm'.",
+      "Quay cảnh studio 4K người mẫu bước vào phòng kèm chữ 'Ứng dụng chỉnh sửa ảnh chuyên nghiệp đa tính năng'.",
+      "Chạy nền đen fade-in chậm với logo công ty kèm dòng phụ đề nhỏ mô tả thuật toán xử lý ảnh AI.",
+      "Hiển thị bảng giá gói VIP năm ở frame đầu kèm lời chào thân thiện từ đội ngũ phát triển ứng dụng."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì hội tụ tương phản thị giác tức thì (split-screen Trước/Sau), giải pháp đánh thẳng nỗi đau ảnh mờ và tiêu đề ngắn gọn khơi gợi tò mò. Đáp án B mắc lỗi dùng thông điệp hàn lâm, an toàn kiểu giới thiệu chung chung."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Thay vì đặt lẻ tẻ 5 video 30 giây hoàn toàn khác nhau cho một chiến dịch mới, UA Marketer áp dụng quy trình Modular Editing: 1 Body/Outro dùng chung + 5 Hook 3 giây khác nhau. Lợi ích lớn nhất là gì?",
+    "options": [
+      "Đảm bảo 100% cả 5 biến thể đều thắng cuộc và đạt Hold Rate tuyệt đối trên mọi nền tảng.",
+      "Tăng gấp 5 lần số mẫu test với chi phí và thời gian sản xuất gần như không đổi so với 1 video.",
+      "Loại bỏ hoàn toàn nhu cầu viết brief tiêu đề hoặc kiểm tra safe zone trước khi đăng tải.",
+      "Giúp cả 5 video được thuật toán gộp chung thành 1 ID duy nhất để đẩy nhanh Learning Phase."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì cô lập 3 giây đầu và dùng chung phần thân giúp nhân nhanh số lượng mẫu test cho thuật toán với chi phí gần như không đổi. Đáp án D sai vì mục tiêu là để thuật toán nhận diện đây là các nội dung mới riêng biệt nhằm tiếp cận nhiều tệp tâm lý."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Trong lúc duyệt nhanh bản xuất thử trước khi upload chạy quảng cáo, mục nào dưới đây KHÔNG nên bỏ qua trong checklist 'Duyệt 3 giây đầu'?",
+    "options": [
+      "Kiểm tra xem video đã có đủ 4 giây intro logo và hiệu ứng chuyển cảnh fade-in đen hay chưa.",
+      "Yêu cầu giấu tính năng sản phẩm đến sau giây thứ 10 để tạo sự bất ngờ tối đa cho người xem.",
+      "Đảm bảo frame 00:00:00 có tương phản/vấn đề rõ ràng và chữ Hook nằm đúng trong safe zone.",
+      "Chuyển toàn bộ dòng tiêu đề Hook sang phông chữ mảnh nhỏ để giữ bố cục điện ảnh tối giản."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì frame đầu tiên giống như thumbnail biết chuyển động — cần hiện rõ vấn đề/tương phản ngay frame 00:00:00 và đặt chữ Hook đúng safe zone để không bị giao diện che khuất. Đáp án A và D đi ngược hoàn toàn với nguyên tắc Hook 3 giây."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Nhóm UA đang tranh luận xem có nên đầu tư kỹ xảo điện ảnh trị giá hàng ngàn đô cho 10 giây cuối của video ads hay không khi Hook Rate hiện chỉ đạt 12%. Nhận định nào đúng tinh thần bài #17?",
+    "options": [
+      "Nên đầu tư mạnh vào 10 giây cuối để người xem cảm thấy chuyên nghiệp rồi chia sẻ video.",
+      "Chỉ cần tăng độ phân giải video lên 4K ở phần outro thì Hook Rate sẽ tự động tăng theo.",
+      "Nên cắt ngắn tổng độ dài video xuống 5 giây nhưng giữ nguyên mở đầu cũ để tiết kiệm chi phí.",
+      "Không nên, vì thiếu cú phanh 3 giây đầu thì gần như không ai xem tới đoạn cuối."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì nhiệm vụ của 3 giây đầu là cánh cửa vào phễu — nếu không dừng được ngón tay cái thì kỹ xảo điện ảnh ngàn đô phía sau đều bằng không. Đáp án B sai vì độ nét 4K không giải quyết được vấn đề Hook thiếu trực diện."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "So sánh hai dòng mở đầu cho app quét tài liệu: (1) 'Ứng dụng quản lý văn bản chuyên nghiệp đa nền tảng' và (2) 'Biến hóa đơn nhàu nát thành PDF nét căng sau 1 giây'. Vì sao câu (2) thắng áp đảo?",
+    "options": [
+      "Vì gọi tên thẳng sự bực mình thực tế và cam kết kết quả thần tốc thay vì nói chung chung hàn lâm.",
+      "Vì câu (2) dùng nhiều thuật ngữ chuyên môn hơn nên tạo uy tín với người dùng doanh nghiệp.",
+      "Vì câu (1) quá ngắn nên người dùng không kịp đọc hết trong vòng 3 giây đầu tiên.",
+      "Vì thuật toán Facebook cấm hoàn toàn những video sử dụng cụm từ 'đa nền tảng' trong tiêu đề."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì người dùng không muốn thành chuyên gia mà chỉ muốn giải quyết ngay sự bực mình; câu (2) trực diện, thực tế và cam kết kết quả tức thì. Đáp án B ngược với bài học khi dùng thuật ngữ hàn lâm là lỗi làm người dùng phớt lờ."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch chạy 4 tuần đạt CVR ổn định nhưng Hook Rate giảm dần từ 34% ở tuần 1 xuống 21% ở tuần 4 khiến CPI tăng mạnh. Hướng xử lý tối ưu nguồn lực nhất là gì?",
+    "options": [
+      "Bỏ toàn bộ phần demo hiện tại và viết lại hoàn toàn luồng sản phẩm trên trang App Store.",
+      "Chỉ cô lập thay 3 giây đầu (cảnh cao trào hoặc text Hook), giữ nguyên Body/CTA.",
+      "Giữ nguyên mở đầu cũ và chỉ thay đổi dòng kêu gọi hành động ở 3 giây cuối video.",
+      "Chuyển video sang định dạng ảnh tĩnh có chứa logo thương hiệu để kéo lại Hook Rate."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì khi CVR vẫn ổn mà chỉ Hook Rate tụt, phần thân và lời hứa Store vẫn tốt — thay riêng phần Hook 3 giây giúp thuật toán nhận diện nội dung mới với chi phí sản xuất gần bằng không. Đáp án C sai vì sửa 3s cuối không tác động tới cú phanh 3s đầu."
+  },
+  {
+    "lesson_id": 17,
+    "difficulty": "Khó",
+    "question": "Một Editor gửi lại 3 bản Hook mới cho app học ngoại ngữ nhưng UA Lead chỉ feedback 'Video này chưa ngon, làm cái khác cuốn hơn'. Để chuẩn hóa phản hồi theo dữ liệu bài #17, nên sửa câu nói đó thế nào?",
+    "options": [
+      "Yêu cầu Editor tự xem lại kênh YouTube đối thủ rồi tăng gấp đôi tốc độ phát nhạc nền.",
+      "Yêu cầu Editor chèn thêm 5 giây giới thiệu bằng tiếng Anh trước khi vào nỗi đau người học.",
+      "Dẫn Hook Rate cụ thể từng bản rồi yêu cầu đổi khung 0–3s và tiêu đề gợi tò mò hơn.",
+      "Chờ đến cuối tháng xem tổng ROAS rồi mới quyết định có nên phản hồi cho team Editor hay không."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì bài nhấn mạnh việc lập ma trận Hook Rate × Hold Rate × CVR để feedback chính xác từng đoạn (ví dụ Hook Rate 18% thấp → thay 3 hook mới) thay vì nhận xét mơ hồ. Đáp án D sai vì phản hồi chậm khiến tài khoản đốt tiền oan."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Một đội UA dự định sản xuất 20 video ads trong tháng tới. Với thực tế Creative Hit Rate trung bình của ngành khoảng 10%, chiến lược phân bổ nguồn lực nào hợp lý nhất?",
+    "options": [
+      "Dồn toàn bộ ngân sách làm 2 video kỹ xảo Level 4 đắt đỏ để đảm bảo chắc chắn 100% thành công.",
+      "Chỉ sản xuất duy nhất 1 định dạng UGC quay thật vì đây là định dạng duy nhất thắng được trên mọi app.",
+      "Bỏ hẳn khâu làm biến thể Level 1 để dành toàn bộ thời gian sáng tạo kịch bản hoàn toàn mới.",
+      "Phân bổ danh mục cân bằng nhiều định dạng (L1/L2 nuôi tốc độ test, L3/L4 săn đột phá) để tìm ~2 winner."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì với Hit Rate ~10% (90% thất bại, 10% gánh doanh thu), 20 video kỳ vọng có khoảng 2 video thắng — cần danh mục cân bằng L1/L2 nuôi volume và L3/L4 săn đột phá thay vì tất tay vào 2 video đắt đỏ như đáp án A."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer cần gấp creative để test một app giải toán tại thị trường mới trong vòng nửa ngày mà không đủ nguồn lực làm kỹ xảo After Effects. Định dạng nào có ROI sản xuất cao nhất cho tình huống này?",
+    "options": [
+      "Định dạng 2 (Level 2): Tương phản thị giác màn hình chia đôi (50% tình huống, 50% App UI).",
+      "Định dạng 3 (Level 3): Hiệu ứng theo dõi chuyển động laser khóa mục tiêu trong không gian 3D.",
+      "Định dạng 4 (Level 4): Mô phỏng phóng đại tự vẽ lại toàn bộ bối cảnh và giao diện từ kịch bản.",
+      "Định dạng 1 (Level 3–4): Thuê Streamer quay ngoại cảnh kết hợp màn hình xanh và motion tracking."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì Split-screen 50/50 (Level 2, như case Easy Math) dễ sản xuất nhanh trong nửa ngày mà vẫn kích thích mạnh cơ chế so sánh trước/sau của não bộ. Đáp án B, C, D đều đòi hỏi thời gian kỹ xảo/quay dựng lớn hơn."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Khi nào UA Marketer nên phê duyệt đặt định dạng 3 — Hiệu ứng thị giác theo dõi chuyển động (Tracking Motion, Level 3) thay vì dùng tràn lan cho mọi thị trường?",
+    "options": [
+      "Khi cần thay đổi ngôn ngữ văn bản và đổi outro hàng loạt cho 10 thị trường đang phát triển.",
+      "Khi chạy ở thị trường Tier 1 (Mỹ, Anh) đã chai mặt với ads thường và có kèm video Reference cụ thể.",
+      "Khi chưa có bất kỳ video mẫu tham khảo nào nhưng muốn Editor tự sáng tạo hiệu ứng công nghệ.",
+      "Khi ứng dụng chưa hoàn thiện giao diện Figma và UA muốn mô phỏng tính năng không có thật."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì Tracking Motion là nhóm kỹ thuật khó, tốn nhiều công nên phù hợp thị trường Tier 1 cạnh tranh cao và bắt buộc đính kèm video Reference mô tả đúng kiểu chuyển động. Đáp án C sai vì thiếu Reference sẽ gây sửa đi sửa lại."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Một nhân sự thiết kế trong chu kỳ làm việc có định mức quy đổi tương đương: 3 video L1 = 2 video L2/L3 = 1 video L4 = 10 lệnh đổi outro. Nếu UA vừa cần gấp 1 video L4 cho app dọn rác vừa đòi thêm 3 video L1 trong cùng chu kỳ đó thì cách xử lý chuẩn là gì?",
+    "options": [
+      "Giao miệng cho Editor cố làm thêm cả hai trong cùng chu kỳ mà không cần điều chỉnh kế hoạch.",
+      "Tự ý gắn mã ưu tiên hỏa tốc (UT) mà không cần thông báo cho cấp quản lý trực tiếp (Leader/PM).",
+      "Thương lượng đổi theo định mức hoặc xin Leader/PM duyệt UT nếu camp đang sinh lời.",
+      "Gom 4 yêu cầu trên vào chung 1 mã đặt hàng duy nhất để có thể chỉnh sửa không giới hạn số lần."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì tài nguyên thiết kế hữu hạn nên phải tôn trọng quy đổi định mức, và mọi lệnh hỏa tốc (UT) đều cần cấp quản lý (Leader/PM) phê duyệt để tránh vỡ kế hoạch chung. Đáp án B sai vì tự gắn UT sẽ làm lạm dụng hệ thống."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Một mã đặt hàng (Order) video đã trải qua 2 vòng phản hồi chỉnh sửa nhưng UA Marketer vẫn muốn đổi tiếp bố cục sang hướng khác ở vòng thứ 3. Quy trình chuẩn bắt buộc phải làm gì?",
+    "options": [
+      "Giữ nguyên mã cũ và yêu cầu Editor chỉnh sửa miễn phí thêm 2 vòng nữa cho tới khi đạt yêu cầu.",
+      "Gửi tin nhắn riêng qua chat để Editor sửa nhanh ngoài hệ thống nhằm giữ đẹp báo cáo tiến độ.",
+      "Khóa vĩnh viễn tài khoản của nhân sự thiết kế vì không đọc đúng ý tưởng của người làm UA.",
+      "Hủy yêu cầu trên mã cũ và tạo một mã đặt hàng hoàn toàn mới để đo lường đúng hiệu suất làm việc."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì quy trình chuẩn chỉ cho phép chỉnh sửa tối đa 2 lần trên cùng một mã; lần thứ 3 buộc phải hủy và mở mã mới để đảm bảo đo lường hiệu suất công bằng. Đáp án B phá vỡ kỷ luật giao việc bằng văn bản trên hệ thống."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Khi chạy quảng cáo ứng dụng Remote TV ở thị trường Ấn Độ, UA Marketer điền Form Order đủ 6 trường nhưng lại bỏ qua việc định hướng văn hóa trong cột 'Quốc gia mục tiêu'. Điều gì dễ xảy ra nhất?",
+    "options": [
+      "Editor dễ chọn nhầm mẫu, ngôn ngữ hoặc nhạc nền lệch văn hóa, làm giảm chuyển đổi.",
+      "Hệ thống sẽ tự động từ chối tải video lên Google Play do không khớp mã vùng cửa hàng.",
+      "Chiến dịch buộc phải chuyển sang định dạng 4 (mô phỏng phóng đại) dù giao diện app đã rất đẹp.",
+      "Quảng cáo sẽ bị giảm định mức quy đổi từ 3 video Level 1 xuống chỉ còn 1 video Level 4."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì trường Quốc gia mục tiêu định hướng trực tiếp văn hóa thị giác (Mỹ dùng đa sắc tộc, Ấn Độ cần dịch chuẩn tiếng Hindi và nhạc nền sôi động địa phương). Đáp án B sai vì đây là lỗi hiệu suất thị giác chứ không phải lỗi từ chối upload Google Play."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Đối chiếu 2 ứng dụng: App dọn rác (giao diện thật chỉ có thanh phần trăm thô cứng) và App Cast TV (chơi game từ điện thoại lên TV không độ trễ). Cặp định dạng phù hợp nhất lần lượt là gì?",
+    "options": [
+      "App dọn rác dùng Định dạng 1 quay màn hình thật; App Cast TV dùng Định dạng 5 đổi màu nền.",
+      "App dọn rác dùng Định dạng 4 (mô phỏng phóng đại); App Cast TV dùng Định dạng 1 (UGC streamer).",
+      "App dọn rác dùng Định dạng 2 không cần đồ họa; App Cast TV dùng Định dạng 3 không cần người thật.",
+      "Cả hai ứng dụng đều chỉ nên dùng Định dạng 5 (tái chế cũ) ngay cả khi chưa từng có video thắng."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B: App dọn rác có UI nhàm chán nên dùng Mô phỏng phóng đại (máy bốc khói rác → thổi bay sạch bong); App Cast TV dùng UGC nữ streamer hào hứng chứng minh không độ trễ để xóa phòng vệ người xem. Đáp án D sai vì chưa có winner thì chưa thể tái chế."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Khi dùng định dạng 4 — Mô phỏng tính năng phóng đại (Exaggerated Simulation), ranh giới quan trọng nhất mà UA Marketer phải kiểm soát chặt khi duyệt kịch bản là gì?",
+    "options": [
+      "Không bao giờ được dùng màu sắc tươi sáng hoặc đồ họa 3D khác biệt với giao diện gốc của app.",
+      "Bắt buộc giữ nguyên 100% thanh tiến trình phần trăm thô cứng ở giữa khung hình suốt cả video.",
+      "Chỉ phóng đại cách tính năng hoạt động cho trực quan, không hứa hẹn sai sự thật gây khóa tài khoản.",
+      "Cấm mọi hành vi xây dựng storyboard vì định dạng này chỉ được phép cắt ghép lại cảnh có sẵn."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì bài học nhấn mạnh không lừa dối công dụng cốt lõi, chỉ làm quá lên cho dễ hiểu và tuyệt đối tránh hứa hẹn sai sự thật vi phạm chính sách dẫn tới khóa tài khoản. Đáp án A sai vì mục đích của Level 4 chính là đồ họa hóa sinh động hơn UI thật."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Trong quy trình dùng AI hỗ trợ viết bộ text quảng cáo Google Ads cho thị trường Brazil, bước kiểm chứng nào sau khi AI xuất tiêu đề (dưới 30 ký tự) và mô tả (dưới 90 ký tự) bằng tiếng Bồ Đào Nha là chuẩn xác nhất?",
+    "options": [
+      "Tự động chạy ngay tất cả từ khóa AI đề xuất mà không cần xem mức độ cạnh tranh trên thị trường.",
+      "Dịch ngược toàn bộ về tiếng Việt rồi chỉ giữ lại những từ khóa ngắn có lượng tìm kiếm thấp nhất.",
+      "Chuyển toàn bộ từ khóa đó sang định dạng ảnh trên Canva trước khi nạp vào Google Ads.",
+      "Đối chiếu Volume và Difficulty trên AppTweak; loại từ quá gắt để tìm ngách dài."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì bài mô tả quy trình kết hợp AI với AppTweak: nếu từ khóa có Volume cao nhưng Difficulty quá gắt thì loại bỏ và yêu cầu AI gợi ý từ khóa ngách dài hơn. Đáp án A bỏ qua bước sàng lọc dữ liệu thực tế."
+  },
+  {
+    "lesson_id": 18,
+    "difficulty": "Khó",
+    "question": "Trong 6 trường sống còn của Form Order video, hai trường nào bổ trợ trực tiếp để Editor KHÔNG phải đoán màu sắc nút bấm thương hiệu và kiểu chuyển động cần dựng?",
+    "options": [
+      "Link Figma (lấy đúng UI/nút bấm/màu) và Reference (video/ảnh mẫu tham khảo).",
+      "Title (tiêu đề 3 giây đầu) và Subtitle (dòng giải thích khoảng 7–8 từ ngay bên dưới).",
+      "Tên chiến dịch chạy trên Facebook và dự đoán mức CPA trần của thị trường mục tiêu.",
+      "Số lượng biến thể ảnh AI đã xuất và tổng số lượt thích trên Fanpage chính thức."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì Link Figma trỏ thẳng đến thư viện UI lấy đúng nút bấm/màu thương hiệu, còn Reference là video/ảnh mẫu minh họa chính xác chuyển động và bố cục. Đáp án B chỉ đảm bảo phần text mở đầu chứ không giải quyết UI và motion."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Khi audit một chiến dịch Facebook Ads vừa chạy cho ứng dụng di động, UA Marketer thấy 12.000 clicks giá siêu rẻ nhưng chỉ có 3 installs thực tế. Tầng nào và thông số nào cần kiểm tra ĐẦU TIÊN?",
+    "options": [
+      "Tầng Campaign (mục tiêu có bị nhầm sang Traffic) và kiểm tra đúng link cửa hàng.",
+      "Tầng Ad (tần suất hiển thị màu nút CTA và tốc độ chuyển cảnh của đoạn outro cuối video).",
+      "Tầng Ad Set (lịch chạy trong ngày có bị lệch múi giờ giữa Việt Nam và thị trường mục tiêu không).",
+      "Tầng Fanpage (số lượng bình luận tự nhiên của bài viết gốc trước khi đưa vào chạy quảng cáo)."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì chọn nhầm mục tiêu Traffic thay vì App Promotion sẽ kéo về nhiều click giá rẻ nhưng gần như 0 install; đồng thời cần kiểm tra đúng cửa hàng Google Play/App Store. Đáp án B sai vì không nên vội đổ lỗi cho creative khi sai mục tiêu Campaign."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Một team chuẩn bị ra mắt 5 ý tưởng creative hoàn toàn mới cho app iOS và cần đo lường công bằng xem ý tưởng nào thực sự thắng trước khi bơm ngân sách lớn. Cấu trúc chiến dịch nào chuẩn mực nhất?",
+    "options": [
+      "Đưa thẳng cả 5 video mới vào chiến dịch Advantage+ đang chạy ổn định với bài thắng cũ.",
+      "Chọn mục tiêu Traffic cho 5 video mới để gom đủ click rẻ rồi mới chuyển sang App Promotion.",
+      "Dùng Manual App Campaign làm Sandbox test có kiểm soát, rồi đưa winner sang Advantage+ để scale.",
+      "Tạo 5 tài khoản quảng cáo hoàn toàn độc lập để tránh các video mới cạnh tranh lượt hiển thị."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì trong Advantage+ (AAC), AI dồn tiền rất mạnh vào bài thắng cũ nên khó đo lẻ từng ý tưởng mới; Manual App Campaign làm Sandbox giúp test công bằng rồi mới chuyển winner sang AAC. Đáp án A sẽ khiến các video mới ít cơ hội được chi tiêu."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Cùng chạy một ứng dụng với ngân sách 500$, Chiến dịch 1 (tối ưu App Installs) mang về 250 installs (CPI = 2$) và 10 lượt mua gói; Chiến dịch 2 (tối ưu In-app Events) mang về 100 installs (CPI = 5$) và 25 lượt mua gói. So sánh CPA mua hàng nào đúng?",
+    "options": [
+      "Chiến dịch 1 tốt hơn vì có CPI rẻ hơn một nửa (2$ so với 5$) và lượng tải cao gấp 2.5 lần.",
+      "Chiến dịch 2 có CPA mua hàng rẻ hơn hẳn (20$ so với 50$) nên vượt trội về chất lượng.",
+      "Hai chiến dịch có hiệu suất hoàn toàn ngang nhau vì cùng chi tiêu ngân sách 500$.",
+      "Chiến dịch 2 có CPA mua hàng đắt hơn (50$ so với 20$) nên chỉ phù hợp app kiếm tiền bằng IAA."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B: CPA mua hàng (CD1) = 500/10 = 50$, trong khi CPA mua hàng (CD2) = 500/25 = 20$. Dù CPI của CD2 cao hơn (5$ vs 2$), chất lượng người dùng tạo sự kiện sâu tốt hơn hẳn. Đáp án A mắc bẫy chỉ nhìn CPI bề mặt."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Trong bảng cấu trúc 3 tầng của Facebook Ads, trường hợp nào UA Marketer buộc phải chỉnh sửa ở tầng Ad Set thay vì tầng Campaign hoặc Ad?",
+    "options": [
+      "Khi muốn đổi mục tiêu tối ưu từ Lưu lượng truy cập (Traffic) sang Quảng cáo ứng dụng (App Promotion).",
+      "Khi muốn thay đổi tiêu đề 3 giây đầu, hình ảnh thu nhỏ và kịch bản video cho thị trường Mỹ.",
+      "Khi muốn đổi chiến lược giá thầu sang mục tiêu khác cho toàn bộ các chiến dịch trên tài khoản.",
+      "Khi muốn thay đổi vị trí địa lý, ngân sách, vị trí hiển thị hoặc cài mức giá trần CPA Target."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì Ad Set quản lý 'chạy cho ai xem và tiêu bao nhiêu tiền' gồm ngân sách, lịch chạy, địa lý, placements (Feed/Reels/Audience Network) và giá thầu CPA Target. Đáp án A thuộc tầng Campaign; đáp án B thuộc tầng Ad."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Nếu một ứng dụng hoàn toàn kiếm tiền từ quảng cáo hiển thị trong app (IAA) và đang ở giai đoạn cần đẩy mạnh số lượng cài đặt giá tốt, sự kiện tối ưu nào phù hợp nhất?",
+    "options": [
+      "Tối ưu hóa hành vi thanh toán gói Subscription năm để lọc ra nhóm khách có thu nhập cao.",
+      "Chuyển sang mục tiêu Lưu lượng truy cập (Traffic) để thu thập càng nhiều lượt click càng tốt.",
+      "Tối ưu hóa Lượt cài đặt ứng dụng (App Installs) để thuật toán tìm người tải giá rẻ nhất có thể.",
+      "Khóa chặt mục tiêu CPA Target ở mức thật thấp hơn thị trường đối với mọi sự kiện mua hàng."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì bài chỉ rõ App Installs phù hợp giai đoạn đẩy số lượng hoặc app kiếm tiền hoàn toàn bằng IAA, còn In-app Events phù hợp khi cần lọc hành động sâu như mua hàng/đăng ký. Đáp án A làm volume quá nhỏ và chi phí bị đẩy cao không cần thiết."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "UA Marketer đang muốn chạy quảng cáo ứng dụng bằng chính một bài viết có sẵn lượng tương tác cao trên Fanpage để tận dụng bằng chứng xã hội. Loại chiến dịch nào cho phép thực hiện việc này?",
+    "options": [
+      "Quảng cáo ứng dụng thủ công (Manual App Campaigns) nhờ quyền kiểm soát thiết lập bằng Post ID.",
+      "Chiến dịch ứng dụng Advantage+ (AAC) vì AI tự động thu thập mọi bài viết cũ trên Fanpage.",
+      "Mục tiêu Mức độ nhận biết (Awareness) kết hợp gắn đường dẫn rút gọn tới cửa hàng ứng dụng.",
+      "Không loại chiến dịch nào của Meta cho phép chạy quảng cáo ứng dụng từ bài viết đã đăng sẵn."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì bài nêu rõ hai ứng dụng thực chiến của Manual App Campaigns là làm Sandbox test creative và ép hệ thống chạy bằng các ID bài viết đã có sẵn tương tác cao trên Fanpage. Đáp án B sai vì AAC tự động hóa rộng và hạn chế tùy chỉnh thủ công."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch thiết lập video quảng cáo tính năng riêng của bản Android nhưng UA lại quên kiểm tra mục 'Ứng dụng đích' tại tầng Ad Set. Lỗi nghiêm trọng nào có thể xảy ra?",
+    "options": [
+      "Meta tự động ẩn video trên Facebook Feed và chỉ phát quảng cáo tại mục Instagram Reels.",
+      "Thuật toán tự chuyển đổi mục tiêu chiến dịch sang Lượt tương tác mà không gửi thông báo.",
+      "Hệ thống tự động khóa mức giá trần CPA Target về 0$ khiến chiến dịch không thể chi tiêu.",
+      "Video Android bị trỏ nhầm sang link iOS, làm đứt trải nghiệm và mất chuyển đổi."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì bài cảnh báo trực tiếp thao tác sống còn tại Ad Set là xác định đúng cửa hàng (Google Play hay App Store) và trỏ đúng ứng dụng liên kết, tránh lỗi nội dung Android nhưng trỏ nhầm link iOS. Đáp án A và C không phải hệ quả trực tiếp của lỗi chọn sai store."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Trong giai đoạn thị trường đấu giá biến động mạnh khiến CPI tăng đột biến vượt kế hoạch, công cụ nào ở tầng Ad Set giúp UA Marketer bảo vệ biên lợi nhuận dòng tiền?",
+    "options": [
+      "Đổi mục tiêu chiến dịch từ App Promotion sang Khách hàng tiềm năng (Leads).",
+      "Đặt CPA Target làm mức giá trần tối đa sẵn sàng chi trả để bảo vệ lợi nhuận.",
+      "Xóa toàn bộ chiến dịch Advantage+ và quay về chạy thủ công với 20 sở thích nhỏ lẻ.",
+      "Gỡ bỏ tracking link trên MMP để giảm chi phí ghi nhận sự kiện cài đặt mỗi ngày."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì mặc định Meta cố tiêu hết ngân sách để lấy nhiều kết quả nhất; CPA Target đặt mức giá trần giúp bảo vệ biên lợi nhuận trong ngày đấu giá biến động mạnh. Đáp án D sai vì gỡ tracking làm mất dữ liệu đo lường."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer đặt tên quảng cáo theo kiểu 'Video moi 1', 'Test 2', 'Final_final'. Theo khuyến nghị thực chiến trong guide bài #19, vấn đề lớn nhất của cách đặt tên này là gì?",
+    "options": [
+      "Khó lọc báo cáo theo giả thuyết, nền tảng và phiên bản để phản hồi Creative.",
+      "Thuật toán Meta Advantage+ sẽ từ chối phân phối quảng cáo có chứa chữ số trong tên Ad.",
+      "Làm tăng mức giá thầu CPM mặc định lên 15% do hệ thống không nhận diện được ngôn ngữ.",
+      "Tự động kích hoạt chế độ Sandbox và ngăn chiến dịch tiếp cận Instagram Reels."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì guide khuyến nghị đặt tên chuẩn hóa (VD: AppX_iOS_Sandbox_HookA_v01) để lọc báo cáo nhanh trên Meta/MMP và phản hồi chính xác lại cho đội Creative. Đáp án B và C không đúng cơ chế hoạt động của Meta."
+  },
+  {
+    "lesson_id": 19,
+    "difficulty": "Khó",
+    "question": "Khi so sánh giữa tối ưu App Installs và In-app Events ở khâu thiết kế creative brief, hướng điều chỉnh nào đồng bộ nhất với hành vi thuật toán?",
+    "options": [
+      "Cả hai sự kiện tối ưu đều phải dùng cùng một kiểu video ngắn 5 giây không giới thiệu tính năng.",
+      "In-app Events cần hook rộng dễ dãi nhất có thể, còn App Installs bắt buộc demo sâu gói trả phí.",
+      "Installs dùng hook rộng hút volume; Events demo sâu đúng tính năng trả phí.",
+      "Chỉ cần đổi mô tả ở tầng Campaign mà không cần thay đổi nội dung video khi đổi sự kiện tối ưu."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì guide lưu ý cần điều chỉnh creative brief tương ứng với sự kiện tối ưu: Install cần hook rộng dễ hiểu, còn Event cần demo sâu đúng tính năng trả phí để lọc đúng người chịu chi. Đáp án B đảo ngược hoàn toàn logic này."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch chạy tại Mỹ (Tier 1) chi 1.000$, đạt CPI = 4$ (250 installs), ROAS D7 = 65% và ROAS D30 = 125%. Trong khi đó chiến dịch tại Việt Nam chi 1.000$, CPI = 1$, nhưng ROAS D30 chỉ đạt 85%. Đánh giá nào chuẩn nhất?",
+    "options": [
+      "Chiến dịch Việt Nam hiệu quả hơn vì mua được gấp 4 lần số người dùng với cùng ngân sách 1.000$.",
+      "Chiến dịch Mỹ thắng về dài hạn vì đã hòa vốn và lãi 25% ở D30, dù D7 mới thu 650$ và CPI cao hơn.",
+      "Cả hai chiến dịch đều thất bại hoàn toàn vì không có chiến dịch nào đạt ROAS 100% ngay ở ngày D7.",
+      "Cần tắt ngay chiến dịch Mỹ vì CPI vượt ngưỡng an toàn 1$ và dồn toàn bộ tiền sang Việt Nam."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B: ở Mỹ, D7 thu 650$ (65% chưa hòa vốn) nhưng đến D30 thu 1.250$ (ROAS 125%, lãi 25%); còn VN CPI rẻ 1$ nhưng D30 vẫn lỗ 15%. Đáp án A và D mắc cú sốc áp đặt khung giá rẻ nội địa sang thị trường toàn cầu."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Một cựu trưởng nhóm chạy quảng cáo tin nhắn bán hàng online vừa nhận vị trí UA cho app mobile. Thói quen nào từ công việc cũ nếu bê nguyên sang UA sẽ gây hại trực tiếp nhất cho hiệu quả dự án?",
+    "options": [
+      "Luôn kiểm tra tỷ lệ người dùng quay lại ứng dụng sau ngày cài đặt đầu tiên trên hệ thống MMP.",
+      "Phối hợp chặt chẽ với đội ngũ sản phẩm để hiểu rõ luồng kiếm tiền bằng quảng cáo hoặc gói thuê bao.",
+      "Ưu tiên tối ưu giá rẻ mỗi chuyển đổi và theo dõi sát các chỉ số đấu giá hằng ngày trên trình quản lý.",
+      "Coi lượt tải (Install) là điểm kết thúc giống như lấy được số điện thoại mà không đo Retention và LTV."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì trong bán hàng online có đội Telesales chốt đơn sau khi khách nhắn tin, nhưng trong UA Install mới chỉ là điểm bắt đầu — không có Telesales nên phải đo bằng Retention, LTV và ROAS. Đáp án C chỉ sai nếu tách rời khỏi chất lượng LTV."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Công ty vận hành song song 2 ứng dụng: App Alpha kiếm tiền 100% bằng quảng cáo hiển thị (IAA) và App Beta kiếm tiền bằng gói Subscription 40$/năm. Chiến lược phân bổ thị trường & tối ưu nào đúng nhất?",
+    "options": [
+      "Alpha tìm người dùng ở thị trường giá thầu rẻ nhưng eCPM ổn định; Beta đánh sâu sự kiện ở Tier 1.",
+      "Cả Alpha và Beta đều tập trung mua lượt tải rẻ nhất tại Ấn Độ và Brazil để tối đa hóa quy mô.",
+      "Alpha tối ưu sự kiện mua hàng ở Mỹ; Beta chỉ tối ưu lượt cài đặt giá rẻ nhất tại Đông Nam Á.",
+      "Tách Alpha và Beta dùng chung một KPI CPI tối đa 1$ trên toàn cầu để dễ quản lý báo cáo tài chính."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì bài chỉ rõ phải hiểu mô hình kiếm tiền: IAA cần thị trường giá thầu rẻ nhưng eCPM ổn định, còn IAP/Subscription cần dồn lực tối ưu sự kiện sâu ở thị trường phát triển dù CPI đắt. Đáp án C đảo ngược hai chiến lược."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Một marketer mới từ mảng SEO/Digital nội địa bị hoảng loạn khi Google App Campaigns và Meta Advantage+ không cho tick chọn độ tuổi, sở thích hay loại trừ hành vi rác. Nếu cố tình lách luật chia nhỏ hàng trăm nhóm quảng cáo thủ công, điều gì sẽ xảy ra?",
+    "options": [
+      "Chi phí cài đặt sẽ giảm về gần mức của thị trường Việt Nam nhờ kiểm soát chặt thiết bị.",
+      "Thuật toán AI sẽ tự động thưởng thêm lượng hiển thị miễn phí vì đánh giá nhà quảng cáo cẩn thận.",
+      "Chiến dịch dễ bị vỡ thuật toán phân phối và chi phí tăng vọt do đi ngược cơ chế máy học.",
+      "Hệ thống MMP (AppsFlyer/Adjust) sẽ tự động gộp các nhóm đó lại thành một chiến dịch duy nhất."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì bài cảnh báo trực tiếp rằng nhiều người cố lách luật ép hệ thống chạy theo cách cũ khiến chiến dịch vỡ thuật toán và chi phí tăng vọt. Đáp án D sai vì MMP là công cụ đo lường, không tự gộp cấu trúc camp trên nền tảng."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Để đánh giá đúng liệu nhóm người dùng tải app từ chiến dịch ngày hôm qua có thực sự sinh lời hay không, UA Marketer cần thực hiện thao tác nào đúng với 'Tư duy vòng đời' (Lifecycle Mindset)?",
+    "options": [
+      "Kiểm tra tổng lượt thích và bình luận trên Fanpage để ước đoán mức độ trung thành của khách.",
+      "Tắt ngay mọi chiến dịch có CPI cao hơn mức trung bình ngày hôm trước trước khi sang ngày D1.",
+      "Lấy tổng doanh thu toàn bộ ứng dụng hôm nay chia cho chi phí quảng cáo mới phát sinh hôm qua.",
+      "Mở MMP (AppsFlyer, Adjust) theo dõi tỷ lệ quay lại và doanh thu của đúng cohort đó ở D7/D30."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì Lifecycle Mindset đòi hỏi dùng MMP để đo cohort cụ thể: bao nhiêu % quay lại, tạo bao nhiêu lượt xem quảng cáo và doanh thu ở D7/D30. Đáp án C mắc lỗi gộp doanh thu chung của cả người dùng cũ vào cohort mới."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Trong ví dụ so sánh công thức ROAS Dn, nếu một chiến dịch ở Anh chi 2.000$ và nhóm user mới đó tạo ra 1.100$ doanh thu ở ngày D7 và 2.300$ doanh thu ở ngày D30, bộ chỉ số chính xác là gì?",
+    "options": [
+      "ROAS D7 = 55% và ROAS D30 = 115%, nghĩa là bắt đầu lỗ 45% và kết thúc có lãi 15%.",
+      "ROAS D7 = 55% (chưa hòa vốn) và ROAS D30 = 115% (vượt hòa vốn, bắt đầu lãi).",
+      "ROAS D7 = 110% và ROAS D30 = 115% vì doanh thu luôn được tính cộng dồn cùng chi phí gốc.",
+      "ROAS D7 = 45% và ROAS D30 = 85% nên cần ngưng ngay chiến dịch do càng chạy càng âm vốn."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B: ROAS D7 = (1.100/2.000)×100% = 55% (chưa hòa vốn ở mốc D7, nhưng chấp nhận được nếu đường tăng trưởng tốt) và ROAS D30 = (2.300/2.000)×100% = 115% (lãi 15%). Đáp án A diễn đạt sai khi coi 55% là 'lỗ cố định kết thúc' trong khi cùng cohort đó đã hồi vốn ở D30."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Vì sao một bạn xuất thân từ nghề YouTube / Video Editor lại có lợi thế đặc biệt khi chuyển sang làm UA Marketer toàn cầu trong kỷ nguyên hiện đại?",
+    "options": [
+      "Vì nền tảng YouTube yêu cầu người dựng video phải nắm vững kỹ năng gọi điện chốt đơn Telesales.",
+      "Vì có thể trực tiếp sửa mã nguồn ứng dụng mà không cần phối hợp với đội ngũ Product hay Dev.",
+      "Quen dùng chủ đề, bối cảnh và hook 3s gửi tín hiệu để AI tự tìm đúng khán giả.",
+      "Vì video quảng cáo trên Meta và Google không bao giờ gặp hiện tượng bão hòa nội dung theo thời gian."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C vì trong guide nhấn mạnh lợi thế lớn nhất của dân YouTube/Editor là hiểu cách thumbnail, giọng đọc, bối cảnh và 3s hook tạo audience signal cho thuật toán tự tìm đúng khán giả thay cho nút target tay. Đáp án D sai hoàn toàn."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "UA Marketer phải chạy cùng một app tiện ích tại 4 nước: Mỹ, Anh, Brazil và Ấn Độ trong cùng ngày. Cách xây dựng kế hoạch KPI và creative nào đúng tư duy Global + AI?",
+    "options": [
+      "Tách KPI/ngân sách riêng cho từng cụm thị trường và dùng prompt AI bản địa hóa ma trận biến thể.",
+      "Dùng đúng một video tiếng Anh duy nhất và áp mức trần CPI 0.5$ đồng loạt cho cả bốn quốc gia.",
+      "Chỉ ưu tiên chạy ở nước có giá CPI rẻ nhất trên bảng báo cáo rồi bỏ hoàn toàn các thị trường Tier 1.",
+      "Tự tay viết và dịch từng kịch bản không dùng công cụ hỗ trợ để tránh thuật toán phát hiện nội dung."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì mỗi thị trường (Tier 1 vs Tier 3) có sức chi trả và văn hóa khác biệt nên cần bảng KPI riêng cùng ma trận biến thể bản địa hóa (ngôn ngữ, tiền tệ, nhân vật) tăng tốc bằng AI. Đáp án B làm mất cơ hội ở Tier 1 và giảm chuyển đổi bản địa."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Khi ứng dụng di động được định nghĩa là 'sản phẩm kỹ thuật số không giới hạn biên giới vật lý', hệ quả trực tiếp đối với kỹ năng đọc số của UA Marketer là gì?",
+    "options": [
+      "Mọi quốc gia trên thế giới đều có tỷ lệ chuyển đổi mua gói Subscription ngang nhau khoảng 5%.",
+      "Chỉ số CPI thấp ở một quốc gia đang phát triển luôn tạo ra lợi nhuận cao hơn CPI cao ở Mỹ.",
+      "Kinh nghiệm định giá quảng cáo ở một thị trường nội địa luôn áp dụng chính xác cho thị trường Mỹ.",
+      "Không thể bê nguyên chuẩn giá rẻ của một thị trường nội địa để chấm điểm hiệu suất ở thị trường khác."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì mỗi thị trường có mức định giá và khả năng chi trả riêng (1$ ở VN là đắt nhưng 3–5$ ở Mỹ vẫn rẻ nếu LTV cao), nên kinh nghiệm nội địa không thể áp đặt máy móc sang Global. Đáp án C ngược hẳn với 'cú sốc 2' của bài."
+  },
+  {
+    "lesson_id": 20,
+    "difficulty": "Khó",
+    "question": "Trong lộ trình 3 bước lột xác thành UA Marketer thực thụ, bước thứ 3 yêu cầu người chạy quảng cáo chuyển dịch năng lực cốt lõi sang đâu?",
+    "options": [
+      "Tập trung tuyệt đối vào kỹ năng bấm nút chọn sở thích, chia nhỏ nhóm quảng cáo và canh giá thầu từng giờ.",
+      "Nghiên cứu thị trường/văn hóa từng nước, xây brief thiết kế sắc bén và dùng AI tạo biến thể nuôi máy học.",
+      "Từ bỏ hoàn toàn việc đọc dữ liệu MMP để chỉ đánh giá chiến dịch bằng cảm nhận thẩm mỹ của video.",
+      "Trực tiếp thay thế nhân viên chăm sóc khách hàng trả lời tin nhắn chốt đơn mua gói trên Fanpage."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì khi thuật toán đã tự động hóa phân phối, giá trị nằm ở năng lực nghiên cứu thị trường/văn hóa, viết brief chuẩn xác và dùng AI nhân rộng biến thể. Đáp án C sai vì vẫn phải kết hợp chặt với dữ liệu vòng đời trên MMP."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Khi chạy test 2 creative cho app chỉnh ảnh AI tại Mexico với cùng ngân sách 500$: Video A đạt CPI 0.05$ (10.000 installs), doanh thu D7 = 450$; Video B đạt CPI 0.12$ (~4.167 installs), doanh thu D7 = 700$. Chênh lệch lợi nhuận gộp D7 là bao nhiêu?",
+    "options": [
+      "Video A lãi 50$ còn Video B lỗ 50$, nên giữ Video A để tối ưu số lượng người dùng.",
+      "Cả hai video đều lỗ tại ngày D7 nên cần tắt đồng loạt và tìm một thị trường khác.",
+      "Video B lãi 200$ (ROAS 140%) còn Video A lỗ 50$ (ROAS 90%), chênh lệch lợi nhuận là 250$.",
+      "Video A có nhiều lượt tải hơn gấp đôi nên chỉ cần tăng ngân sách là ROAS sẽ tự vượt Video B."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C: ROAS D7(A)=450/500=90% (lỗ 50$), ROAS D7(B)=700/500=140% (lãi 200$), chênh lệch 200 - (-50) = 250$. Đây chính là bài học thoát bẫy ám ảnh CPI rẻ bề nổi. Đáp án D sai vì càng bơm tiền vào cohort lỗ 10% thì càng lỗ nặng."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer mở dashboard doanh thu tổng của app mỗi sáng, thấy tổng tiền hôm nay chia cho chi phí ads hôm qua đạt 130% liền vội tăng gấp đôi ngân sách. Sai lầm nghiêm trọng nhất trong cách đọc số này là gì?",
+    "options": [
+      "Lẫn doanh thu user cũ với cohort người dùng mới vừa mua trong báo cáo.",
+      "Đã bỏ qua việc so sánh số lượng bình luận trên bài quảng cáo với số lượt chia sẻ tự nhiên.",
+      "Tính sai công thức ROAS vì đáng lẽ phải lấy chi phí quảng cáo chia cho tổng doanh thu.",
+      "Không đợi ít nhất 1 năm sau khi cài đặt mới được phép xem dữ liệu doanh thu trên MMP."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì bài cảnh báo bẫy gộp Cohort: lấy doanh thu chung của cả người dùng cũ cộng vào hiệu suất campaign mới sẽ làm phồng ảo ROAS và dẫn tới quyết định scale sai lệch. Đáp án C ghi ngược công thức ROAS."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Nhóm UA ghi nhận một chiến dịch có lượng Clicks tăng đột biến, nhưng số lượt Install thực tế trên báo cáo lại cực kỳ thấp. Hai giả thuyết kỹ thuật và nội dung nào cần được loại trừ ngay theo phễu hành vi?",
+    "options": [
+      "Màn hình đăng ký trong app quá rườm rà khiến user thoát ra, hoặc giá thầu CPM đang quá cao.",
+      "Quảng cáo đặt quá nhiều tần suất hiển thị trong app, hoặc thị trường chưa có người dùng trả phí.",
+      "Hook Rate 3 giây đầu đang quá thấp, hoặc đội ngũ thiết kế dùng sai độ phân giải video khi xuất.",
+      "Nội dung clickbait lệch hẳn trang Store khiến user thoát ngay, hoặc lỗi tracking link/chuyển hướng."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì đứt gãy ngay ở đoạn Click → Store → Install có hai thủ phạm chính là clickbait (kỳ vọng ads lệch trang Store) hoặc lỗi tracking link/redirect khiến cửa hàng không mở đúng. Đáp án A nằm ở khâu sau khi đã cài đặt app (mở app/đăng ký)."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch đạt CPI rất ổn định và đạt chuẩn kế hoạch, tỷ lệ mở app lần đầu cũng cao, nhưng ROAS D7 liên tục ở mức thấp. Dữ liệu này kể câu chuyện gì về lỗ hổng của phễu?",
+    "options": [
+      "Video quảng cáo có Hook 3 giây đầu quá yếu nên không thể giữ chân người dùng dừng lướt.",
+      "Người dùng không tạo ra hành vi giá trị trong app (xem ads/trả phí) — cần soi UX hoặc Monetization.",
+      "Đường dẫn tracking link chuyển hướng sang Google Play đang bị hỏng khiến mất một nửa lượt tải.",
+      "Chiến dịch đã chọn nhầm mục tiêu Lưu lượng truy cập nên toàn bộ click là ảo không có install."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì khi CPI ổn và đã mở app tốt thì khâu thu hút/cài đặt không lỗi; tiền rò rỉ ở khâu tạo giá trị (user không dùng sâu, không xem ads hoặc không trả phí). Đáp án C và D sai vì đều sẽ làm CPI bị đội cao bất thường."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Dữ liệu hành vi trong app cho thấy 70% người dùng mới từ quảng cáo thoát ứng dụng ngay tại màn hình yêu cầu đăng ký tài khoản bắt buộc. Với tư duy Data-driven liên phòng ban, UA Lead nên làm gì?",
+    "options": [
+      "Đề xuất đội Product sửa luồng Flow/UI, cho phép người dùng dùng thử trước khi bắt đăng ký.",
+      "Yêu cầu đội Editor đổi tiêu đề 3 giây đầu của video ads vì vấn đề chắc chắn do quảng cáo.",
+      "Tăng giá thầu CPA Target gấp đôi để thu hút nhóm khách hàng kiên nhẫn với màn hình đăng ký.",
+      "Giữ nguyên màn hình đăng ký và tắt toàn bộ chiến dịch tại quốc gia đang có tỷ lệ thoát cao."
+    ],
+    "answer_index": 0,
+    "explanation": "Đáp án đúng là A vì bài nhấn mạnh phối hợp liên phòng ban: dùng dữ liệu chứng minh điểm rớt ở màn đăng ký để đề xuất Product đổi Flow/UI (cho dùng thử trước). Đáp án B đổ lỗi sai chỗ cho khâu creative."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Đối với một ứng dụng kiếm tiền bằng quảng cáo hiển thị (IAA), khi UA Lead ngồi lại với đội ngũ Monetization bằng dữ liệu LTV, mục tiêu chính của cuộc trao đổi là gì?",
+    "options": [
+      "Nhồi nhét thật nhiều quảng cáo ngay giây đầu mở app để đẩy tối đa ROAS ngày đầu tiên (D0).",
+      "Xóa hoàn toàn toàn bộ quảng cáo hiển thị trong app để người dùng không bao giờ gỡ ứng dụng.",
+      "Thay thế toàn bộ báo cáo doanh thu MMP bằng chỉ số CTR và giá thầu CPC trên trình quản lý.",
+      "Tính toán lại vị trí đặt và tần suất hiển thị quảng cáo sao cho tối ưu LTV mà không phá trải nghiệm."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D vì bài nêu rõ UA làm việc với Monetization dùng dữ liệu LTV để cân bằng vị trí đặt và tần suất quảng cáo, tránh phá hỏng trải nghiệm người dùng. Đáp án A tối ưu ngắn hạn D0 gây hại Retention/LTV."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Một app tiện ích yêu cầu giữ chân nhiều ngày để tích lũy doanh thu từ quảng cáo. Nếu UA Marketer dùng ROAS D0 (ngày đầu tiên) làm thước đo duy nhất để phán quyết tắt/bật chiến dịch thì hậu quả lớn nhất là gì?",
+    "options": [
+      "Sẽ scale quá mạnh những chiến dịch có CPI cao nhưng tỷ lệ giữ chân sau D1 cực thấp.",
+      "Dễ tắt oan các chiến dịch có lãi dài hạn vì chưa kịp hồi vốn ở ngày đầu.",
+      "Khiến dữ liệu trên hệ thống MMP bị nhân đôi doanh thu từ người dùng cũ quay lại ứng dụng.",
+      "Giúp tối ưu hoàn hảo tốc độ thu hồi vốn vì mọi app di động đều phải hòa vốn 100% ở ngày D0."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì với các app cần retention dài hạn, ROAS D0 thường chưa đạt 100%; lấy D0 làm thước đo duy nhất sẽ tắt oan những campaign tốt hướng tới hòa vốn ở D7/D30. Đáp án D sai vì không phải app nào cũng hòa vốn ngay D0."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Bảng số liệu một video ads trên MMP ghi nhận: 50.000 lượt hiển thị, 16.000 lượt xem đạt 3 giây, 1.000 clicks, 200 installs và ROAS D7 đạt 135%. Cách kết luận nào phản ánh đúng tư duy Data-driven?",
+    "options": [
+      "Video thất bại vì CVR chỉ đạt 20% và nên hủy ngay để làm lại concept khác từ đầu.",
+      "Cần thay gấp 3 giây đầu vì Hook Rate 32% đang thấp hơn nhiều so với ngưỡng tối thiểu 50%.",
+      "Hook Rate 32% và ROAS D7 đạt 135% sinh lời tốt; lưu làm winning hook kèm ROAS.",
+      "Không thể đánh giá hiệu suất vì số lượt xem 3 giây không được dùng chung với số liệu ROAS."
+    ],
+    "answer_index": 2,
+    "explanation": "Đáp án đúng là C: Hook Rate = 16.000/50.000 = 32% (khỏe), CVR = 200/1.000 = 20%, ROAS D7 = 135% (lãi 35%), nên lưu vào thư viện winning hooks kèm ROAS thực tế chứ không chỉ nhìn CTR/CPI. Đáp án B đưa ra ngưỡng sai lệch."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Vì sao bài viết khẳng định việc mở trình quản lý mỗi sáng 'thấy CPI tăng thì tắt, thấy CPI rẻ thì tăng tiền' KHÔNG phải là tư duy Data-driven thực thụ?",
+    "options": [
+      "Vì nhà quảng cáo thực thụ không bao giờ cần quan tâm tới chi phí cài đặt (CPI) khi lập báo cáo.",
+      "Vì đó chỉ là phản xạ đơn lẻ với số bề nổi, bỏ qua mối nối giữa phễu hành vi và giá trị thực tế.",
+      "Vì dữ liệu trên bảng điều khiển Facebook và Google luôn bị làm giả hoàn toàn so với MMP.",
+      "Vì chỉ có đội ngũ Product mới có quyền quyết định tăng hoặc giảm ngân sách chiến dịch mỗi ngày."
+    ],
+    "answer_index": 1,
+    "explanation": "Đáp án đúng là B vì Data-driven thực thụ là kết nối các chỉ số thành chuỗi logic dọc theo hành trình người dùng (Impression → Revenue) để tìm đúng nguyên nhân 'tại sao' và tối ưu lợi nhuận thực tế. Đáp án A sai vì vẫn theo dõi CPI nhưng đặt nó trong tương quan với LTV/ROAS."
+  },
+  {
+    "lesson_id": 21,
+    "difficulty": "Khó",
+    "question": "Xếp thứ tự đúng của phễu hành trình người dùng từ điểm chạm quảng cáo đầu tiên đến giá trị doanh thu mà UA Marketer phải soi xuyên suốt khi chẩn đoán lỗ hổng:",
+    "options": [
+      "Click → Impression → Install → Store → Mở app lần đầu → Giá trị mang lại → Hành động trong app.",
+      "Impression → Store → Click → Mở app lần đầu → Install → Hành động trong app → Giá trị mang lại.",
+      "Impression → Click → Install → Hành động trong app → Store → Mở app lần đầu → Giá trị mang lại.",
+      "Impression → Click → Store → Install → Mở app lần đầu → Hành động trong app → Giá trị mang lại."
+    ],
+    "answer_index": 3,
+    "explanation": "Đáp án đúng là D theo đúng trình tự chuẩn trong bài #21: Hiển thị → Nhấp chuột → Cửa hàng ứng dụng → Cài đặt → Mở ứng dụng lần đầu → Hành động trong ứng dụng → Giá trị mang lại. Ba đáp án còn lại đều đảo lộn thứ tự nhân quả giữa các bước."
+  }
+]

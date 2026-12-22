@@ -1126,6 +1126,26 @@
         { time: 2089, label: 'Kết thúc' },
       ],
     },
+    99: {
+      src: 'assets/videos/lesson-99-lecture.mp4',
+      poster: 'assets/videos/lesson-99-lecture-poster.png',
+      srt: 'assets/videos/lesson-99-lecture.srt',
+      vtt: 'assets/videos/lesson-99-lecture.vtt',
+      duration: '44:26',
+      resolution: '1080p · 30fps',
+      voice: 'VieNeu-TTS · Hải Đăng',
+      chapters: [
+        { time: 0, label: 'Mở đầu' },
+        { time: 17, label: 'Chặng 1 · Nền tảng & Kiếm tiền' },
+        { time: 262, label: 'Chặng 2 · Chỉ số đầu & Store' },
+        { time: 590, label: 'Chặng 3 · Policy & LTV / eCPM' },
+        { time: 939, label: 'Chặng 4 · Ads, AI & Creative' },
+        { time: 1397, label: 'Chặng 5 · Chiến lược, Data & iOS' },
+        { time: 1921, label: 'Chặng 6 · Bách khoa toàn thư' },
+        { time: 2287, label: 'Chặng 7 · Vòng đời & Giữ chân' },
+        { time: 2651, label: 'Kết thúc' },
+      ],
+    },
   };
 
   function fmtVideoTime(sec) {
@@ -1358,13 +1378,20 @@
 
     if (els.sidebarFooter) {
       const adminBtnHtml = (window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())
-        ? `<button type="button" class="sidebar-manifest-btn sidebar-summary-btn ${currentView === 'summary' ? 'active' : ''}" id="navAdminSummarySide">${ICONS.sparkles}<span>Tổng hợp 33 bài</span></button>`
+        ? `<button type="button" class="sidebar-manifest-btn sidebar-summary-btn ${currentView === 'summary' ? 'active' : ''}" id="navAdminSummarySide">${ICONS.sparkles}<span>Tổng hợp 33 bài</span></button><button type="button" class="sidebar-manifest-btn sidebar-summary-btn ${currentView === 'exam' ? 'active' : ''}" id="navAdminExamSide">${ICONS.target}<span>Bộ đề khó (330 câu)</span></button>`
         : '';
       els.sidebarFooter.innerHTML = `${adminBtnHtml}<button type="button" class="sidebar-manifest-btn ${currentView === 'manifest' ? 'active' : ''}" id="navManifestSide">${ICONS.database}<span>Kiểm tra dữ liệu (${MANIFEST.total_fetched}/${MANIFEST.total_expected})</span></button>`;
       const sumBtn = document.getElementById('navAdminSummarySide');
       if (sumBtn) {
         sumBtn.addEventListener('click', () => {
           navigate('summary');
+          closeMobileSidebar();
+        });
+      }
+      const examBtn = document.getElementById('navAdminExamSide');
+      if (examBtn) {
+        examBtn.addEventListener('click', () => {
+          navigate('exam');
           closeMobileSidebar();
         });
       }
@@ -1422,6 +1449,20 @@
         currentView = 'dashboard';
         document.title = 'UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing';
         renderDashboard();
+      }
+    } else if (hash === 'exam') {
+      if (!(window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())) {
+        currentView = 'dashboard';
+        currentLessonId = null;
+        try { window.history.replaceState(null, '', '#dashboard'); } catch (_) {}
+        document.title = 'UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing';
+        renderDashboard();
+        showNotice('Bộ đề khó 330 câu chỉ dành cho tài khoản Quản trị viên.');
+      } else {
+        currentView = 'exam';
+        currentLessonId = null;
+        document.title = 'Bộ đề khó 330 câu | UA Insider (Admin)';
+        renderAdminExam();
       }
     } else if (hash === 'summary') {
       if (!(window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())) {
@@ -3416,6 +3457,7 @@
               <button type="button" class="asum-chip" data-mode="form">Công thức</button>
               <button type="button" class="asum-chip" data-mode="act">Checklist</button>
             </div>
+            <button type="button" class="btn btn-primary asum-export-btn" id="asumGoExamBtn">${ICONS.target}<span>Bộ đề khó (330 câu)</span></button>
             <button type="button" class="btn btn-primary asum-export-btn" id="asumExportBtn">${ICONS.download}<span>Xuất .md</span></button>
           </div>
           <div class="asum-mod-chips" id="asumModChips">
@@ -3423,6 +3465,7 @@
             ${coreMods.map(m => `<button type="button" class="asum-chip" data-mod="${m.id}">${escapeHtml(m.short_title || m.title)}</button>`).join('')}
           </div>
         </div>
+        ${renderLectureVideoHtml({ id: 99, is_bonus: false, title: 'Tổng hợp kiến thức 33 bài UA Insider' })}
         <div class="asum-count-bar" id="asumCountBar"></div>
         <div class="asum-list" id="asumList"></div>
       </div>
@@ -3538,6 +3581,8 @@
         renderList();
       });
     });
+    const goExamBtn = document.getElementById('asumGoExamBtn');
+    if (goExamBtn) goExamBtn.addEventListener('click', () => navigate('exam'));
     document.getElementById('asumExportBtn').addEventListener('click', () => {
       const md = buildMarkdown();
       const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
@@ -3551,7 +3596,297 @@
       setTimeout(() => URL.revokeObjectURL(url), 1000);
     });
 
+    bindLectureVideo({ id: 99, is_bonus: false, title: 'Tổng hợp kiến thức 33 bài UA Insider' });
     renderList();
+  }
+
+  let examTimerHandle = null;
+  function renderAdminExam() {
+    if (examTimerHandle) { clearInterval(examTimerHandle); examTimerHandle = null; }
+    const BANK = Array.isArray(window.UA_EXAM_BANK) ? window.UA_EXAM_BANK : [];
+    if (!BANK.length) {
+      els.mainContent.innerHTML = `<div class="asum-empty">Không tìm thấy dữ liệu ngân hàng đề thi (<code>data/exam-bank.js</code>).</div>`;
+      return;
+    }
+    const EXAM_KEY = 'ua_insider_admin_exam_v1';
+    let examAns = {};
+    try { examAns = JSON.parse(localStorage.getItem(EXAM_KEY) || '{}') || {}; } catch (_) { examAns = {}; }
+    const saveExam = () => { try { localStorage.setItem(EXAM_KEY, JSON.stringify(examAns)); } catch (_) {} };
+    const coreMods = MODULES.filter(m => m.id !== 8);
+    const modOfLesson = new Map(CORE_LESSONS.map(l => [l.id, l.module_id]));
+
+    let mode = 'practice'; // 'practice' | 'mock'
+    let activeMod = 'all';
+    let activeLesson = 'all';
+    let statusFilter = 'all'; // 'all' | 'unanswered' | 'wrong' | 'right'
+    let query = '';
+
+    // Mock state (30 shuffled questions, 20 min)
+    let mockItems = [];
+    let mockAns = {};
+    let mockSubmitted = false;
+    let mockRemSec = 20 * 60;
+
+    const shuffle = (arr) => {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+
+    const startMock = () => {
+      if (examTimerHandle) { clearInterval(examTimerHandle); examTimerHandle = null; }
+      const picked = [];
+      // Pick 4 from each of 7 modules + 2 extra random = 30
+      coreMods.forEach(m => {
+        const pool = shuffle(BANK.filter(q => modOfLesson.get(q.lesson_id) === m.id));
+        picked.push(...pool.slice(0, 4));
+      });
+      const used = new Set(picked.map(q => q.id));
+      picked.push(...shuffle(BANK.filter(q => !used.has(q.id))).slice(0, 30 - picked.length));
+      mockItems = shuffle(picked).map(q => {
+        const order = shuffle([0, 1, 2, 3]);
+        return {
+          ...q,
+          shuffledOpts: order.map(oi => q.options[oi]),
+          shuffledAns: order.indexOf(q.answer_index),
+        };
+      });
+      mockAns = {};
+      mockSubmitted = false;
+      mockRemSec = 20 * 60;
+      examTimerHandle = setInterval(() => {
+        if (mode !== 'mock' || mockSubmitted || currentView !== 'exam') {
+          clearInterval(examTimerHandle); examTimerHandle = null; return;
+        }
+        mockRemSec = Math.max(0, mockRemSec - 1);
+        const tEl = document.getElementById('examMockTimer');
+        if (tEl) tEl.textContent = fmtVideoTime(mockRemSec);
+        if (mockRemSec === 0) {
+          mockSubmitted = true;
+          clearInterval(examTimerHandle); examTimerHandle = null;
+          renderBody();
+        }
+      }, 1000);
+    };
+
+    const getPracticeStats = () => {
+      let answered = 0, right = 0, wrong = 0;
+      BANK.forEach(q => {
+        const a = examAns[q.id];
+        if (a !== undefined) {
+          answered++;
+          if (a === q.answer_index) right++;
+          else wrong++;
+        }
+      });
+      return { answered, right, wrong, acc: answered ? Math.round((right / answered) * 100) : 0 };
+    };
+
+    const renderShell = () => {
+      const st = getPracticeStats();
+      els.mainContent.innerHTML = `
+        <div class="asum-page exam-page">
+          <div class="asum-hero">
+            <div class="asum-badge-row">
+              <span class="asum-lock-badge">${ICONS.shield}<span>Chỉ dành cho Admin</span></span>
+              <span class="asum-meta-pill">Mức độ: Khó · Chống đoán đáp án</span>
+            </div>
+            <h1 class="asum-title">Ngân hàng câu hỏi khó <em>330 câu</em> (33 bài)</h1>
+            <p class="asum-sub">10 câu tình huống thực chiến / bài — hoàn toàn mới, khác quiz trong bài. 4 đáp án A/B/C/D cân bằng độ dài, nhiều bẫy thuật ngữ và phép tính buộc phải hiểu bản chất mới chọn đúng.</p>
+            <div class="asum-stats" id="examStatsRow">
+              <div class="asum-stat"><span class="asum-stat-num">${BANK.length}</span><span class="asum-stat-lbl">Tổng câu hỏi</span></div>
+              <div class="asum-stat"><span class="asum-stat-num" id="exStatAns">${st.answered}</span><span class="asum-stat-lbl">Đã làm</span></div>
+              <div class="asum-stat"><span class="asum-stat-num" id="exStatRight" style="color:var(--mint-text);">${st.right}</span><span class="asum-stat-lbl">Trả lời đúng</span></div>
+              <div class="asum-stat"><span class="asum-stat-num" id="exStatWrong" style="color:#d81b43;">${st.wrong}</span><span class="asum-stat-lbl">Trả lời sai</span></div>
+              <div class="asum-stat"><span class="asum-stat-num" id="exStatAcc">${st.acc}%</span><span class="asum-stat-lbl">Độ chính xác</span></div>
+            </div>
+            <div class="exam-mode-bar">
+              <button type="button" class="btn ${mode === 'practice' ? 'btn-mint' : 'btn-outline'}" id="exModePractice">Luyện theo bài (${BANK.length})</button>
+              <button type="button" class="btn ${mode === 'mock' ? 'btn-mint' : 'btn-outline'}" id="exModeMock">Thi thử 30 câu · 20 phút</button>
+              <button type="button" class="btn btn-outline" id="exBackSummary">${ICONS.sparkles}<span>Về Tổng hợp 33 bài</span></button>
+              <button type="button" class="btn btn-outline" id="exResetBtn">Đặt lại điểm</button>
+            </div>
+          </div>
+          <div id="examBody"></div>
+        </div>
+      `;
+      document.getElementById('exModePractice').addEventListener('click', () => {
+        mode = 'practice';
+        if (examTimerHandle) { clearInterval(examTimerHandle); examTimerHandle = null; }
+        renderShell();
+      });
+      document.getElementById('exModeMock').addEventListener('click', () => {
+        mode = 'mock';
+        startMock();
+        renderShell();
+      });
+      document.getElementById('exBackSummary').addEventListener('click', () => navigate('summary'));
+      document.getElementById('exResetBtn').addEventListener('click', () => {
+        examAns = {}; saveExam(); renderShell();
+      });
+      renderBody();
+    };
+
+    const updateTopStats = () => {
+      const st = getPracticeStats();
+      const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      set('exStatAns', st.answered); set('exStatRight', st.right); set('exStatWrong', st.wrong); set('exStatAcc', st.acc + '%');
+    };
+
+    const renderBody = () => {
+      const body = document.getElementById('examBody');
+      if (!body) return;
+
+      if (mode === 'mock') {
+        const answeredCnt = Object.keys(mockAns).length;
+        const score = mockSubmitted ? mockItems.filter(q => mockAns[q.id] === q.shuffledAns).length : 0;
+        const letters = ['A', 'B', 'C', 'D'];
+        body.innerHTML = `
+          <div class="exam-mock-bar">
+            <div class="exam-mock-info">
+              <span><strong>${answeredCnt} / ${mockItems.length}</strong> câu đã chọn</span>
+              <span class="exam-timer" id="examMockTimer">${fmtVideoTime(mockRemSec)}</span>
+              ${mockSubmitted ? `<span class="exam-score-pill">Điểm: ${score}/${mockItems.length} (${Math.round(score / mockItems.length * 100)}%)</span>` : ''}
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              ${!mockSubmitted ? `<button type="button" class="btn btn-mint" id="exMockSubmit">Nộp bài &amp; chấm điểm</button>` : ''}
+              <button type="button" class="btn btn-outline" id="exMockNew">Đề ngẫu nhiên mới</button>
+            </div>
+          </div>
+          <div class="exam-q-list">
+            ${mockItems.map((q, qi) => {
+              const picked = mockAns[q.id];
+              return `
+                <article class="exam-q-card">
+                  <div class="exam-q-head">
+                    <span class="badge badge-num">Câu ${qi + 1}</span>
+                    <span class="asum-meta-pill">#${String(q.lesson_id).padStart(2, '0')}</span>
+                    <span class="asum-meta-pill">Khó</span>
+                  </div>
+                  <div class="exam-q-text">${escapeHtml(q.question)}</div>
+                  <div class="exam-opts">
+                    ${q.shuffledOpts.map((opt, oi) => {
+                      let cls = '';
+                      if (mockSubmitted) {
+                        if (oi === q.shuffledAns) cls = 'correct';
+                        else if (oi === picked && picked !== q.shuffledAns) cls = 'wrong';
+                      } else if (oi === picked) cls = 'selected';
+                      return `<button type="button" class="exam-opt ${cls}" data-mock-qid="${q.id}" data-mock-oi="${oi}" ${mockSubmitted ? 'disabled' : ''}>
+                        <span class="exam-opt-l">${letters[oi]}</span>
+                        <span class="exam-opt-t">${escapeHtml(opt)}</span>
+                      </button>`;
+                    }).join('')}
+                  </div>
+                  ${mockSubmitted ? `<div class="exam-exp ${picked === q.shuffledAns ? 'ok' : 'bad'}"><strong>${picked === q.shuffledAns ? 'Chính xác!' : `Đáp án đúng: ${letters[q.shuffledAns]}.`}</strong> ${escapeHtml(q.explanation)}</div>` : ''}
+                </article>
+              `;
+            }).join('')}
+          </div>
+        `;
+        const sub = document.getElementById('exMockSubmit');
+        if (sub) sub.addEventListener('click', () => {
+          mockSubmitted = true;
+          if (examTimerHandle) { clearInterval(examTimerHandle); examTimerHandle = null; }
+          renderBody();
+          body.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        document.getElementById('exMockNew').addEventListener('click', () => { startMock(); renderBody(); });
+        body.querySelectorAll('[data-mock-qid]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            mockAns[Number(btn.dataset.mockQid)] = Number(btn.dataset.mockOi);
+            renderBody();
+          });
+        });
+        return;
+      }
+
+      // Practice mode
+      const lessonsInMod = CORE_LESSONS.filter(l => activeMod === 'all' || String(l.module_id) === activeMod);
+      const filtered = BANK.filter(q => {
+        if (activeMod !== 'all' && String(modOfLesson.get(q.lesson_id)) !== activeMod) return false;
+        if (activeLesson !== 'all' && String(q.lesson_id) !== activeLesson) return false;
+        const a = examAns[q.id];
+        if (statusFilter === 'unanswered' && a !== undefined) return false;
+        if (statusFilter === 'wrong' && (a === undefined || a === q.answer_index)) return false;
+        if (statusFilter === 'right' && a !== q.answer_index) return false;
+        if (query.trim()) {
+          const qq = query.trim().toLowerCase();
+          if (!`${q.question} ${q.options.join(' ')} ${q.explanation}`.toLowerCase().includes(qq)) return false;
+        }
+        return true;
+      });
+      const letters = ['A', 'B', 'C', 'D'];
+      body.innerHTML = `
+        <div class="exam-filters">
+          <input type="text" class="asum-search" id="exSearch" value="${escapeHtml(query)}" placeholder="Tìm câu hỏi, thuật ngữ (ROAS, CPI, SKAN, Fraud...)">
+          <select class="exam-select" id="exLessonSel" aria-label="Lọc theo bài">
+            <option value="all">Tất cả bài (${lessonsInMod.length})</option>
+            ${lessonsInMod.map(l => `<option value="${l.id}" ${String(l.id) === activeLesson ? 'selected' : ''}>${lessonCode(l)} · ${escapeHtml(shortTitle(l.title).slice(0, 42))}</option>`).join('')}
+          </select>
+          <div class="asum-mode-group" id="exStatusGroup">
+            <button type="button" class="asum-chip ${statusFilter === 'all' ? 'active' : ''}" data-st="all">Tất cả</button>
+            <button type="button" class="asum-chip ${statusFilter === 'unanswered' ? 'active' : ''}" data-st="unanswered">Chưa làm</button>
+            <button type="button" class="asum-chip ${statusFilter === 'wrong' ? 'active' : ''}" data-st="wrong">Làm sai</button>
+            <button type="button" class="asum-chip ${statusFilter === 'right' ? 'active' : ''}" data-st="right">Đã đúng</button>
+          </div>
+          <div class="asum-mod-chips" id="exModGroup">
+            <button type="button" class="asum-chip ${activeMod === 'all' ? 'active' : ''}" data-m="all">7 chặng</button>
+            ${coreMods.map(m => `<button type="button" class="asum-chip ${activeMod === String(m.id) ? 'active' : ''}" data-m="${m.id}">${escapeHtml(m.short_title || m.title)}</button>`).join('')}
+          </div>
+        </div>
+        <div class="asum-count-bar" style="margin:10px 0 12px;">Đang hiển thị ${filtered.length} / ${BANK.length} câu hỏi khó</div>
+        <div class="exam-q-list">
+          ${filtered.map(q => {
+            const picked = examAns[q.id];
+            const answered = picked !== undefined;
+            return `
+              <article class="exam-q-card" data-qid="${q.id}">
+                <div class="exam-q-head">
+                  <span class="badge badge-num">Q${String(q.id).padStart(3, '0')}</span>
+                  <button type="button" class="asum-meta-pill exam-link-pill" data-open-l="${q.lesson_id}">Bài #${String(q.lesson_id).padStart(2, '0')} ↗</button>
+                  <span class="asum-meta-pill">Khó</span>
+                </div>
+                <div class="exam-q-text">${escapeHtml(q.question)}</div>
+                <div class="exam-opts">
+                  ${q.options.map((opt, oi) => {
+                    let cls = '';
+                    if (answered) {
+                      if (oi === q.answer_index) cls = 'correct';
+                      else if (oi === picked && picked !== q.answer_index) cls = 'wrong';
+                    }
+                    return `<button type="button" class="exam-opt ${cls}" data-ans-qid="${q.id}" data-ans-oi="${oi}">
+                      <span class="exam-opt-l">${letters[oi]}</span>
+                      <span class="exam-opt-t">${escapeHtml(opt)}</span>
+                    </button>`;
+                  }).join('')}
+                </div>
+                ${answered ? `<div class="exam-exp ${picked === q.answer_index ? 'ok' : 'bad'}"><strong>${picked === q.answer_index ? 'Chính xác!' : `Chưa đúng — Đáp án đúng: ${letters[q.answer_index]}.`}</strong> ${escapeHtml(q.explanation)}</div>` : ''}
+              </article>
+            `;
+          }).join('') || `<div class="asum-empty">Không có câu hỏi nào khớp bộ lọc.</div>`}
+        </div>
+      `;
+
+      const sEl = document.getElementById('exSearch');
+      sEl.addEventListener('input', () => { query = sEl.value; renderBody(); const ns = document.getElementById('exSearch'); if (ns) { ns.focus(); ns.setSelectionRange(query.length, query.length); } });
+      document.getElementById('exLessonSel').addEventListener('change', e => { activeLesson = e.target.value; renderBody(); });
+      body.querySelectorAll('#exStatusGroup .asum-chip').forEach(b => b.addEventListener('click', () => { statusFilter = b.dataset.st; renderBody(); }));
+      body.querySelectorAll('#exModGroup .asum-chip').forEach(b => b.addEventListener('click', () => { activeMod = b.dataset.m; activeLesson = 'all'; renderBody(); }));
+      body.querySelectorAll('[data-open-l]').forEach(b => b.addEventListener('click', () => navigate('lesson-' + b.dataset.openL)));
+      body.querySelectorAll('[data-ans-qid]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          examAns[Number(btn.dataset.ansQid)] = Number(btn.dataset.ansOi);
+          saveExam();
+          updateTopStats();
+          renderBody();
+        });
+      });
+    };
+
+    renderShell();
   }
 
   function renderManifest() {

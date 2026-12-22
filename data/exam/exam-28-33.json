@@ -1,0 +1,782 @@
+[
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Trong Giai đoạn 1 (Product Validation), một app tiện ích gọi quảng cáo 20.000 lần mỗi ngày, mạng quảng cáo trả về 15.000 quảng cáo nhưng thực tế chỉ có 9.000 quảng cáo kịp hiển thị trên màn hình. Báo cáo đồng thời ghi nhận Crash Rate thấp và ngân sách đang chạy là 1,5 triệu đồng/ngày ở Ấn Độ. Quyết định nào là chuẩn xác nhất cho Growth Team?",
+    "options": [
+      "Giữ nguyên quy mô Tier 3 để Product và Monetization sửa điểm nghẽn Show Rate 60% trước khi sang Giai đoạn 2.",
+      "Tăng ngân sách lên 15 triệu đồng/ngày tại Mỹ để kiểm tra xem Fill Rate 75% có cải thiện ở Tier 1 hay không.",
+      "Giao đội Thiết kế làm ngay bộ video bom tấn dài 30 giây nhằm nâng CTR trước khi đánh giá lại phễu hiển thị.",
+      "Chuyển toàn bộ lưu lượng sang tối ưu ASO tự nhiên và tạm dừng mua user Tier 3 trong ít nhất một tháng tới."
+    ],
+    "answer_index": 0,
+    "explanation": "Fill Rate = 15.000/20.000 = 75% và Show Rate = 9.000/15.000 = 60%, cho thấy quảng cáo được trả về nhưng hiển thị không kịp trước mắt người dùng. Ở Giai đoạn 1 chưa được mở sang Giai đoạn 2 hay Tier 1 khi các chỉ số chuẩn quảng cáo chưa ổn định; phương án B đốt tiền sai giai đoạn, phương án C giải quyết nhầm khâu CTR."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Một dự án app chỉnh ảnh có CPI trên Meta giảm từ 1,80$ xuống 0,90$, nhưng doanh thu ròng đi ngang và bộ phận Product phản ánh user rời bỏ hàng loạt ngay ngày đầu. Nếu nhìn dưới lăng kính cấu trúc 5 trụ cột của Growth Team, đâu là cách chẩn đoán và xử lý đúng bản chất nhất?",
+    "options": [
+      "Yêu cầu chuyên gia ASO thay đổi ngay từ khóa trên cửa hàng để gánh lại doanh thu tự nhiên cho dự án.",
+      "Phối hợp Data làm sạch dữ liệu và đối chiếu luồng Creative, ASO, Monetization trên cùng đích LTV và ROAS.",
+      "Tăng gấp đôi ngân sách cho chiến dịch CPI 0,90$ để tận dụng lợi thế giá rẻ trước khi đối thủ kịp vào đấu thầu.",
+      "Tách riêng KPI của UA theo CPI thấp nhất còn Product tự chịu hoàn toàn trách nhiệm về tỷ lệ giữ chân D1."
+    ],
+    "answer_index": 1,
+    "explanation": "Growth Team hiện đại xóa bỏ ranh giới đùn đẩy giữa Marketing và Product bằng cách gom 5 trụ cột cùng chịu trách nhiệm trên LTV và ROAS. Phương án D tái lập đúng mô hình silo tách biệt bị bài viết cảnh báo là 'cái chết được báo trước', còn B kết hợp đúng vai trò Data (làm sạch dữ liệu/Predictive LTV) với các mắt xích còn lại."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Một Video Editor chuyển sang vị trí UA đang chạy thử hai concept quảng cáo trên TikTok. Concept A có CTR 4,2%, CPI 0,60$, nhưng D7 ROAS đạt 38% (chi phí 2.000$ thu 760$). Concept B có CTR 1,9%, CPI 1,40$, nhưng D7 ROAS đạt 92% (chi phí 2.000$ thu 1.840$). Theo tư duy Senior UA ở Giai đoạn 2 (UA Optimization), hành động nào hợp lý nhất?",
+    "options": [
+      "Nhân bản thêm 10 biến thể Concept A vì CTR 4,2% chứng tỏ hook 3 giây đầu đang đánh trúng tâm lý đại chúng.",
+      "Tắt cả hai concept do chưa có cái nào vượt mốc ROAS 100% sau đúng 7 ngày chạy thử nghiệm ban đầu.",
+      "Ưu tiên scale và làm biến thể từ Concept B vì tệp người dùng đắt hơn nhưng tiến gần điểm hòa vốn hơn nhiều.",
+      "Giữ ngân sách Concept A cao gấp đôi Concept B rồi nhờ Monetization tăng dày quảng cáo toàn màn hình để bù lỗ."
+    ],
+    "answer_index": 2,
+    "explanation": "Senior UA không sợ mua user giá đắt (CPI 1,40$), chỉ sợ mua sai tệp không sinh lời. Dù Concept A có CTR cao và CPI rẻ hơn một nửa, Concept B mang lại doanh thu D7 gấp 2,4 lần (1.840$ so với 760$); phương án D lại dễ làm user tức giận xóa app vì nhồi quá nhiều quảng cáo IAA."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Khi ứng dụng đã chạy Volume Scale tại Mỹ suốt 4 tháng với ngân sách 12.000$/ngày, Team Leader phát hiện tốc độ bơm video mới của đội Thiết kế bị chậm lại, còn CPI tăng liên tục trong 10 ngày khiến ROAS tụt từ 125% xuống 94%. Nút thắt cổ chai ở đây và cách xử lý đúng vai trò Team Leader là gì?",
+    "options": [
+      "Tự tay vào trình quản lý quảng cáo hạ giá thầu từng nhóm chiến dịch hằng giờ để kéo CPI xuống ngay trong ngày.",
+      "Chuyển ngay toàn bộ ngân sách Mỹ sang Tier 3 giá rẻ để giữ tổng lượt cài đặt toàn hệ thống không bị sụt giảm.",
+      "Cắt bỏ vị trí ASO và Data để dồn quỹ lương tuyển thêm nhân viên cắt ghép video thời vụ phục vụ chiến dịch.",
+      "Gỡ nút thắt quy trình đặt hàng giữa UA và Creative để tăng tốc độ ra biến thể mới, chặn bão hòa quảng cáo."
+    ],
+    "answer_index": 3,
+    "explanation": "Team Leader phải rời xa thao tác nhấp chuột hằng ngày để tư duy hệ thống và tháo gỡ nút thắt cổ chai giữa UA, Creative và Product. Ở Giai đoạn 3, bão hòa quảng cáo xảy ra khi thiếu nội dung mới bơm vào liên tục; phương án A kéo bạn quay lại việc thực thi của Junior/Middle."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer đã làm Middle 1 năm, chạy ổn định đa kênh Google, Meta, TikTok nhưng khi công ty mở chiến dịch đánh thị trường Mỹ (Tier 1) đốt 25.000$/ngày bằng Target ROAS và VBO thì liên tục hoảng loạn tắt chiến dịch khi thấy CPI ngày 1 cao gấp 3 lần dự kiến. Kỹ năng tư duy nào còn thiếu để lên nấc thang Senior UA?",
+    "options": [
+      "Chưa biết cách chọn đúng từ khóa ASO để hạ chi phí mua lượt tải tự nhiên trên Google Play.",
+      "Chưa nắm vững mô hình kiếm tiền để tính LTV, điểm hòa vốn và chấp nhận mua user đắt đúng tệp.",
+      "Chưa có kỹ năng trực tiếp dựng video 15 giây với nhịp cắt nhanh giữ chân trong 3 giây đầu tiên.",
+      "Chưa biết cách thiết lập các vị trí quảng cáo mở ứng dụng và quảng cáo tự nhiên trong mã nguồn."
+    ],
+    "answer_index": 1,
+    "explanation": "Senior UA tư duy như nhà đầu tư: làm chủ bản chất monetization, tính toán LTV và điểm hòa vốn để tự tin chạy VBO/Target ROAS ở Tier 1. Phương án A, C và D đều thuộc chuyên môn của trụ cột khác (ASO, Thiết kế, Product/MO), không phải khoảng trống tư duy chính của Senior UA."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Ở một công ty phát hành app, Growth Team có đủ UA, ASO, Thiết kế và Monetization rất mạnh nhưng thiếu chuyên gia Phân tích dữ liệu (Data). Hệ lụy trực tiếp nào sẽ xảy ra đầu tiên khiến dòng tiền của toàn dự án dễ đứt gãy?",
+    "options": [
+      "Trang cửa hàng ứng dụng không thể thay đổi ảnh chụp màn hình hoặc cập nhật mô tả từ khóa mới định kỳ.",
+      "Đội ngũ Thiết kế không còn ý tưởng tâm lý học hành vi nào để sản xuất video ngắn 15 đến 30 giây.",
+      "Chuyên gia Monetization buộc phải ngừng triển khai màn hình Paywall và các gói đăng ký trả phí IAP.",
+      "UA thiếu dữ liệu sạch khỏi gian lận và mô hình Predictive LTV để quyết định nên tăng hay giảm ngân sách."
+    ],
+    "answer_index": 3,
+    "explanation": "Chuyên gia Phân tích dữ liệu là 'bộ não' của Growth Team: quản lý MMP, luồng sự kiện, lọc gian lận và xây Predictive LTV chỉ đường ngân sách cho UA. Phương án A thuộc phạm vi ASO, phương án B thuộc Creative và phương án C thuộc Monetization."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Một app học ngoại ngữ chuẩn bị chuyển từ Giai đoạn 1 sang Giai đoạn 2. Chuyên gia ASO báo cáo lưu lượng trả phí đổ về Store rất lớn nhưng tỷ lệ chuyển đổi cài đặt trên trang đích thấp hơn hẳn đối thủ. Cách phối hợp nào thể hiện đúng bản chất vòng lặp khép kín của Growth Team?",
+    "options": [
+      "UA và ASO cùng đối chiếu thông điệp video trả phí với trang đích Store để tối ưu chuyển đổi và gom organic.",
+      "UA tự tăng giá thầu cao hơn trên Google và Meta nhằm bù đắp lượng người dùng rơi rụng ở trang cửa hàng.",
+      "ASO tách riêng làm báo cáo độc lập về từ khóa mà không cần quan tâm đến góc nội dung quảng cáo của UA.",
+      "Dừng toàn bộ việc đo lường chuyển đổi trả phí trong một tháng để chờ lưu lượng tự nhiên tự cân bằng chi phí."
+    ],
+    "answer_index": 0,
+    "explanation": "ASO không chỉ kéo người dùng tự nhiên để trung bình hóa chi phí toàn dự án mà còn phải làm việc chặt chẽ với UA để traffic trả phí đổ về gặp trang đích có tỷ lệ chuyển đổi cao nhất. Phương án B chỉ làm lãng phí thêm ngân sách vào phễu đang thủng."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Một app giải trí đã qua Giai đoạn 3 và bước vào Giai đoạn 4 (Product Update) tại thị trường chính: chi phí UA tăng cao đến mức ROAS không thể dương dù đội Thiết kế đã đổi rất nhiều biến thể hook trên cùng một tính năng cũ. Với tư cách Growth Manager (Nấc thang 5), quyết định phân bổ nguồn lực nào đúng nhất?",
+    "options": [
+      "Ép đội UA tăng thêm ngân sách vào các kênh phụ như Mintegral để lấy bù khối lượng lượt tải bị sụt giảm.",
+      "Giữ nguyên sản phẩm hiện tại và chỉ tập trung hạ giá thầu xuống mức tối thiểu để duy trì chỉ số CPI thấp.",
+      "Phối hợp Giám đốc Sản phẩm tung tính năng, sự kiện mới để kéo user cũ và cấp chất liệu concept mới cho UA.",
+      "Chuyển toàn bộ đội ngũ Thiết kế sang tối ưu vị trí hiển thị banner nhằm vắt kiệt doanh thu quảng cáo IAA."
+    ],
+    "answer_index": 2,
+    "explanation": "Ở Giai đoạn 4, khi thị trường chính bão hòa khiến đổi hook trên tính năng cũ không còn hiệu quả, Product phải tung bản cập nhật tính năng/sự kiện mới để tái kích hoạt user cũ và cung cấp chất liệu cho concept video hoàn toàn khác biệt. Growth Manager cũng phải làm việc trực tiếp với Giám đốc Sản phẩm để quyết định mở rộng hay cắt bỏ."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Một doanh nghiệp muốn ứng dụng quy chuẩn 4 giai đoạn vận hành của Apero Technologies Group. Tại Giai đoạn 1, Product và MO cần kiểm tra đầy đủ 4 nhóm vị trí quảng cáo cốt lõi trong app trước khi bơm traffic thử nghiệm. Tổ hợp nào dưới đây nêu đúng và đủ 4 vị trí cốt lõi đó?",
+    "options": [
+      "Quảng cáo toàn màn hình, quảng cáo tự nhiên, quảng cáo biểu ngữ và quảng cáo mở ứng dụng.",
+      "Quảng cáo toàn màn hình, quảng cáo video trả thưởng, màn hình tường phí và quảng cáo email.",
+      "Quảng cáo tự nhiên, quảng cáo biểu ngữ, thông báo đẩy nhắc mở app và màn hình đánh giá sao.",
+      "Quảng cáo mở ứng dụng, quảng cáo tìm kiếm trên Store, video ngắn trong app và biểu ngữ chân trang."
+    ],
+    "answer_index": 0,
+    "explanation": "Bài #28 nêu rõ ở Giai đoạn 1, Product và MO phải kiểm tra đủ 4 vị trí quảng cáo cốt lõi: quảng cáo toàn màn hình, quảng cáo tự nhiên, biểu ngữ và quảng cáo mở ứng dụng. Các phương án B, C, D đều lẫn những hạng mục khác như paywall, email, thông báo đẩy hoặc ASA."
+  },
+  {
+    "lesson_id": 28,
+    "difficulty": "Khó",
+    "question": "Một dự án game giải đố do Senior UA tự tay điều hành đang đạt lợi nhuận tốt ở Tier 1 với ngân sách 10.000$/ngày. Khi được cân nhắc lên vị trí Marketing Manager / Growth Manager để dẫn dắt danh mục gồm 6 ứng dụng, sự thay đổi trách nhiệm mang tính quyết định nhất là gì?",
+    "options": [
+      "Tự trực tiếp thiết lập toàn bộ chiến dịch VBO ở cả 6 ứng dụng để đảm bảo không nhân viên nào đặt sai giá thầu.",
+      "Tập trung duy nhất vào việc tối ưu chỉ số CTR và tốc độ cắt video 3 giây đầu của từng thành viên mới vào.",
+      "Chịu trách nhiệm trực tiếp chỉ về chi phí mua lượt tải của một app chủ lực có doanh thu lớn nhất công ty.",
+      "Phân bổ rủi ro dòng tiền cho toàn hệ sinh thái và quyết định cắt bỏ hay mở rộng quy mô ở tầm vĩ mô."
+    ],
+    "answer_index": 3,
+    "explanation": "Khác với Team Leader chịu trách nhiệm P&L của một cụm dự án hay Senior trực tiếp cầm trịch chiến dịch lớn, Growth Manager (Nấc thang 5) làm việc ở tầm vĩ mô với Giám đốc Marketing và Sản phẩm để phân bổ rủi ro dòng tiền toàn hệ sinh thái và đưa ra quyết định cắt bỏ hoặc mở rộng mang tính sống còn."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Một ứng dụng chỉnh ảnh ghi nhận tuần qua có 10.000 người cài đặt mới từ Meta Ads. Trong đó, 8.200 người hoàn tất tạo tài khoản và đi qua 4 màn hình hướng dẫn thao tác, nhưng chỉ 1.800 người thực sự chỉnh xong và lưu bức ảnh đầu tiên. Kết luận nào phản ánh đúng vấn đề nhất?",
+    "options": [
+      "Chiến dịch đang có tỷ lệ kích hoạt giá trị rất cao vì hơn 80% người dùng đã đi qua bước hướng dẫn.",
+      "Tệp khách hàng này đã chuyển sang giai đoạn Active vì họ đã hoàn thành xong quy trình thiết lập tài khoản.",
+      "Tỷ lệ kích hoạt chỉ đạt 18%, cho thấy đội ngũ đang lẫn giữa hoàn thành Onboarding với trải nghiệm giá trị thật.",
+      "Lỗi hoàn toàn nằm ở thuật toán Meta Ads nên cần tắt ngay toàn bộ chiến dịch và giảm giá gói trả phí 50%."
+    ],
+    "answer_index": 2,
+    "explanation": "Activation Rate = (1.800 / 10.000) × 100% = 18%. Đi qua 4 màn hình hướng dẫn tạo tài khoản chỉ là Onboarding (thao tác kỹ thuật), chưa phải Activation (khoảnh khắc trải nghiệm giá trị cốt lõi). Phương án D vội vã đổ lỗi hoàn toàn cho Meta Ads mà chưa đối chiếu độ khớp giữa brief creative và trải nghiệm onboarding."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Đầu tháng có 500 khách hàng trả phí đang dùng một app năng suất. Cuối tháng có 45 người hủy gia hạn. Trong khi đó, dữ liệu nhóm còn lại cho thấy 120 người vẫn đang trả phí nhưng khoảng cách mở app giãn từ 1 ngày/lần lên 10 ngày/lần và phớt lờ thông báo. Đâu là ưu tiên hành động hợp lý nhất?",
+    "options": [
+      "Gắn cờ nhóm 120 người Drifting để retargeting neo lại động lực ban đầu và kiểm tra lại Churn Rate 9%/tháng.",
+      "Gửi ngay mã giảm giá 70% cho cả 500 người để kéo Churn Rate tháng sau giảm nhanh xuống dưới mức 2%.",
+      "Ngừng theo dõi 120 người vì họ vẫn đang trả phí nên chưa gây sụt giảm doanh thu trong báo cáo tháng này.",
+      "Chạy quảng cáo kéo thêm 500 người cài mới vào đầu phễu bằng cùng thông điệp với nhóm đã rời bỏ để bù số."
+    ],
+    "answer_index": 0,
+    "explanation": "Churn Rate tháng này = (45 / 500) × 100% = 9%/tháng. Nhóm 120 người (24% tổng tập) đang ở giai đoạn Drifting — có thể cứu vãn trước khi họ hủy gói chu kỳ sau. Phương án B lạm dụng giảm giá còn làm hỏng dữ liệu và thói quen của nhóm đang khỏe; phương án C bỏ lỡ tín hiệu cảnh báo khẩn cấp."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer phụ trách app thể dục chạy chung một bộ ad creative 'SALE 60% GÓI NĂM - CHỈ HÔM NAY' cho cả người chưa từng cài app, khách đang tập đều 4 buổi/tuần, khách 3 tuần chưa mở app và khách đã hủy gói. Tác hại nào là chính xác nhất khi dùng chung thông điệp kiểu này?",
+    "options": [
+      "Chỉ làm tăng nhẹ chi phí thiết kế nhưng vẫn giữ nguyên được tỷ lệ giữ chân ở tất cả bốn giai đoạn người dùng.",
+      "Khiến nhóm Potential chuyển đổi nhanh hơn và đồng thời giảm đáng kể tỷ lệ rời bỏ ở nhóm Churned chu kỳ sau.",
+      "Giúp thuật toán phân phối tiết kiệm ngân sách vì chỉ cần gom toàn bộ tệp người dùng vào một chiến dịch lớn.",
+      "Đốt ngân sách vào nhóm Active đang khỏe, làm phiền tăng xóa app và kéo về tệp săn sale khiến Churn vọt cao."
+    ],
+    "answer_index": 3,
+    "explanation": "Mỗi giai đoạn trong 4 giai đoạn vòng đời cần mục tiêu chiến dịch, bid và thông điệp khác nhau. Nhồi chung một thông điệp giảm giá sốc vừa gây phiền nhóm Active đang hài lòng (có nguy cơ xóa app), vừa làm phí ngân sách UA và hút tệp săn sale kém chất lượng khiến Churn Rate chu kỳ sau tăng vọt."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Trong dữ liệu cohort tháng trước của một ứng dụng học tập, nhóm người dùng cần 3–4 ngày khám phá trước khi tự nguyện nâng cấp có Retention D30 là 78%. Nhóm bị chặn bằng popup đếm ngược ảo ngay ngày 0 có Conversion ngày đầu cao hơn nhưng Retention D30 chỉ còn 31%. Bài học quản trị rút ra là gì?",
+    "options": [
+      "Nên tăng thêm popup đếm ngược để bù đắp phần doanh thu hụt do tỷ lệ giữ chân ngày 30 thấp ở nhóm ép mua.",
+      "Thiết lập kỳ vọng trả phí rõ ràng nhưng cho user thời gian khám phá thay vì tạo cấp bách giả tạo làm hỏng gia hạn.",
+      "Phải ẩn hoàn toàn thông tin app có gói trả phí trong tuần đầu tiên để kéo dài thời gian khám phá của mọi user.",
+      "Đánh giá hiệu quả chiến dịch UA chỉ dựa trên số đơn chuyển đổi ngày 0 vì dữ liệu D30 thường bị trễ quá lâu."
+    ],
+    "answer_index": 1,
+    "explanation": "Bài #29 nhấn mạnh phải thiết lập kỳ vọng rõ ràng rằng sản phẩm có bản trả phí nhưng tránh cấp bách giả tạo. Những người cần thời gian khám phá trước khi nâng cấp thường có tỷ lệ gia hạn cực tốt (78% vs 31%). Phương án C sai vì lại giấu mất kỳ vọng sản phẩm trả phí."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Một app quản lý chi tiêu có 1.000 khách trả phí tháng đầu, đến ngày thứ 30 chỉ còn 420 người tiếp tục mở và dùng lại (Retention D30 = 42%), giảm mạnh từ mức 74% của quý trước. Điều tra cho thấy quảng cáo đang kéo người dùng tốt nhưng ngay sau khi trả phí, người dùng không có luồng dẫn dắt dùng tính năng Pro. Đây là lỗi gì?",
+    "options": [
+      "Lỗi bão hòa sáng tạo quảng cáo ở giai đoạn Volume Scale khiến chi phí mỗi lượt cài tăng quá mức kiểm soát.",
+      "Lỗi cạn kiệt nội dung của giai đoạn Drifting do khách hàng đã sử dụng hết mọi tính năng Pro trong 2 năm qua.",
+      "Khoảng trống sau đăng ký ở giai đoạn Active khiến user không đạt thành công đầu tiên và hối hận sau mua.",
+      "Lỗi quy trình hủy gói rườm rà ở giai đoạn Churned khiến khách hàng mang ác cảm lâu dài với thương hiệu."
+    ],
+    "answer_index": 2,
+    "explanation": "Bỏ rơi người dùng ngay sau khi họ vừa thanh toán là 'khoảng trống sau đăng ký' ở giai đoạn Active. Người dùng trả tiền xong không tự hiểu hết tính năng Pro nên cần được dẫn tới trải nghiệm thành công đầu tiên trong vài phút để giảm hối hận sau mua và giữ biểu đồ Retention D7/D30."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Một team Growth đang bị quá tải vì muốn đồng thời xây lại Onboarding cho Potential, làm Gamification cho Active, chạy khảo sát cho Drifting và viết kịch bản Win-back cho Churned trong cùng một sprint 2 tuần. Theo lời khuyên kết luận của bài #29, quyết định đúng nhất của trưởng nhóm là gì?",
+    "options": [
+      "Chia nhỏ nhân lực ra làm cả 4 hạng mục ở mức cơ bản để giai đoạn nào cũng có cập nhật mới trong báo cáo.",
+      "Định nghĩa chỉ số từng giai đoạn, tìm bước rò rỉ lớn nhất dễ sửa nhất rồi thử nghiệm và tối ưu hóa dần dần.",
+      "Tập trung toàn bộ nguồn lực vào Win-back cho Churned trước vì đây là nhóm đã từng quen biết với ứng dụng.",
+      "Tạm dừng toàn bộ chiến dịch kéo khách mới trong 2 tháng cho đến khi sửa hoàn chỉnh cả 4 giai đoạn vòng đời."
+    ],
+    "answer_index": 1,
+    "explanation": "Kết luận bài #29 khuyên rõ không cố sửa cả 4 giai đoạn cùng một lúc. Phải định nghĩa chỉ số phản ánh tiến bộ thực sự ở từng chặng, đối chiếu dữ liệu tìm điểm rò rỉ lớn nhất và chọn điểm yếu dễ khắc phục nhất để thử nghiệm tối ưu từng bước."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Trong giai đoạn Active, một ứng dụng ghi chú có nhóm khách trả phí đang mở app đúng tần suất tự nhiên 3 lần/tuần và đều đặn hoàn thành tác vụ cốt lõi. Nhân viên CRM mới đề xuất gửi thêm 1 thông báo đẩy mỗi sáng để tăng KPI số lượt thông báo đã gửi. Là UA/Growth Lead, bạn phản hồi thế nào?",
+    "options": [
+      "Từ chối đề xuất vì giữ im lặng đúng lúc khi khách đang hài lòng giúp tránh phiền toái và giảm nguy cơ xóa app.",
+      "Chấp nhận đề xuất nhưng chèn thêm ưu đãi giảm giá gói năm để gia tăng tối đa số lượt nâng cấp trong tháng.",
+      "Tăng lên 2 thông báo đẩy mỗi ngày kết hợp pop-up hỏi lý do vì sao khách hàng không mở ứng dụng hằng ngày.",
+      "Chuyển nhóm khách này sang chiến dịch retargeting trả phí trên Meta để nhắc lại tên thương hiệu đều đặn hơn."
+    ],
+    "answer_index": 0,
+    "explanation": "Nghệ thuật cao nhất của quản trị quan hệ khách hàng ở giai đoạn Active là sự im lặng khi user đang tương tác đúng tần suất tự nhiên và hài lòng. Phương án B, C, D đều làm phiền hoặc đốt ngân sách thừa vào nhóm Active đang khỏe."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch win-back nhắm vào tệp Churned (đã hủy gói 60 ngày) đang cân nhắc 2 hướng brief creative: Hướng X nhấn mạnh 'GIẢM SỐC 70% - DUY NHẤT CUỐI TUẦN' và Hướng Y nhấn mạnh 'Tính năng AI tự động xóa nền mới cập nhật từ lần cuối bạn dùng'. Đâu là dự báo rủi ro chính xác nhất về hiệu quả hai hướng?",
+    "options": [
+      "Hướng X chắc chắn mang lại LTV dài hạn cao hơn vì khách cũ chỉ cần giá rẻ hơn là sẽ gắn bó suốt nhiều năm.",
+      "Hướng Y khiến người dùng tức giận hơn vì nhắc lại việc họ từng bỏ dở ứng dụng trong suốt hai tháng vừa qua.",
+      "Cả hai hướng đều vô nghĩa vì một khi khách hàng đã bấm hủy gia hạn thì họ sẽ không bao giờ quay lại app.",
+      "Hướng X dễ kéo tệp săn rẻ khiến Churn chu kỳ sau tăng vọt, còn Hướng Y lọc đúng người thực sự cần giá trị mới."
+    ],
+    "answer_index": 3,
+    "explanation": "Rời bỏ không phải lúc nào cũng vĩnh viễn. Hướng X (giảm giá sâu) kéo về 'view săn sale' kém chất lượng, hết khuyến mãi lại rời bỏ và làm nhiễu dữ liệu. Hướng Y đúng chuẩn win-back khi nhắc về tính năng mới đã cập nhật kể từ khi user rời đi."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Ở một ứng dụng theo dõi giấc ngủ, nhóm Drifting được xác định đang kiệt sức vì phải duy trì chuỗi ngày ngủ sớm 100 ngày liên tục (streak burnout) và bắt đầu bỏ lỡ ứng dụng. Cách can thiệp nào phù hợp nhất theo chiến lược xử lý nhóm Drifting của bài #29?",
+    "options": [
+      "Tăng độ khó của hệ thống thành tích và gửi thông báo cảnh báo mỗi tối rằng họ sắp đánh mất toàn bộ điểm.",
+      "Neo lại động lực ngủ ngon ban đầu, gợi ý tính năng thay thế nhẹ nhàng hơn và giảm rào cản thao tác sử dụng.",
+      "Tự động đưa họ vào quy trình hủy gói trước để giữ thiện cảm thương hiệu khi thấy họ có dấu hiệu chán nản.",
+      "Chạy quảng cáo mới trên TikTok nhắm vào tệp Potential khác vì nhóm Drifting đã hết khả năng sinh lời thêm."
+    ],
+    "answer_index": 1,
+    "explanation": "Nguyên nhân Drifting có thể là kiệt sức vì chạy theo thành tích. Cách kéo đúng là neo lại động lực ban đầu, linh hoạt giới thiệu tính năng thay thế phù hợp hoàn cảnh hiện tại và giảm rào cản thao tác; phương án A càng đẩy nhanh tình trạng kiệt sức và hủy gói."
+  },
+  {
+    "lesson_id": 29,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer nhận thấy chiến dịch quảng cáo video có lượt click và cài đặt rất cao, nhưng đội Product phản ánh tệp này rơi rụng sạch ngay ở bước Potential vì nội dung video hứa hẹn tính năng 'chỉnh sửa video 4K bằng một chạm' trong khi app thật cần 5 bước thủ công. Bước xử lý khẩn cấp nào cần làm trước?",
+    "options": [
+      "Giữ nguyên video đang chạy vì CPI đang rẻ, chỉ nhờ đội Product gắn thêm nút bỏ qua ở màn hình hướng dẫn.",
+      "Yêu cầu đội CRM tăng gấp ba lần số lượng thông báo đẩy mỗi ngày cho nhóm Potential mới cài từ video này.",
+      "Chỉnh lại lời hứa trong brief creative cho khớp trải nghiệm thật và rút ngắn đường tới khoảnh khắc kích hoạt.",
+      "Chuyển video này sang chạy chiến dịch win-back cho tệp Churned nhằm tận dụng tỷ lệ nhấp chuột cao sẵn có."
+    ],
+    "answer_index": 2,
+    "explanation": "Activation Rate thấp thường do quảng cáo 'nổ' quá đà so với thực tế hoặc onboarding quá rối. Cách xử lý gốc rễ là đối chiếu lời hứa trong brief creative với luồng onboarding thật để dẫn user tới khoảnh khắc 'aha!' nhanh nhất, thay vì tiếp tục tạo clickbait."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Một ứng dụng thiền có 4.000 lượt cài đặt mới trong tuần. Có 3.600 người mở ứng dụng ít nhất một lần, 920 người hoàn thành bài thiền 3 phút đầu tiên, 400 người bấm bắt đầu dùng thử 7 ngày và 100 người chuyển sang trả phí. Hai chỉ số Activation Rate và Conversion Rate (Free → Paid) lần lượt là bao nhiêu?",
+    "options": [
+      "Activation Rate là 90% và Conversion Rate từ lượt cài đặt sang trả phí là 10,8%.",
+      "Activation Rate là 23% và Conversion Rate từ lượt cài đặt sang trả phí là 2,5%.",
+      "Activation Rate là 23% và Conversion Rate từ lượt cài đặt sang trả phí là 10,0%.",
+      "Activation Rate là 10% và Conversion Rate từ lượt cài đặt sang trả phí là 2,5%."
+    ],
+    "answer_index": 1,
+    "explanation": "Mở app (3.600/4.000 = 90%) chỉ là vanity metric, không phải Activation. Hành động kích hoạt thật của app thiền là hoàn thành bài thiền 3 phút đầu tiên: Activation Rate = 920/4.000 = 23%. Conversion Rate (Free → Paid) = 100/4.000 = 2,5%. Phương án A mắc bẫy dùng App Open làm Activation và lấy 100/920."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Một team UA thiết lập sự kiện tối ưu (in-app event) trên Meta Ads là `app_open` vì sự kiện này có khối lượng rất lớn (90% user đều mở app). CPI đạt mức rẻ kỷ lục, nhưng Trial Start Rate vẫn giậm chân ở mức 2%. Giải pháp kỹ thuật và chiến lược nào đúng nhất?",
+    "options": [
+      "Giữ nguyên sự kiện `app_open` nhưng thêm đồng hồ đếm ngược giả ở màn hình mở app để tăng tỷ lệ dùng thử.",
+      "Đổi sang tối ưu lượt click liên kết (Link Click) để tăng thêm lượng người dùng đi vào bước đầu của phễu.",
+      "Chặn cứng paywall ngay ở giây đầu tiên sau `app_open` để đảm bảo 100% người mở app đều thấy bảng giá.",
+      "Phối hợp Data chuyển sự kiện tối ưu từ `app_open` sang sự kiện Activation thật để thuật toán tìm đúng tệp."
+    ],
+    "answer_index": 3,
+    "explanation": "Nếu tối ưu theo Install hay App Open (vanity metric), thuật toán ad network sẽ tìm toàn người tò mò bấm tải rồi thoát. Phối hợp kỹ thuật/Data gửi sự kiện Activation thật (ví dụ hoàn thành hành động cốt lõi đầu tiên) mới giúp thuật toán nhắm đúng user có nhu cầu thực sự."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Biết rằng phần lớn quyết định dùng thử và trả phí diễn ra ngay trong Onboarding hoặc 1–2 ngày đầu, trưởng nhóm sản phẩm đề xuất dựng paywall cứng chặn ngay trước khi user kịp thử bất kỳ tính năng nào. Vì sao đề xuất này lại phản tác dụng dù khung thời gian chuyển đổi ngắn?",
+    "options": [
+      "User chưa hiểu giá trị thật nên dễ thoát ngay, làm sụt giảm ROAS và triệt tiêu giá trị vòng đời khách hàng.",
+      "Nó làm tăng dung lượng ứng dụng trên kho khiến chi phí CPI tự động đắt lên gấp ba lần trong ngày đầu tiên.",
+      "Nó khiến hệ thống đo lường MMP ngừng ghi nhận lượt cài đặt mới từ tất cả các nền tảng quảng cáo trả phí.",
+      "Nó buộc người dùng phải hoàn thành quy trình cá nhân hóa quá lâu nên không kịp thấy gói đăng ký năm."
+    ],
+    "answer_index": 0,
+    "explanation": "Khung thời gian ngắn khiến nhiều người nóng vội ép mua sớm, nhưng chặn màn hình thanh toán khi user chưa hiểu app làm được gì sẽ khiến họ thoát ra (giống bán khóa học ở giây thứ 2 của video hướng dẫn), trực tiếp triệt tiêu LTV và làm tụt ROAS của UA."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Một app chỉnh ảnh AI đang so sánh 2 chiến dịch trên TikTok. Chiến dịch 1 (CPI 0,45$, 2.000 install) dùng creative giật tít 'MIỄN PHÍ 100% HÔM NAY - CHỈ CÒN 5 SUẤT', đạt 120 trial nhưng chỉ 10 người trả phí. Chiến dịch 2 (CPI 1,10$, 1.000 install) dùng demo before/after thật, đạt 110 trial và 45 người trả phí. Đánh giá nào đúng nhất?",
+    "options": [
+      "Chiến dịch 1 hiệu quả hơn vì chi phí mỗi lượt dùng thử thấp hơn đáng kể (7,5$ so với 10,0$ của Chiến dịch 2).",
+      "Chiến dịch 1 tối ưu tốt hơn vì mang về gấp đôi số lượt cài đặt với tổng chi phí ngân sách bỏ ra ít hơn nhiều.",
+      "Chiến dịch 2 vượt trội vì CPA trả phí chỉ 24,4$ so với 90,0$ và bảo vệ được uy tín thương hiệu dài hạn.",
+      "Cả hai chiến dịch đều thất bại vì Trial Start Rate của Chiến dịch 2 mới ở mức 11% chưa đủ đạt chuẩn ngành."
+    ],
+    "answer_index": 2,
+    "explanation": "Chiến dịch 1 tốn 2.000 × 0,45$ = 900$ cho 10 user trả phí → CPA = 90$/user, lại dùng cấp bách giả tạo làm hại uy tín. Chiến dịch 2 tốn 1.000 × 1,10$ = 1.100$ cho 45 user trả phí → CPA = 24,44$/user (rẻ hơn 3,7 lần) và Conversion Free→Paid đạt 4,5% so với 0,5%."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Nhiệm vụ quan trọng nhất ở bước Onboarding (hướng dẫn sử dụng) khác với bước Activation (kích hoạt giá trị) ở điểm nào theo phân tích của bài #30?",
+    "options": [
+      "Onboarding nhằm ép người dùng trả tiền ngay trong 10 giây đầu để tận dụng khung chuyển đổi 1–2 ngày đầu.",
+      "Onboarding phải liệt kê toàn bộ 20 tính năng của ứng dụng trong một màn hình dài để tiết kiệm thao tác bấm.",
+      "Onboarding chỉ diễn ra sau khi người dùng đã bấm đăng ký gói dùng thử 7 ngày trên màn hình thanh toán.",
+      "Onboarding dạy thao tác, thu thập thông tin cá nhân hóa cho lifecycle và đặt kỳ vọng rõ về gói trả phí."
+    ],
+    "answer_index": 3,
+    "explanation": "Onboarding mang tính cơ học: dạy thao tác, thiết lập tài khoản, thu thập dữ liệu cá nhân hóa phục vụ thông điệp lifecycle sau này và đặt kỳ vọng rõ rằng app có bản trả phí. Ngược lại, Activation là khoảnh khắc tâm lý khi user trải nghiệm giá trị cốt lõi lần đầu."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Đội ngũ tiếp thị vòng đời của một app học ngôn ngữ muốn gửi tin nhắn cho tệp Potential đã cài app nhưng chưa dùng thử. Thông điệp nào dưới đây vi phạm trực tiếp nguyên tắc 'giáo dục đúng lúc' của bài #30?",
+    "options": [
+      "Gửi 1 thông báo liệt kê cùng lúc toàn bộ 15 tính năng nâng cao kèm yêu cầu nâng cấp ngay trong tối nay.",
+      "Gửi 1 mẹo nhỏ hướng dẫn hoàn thành bài phát âm đầu tiên chỉ mất 2 phút ngay trên màn hình chính.",
+      "Gửi thông báo trong ứng dụng giải thích cách xử lý khi thấy người dùng bị kẹt ở bước chọn trình độ học.",
+      "Gửi tin nhắn nhắc lại mục tiêu giao tiếp tiếng Anh trong 3 tháng mà họ từng chọn lúc mới tải ứng dụng."
+    ],
+    "answer_index": 0,
+    "explanation": "Ba nhiệm vụ cốt lõi của lifecycle cho Potential là: (1) giáo dục từng bước nhỏ tránh dội bom toàn bộ tính năng gây quá tải, (2) gỡ rào cản kỹ thuật/tâm lý khi bối rối, (3) neo lại động lực ban đầu. Phương án A dội bom 15 tính năng cùng lúc khiến user quá tải."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer nhận yêu cầu từ khách hàng: 'Hãy chèn đồng hồ đếm ngược 15 phút và chữ CHỈ CÒN 3 SUẤT CUỐI vào mọi video quảng cáo dù chiến dịch chạy quanh năm'. Cách phản biện nào dựa đúng trên cơ chế dữ liệu của bài #30?",
+    "options": [
+      "Đồng ý chạy nhưng chỉ nhắm vào nhóm người dùng mới mở app lần đầu vì họ sẽ không nhận ra đồng hồ giả.",
+      "Chiêu cấp bách giả tạo có thể tăng vài đơn đầu nhưng hủy uy tín, tụt chuyển đổi dài hạn và đẩy hủy gói vọt cao.",
+      "Đề nghị đổi chữ thành GIẢM 90% TRỌN ĐỜI thay vì dùng đồng hồ đếm ngược để tránh vi phạm chính sách chữ.",
+      "Giải thích rằng video có đồng hồ đếm ngược luôn làm tăng chi phí render và giảm độ sắc nét trên màn hình."
+    ],
+    "answer_index": 1,
+    "explanation": "Dark pattern/fake urgency có thể tạo vài đơn nhanh ở ngày đầu nhưng phá hủy uy tín app, làm sụt giảm nghiêm trọng chuyển đổi dài hạn và đẩy tỷ lệ hủy gói tăng vọt ở chu kỳ sau. Phương án C vẫn là chiêu trò khuyến mãi sốc ảo gây hại tương tự."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Trong chiến dịch retargeting nhắm vào nhóm Potential đã tải app nhưng chưa bấm dùng thử, bạn thiết kế 3 góc brief: Angle 1 hướng dẫn 1 mẹo đầu tiên, Angle 2 gỡ chỗ hay bí khi thao tác, Angle 3 nhắc lại lý do họ click ad ban đầu. Chỉ số nào cần đo trực tiếp theo từng angle kèm chất lượng sau cài để kết luận?",
+    "options": [
+      "Tổng số lượt thích và bình luận dưới mỗi mẫu quảng cáo để chọn angle có tương tác bề mặt cao nhất.",
+      "Số lần người dùng bấm mở biểu tượng ứng dụng trên điện thoại mà không thực hiện thêm hành động nào.",
+      "Trial Start Rate theo từng angle đi kèm Activation Rate và Conversion Rate (Free → Paid) lành mạnh.",
+      "Chỉ số CPM (chi phí trên mỗi nghìn lượt hiển thị) vì CPM rẻ nhất sẽ luôn đảm bảo lợi nhuận cao nhất."
+    ],
+    "answer_index": 2,
+    "explanation": "Guide bài #30 hướng dẫn rõ khi chạy chuỗi 3 angle 'Dạy – Gỡ – Nhắc' phải theo dõi Trial Start Rate theo từng angle kết hợp chất lượng Activation Rate và Conversion Rate để biết nhóm nào thực sự kéo user chất lượng, thay vì nhìn chỉ số phù phiếm như App Open, CPM hay lượt thích."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Một app quản lý công việc có 1.500 lượt cài đặt trong tuần, 180 người bấm bắt đầu dùng thử 7 ngày nhưng chỉ có 18 người chuyển sang trả phí khi hết hạn thử. Số liệu cho thấy Activation Rate trước đó đạt tới 42%. Vấn đề có khả năng nằm ở đâu nhất?",
+    "options": [
+      "Chiến dịch quảng cáo đầu phễu kéo hoàn toàn sai đối tượng nên không ai hiểu công dụng của ứng dụng.",
+      "Bước hướng dẫn tài khoản cơ bản bị lỗi kỹ thuật khiến người dùng không thể đăng nhập lần đầu tiên.",
+      "Tỷ lệ bắt đầu dùng thử 12% đang quá thấp nên cần tăng thêm đồng hồ đếm ngược để đẩy lên mức 40%.",
+      "Lỗ hổng trong quá trình dùng thử hoặc đề nghị trả phí khiến user không tự nguyện nâng cấp sau 7 ngày."
+    ],
+    "answer_index": 3,
+    "explanation": "Trial Start Rate = 180/1.500 = 12% (mức khá tốt) và Activation đạt 42%, nhưng chỉ 10% người dùng thử (18/180) chuyển sang trả phí (Install-to-Paid = 1,2%). Nghĩa là đầu phễu không gãy mà điểm rò nằm ở trải nghiệm dùng thử hoặc sự chênh lệch giá trị khi đề nghị nâng cấp."
+  },
+  {
+    "lesson_id": 30,
+    "difficulty": "Khó",
+    "question": "Với một ứng dụng đọc sách tóm tắt, cặp chỉ số nào sau đây phân biệt đúng giữa một chỉ số phù phiếm (vanity metric) và một hành động kích hoạt giá trị (Activation) có khả năng dự báo giữ chân dài hạn?",
+    "options": [
+      "Mở ứng dụng lướt qua danh mục (phù phiếm) so với nghe hoặc đọc trọn vẹn bản tóm tắt đầu tiên (kích hoạt).",
+      "Đọc trọn vẹn bản tóm tắt đầu tiên (phù phiếm) so với đăng ký tạo tài khoản bằng email cá nhân (kích hoạt).",
+      "Bấm thích trên bài quảng cáo TikTok (phù phiếm) so với bấm mở màn hình đăng nhập lần đầu tiên (kích hoạt).",
+      "Cập nhật ảnh đại diện cá nhân (phù phiếm) so với số lần thoát rồi mở lại ứng dụng trong ngày đầu (kích hoạt)."
+    ],
+    "answer_index": 0,
+    "explanation": "Tương tự ví dụ app thiền (hoàn thành bài thiền 3 phút đầu tiên chứ không phải mở app), hành động Activation của app đọc sách tóm tắt là hoàn thành bản tóm tắt đầu tiên — khi người dùng thực sự nhận được giá trị cốt lõi. Các phương án B, C, D đều nhầm thao tác kỹ thuật/lượt mở thành Activation."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Tháng này một app dựng phim trên điện thoại có 500 giao dịch mua gói năm, nhưng có tới 45 người gửi yêu cầu hoàn tiền (Refund Rate = 9%, tăng vọt từ 2% tháng trước). Soi dữ liệu theo nguồn UA, bạn thấy chiến dịch mới chạy angle 'AI tự dựng phim Hollywood 1 click' chiếm 80% tổng số ca hoàn tiền. Nguyên nhân kép và bước xử lý đúng là gì?",
+    "options": [
+      "Tăng ngân sách thêm 30% cho chiến dịch mới để bù lượng doanh thu mất đi từ các giao dịch hoàn tiền.",
+      "Đóng băng vĩnh viễn toàn bộ các chiến dịch AI trên mọi kênh và tắt luôn chức năng hoàn tiền trong ứng dụng.",
+      "Giữ nguyên quảng cáo AI nhưng hạ giá gói năm xuống một nửa nhằm giảm cảm giác tiếc tiền của người mua.",
+      "Kiểm tra độ phóng đại của ad creative so với app thật và phối hợp Product dẫn dắt bước đầu ngay sau mua."
+    ],
+    "answer_index": 3,
+    "explanation": "Refund Rate tăng vọt báo hiệu 2 lỗi điển hình của buyer's remorse (hối hận sau mua): quảng cáo hứa quá lố so với app thật và/hoặc user trả tiền xong không được hướng dẫn dùng tính năng nâng cao ngay. Phương án A, B, C đều không giải quyết gốc rễ độ khớp kỳ vọng và post-purchase onboarding."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Một ứng dụng năng suất tối ưu rất tốt Paywall nên D0 ROAS đạt mức cao khiến cả đội ăn mừng và mở rộng ngân sách UA gấp 4 lần. Hai tháng sau, Renewal Rate gói tháng rơi từ 78% xuống còn 41%. Giải thích nào mô tả chính xác nhất sai lầm của đội ngũ?",
+    "options": [
+      "Ngân sách UA tăng quá nhanh luôn làm giảm chất lượng hiển thị của màn hình Paywall trên điện thoại mới.",
+      "Chưa thay đổi tên gọi của gói tháng sang gói năm trước khi quyết định mở rộng quy mô ngân sách quảng cáo.",
+      "Coi thanh toán là đích đến thay vì vạch xuất phát, bỏ mặc user trong khoảng trống sau đăng ký suốt chu kỳ.",
+      "Thiếu hệ thống hiển thị quảng cáo banner miễn phí dành cho nhóm khách hàng đã trả phí hằng tháng."
+    ],
+    "answer_index": 2,
+    "explanation": "D0 ROAS đẹp không nói lên sự bền vững của doanh thu gia hạn. Bỏ rơi khách hàng ngay khi họ vừa quẹt thẻ ('khoảng trống sau đăng ký') khiến người dùng không đạt thành công đầu tiên và không thấy tiền bỏ ra xứng đáng, kéo Renewal Rate lao dốc mạnh ở kỳ tiếp theo."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Chiến dịch UA của một app chỉnh ảnh thắng lớn nhờ nhấn mạnh duy nhất 1 tính năng chủ lực là 'Xóa vật thể thừa bằng AI'. Theo nguyên tắc giảm quá tải lựa chọn ở giai đoạn Active, màn hình chào mừng ngay sau khi user thanh toán gói Pro nên thiết kế thế nào?",
+    "options": [
+      "Trình bày danh mục 40 tính năng Pro ngang hàng nhau để khách hàng tự do khám phá hết giá trị gói đã mua.",
+      "Chỉ thẳng một bước hành động tiếp theo để khách thử ngay tính năng Xóa vật thể AI và đạt thành công đầu tiên.",
+      "Hiện bảng khảo sát gồm 12 câu hỏi về thói quen chụp ảnh rồi mới mở quyền truy cập vào công cụ AI đã mua.",
+      "Gợi ý khách hàng đọc tài liệu hướng dẫn dài 5 trang nhằm hiểu kỹ nguyên lý hoạt động của từng công cụ Pro."
+    ],
+    "answer_index": 1,
+    "explanation": "Cũng giống màn hình End Screen trên YouTube chỉ thẳng 1 bước tiếp theo, ngay sau thanh toán hãy đồng bộ với winning angle của UA để chỉ đúng 1 hành động chủ lực (giảm quá tải lựa chọn), đưa user tới khoảnh khắc giá trị lần thứ hai chỉ trong vài phút."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Một app theo dõi chu kỳ sinh lý có tần suất sử dụng tự nhiên là 1 lần/tháng, nhưng Renewal Rate gói năm vẫn đạt 82%. Trong buổi họp, một UA trẻ đề xuất cắt ngân sách kênh thu hút vì 'user ít mở app mỗi ngày' và nhờ CRM gửi thông báo hằng ngày để ép DAU tăng lên. Cách xử lý đúng là gì?",
+    "options": [
+      "Bác bỏ đề xuất, chọn khung đo cohort dài (D90/D180) khớp nhịp tự nhiên và giữ im lặng tránh ép mở sai nhịp.",
+      "Giữ ngân sách kênh UA nhưng bắt buộc CRM gửi ít nhất 1 thông báo nhắc mở app mỗi sáng để bảo vệ chỉ số DAU.",
+      "Cắt toàn bộ ngân sách kênh này ngay lập tức để chuyển sang chạy chiến dịch kéo nhóm người mở app hằng ngày.",
+      "Thay đổi thuật toán tính Renewal Rate sang chỉ đếm những khách hàng mở ứng dụng tối thiểu 10 lần mỗi tháng."
+    ],
+    "answer_index": 0,
+    "explanation": "Hiểu tần suất sử dụng tự nhiên giúp UA Marketer chọn đúng cửa sổ đo cohort (D30 vs D90 vs D180) và không cắt nhầm kênh có nhịp mở thưa nhưng Renewal Rate rất cao (82%). Ép user mở hằng ngày ở app dùng theo tháng chỉ gây phiền và làm tăng xóa app."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Vì sao việc lồng ghép thông điệp củng cố danh tính cá nhân (ví dụ: vinh danh nhóm tập luyện chăm chỉ nhất) kết hợp trò chơi hóa theo dõi chuỗi ngày lại là thời điểm hoàn hảo để bán chéo (cross-sell) gói đăng ký đắt tiền hơn?",
+    "options": [
+      "Vì trò chơi hóa giúp người dùng tạm thời quên mất chi phí gia hạn hằng tháng của gói đăng ký hiện tại.",
+      "Vì thông báo chuỗi ngày luôn có chi phí gửi thấp hơn nhiều so với quảng cáo hiển thị trên mạng xã hội.",
+      "Vì khi sản phẩm gắn với danh tính và lưu giữ nhiều công sức, dữ liệu cá nhân thì giá trị rất khó bị thay thế.",
+      "Vì các cửa hàng ứng dụng thường ưu tiên giảm phí hoa hồng cho ứng dụng có tích hợp hệ thống huy hiệu."
+    ],
+    "answer_index": 2,
+    "explanation": "Lý do sâu xa khiến user gắn bó là ứng dụng phản ánh danh tính họ muốn trở thành. Khi kết hợp gamification/streak khiến user tích lũy công sức và dữ liệu cá nhân lớn, app trở nên khó thay thế — tạo nền tảng lý tưởng để bán chéo gói cao cấp hơn."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Tháng này có 300 khách hàng đến ngày gia hạn gói tháng và 240 người gia hạn thành công (Renewal Rate = 80%). Tháng sau, số người đến hạn là 400 nhưng chỉ 260 người gia hạn thành công. Khi báo cáo lên Team Lead, nhận định nào chính xác nhất về hiệu quả lấp khoảng trống sau thanh toán?",
+    "options": [
+      "Doanh thu đang khỏe mạnh hơn vì tổng số lượt gia hạn thực tế đã tăng thêm 20 người so với tháng trước.",
+      "Cần đợi thêm 6 tháng nữa mới được đánh giá vì số lượng người đến hạn thay đổi nên tỷ lệ không so sánh được.",
+      "Lỗi nằm hoàn toàn ở chiến dịch tìm kiếm khách mới vì số người đến hạn gia hạn tăng từ 300 lên 400 người.",
+      "Renewal Rate giảm 15 điểm phần trăm xuống 65%, báo hiệu trải nghiệm sau thanh toán đang yếu đi đáng kể."
+    ],
+    "answer_index": 3,
+    "explanation": "Không thể nhìn tổng số đơn (260 vs 240) để kết luận tốt hơn. Renewal Rate tháng này = 240/300 = 80%, tháng sau = 260/400 = 65% (giảm 15 điểm phần trăm). Đây là dấu hiệu rõ ràng cần kiểm tra lại trải nghiệm sau thanh toán, TTV và sự đồng bộ giữa ad creative với sản phẩm."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Một team Creative đang dồn 100% thời lượng sản xuất cho các video ngắn chạy Acquisition kéo lượt cài đặt. Theo gợi ý hành động của bài #31, UA Marketer nên đề xuất bổ sung loại nội dung nào để hỗ trợ trực tiếp cho tệp Active mà không tăng rủi ro rời bỏ?",
+    "options": [
+      "Các video ngắn tạo sự khẩn cấp giả tạo nhằm thúc giục khách hàng đang dùng gói tháng mua ngay gói trọn đời.",
+      "Gói video ngắn 'Thành công đầu tiên cho thành viên Pro' và 'Recap thành tích' gửi phối hợp cùng đội Lifecycle.",
+      "Loạt banner chữ dài liệt kê đầy đủ lịch sử hình thành công ty và thông số kỹ thuật của máy chủ ứng dụng.",
+      "Video quảng cáo nhắc lại toàn bộ bước tạo tài khoản miễn phí từ đầu để khách hàng ghi nhớ thao tác cơ bản."
+    ],
+    "answer_index": 1,
+    "explanation": "Guide bài #31 khuyến nghị rõ việc đề xuất Creative & Lifecycle làm gói video ngắn 'Thành công đầu tiên cho thành viên Pro' (giúp đạt khoảnh khắc giá trị lần hai) và 'Recap thành tích' (củng cố danh tính và trò chơi hóa) để giữ chân tệp Active."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Một ứng dụng chỉnh sửa nhạc chuyên nghiệp vừa đón nhận hàng trăm khách nâng cấp gói Pro. Trong 10 phút đầu sau thanh toán, nên ưu tiên mục tiêu nào hơn để ngăn chặn hiệu quả nhất làn sóng yêu cầu hoàn tiền?",
+    "options": [
+      "Hướng dẫn lại từ đầu vào trải nghiệm Pro để khách đạt ngay thành công đầu tiên và tự biện minh số tiền đã chi.",
+      "Mời khách chia sẻ đường dẫn ứng dụng lên mạng xã hội ngay lập tức để đổi lấy một bộ nhãn dán trang trí mới.",
+      "Đẩy popup mời khách đánh giá 5 sao trên cửa hàng ứng dụng trước khi họ bắt đầu dùng bất kỳ tính năng Pro nào.",
+      "Gửi thư cảm ơn tự động có kèm mã giảm giá cho năm thứ hai mà không can thiệp vào luồng thao tác trong ứng dụng."
+    ],
+    "answer_index": 0,
+    "explanation": "Đừng mặc định user trả tiền là đã hiểu hết tính năng nâng cao. Hãy đối xử với họ như user mới tinh, hướng dẫn lại vào trải nghiệm trả phí để họ đạt khoảnh khắc nhận giá trị lần thứ hai trong vài phút đầu, dập tắt buyer's remorse."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Một nhân viên Growth tự hào báo cáo rằng đội ngũ đã tăng số lượng thông báo đẩy cho khách trả phí từ 2 lên 15 tin/tuần để đạt KPI tương tác nội bộ. Tuy nhiên, dữ liệu cho thấy số người tắt thông báo và gỡ ứng dụng tăng mạnh. Sai lầm tư duy cốt lõi ở đây là gì?",
+    "options": [
+      "Do lựa chọn sai màu sắc biểu tượng thông báo nên người dùng tưởng nhầm là tin nhắn quảng cáo từ bên thứ ba.",
+      "Do khung giờ gửi thông báo đẩy trùng với giờ người dùng đang ngủ nên họ bực bội và quyết định gỡ ứng dụng.",
+      "Do chạy theo KPI số lượng tin nhắn nội bộ mà phớt lờ dữ liệu mức độ hài lòng và nghệ thuật giữ im lặng đúng lúc.",
+      "Do chưa chèn kèm mã giảm giá 30% vào trong mỗi tin nhắn để khách hàng có động lực bấm mở ứng dụng hơn."
+    ],
+    "answer_index": 2,
+    "explanation": "Bài #31 cảnh báo rõ: đừng gửi những thông báo vô nghĩa chỉ để đạt chỉ tiêu số lượng tin nhắn nội bộ của đội ngũ. Ranh giới giữa UA xuất sắc và kẻ gửi tin rác nằm ở việc biết giữ im lặng khi dữ liệu cho thấy khách đang hài lòng theo nhịp tự nhiên."
+  },
+  {
+    "lesson_id": 31,
+    "difficulty": "Khó",
+    "question": "Vì sao UA Marketer nên chủ động chia sẻ danh sách các góc thông điệp thắng (winning angles) ở giai đoạn Acquisition cho đội ngũ Product và Lifecycle?",
+    "options": [
+      "Để đội ngũ Product biết cần giảm giá bao nhiêu phần trăm cho từng nhóm tính năng trong các dịp lễ lớn cuối năm.",
+      "Để đồng bộ màn hình chào mừng gói Pro nối tiếp đúng kỳ vọng mà quảng cáo đã gieo, giảm sốc sau thanh toán.",
+      "Để đội ngũ Lifecycle gửi lại nguyên văn video quảng cáo acquisition cho khách hàng mỗi ngày sau khi họ trả tiền.",
+      "Để chuyển toàn bộ trách nhiệm theo dõi chỉ số ROAS và chi phí quảng cáo từ team UA sang cho team Product quản lý."
+    ],
+    "answer_index": 1,
+    "explanation": "Người dùng mua vì một lời hứa cụ thể trên ad creative. Khi UA chia sẻ winning angles cho Product/Lifecycle, màn hình chào mừng sau thanh toán sẽ nối tiếp mạch kỳ vọng đó ngay lập tức, tránh cảnh 'xem trailer hay mà phim chính lệch hẳn' gây refund và hủy gói."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Đầu tháng có 1.200 khách hàng trả phí, cuối tháng có 96 người hủy gia hạn (Churn Rate = 8%). Đồng thời có 180 người vẫn trả phí nhưng khoảng cách mở app giãn gấp 4 lần, chủ yếu lướt thụ động và giảm dùng tính năng Pro. Nếu coi đây là 'cái xô thủng', hành động nào giúp tối ưu dòng tiền tốt nhất?",
+    "options": [
+      "Khoanh vùng 180 người Drifting để khảo sát và kéo lại kịp thời thay vì chỉ dồn tiền mua user mới bù 96 người.",
+      "Tăng ngân sách quảng cáo kéo khách mới thêm 20% để tổng số khách trả phí cuối tháng sau không bị âm trên bảng.",
+      "Tặng ngay mã giảm giá 80% cho cả 96 người vừa rời bỏ mà không cần tìm hiểu nguyên nhân gốc rễ họ hủy gói.",
+      "Chờ đến khi 180 người kia chính thức bấm hủy gia hạn hết rồi mới gom chung vào một chiến dịch win-back lớn."
+    ],
+    "answer_index": 0,
+    "explanation": "Giữ chân người dùng đang có dấu hiệu chán nản luôn tiết kiệm hơn gấp nhiều lần so với để họ rời đi rồi chạy ads tìm khách mới. Xử lý sớm 180 người Drifting giúp bịt lỗ thủng trước khi họ biến thành Churn thật sự."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch win-back giảm giá 80% tiếp cận 2.000 khách cũ đã hủy gói, mang về 240 đơn quay lại (Win-back Rate = 12%). Chiến dịch B giới thiệu tính năng mới vừa cập nhật tiếp cận 2.000 khách cũ, chỉ đạt 100 đơn (Win-back Rate = 5%). Điều gì cần kiểm tra ngay trước khi kết luận Chiến dịch A thắng?",
+    "options": [
+      "Số lượt chia sẻ và bình luận dưới mỗi mẫu quảng cáo trên mạng xã hội của hai chiến dịch win-back vừa chạy.",
+      "Tỷ lệ khách quay lại có tiếp tục ở lại gia hạn ở chu kỳ sau không, hay đòi hoàn tiền hàng loạt ngay khi hết giảm giá.",
+      "Tốc độ tải trang màn hình thanh toán xem có sự khác biệt nào về mặt kỹ thuật giữa Chiến dịch A và Chiến dịch B.",
+      "Số lượng từ khóa ASO mà đội ngũ đã cập nhật trên trang cửa hàng trong khoảng thời gian hai chiến dịch diễn ra."
+    ],
+    "answer_index": 1,
+    "explanation": "Win-back Rate cao nhờ giảm giá sâu (12% vs 5%) rất dễ đánh lừa: khách quay lại chỉ vì rẻ sẽ hủy tiếp khi hết ưu đãi hoặc đòi hoàn tiền, làm lỗ vốn ngân sách UA. Cần luôn ghép Win-back Rate với tỷ lệ gia hạn tiếp theo và Refund Rate."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Một ứng dụng chỉnh ảnh phát hiện nhiều khách hàng trung thành đột ngột giảm tương tác từ mỗi ngày xuống mỗi tuần. Khảo sát nhanh trong app cho biết lý do bất ngờ: hệ điều hành điện thoại vừa cập nhật tính năng chỉnh ảnh gốc miễn phí thay thế luôn chức năng chính của app. Phản ứng nào thể hiện đúng tư duy của bài #32?",
+    "options": [
+      "Tiếp tục gửi thông báo van nài kiểu 'Chúng tôi rất nhớ bạn' để kéo cảm xúc gắn bó của khách hàng cũ quay lại.",
+      "Ẩn ngay khảo sát đi vì kết quả tiêu cực và vung mã giảm giá sâu để ngăn khách hàng chuyển sang dùng app gốc.",
+      "Dùng dữ liệu khảo sát làm cơ sở cập nhật sản phẩm và gợi ý các trường hợp sử dụng mới liền kề chưa bị thay thế.",
+      "Xóa ngay toàn bộ tệp khách hàng giảm tương tác khỏi hệ thống thông báo để giảm chi phí lưu trữ máy chủ."
+    ],
+    "answer_index": 2,
+    "explanation": "Bài #32 chỉ rõ một nguyên nhân Drifting là hệ điều hành cập nhật tính năng gốc thay thế ứng dụng. Tuyệt đối không phỏng đoán hay van nài sáo rỗng; hãy dùng khảo sát có ô mở để chẩn đoán đúng, rồi giới thiệu trường hợp sử dụng mới liền kề phù hợp nhu cầu hiện tại."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Trong màn hình hủy gói của một app sức khỏe, đội thiết kế hiện tại đặt câu hỏi 'Bạn chắc chắn muốn đánh mất sức khỏe của mình sao?' và giấu nút Xác nhận hủy sau 5 lớp menu phụ. Dưới góc độ UA Marketer, tác hại thực tế nào đáng lo ngại nhất đối với hiệu quả quảng cáo?",
+    "options": [
+      "Chỉ làm chậm nhẹ thời gian đóng ứng dụng nhưng lại giúp giữ lại được phần lớn khách hàng có ý định rời bỏ.",
+      "Gây ác cảm thương hiệu, tụt điểm rating trên Store (ảnh hưởng tỷ lệ cài đặt của ads) và mất cửa win-back sau này.",
+      "Làm tăng thời lượng video hướng dẫn hủy gói khiến đội ngũ chăm sóc khách hàng tốn thêm thời gian giải thích.",
+      "Khiến thuật toán quảng cáo tự động tăng giá thầu vì phát hiện nhiều người bấm qua nhiều màn hình trong app."
+    ],
+    "answer_index": 1,
+    "explanation": "Guide bài #32 chỉ ra mối liên hệ trực tiếp với UA: trải nghiệm hủy gói văn minh giúp bảo vệ điểm rating trên App Store (ảnh hưởng trực tiếp tới CVR của quảng cáo) và giữ thiện cảm để win-back khi hoàn cảnh sống của khách thay đổi."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer bóc tách Churn Rate theo từng nguồn quảng cáo và phát hiện: Kênh X kéo được user với CPA chỉ 3,00$ (rẻ nhất công ty) nhưng Churn Rate tháng đầu tới 35%. Kênh Y có CPA 7,50$ nhưng Churn Rate tháng đầu chỉ 6%. Hành động phân bổ ngân sách nào là chuẩn xác?",
+    "options": [
+      "Mạnh dạn giảm bid hoặc tắt Kênh X và chuyển trọng tâm ngân sách sang Kênh Y dù CPA ban đầu cao hơn nhiều.",
+      "Tăng gấp đôi ngân sách Kênh X vì CPA 3,00$ cho phép mua được gấp 2,5 lần số lượng người trả phí cùng một tiền.",
+      "Giữ nguyên cả hai kênh nhưng chạy thêm giảm giá 50% riêng cho khách hàng đến từ Kênh X để họ bớt hủy gói.",
+      "Đổ lỗi cho đội Product làm tính năng kém vì cả hai kênh đều mang người dùng về chung một phiên bản ứng dụng."
+    ],
+    "answer_index": 0,
+    "explanation": "Một nguồn rẻ nhưng khách rời bỏ hàng loạt ở chu kỳ đầu đang tạo vòng lặp lỗ vốn đắt đỏ. Bài #32 khuyến nghị bóc tách Churn Rate theo nguồn user, kênh và angle để mạnh dạn giảm bid/ngừng scale những nguồn 'rẻ mà chảy máu' như Kênh X."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Đội Marketing muốn triển khai A/B test hai hướng creative chạy cho tệp Churned (đã rời bỏ 45 ngày). Theo hướng dẫn thực thi trong bài #32, cặp thử nghiệm nào là khoa học và an toàn nhất cho giá trị vòng đời?",
+    "options": [
+      "Hướng 1: Giảm giá sốc 70% kèm đếm ngược 1 giờ vs Hướng 2: Giảm giá 85% kèm lời nhắn van nài quay lại.",
+      "Hướng 1: Thông điệp gây tội lỗi khi bỏ dở mục tiêu vs Hướng 2: Ẩn toàn bộ giá gói để khách tự bấm nâng cấp.",
+      "Hướng 1: Giữ nguyên sản phẩm không đổi tên vs Hướng 2: Đổi tên ứng dụng để khách cũ tưởng đây là app mới.",
+      "Hướng 1: Tính năng mới / lỗi đã sửa triệt để vs Hướng 2: Ưu đãi nhỏ có điều kiện (tách rõ để đo gia hạn)."
+    ],
+    "answer_index": 3,
+    "explanation": "Bài #32 nêu rõ nguyên tắc tách 2 hướng A/B test cho Drifting/Win-back: Hướng 1 (Tính năng mới / đã sửa lỗi) vs Hướng 2 (Ưu đãi nhỏ có điều kiện), loại bỏ ngôn từ gây tội lỗi và chỉ đánh giá thắng thua bằng tỷ lệ gia hạn + Refund Rate."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Một doanh nghiệp có thói quen cứ cuối mỗi quý lại tung mã giảm giá 70% để níu kéo mọi khách hàng sắp hoặc vừa hủy gói. Sau 3 quý liên tiếp, hệ lụy hệ thống nào được bài #32 cảnh báo rõ rệt nhất?",
+    "options": [
+      "Khách hàng hiện tại sẽ chủ động chuyển hết sang gói năm đắt nhất để tránh bỏ lỡ các đợt ưu đãi tiếp theo.",
+      "Số lượng người dùng mới tải ứng dụng tự nhiên tăng mạnh nhờ hiệu ứng truyền miệng về chất lượng sản phẩm.",
+      "Rèn thói quen trì hoãn gia hạn chờ khuyến mãi, tăng hoàn tiền và làm nhiễu toàn bộ dự phóng doanh thu.",
+      "Giúp đội ngũ Phân tích dữ liệu dự báo doanh thu chính xác hơn vì chu kỳ mua hàng lặp lại đều đặn mỗi quý."
+    ],
+    "answer_index": 2,
+    "explanation": "Vung mã giảm giá vô tội vạ là 'liều thuốc độc' với LTV: dạy khách cũ trì hoãn gia hạn để ngồi chờ sale, hút tệp ăn xổi quay lại vì rẻ rồi hủy tiếp, tăng yêu cầu hoàn tiền và phá hỏng dữ liệu dự phóng doanh thu."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Khi thiết kế biểu mẫu khảo sát nhanh trong ứng dụng để hỏi lý do nhóm Drifting giảm tương tác, yếu tố nào giúp đội ngũ phát hiện được những nguyên nhân chưa từng nghĩ tới (ví dụ lỗi nhỏ trên dòng máy mới hoặc thay đổi lối sống)?",
+    "options": [
+      "Chỉ để đúng 2 lựa chọn đóng là 'Giá quá đắt' và 'App không hay' để dễ tổng hợp thành biểu đồ hình tròn.",
+      "Cung cấp thêm trường văn bản mở bên cạnh câu hỏi ngắn để người dùng tự do mô tả vấn đề thực tế của họ.",
+      "Bắt buộc người dùng điền bản khảo sát dài 20 câu thì mới mở khóa quyền truy cập vào các tính năng miễn phí.",
+      "Gửi khảo sát dưới dạng popup liên tục mỗi lần người dùng mở app cho tới khi nhận được đủ 1.000 phản hồi."
+    ],
+    "answer_index": 1,
+    "explanation": "Nguyên tắc bài #32 là không phỏng đoán: dùng khảo sát ngắn gọn ngay trong app và bắt buộc kèm trường văn bản mở để thu thập những vấn đề mà đội ngũ chưa từng nghĩ tới."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch retargeting nhắm vào khách Drifting đang sử dụng copy: 'Chúng tôi nhớ bạn quá! Sao bạn bỏ rơi ứng dụng lâu vậy? Quay lại ngay nhé!'. Cách viết lại nào đúng tinh thần bài #32 nhất?",
+    "options": [
+      "Nhắc lại đúng mục tiêu ban đầu khiến họ tải app và gợi ý một cách dùng mới gọn nhẹ hơn cho nhịp sống hiện tại.",
+      "Chèn thêm chữ 'BẠN SẮP MẤT HẾT THÀNH TÍCH' cỡ lớn để tạo áp lực tâm lý buộc họ mở lại ứng dụng ngay hôm nay.",
+      "Đưa ra thông báo giảm giá 60% trọn đời kèm đồng hồ đếm ngược 30 phút để kích thích phản ứng mở app tức thì.",
+      "Gửi liên tục 3 thông báo đẩy mỗi ngày cùng nội dung trên cho đến khi khách hàng bấm mở xem ít nhất một lần."
+    ],
+    "answer_index": 0,
+    "explanation": "Khán giả không quan tâm app có nhớ họ hay không — họ chỉ quan tâm vấn đề của họ có được giải quyết không. Thay vì van nài sáo rỗng, brief retargeting phải neo đúng nỗi đau gốc/động lực ban đầu và gợi ý trường hợp sử dụng mới phù hợp hoàn cảnh."
+  },
+  {
+    "lesson_id": 32,
+    "difficulty": "Khó",
+    "question": "Trong chiến lược quản trị rời bỏ toàn diện của bài #32, đâu là thời điểm DUY NHẤT mà mã giảm giá có thể được cân nhắc sử dụng cho người dùng đã hủy gói?",
+    "options": [
+      "Ngay trong thông báo đẩy đầu tiên ngay khi hệ thống vừa phát hiện khách hàng mở ứng dụng ít đi 2 ngày.",
+      "Làm chiến lược cốt lõi xuyên suốt cho toàn bộ các chiến dịch Acquisition, Retargeting lẫn Win-back hằng tháng.",
+      "Thay thế hoàn toàn cho việc cập nhật tính năng mới và khắc phục lỗi kỹ thuật trong giai đoạn bão hòa sản phẩm.",
+      "Như một cú hích cuối cùng sau khi mọi nỗ lực chứng minh giá trị, cải tiến tính năng và sửa lỗi đã thất bại."
+    ],
+    "answer_index": 3,
+    "explanation": "Bài #32 nêu rất rõ: mã giảm giá chỉ nên được dùng như một cú hích cuối cùng sau khi mọi nỗ lực chứng minh giá trị đã thất bại. Chiến lược thông minh nhất là cập nhật tính năng mới và các lỗi kỹ thuật đã được khắc phục trong thời gian khách vắng mặt."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Trong một app năng suất, báo cáo tuần từ 2.000 lượt cài đặt mới ghi nhận: 500 người thấy màn hình Paywall, 120 người bắt đầu dùng thử và 48 người chuyển sang trả phí. Ba chỉ số Paywall View Rate, Trial Start Rate và Install-to-Paid Rate lần lượt là bao nhiêu?",
+    "options": [
+      "Paywall View Rate = 40%, Trial Start Rate = 24% và Install-to-Paid Rate = 4,8%.",
+      "Paywall View Rate = 25%, Trial Start Rate = 24% và Install-to-Paid Rate = 9,6%.",
+      "Paywall View Rate = 25%, Trial Start Rate = 6,0% và Install-to-Paid Rate = 2,4%.",
+      "Paywall View Rate = 6,0%, Trial Start Rate = 2,4% và Install-to-Paid Rate = 25%."
+    ],
+    "answer_index": 2,
+    "explanation": "Cả 3 chỉ số trong bài #33 đều lấy mẫu số là Tổng số lượt cài đặt (2.000): Paywall View Rate = 500/2.000 = 25%; Trial Start Rate = 120/2.000 = 6,0%; Install-to-Paid Rate = 48/2.000 = 2,4%. Phương án B lấy nhầm mẫu số là số người xem Paywall (500)."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Hai chiến dịch trên Google Ads cùng có CPI là 12.000đ. Campaign A (2.000 install) đạt Paywall View Rate 65% và Install-to-Paid 4%. Campaign B (2.000 install) đạt Paywall View Rate 62% và Install-to-Paid 1,5%. Nhận định chẩn đoán nào đúng nhất cho UA Marketer?",
+    "options": [
+      "Hai chiến dịch tương đương nhau vì CPI và tỷ lệ đi tới màn hình Paywall gần như không có chênh lệch lớn.",
+      "Campaign A vượt trội vì có 80 user trả phí so với 30 ở Campaign B; cần kiểm tra lại độ khớp offer ở Campaign B.",
+      "Campaign B đang bị lỗi nặng ở bước onboarding đầu vào khiến người dùng rơi sạch trước khi thấy màn hình giá.",
+      "Nên giữ nguyên ngân sách Campaign B và giảm 50% giá gói trả phí vì tỷ lệ xem màn hình thanh toán vẫn cao."
+    ],
+    "answer_index": 1,
+    "explanation": "Campaign A tạo 80 khách trả phí (CPA = 300.000đ), Campaign B chỉ tạo 30 khách (CPA = 800.000đ) dù Paywall View Rate ngang nhau (65% vs 62%). Điều này chứng tỏ bước đầu phễu ổn, nhưng điểm gãy của Campaign B nằm từ khâu thuyết phục trên Paywall hoặc độ khớp tệp/nỗi đau."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Khách hàng mua gói Pro của một app dựng video lúc 20:00, nhưng dữ liệu cho thấy trung vị thời điểm họ xuất thành công video 4K đầu tiên là tận 11:30 sáng hôm sau (TTV ≈ 15,5 giờ). Dù vậy, D0 ROAS vẫn đẹp nhờ chi phí mua lượt tải thấp. Phán đoán rủi ro và ưu tiên kiểm tra nào đúng nhất?",
+    "options": [
+      "Điều hướng giao diện sau thanh toán có vấn đề nghiêm trọng; TTV chậm báo động đỏ cho refund và hủy gia hạn.",
+      "TTV 15,5 giờ là hoàn toàn bình thường vì người dùng có thói quen mua gói vào buổi tối rồi hôm sau mới sử dụng.",
+      "Tạm dừng theo dõi TTV vì D0 ROAS đang dương chứng tỏ người dùng hoàn toàn hài lòng với gói Pro vừa mua.",
+      "Chuyển toàn bộ ngân sách sang tối ưu CPM thấp hơn nhằm kéo thêm nhiều lượt cài đặt bù cho nhóm mua buổi tối."
+    ],
+    "answer_index": 0,
+    "explanation": "TTV (Time-to-Value) = Thời điểm hoàn thành hành động cốt lõi đầu tiên − Thời điểm nâng cấp. Mục tiêu lý tưởng là vài phút sau thanh toán. TTV tận hôm sau là báo động đỏ về lỗi điều hướng giao diện sau mua, đe dọa trực tiếp Refund Rate và Renewal Rate."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Một app tập luyện có tần suất sử dụng tự nhiên là 2 ngày/lần. Dữ liệu nhóm khách Pro X tuần trước ghi nhận 10 lần dùng tính năng Pro, tuần này giảm còn 2 lần và đã 9 ngày chưa mở ứng dụng (DSLA = 9 ngày). Theo bản đồ chỉ số bài #33, mức sụt giảm dùng tính năng Pro là bao nhiêu và nên làm gì?",
+    "options": [
+      "Mức sụt giảm là 20%, chưa cần can thiệp vì người dùng vẫn còn duy trì thanh toán gói đăng ký hiện tại.",
+      "Mức sụt giảm là 90%, cần chuyển ngay nhóm này sang danh sách loại trừ khỏi mọi chiến dịch quảng cáo.",
+      "Mức sụt giảm là 125%, chứng tỏ lỗi kỹ thuật ở công cụ đếm sự kiện trên hệ thống đo lường MMP nội bộ.",
+      "Mức sụt giảm là 80%, kèm DSLA vượt xa nhịp 2 ngày/lần nên phải đẩy ngay vào luồng retargeting Drifting."
+    ],
+    "answer_index": 3,
+    "explanation": "Mức sụt giảm dùng tính năng Pro = ((10 − 2) / 10) × 100% = 80%. Kết hợp DSLA = 9 ngày vượt xa nhịp tự nhiên 2 ngày/lần là cặp tín hiệu chắc chắn nhất báo nguy cơ hủy gói, cần đẩy kịp thời vào luồng retargeting cho nhóm Drifting."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Một chiến dịch Win-back cho tệp Churned tiêu tốn tổng cộng 120.000đ/khách (gồm chi phí quảng cáo và phần giảm giá trực tiếp). LTV trung bình của khách quay lại sau khi đã trừ đi tỷ lệ hoàn tiền chỉ đạt 95.000đ. Trong khi đó, mua 1 khách mới hoàn toàn có LTV ròng dương +30.000đ. Quyết định tài chính nào đúng?",
+    "options": [
+      "Vẫn mở rộng ngân sách Win-back vì kéo được khách cũ quay lại với giá 120.000đ dễ hơn tìm khách mới trên mạng.",
+      "Dừng hoặc tối ưu lại offer Win-back vì lợi nhuận ròng đang âm −25.000đ/khách, trực tiếp bào mòn tài chính.",
+      "Tăng mức giảm giá sâu hơn nữa nhằm tăng số lượng khách cũ quay lại để bù đắp khoản chênh lệch âm hiện tại.",
+      "Chỉ báo cáo doanh thu gộp 95.000đ chưa trừ chi phí quảng cáo để tránh gây hoang mang cho ban điều hành."
+    ],
+    "answer_index": 1,
+    "explanation": "Lợi nhuận ròng Win-back = LTV khách quay lại − Chi phí Win-back = 95.000 − 120.000 = −25.000đ/khách. Càng mở rộng càng lỗ nặng, đặc biệt khi mua khách mới còn đang dương +30.000đ/khách."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Một UA Marketer áp dụng sai chỉ số khi lấy `Số ngày kể từ lần cuối truy cập` (DSLA) ở mức 15 ngày để đánh giá một app khai thuế có tần suất tự nhiên 1 lần/năm, rồi hoảng loạn bật retargeting dồn dập. Sai lầm phương pháp luận ở đây là gì?",
+    "options": [
+      "Không tách riêng chi phí CPM của chiến dịch retargeting khỏi chi phí của chiến dịch kéo người dùng mới.",
+      "Không áp dụng tỷ lệ xem màn hình Paywall để đo lường mức độ hài lòng của nhóm khách hàng đã đóng thuế.",
+      "Không đối chiếu DSLA với tần suất sử dụng tự nhiên của sản phẩm trước khi kích hoạt cảnh báo đỏ Drifting.",
+      "Không sử dụng tỷ lệ yêu cầu hoàn tiền làm thước đo chính cho giai đoạn hướng dẫn sử dụng người dùng mới."
+    ],
+    "answer_index": 2,
+    "explanation": "DSLA chỉ phát tín hiệu đỏ khi khoảng cách giữa các phiên kéo dài bất thường VÀ vượt qua mốc tần suất sử dụng tự nhiên của sản phẩm. Áp chuẩn dùng hằng ngày cho sản phẩm theo tháng/năm sẽ gây chẩn đoán giả và spam retargeting."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Khi thiết lập sheet tracking và tài khoản quảng cáo để vận hành bản đồ chỉ số bài #33, cách gắn nhãn phân loại chiến dịch nào giúp UA Marketer không bị lẫn lộn dữ liệu chất lượng giữa các nhóm người dùng?",
+    "options": [
+      "Gộp chung cả Acquisition, Retargeting và Win-back vào 1 chiến dịch lớn để thuật toán tự phân bổ ngân sách.",
+      "Chỉ phân loại chiến dịch theo tên nền tảng quảng cáo (Google, Meta, TikTok) mà không ghi mục tiêu vòng đời.",
+      "Chỉ gắn nhãn cho những chiến dịch có tỷ lệ yêu cầu hoàn tiền vượt quá mức 5% trong tháng gần nhất.",
+      "Gắn nhãn tách bạch từng chiến dịch và creative theo giai đoạn vòng đời (Acquire / Retarget-Drifting / Win-back)."
+    ],
+    "answer_index": 3,
+    "explanation": "Guide bài #33 yêu cầu gắn nhãn rõ ràng theo giai đoạn vòng đời (Acquire / Retarget-Drifting / Win-back) trong tài khoản ads và sheet tracking để đối chiếu đúng bộ chỉ số từng giai đoạn mà không làm nhiễu số liệu."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Báo cáo tuần cho thấy một app gặp cả ba vấn đề: (1) Paywall View Rate tụt còn 18% (rất thấp), (2) TTV sau mua kéo dài 45 phút, (3) Win-back giảm giá sâu bị âm lợi nhuận ròng. Áp dụng đúng nguyên tắc tối ưu hằng tuần của bài #33, đội ngũ nên hành động thế nào?",
+    "options": [
+      "Chọn đúng 1 điểm rò rỉ nghiêm trọng và dễ khắc phục nhất để chạy thử nghiệm nhỏ (A/B test) tối ưu trước.",
+      "Sửa cùng lúc cả onboarding, giao diện Pro và giá ưu đãi Win-back trong cùng một ngày để tiết kiệm thời gian.",
+      "Tạm ngừng toàn bộ việc thu thập dữ liệu đo lường cho đến khi chi phí CPI giảm về mức thấp nhất lịch sử.",
+      "Đợi khi cả 3 chỉ số đồng loạt phục hồi tự nhiên trong 1 quý rồi mới triển khai các thử nghiệm phân tách nhỏ."
+    ],
+    "answer_index": 0,
+    "explanation": "Kết luận bài #33 khuyên rõ: đừng cố sửa toàn bộ vòng đời cùng lúc. Sau khi vẽ bản đồ dữ liệu và tìm điểm rò rỉ nghiêm trọng nhất, hãy tập trung nguồn lực vào đúng 1 điểm yếu dễ khắc phục nhất để chạy thử nghiệm phân tách nhỏ (A/B test) và tối ưu dần."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Nếu phát hiện điểm rò rỉ lớn nhất của tuần nằm NGAY TRƯỚC màn hình Paywall (Paywall View Rate thấp bất thường dù CPI rất rẻ), UA Marketer cần khoanh vùng phối hợp kiểm tra cặp nguyên nhân nào đầu tiên?",
+    "options": [
+      "Mức độ kiệt sức vì chuỗi ngày thành tích (streak burnout) và tỷ lệ yêu cầu hoàn tiền của khách cũ quay lại.",
+      "Độ khớp giữa video quảng cáo (có kéo sai tệp/clickbait không) và luồng onboarding quá dài hoặc lỗi kỹ thuật.",
+      "Tần suất gửi thông báo nhắc mở ứng dụng cho nhóm khách hàng đang hoạt động tích cực và hài lòng với app.",
+      "Lợi nhuận ròng của các chiến dịch giảm giá 70% dành riêng cho tập người dùng đã hủy gói từ quý trước."
+    ],
+    "answer_index": 1,
+    "explanation": "Rò rỉ trước Paywall xảy ra ở giai đoạn Potential: cần kiểm tra song song 2 hướng (1) ad creative có kéo sai tệp không có nhu cầu thật (clickbait), và (2) luồng onboarding quá dài dòng hoặc dính lỗi kỹ thuật khiến user rơi sớm."
+  },
+  {
+    "lesson_id": 33,
+    "difficulty": "Khó",
+    "question": "Vì sao tác giả ví việc chỉ theo dõi số lượt cài đặt và CPI trong điều hành app giống như 'lái một cỗ máy phức tạp nhưng chỉ nhìn vào vạch báo xăng'?",
+    "options": [
+      "Vì CPI là chỉ số duy nhất cho phép dự báo chính xác doanh thu ròng của cả chiến dịch Win-back khách cũ.",
+      "Vì vạch báo xăng (CPI) hoàn toàn không liên quan gì đến việc mua thêm lưu lượng người dùng cho sản phẩm.",
+      "Vì bỏ qua các chỉ số động cơ ở 4 giai đoạn vòng đời sẽ dẫn đến kết luận lệch lạc và đốt tiền vào chỗ lỗ.",
+      "Vì các nền tảng quảng cáo hiện nay đã ẩn toàn bộ số lượt cài đặt và chỉ hiển thị mỗi chỉ số lợi nhuận ròng."
+    ],
+    "answer_index": 2,
+    "explanation": "Chỉ nhìn Install/CPI là bỏ qua toàn bộ sức khỏe động cơ ở 4 giai đoạn: Potential (Paywall View, Trial Start, Install-to-Paid), Active (TTV, Renewal), Drifting (DSLA, sụt giảm dùng tính năng Pro), Churned (Refund Rate, Net Profit). Kết luận lệch lạc sẽ khiến UA đốt ngân sách vào chỗ không ra tiền bền vững."
+  }
+]
