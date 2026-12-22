@@ -4741,6 +4741,17 @@ body {
 [data-theme="dark"] .lv-sub-time {
   color: var(--mint);
 }
+.sidebar-exam-slot {
+  padding: 6px 0 8px;
+}
+.sidebar-exam-item {
+  border: 1px solid var(--mint-border);
+  background: var(--guide-bg);
+}
+.sidebar-exam-item .lesson-num .ic {
+  width: 13px;
+  height: 13px;
+}
 /* Admin-Only Hard Exam Bank (#exam) */
 .exam-mode-bar {
   display: flex;

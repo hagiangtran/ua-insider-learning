@@ -1347,9 +1347,27 @@
           });
         }
         html += `</div>`;
+        if (mod.id === 7) {
+          const exActive = currentView === 'exam';
+          html += `<div class="sidebar-exam-slot">
+            <button type="button" class="lesson-item sidebar-exam-item ${exActive ? 'active' : ''}" id="navExamAfter33" ${exActive ? 'aria-current="page"' : ''}>
+              <span class="lesson-num" style="background:var(--mint);color:var(--mint-ink);border-color:var(--mint);">${ICONS.target}</span>
+              <span class="lesson-item-title"><strong>Bộ đề khó (330 câu)</strong></span>
+              <span class="lesson-item-icons"><span class="badge" style="font-size:9.5px;padding:1px 6px;background:rgba(0,247,169,0.16);color:var(--mint-text);">10/bài</span></span>
+            </button>
+          </div>`;
+        }
       });
 
       els.sidebarList.innerHTML = html;
+
+      const examAfter33Btn = document.getElementById('navExamAfter33');
+      if (examAfter33Btn) {
+        examAfter33Btn.addEventListener('click', () => {
+          navigate('exam');
+          closeMobileSidebar();
+        });
+      }
 
       // Bind module toggles
       els.sidebarList.querySelectorAll('.module-header').forEach(h => {
@@ -1378,20 +1396,13 @@
 
     if (els.sidebarFooter) {
       const adminBtnHtml = (window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())
-        ? `<button type="button" class="sidebar-manifest-btn sidebar-summary-btn ${currentView === 'summary' ? 'active' : ''}" id="navAdminSummarySide">${ICONS.sparkles}<span>Tổng hợp 33 bài</span></button><button type="button" class="sidebar-manifest-btn sidebar-summary-btn ${currentView === 'exam' ? 'active' : ''}" id="navAdminExamSide">${ICONS.target}<span>Bộ đề khó (330 câu)</span></button>`
+        ? `<button type="button" class="sidebar-manifest-btn sidebar-summary-btn ${currentView === 'summary' ? 'active' : ''}" id="navAdminSummarySide">${ICONS.sparkles}<span>Tổng hợp 33 bài</span></button>`
         : '';
       els.sidebarFooter.innerHTML = `${adminBtnHtml}<button type="button" class="sidebar-manifest-btn ${currentView === 'manifest' ? 'active' : ''}" id="navManifestSide">${ICONS.database}<span>Kiểm tra dữ liệu (${MANIFEST.total_fetched}/${MANIFEST.total_expected})</span></button>`;
       const sumBtn = document.getElementById('navAdminSummarySide');
       if (sumBtn) {
         sumBtn.addEventListener('click', () => {
           navigate('summary');
-          closeMobileSidebar();
-        });
-      }
-      const examBtn = document.getElementById('navAdminExamSide');
-      if (examBtn) {
-        examBtn.addEventListener('click', () => {
-          navigate('exam');
           closeMobileSidebar();
         });
       }
@@ -1451,19 +1462,10 @@
         renderDashboard();
       }
     } else if (hash === 'exam') {
-      if (!(window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())) {
-        currentView = 'dashboard';
-        currentLessonId = null;
-        try { window.history.replaceState(null, '', '#dashboard'); } catch (_) {}
-        document.title = 'UA Insider #1–#33 · Lộ Trình Chuyển Ngành UA Marketing';
-        renderDashboard();
-        showNotice('Bộ đề khó 330 câu chỉ dành cho tài khoản Quản trị viên.');
-      } else {
-        currentView = 'exam';
-        currentLessonId = null;
-        document.title = 'Bộ đề khó 330 câu | UA Insider (Admin)';
-        renderAdminExam();
-      }
+      currentView = 'exam';
+      currentLessonId = null;
+      document.title = 'Bộ đề khó 330 câu | UA Insider';
+      renderAdminExam();
     } else if (hash === 'summary') {
       if (!(window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin())) {
         currentView = 'dashboard';
@@ -3691,7 +3693,7 @@
         <div class="asum-page exam-page">
           <div class="asum-hero">
             <div class="asum-badge-row">
-              <span class="asum-lock-badge">${ICONS.shield}<span>Chỉ dành cho Admin</span></span>
+              <span class="asum-lock-badge">${ICONS.target}<span>Luyện thi tổng hợp · 33 bài</span></span>
               <span class="asum-meta-pill">Mức độ: Khó · Chống đoán đáp án</span>
             </div>
             <h1 class="asum-title">Ngân hàng câu hỏi khó <em>330 câu</em> (33 bài)</h1>
@@ -3706,7 +3708,7 @@
             <div class="exam-mode-bar">
               <button type="button" class="btn ${mode === 'practice' ? 'btn-mint' : 'btn-outline'}" id="exModePractice">Luyện theo bài (${BANK.length})</button>
               <button type="button" class="btn ${mode === 'mock' ? 'btn-mint' : 'btn-outline'}" id="exModeMock">Thi thử 30 câu · 20 phút</button>
-              <button type="button" class="btn btn-outline" id="exBackSummary">${ICONS.sparkles}<span>Về Tổng hợp 33 bài</span></button>
+              ${(window.UA_AUTH && window.UA_AUTH.isAdmin && window.UA_AUTH.isAdmin()) ? `<button type="button" class="btn btn-outline" id="exBackSummary">${ICONS.sparkles}<span>Về Tổng hợp 33 bài</span></button>` : ''}
               <button type="button" class="btn btn-outline" id="exResetBtn">Đặt lại điểm</button>
             </div>
           </div>
@@ -3723,7 +3725,8 @@
         startMock();
         renderShell();
       });
-      document.getElementById('exBackSummary').addEventListener('click', () => navigate('summary'));
+      const backSumBtn = document.getElementById('exBackSummary');
+      if (backSumBtn) backSumBtn.addEventListener('click', () => navigate('summary'));
       document.getElementById('exResetBtn').addEventListener('click', () => {
         examAns = {}; saveExam(); renderShell();
       });
